@@ -18,7 +18,7 @@
   
     /* ===== BLUEPRINT PROPAGATION: approved Introduction/RM system, HWB unit-wide ===== */
     /* Presentation only. Scoped to this file's slides; shared CSS/JS untouched.
-       Quiz (slide-55) keeps its dedicated .quiz-* styling. Tables keep existing inline styling.
+       Quiz-style slides keep their dedicated .quiz-* styling. Tables keep existing inline styling.
        compare-contrast / synthesis / short-response keep the neutral container
        (badge + structure carry identity), per blueprint rule. */
     [id^="slide-"] h2 {
@@ -259,9 +259,7 @@
         <div class="rail-dot" data-slide="51"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">51. Scenario Application &mdash; HL Health &amp; Well-being</span></div>
         <div class="rail-dot" data-slide="52"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">52. IB Concepts in Health &amp; Well-being</span></div>
         <div class="rail-dot activity-dot" data-slide="53"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">53. Health and Well-being Synthesis</span></div>
-        <div class="rail-dot" data-slide="54"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">54. Health &amp; Well-being Review &amp; Exam Practice</span></div>
-        <div class="rail-dot activity-dot" data-slide="55"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">55. Evaluate a Treatment Approach</span></div>
-        <div class="rail-dot activity-dot" data-slide="56"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">56. HL Data Analysis</span></div>
+        <div class="rail-dot activity-dot" data-slide="54"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">54. HL Data Analysis &amp; Interpretation</span></div>
         </div>
 <div class="slide" data-slide="1" id="slide-1">
 <h2>Health &amp; Well-being: What You Will Learn</h2>
@@ -5152,17 +5150,11 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
 <div class="slide" data-slide="52" id="slide-52">
 <style>
 #slide-52 .cnc-sec{font-size:1.08rem;font-weight:700;color:var(--text);margin:1.9rem 0 .55rem;line-height:1.35}
-#slide-52 .cnc-lead{font-size:.93rem;color:var(--text-secondary);line-height:1.55;margin:.2rem 0 .8rem}
-#slide-52 .theo{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.45rem 0 1rem}
-#slide-52 .theo p{margin:0 0 .55rem;line-height:1.6;font-size:.93rem}
-#slide-52 .theo p:last-child{margin-bottom:0}
-#slide-52 .res{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.45rem 0 1rem}
-#slide-52 .res p{margin:0 0 .55rem;line-height:1.6;font-size:.93rem}
-#slide-52 .res p:last-child{margin-bottom:0}
-#slide-52 .eval{background:#F5F3FF;border:1px solid #DDD6FE;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.45rem 0 1rem}
-#slide-52 .eval p{margin:0 0 .55rem;line-height:1.6;font-size:.93rem}
-#slide-52 .eval p:last-child{margin-bottom:0}
-#slide-52 .reveal{background:#FFFBEB;border:1px solid #FDE68A;border-radius:var(--radius);padding:.7rem .95rem;margin:0 0 1rem}
+#slide-52 .concept{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.15rem;margin:0 0 1rem}
+#slide-52 .concept p{font-size:.93rem;line-height:1.65;margin:0 0 .65rem}
+#slide-52 .concept p:last-child{margin-bottom:0}
+#slide-52 .q{font-weight:600;color:var(--text);background:var(--bg-secondary);border-left:3px solid var(--primary);padding:.55rem .75rem;border-radius:0 var(--radius) var(--radius) 0}
+#slide-52 .reveal{background:#FFFBEB;border:1px solid #FDE68A;border-radius:var(--radius);padding:.7rem .95rem;margin:.7rem 0 0}
 #slide-52 .reveal:hover{border-color:#F1C97B}
 #slide-52 .reveal-question{display:block;font-size:.92rem;line-height:1.65;color:var(--text);text-align:left;white-space:normal;overflow-wrap:break-word}
 #slide-52 .reveal-question::after{content:'Answer';display:block;width:max-content;margin-top:.7rem;font-size:.78rem;font-weight:700;color:#B45309;background:#FFFFFF;border:1px solid #F1C97B;padding:.18rem .65rem;border-radius:4px}
@@ -5170,306 +5162,117 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
 #slide-52 .reveal-answer{background:#FFFFFF;border-radius:6px}
 #slide-52 .reveal-answer p{margin:0 0 .55rem;line-height:1.6}
 #slide-52 .reveal-answer p:last-child{margin-bottom:0}
-#slide-52 .cnc-q{font-size:.95rem;font-style:italic;color:var(--text);margin:.2rem 0 .7rem}
-#slide-52 .cnc-note{font-size:.88rem;color:var(--text-secondary);line-height:1.55;margin:.2rem 0 .9rem}
-#slide-52 .cnc-step{margin:0 0 .55rem;line-height:1.6}
+#slide-52 .check-box{background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.15rem;margin:1.2rem 0 0}
+#slide-52 .check-box h3{font-size:1rem;font-weight:700;margin:0 0 .55rem;color:var(--text)}
+#slide-52 .check-box ol,#slide-52 .check-box ul{margin:0;padding-left:1.2rem}
+#slide-52 .check-box li{font-size:.92rem;line-height:1.65;color:var(--text);margin-bottom:.35rem}
+#slide-52 .check-box li:last-child{margin-bottom:0}
 </style>
 <h2>IB Concepts in Health &amp; Well-being</h2>
-<p class="slide-intro">Using IB concepts to analyze health-related psychology &mdash; the bridge to Paper 1 Section C.</p>
-<div class="cnc-sec">Section 1 &mdash; Why IB Concepts Matter</div>
-<p>Psychologists do more than describe behavior. They investigate why it occurs, examine the quality of evidence, and consider whether explanations apply across different people and situations.</p>
-<p>The six IB concepts help us ask more precise questions about psychological research. In this lesson, you will use them to evaluate explanations and interventions from the Health &amp; Well-being unit and develop arguments supported by evidence.</p>
-<div class="cnc-sec">Section 2 &mdash; The Six IB Concepts in Health &amp; Well-being</div>
-<p class="cnc-lead">Each concept is a question to ask of evidence &mdash; not a term to recite. The examples below all come from this unit.</p>
-<div class="theo">
-<p><strong>Bias.</strong> Bias is systematic distortion in how information is gathered, interpreted or reported &mdash; pushing conclusions consistently in one direction, unlike random error.</p>
-<p><em>Example:</em> distress expressed through physical symptoms can go undetected by mood-focused assessment tools, and clinician expectations shaped diagnostic judgments &mdash; Regier et al. (2013) found two blinded clinicians agreed on an MDD diagnosis far less often than assumed (&kappa; = 0.28).</p>
-<p><em>Question:</em> how might researchers&rsquo; assumptions, sampling decisions, or diagnostic expectations influence findings about depression or problematic social-media use?</p>
-</div>
-<div class="theo">
-<p><strong>Causality.</strong> Causality asks whether one variable actually produces change in another &mdash; a question an observed association alone can never settle.</p>
-<p><em>Example:</em> SSRIs reducing symptoms does not prove that low serotonin caused the depression; and heavier social-media use correlating with poorer well-being fits several competing explanations at once.</p>
-<p><em>Question:</em> does an observed relationship establish that one variable causes another? Could the direction be reversed, or could another variable explain the association?</p>
-</div>
-<div class="theo">
-<p><strong>Change.</strong> Change concerns how symptoms and behaviors develop over time &mdash; and whether an intervention&rsquo;s effects appear, persist and matter.</p>
-<p><em>Example:</em> Hunt et al. (2018) found three weeks of limited social-media use reduced loneliness and depression in an experimental sample &mdash; but a three-week study cannot say whether the improvement lasts.</p>
-<p><em>Question:</em> what evidence shows whether an intervention produces lasting improvement, rather than a short-term shift?</p>
-</div>
-<div class="theo">
-<p><strong>Measurement.</strong> Measurement turns psychological constructs into something recordable &mdash; and the operational definition chosen shapes the findings available. A reliable measure gives consistent results; a valid one measures what it claims to measure &mdash; and neither guarantees the other.</p>
-<p><em>Example:</em> problematic-use prevalence varies with the questionnaire and cut-off chosen; depression is measured through self-report instruments such as the PHQ-9 and BDI-II, and a questionnaire score is not a complete understanding of a person&rsquo;s experience.</p>
-<p><em>Question:</em> how do psychologists operationalize depression, problematic social-media use, and well-being &mdash; and are the measures reliable and valid for the intended purpose?</p>
-</div>
-<div class="theo">
-<p><strong>Perspective.</strong> Perspectives are viewpoints that reveal different aspects of the same phenomenon: biological, cognitive, sociocultural and individual differences each illuminate something the others miss.</p>
-<p><em>Example:</em> genetic vulnerability explains part of depression risk, but the Diathesis-Stress Model needs environmental stress to explain who actually becomes depressed &mdash; one perspective contributes without completing the picture.</p>
-<p><em>Question:</em> how might biological, cognitive, sociocultural, and individual perspectives produce different but potentially complementary explanations?</p>
-</div>
-<div class="theo">
-<p><strong>Responsibility.</strong> Responsibility concerns the ethical obligations of those who study, diagnose or treat psychological health problems &mdash; and those who design the environments that shape them.</p>
-<p><em>Example:</em> if platforms maximize engagement by design, responsibility for problematic use is shared across individuals, parents, schools, health professionals, technology companies and researchers.</p>
-<p><em>Question:</em> what ethical obligations do researchers, clinicians, and institutions have when studying, diagnosing, or treating psychological health problems?</p>
-</div>
-<div class="cnc-sec">Section 3 &mdash; How to Build a Conceptual Argument</div>
-<p>Identifying a concept earns little on its own; the skill is using it to reason. A reliable sequence turns any concept into analysis:</p>
-<p class="cnc-step"><strong>Claim.</strong> State a precise position worth examining &mdash; not a topic restated, but something that could be supported or challenged.</p>
-<p class="cnc-step"><strong>Psychological evidence.</strong> Bring in research or scenario evidence, stated accurately, including what its design actually licenses.</p>
-<p class="cnc-step"><strong>Conceptual analysis.</strong> Use the concept to interrogate the evidence: what can it show, what can it not show, and what alternative explanations fit the same data?</p>
-<p class="cnc-step"><strong>Qualified judgment.</strong> Conclude only as far as the evidence and analysis allow &mdash; and say so explicitly.</p>
-<div class="eval">
-<p><strong>Weak response:</strong> &ldquo;Social media causes depression because research shows a relationship.&rdquo;</p>
-<p><strong>Developed response:</strong> &ldquo;An association between social-media use and depressive symptoms does not establish causality. Adolescents experiencing distress may increase their social-media use, while factors such as loneliness or sleep disruption could influence both variables. The direction and strength of any causal relationship therefore require further investigation.&rdquo;</p>
-<p><strong>Why the second is stronger.</strong> The weak response treats an association as an established causal fact, cites &ldquo;research&rdquo; without identifying any study or design, and offers no evaluation. The developed response states what the finding can and cannot show, names the specific alternatives (reverse causality, third variables such as loneliness and sleep disruption) that fit the same data, and ends with a conclusion proportioned to the evidence &mdash; not because it used a template, but because it selected relevant reasoning and executed it accurately.</p>
-</div>
-<p class="cnc-note">The sequence is a tool, not a guarantee: high marks still depend on selecting relevant evidence and developing accurate psychological reasoning within it.</p>
-<div class="cnc-sec">Section 4 &mdash; Worked Example: Causality and Technology</div>
-<p class="cnc-q">&ldquo;To what extent can research establish that digital technology use causes poorer psychological well-being?&rdquo;</p>
-<div class="res">
-<p><strong>The evidence.</strong> Orben and Przybylski (2019) analyzed self-reported technology use and well-being in three large representative datasets &mdash; together n = 355,358 adolescents aged roughly 12&ndash;18 &mdash; using specification-curve analysis, which runs every defensible analytical combination to show which results are robust to researchers&rsquo; choices and which are artifacts of them.</p>
-<p><strong>Findings.</strong> The association with well-being was consistently negative but very small: median standardized effects around &minus;0.035, &minus;0.005 and &minus;0.032 across the datasets, explaining at most about 0.4% of the variation in well-being &mdash; comparable in size to regularly eating potatoes.</p>
-</div>
-<p><strong>Applying the concept.</strong> The study is correlational and cross-sectional, so it cannot establish causation. The direction is open: adolescents already experiencing distress &mdash; low mood, loneliness, exam pressure &mdash; may increase their technology use to cope, so poorer well-being could drive use rather than follow from it. Third variables could also produce both: chronic stress raises late-night scrolling and shortens sleep while lowering mood, generating a use&ndash;wellbeing correlation with no direct causal path between them. No variable was manipulated, so neither alternative was controlled.</p>
-<p>The specification-curve design strengthens one conclusion only: that a small negative association is robust to researcher choices at the population level. It does not license a causal reading &mdash; and a small average across 355,358 users does not rule out substantial effects for particular individuals, such as escape-motivated use that disrupts sleep.</p>
-<p><strong>Qualified conclusion.</strong> The research establishes a small, robust negative association between digital technology use and adolescent well-being &mdash; consistent with a possible causal contribution, but not demonstrating one. Causal claims would require longitudinal tracking or experiments that separate direction and hold third variables constant; on current evidence, &ldquo;technology use causes poorer well-being&rdquo; overstates what the data can support.</p>
-<div class="cnc-sec">Section 5 &mdash; Independent Concept Practice</div>
-<p class="cnc-lead">Work each scenario yourself before revealing the model. Justify your judgments &mdash; naming concepts is not enough.</p>
-<div class="reveal">
-<div class="reveal-question"><p><strong>Application 1 &mdash; Measurement and Bias.</strong> Researchers compare depression rates across two cultural groups using the same questionnaire. One group reports substantially fewer symptoms. Using the concepts of Measurement and Bias, explain why this difference may not establish that depression is genuinely less common in one group.</p></div>
-<div class="reveal-answer">
-<div>
-<p>One questionnaire does not guarantee one measurement function. The same instrument can behave differently across groups: translated items may shift meaning, reference periods or thresholds may not fit both groups equally, and the questionnaire&rsquo;s mood-focused items may fail to capture distress expressed through physical symptoms &mdash; a cultural-validity problem, not an automatic bias. Response patterns can also differ: disclosure norms shape what respondents are willing to report, and sampling differences &mdash; who was recruited, who completed the survey &mdash; can produce different profiles before depression itself differs at all.</p>
-<p>Bias is therefore one candidate explanation among several, and the scenario does not establish even that. The counsellor-equivalent caution applies to researchers: diagnostic assumptions &mdash; expecting distress in one form &mdash; may distort interpretation, but this too must be tested rather than presumed.</p>
-<p>Before concluding that depression is genuinely less common, researchers would need evidence that the measure functions equivalently in both groups &mdash; validated translations, equivalent thresholds, checks on differential item functioning &mdash; alongside comparable sampling procedures and convergent evidence from clinical interviews or indicators of daily functioning. Until then the finding licenses a question, not a conclusion: the difference may be real, may be measurement, may be bias &mdash; and the study as described cannot decide between them.</p>
-</div>
-</div>
-</div>
-<div class="reveal">
-<div class="reveal-question"><p><strong>Application 2 &mdash; Change and Responsibility.</strong> A school introduces an intervention to reduce problematic social-media use. After four weeks, students report spending less time online, but their sleep, stress, and academic functioning have not improved. Using the concepts of Change and Responsibility, evaluate whether the school should describe the intervention as successful.</p></div>
-<div class="reveal-answer">
-<div>
-<p>The intervention changed a behavior &mdash; reported time online &mdash; but not the outcomes that presumably motivated it: sleep, stress and academic functioning are unchanged. Change as a concept demands evaluation on the outcomes that matter, measured validly, over timeframes long enough to show persistence, against an appropriate comparison. By each criterion the evidence is weak: self-reported screen time is easily distorted; four weeks cannot show whether reduced use lasts; and without a comparison group, the reduction might reflect ordinary term-time variation rather than the intervention itself.</p>
-<p>Responsibility extends the evaluation to honesty. The school has an obligation not to overstate: describing the program as &ldquo;successful&rdquo; on usage data alone risks misleading students, parents and staff, and committing resources to an approach whose benefits are undemonstrated. Responsible reporting states precisely what changed, what did not, and what remains unknown &mdash; and if the program continues, the school should monitor well-being outcomes rather than usage alone.</p>
-<p>As currently evidenced, the intervention cannot be described as successful: it achieved behavioral change without demonstrated benefit. The defensible conclusion is qualified &mdash; promising in direction, unevaluated for well-being &mdash; with the responsibility falling on the school to measure what matters before claiming more.</p>
-</div>
-</div>
-</div>
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;margin-bottom:1rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>IB concepts are evaluation tools: they decide whether evidence supports a conclusion — never vocabulary to recite.</li><li>Understanding: individual differences (same event, different outcomes), interaction (effects depend on combinations), context (evidence travels with its circumstances).</li><li>Evaluating I: measurement (operational definitions shape findings; scores ≠ experience), reliability (Regier κ = 0.28 for MDD — consistency must be demonstrated), validity (reliable ≠ right).</li><li>Evaluating II: bias (same thing for everyone?), association ≠ causation (cause, reverse, third variable — design decides).</li><li>Applying: interventions are judged by target, measure, comparison, size and alternatives — effectiveness never proves origin.</li><li>Run every claim through the Big Picture questions before concluding how confident the science allows you to be.</li></ol></div>
+<p class="slide-intro">The six IB concepts are tools for interrogating health research, explanations and interventions &mdash; not a seventh theory to memorise.</p>
 
+<div class="cnc-sec">Section 1 &mdash; Why the Concepts Matter</div>
+<p>Psychology does more than describe disorders and list treatments. It asks how confidently a claim is supported, what alternative explanations fit the same evidence, and whether an explanation or intervention applies beyond the people studied. The six concepts &mdash; <strong>Bias</strong>, <strong>Causality</strong>, <strong>Change</strong>, <strong>Measurement</strong>, <strong>Perspective</strong> and <strong>Responsibility</strong> &mdash; organise those questions. They are the official concepts in the IB Psychology Guide for first assessment 2027; evidence is not a seventh concept.</p>
+<p>Each concept is best treated as a question rather than a definition to recite. Bias asks what might systematically distort evidence or interpretation. Causality asks what actually produced an outcome. Change asks how a pattern develops, persists or responds to intervention. Measurement asks how a construct was operationalised and what the numbers represent. Perspective asks what different explanations reveal and overlook. Responsibility asks what ethical obligations follow from studying, diagnosing, treating or reporting psychological problems.</p>
+<p>These concepts overlap, and a strong answer uses the ones that do genuine analytical work rather than all six mechanically. The sequence below is a tool, not a formula: state a precise <strong>claim</strong>; select <strong>evidence</strong> whose design bears on it; analyse what the evidence can and cannot show; reach a <strong>qualified judgment</strong>. The four levels of psychological work should be visible in that sequence. Description names a model; explanation traces its mechanism; application uses the mechanism on the specific case; evaluation judges what the evidence supports.</p>
+
+<div class="cnc-sec">Section 2 &mdash; Bias</div>
+<div class="concept">
+<p><strong>Definition.</strong> Bias is a systematic influence that distorts behaviour, evidence or interpretation in a consistent direction. It is not random error, and it does not mean that a finding is worthless; it means the conclusion must be limited to what the design can support.</p>
+<p><strong>Cognitive bias in Beck&rsquo;s model.</strong> Beck&rsquo;s cognitive model describes depression as maintained partly by systematic biases in information processing. A negative self-schema leads people to notice, interpret and remember information in ways that confirm a negative view of themselves, their experience and their future. Common biases include <strong>selective abstraction</strong> (focusing on one negative detail while ignoring other information), <strong>overgeneralisation</strong> (treating one setback as evidence of a permanent pattern), <strong>magnification and minimisation</strong> (exaggerating failures and discounting successes), <strong>personalisation</strong> (taking excessive responsibility for events), and <strong>all-or-nothing thinking</strong> (seeing outcomes as complete success or complete failure). These are cognitive biases because they are predictable distortions in how information is processed, not simply sad feelings.</p>
+<p><strong>Research and diagnostic bias.</strong> Bias also enters the research and diagnostic process. Sampling bias arises when participants do not represent the population being described; researcher bias arises when expectations shape observation or interpretation; cultural bias arises when measures or categories assume one culture&rsquo;s norms. Diagnostic bias can operate through expectations and through assessment tools that capture some presentations better than others. Regier et al. (2013) found that two blinded clinicians agreed on an MDD diagnosis far less often than assumed (&kappa; = 0.28), and distress expressed mainly through physical symptoms can be missed by mood-focused instruments.</p>
+<p><strong>Why the distinction matters.</strong> Cognitive bias explains how a person&rsquo;s interpretations maintain distress; research and diagnostic bias explain how psychologists&rsquo; evidence can be distorted. Both are systematic, but they operate at different levels and require different safeguards &mdash; cognitive therapy for the first, and better sampling, blinding, cultural validation and multi-method assessment for the second.</p>
+<p class="q">Application: A researcher recruits volunteers from a hospital waiting list, measures mood with a single questionnaire, and concludes that depression is primarily caused by negative thinking because participants report negative thoughts. Using the concept of bias, explain the problems with this conclusion.</p>
+<div class="reveal"><div class="reveal-question"><p>Identify the biases that could affect the evidence and the conclusion.</p></div><div class="reveal-answer"><div><p>The sample is a <strong>sampling bias</strong> problem: people on a hospital waiting list are not representative of all people with depression, and those who volunteer may differ from those who do not. The single questionnaire is a <strong>measurement</strong> choice that may capture only part of the construct and may be influenced by socially desirable responding. The researcher&rsquo;s expectation that negative thinking is the cause creates a <strong>researcher bias</strong> risk: ambiguous evidence may be interpreted as confirmation.</p><p>The conclusion also confuses a <strong>cognitive bias</strong> with a complete explanation. Beck&rsquo;s model proposes that biased processing maintains depression, not that it is the sole cause. Biological vulnerability, environmental stress and the person&rsquo;s circumstances are not measured, so the study cannot establish that negative thinking caused the depression. A stronger design would use a representative sample, a validated multi-method assessment, and a comparison or longitudinal design before making a causal claim.</p></div></div></div>
 </div>
 
+<div class="cnc-sec">Section 3 &mdash; Causality</div>
+<div class="concept">
+<p><strong>Definition.</strong> Causality concerns whether one factor actually produces or contributes to an outcome. An association &mdash; two things occurring together &mdash; is not enough. At least three alternatives fit almost any correlation: A influences B, B influences A, or a third factor influences both. A causal claim also needs temporal order, a plausible mechanism and, where possible, a design that rules out alternatives.</p>
+<p><strong>Interaction, not a single cause.</strong> In this unit, biological, cognitive and environmental factors interact. Genetic vulnerability (McGuffin et al., 1996) raises the probability of depression without determining it; environmental stress and adversity (Brown and Harris, 1978) are associated with onset; and Beck&rsquo;s model explains how negative schemas and biased processing shape the response to that stress. The diathesis&ndash;stress model formalises the interaction: a vulnerability may remain unexpressed until a stressor arrives, and the same stressor may affect two people differently because their vulnerabilities and interpretations differ.</p>
+<p><strong>Treatment response is not proof of cause.</strong> SSRIs can reduce depressive symptoms, but that does not establish that low serotonin caused the depression. A treatment can act on a system involved in the disorder without that system being the origin; the serotonin debate illustrates the gap between treatment effectiveness and aetiology. Similarly, an experiment can show that reducing social-media use improved some outcomes over three weeks without showing that ordinary use causes depression in general.</p>
+<p><strong>What different designs license.</strong> Cross-sectional correlations describe association. Longitudinal studies can establish temporal order but still leave third variables. Random assignment and manipulation can support causal claims about the specific manipulation, sample, duration and outcomes studied &mdash; not about every form of the behaviour or every population.</p>
+<p class="q">Application: &ldquo;To what extent can research establish that digital technology use causes poorer psychological well-being?&rdquo; Use the concept of causality.</p>
+<div class="reveal"><div class="reveal-question"><p>Select evidence from the unit and state what each design can and cannot show.</p></div><div class="reveal-answer"><div><p>Orben and Przybylski (2019) found a small negative association between self-reported technology use and well-being in very large cross-sectional datasets. Specification-curve analysis showed that the association was robust to analytical choices, but the design cannot establish direction or rule out third variables such as sleep loss, loneliness or exam stress. Hunt et al. (2018) randomly assigned participants to reduce social-media use for three weeks and found improvements in loneliness and depression, which supports a causal claim about that manipulation, sample and duration.</p><p>The experimental evidence does not show that ordinary use causes harm, that effects persist beyond three weeks, or that the findings generalise to all platforms and populations. The qualified conclusion is that reducing use can improve some short-term outcomes under experimental conditions, while a general causal claim about social-media use remains unsupported.</p></div></div></div>
+</div>
+
+<div class="cnc-sec">Section 4 &mdash; Change</div>
+<div class="concept">
+<p><strong>Definition.</strong> Change concerns how psychological processes, behaviour and health problems develop, persist or respond to intervention over time. It requires distinguishing immediate behavioural change from change in underlying processes and from sustained change. A programme can change what people do during the programme without changing how they feel or what they do months later.</p>
+<p><strong>Natural and deliberate change.</strong> Some change occurs without a planned intervention: symptoms may improve with time, circumstances may change, or people may recover with support from family and friends. Deliberate change is produced by treatment, prevention, policy or a person&rsquo;s own efforts. The two can be hard to separate in a pre&ndash;post evaluation, which is why a comparison condition and follow-up matter.</p>
+<p><strong>Barriers to change.</strong> Knowing what is beneficial does not guarantee action. Change can be blocked by habit and automaticity, an environment that makes the old behaviour easy, stress and competing demands, limited access to care, cost, stigma, low confidence, and a lack of social support. In the HL motivation lesson, a person may intend to change but still face a nightly routine, a phone beside the bed and exam pressure. Motivation is necessary but not sufficient; interventions often need to change the environment and the person&rsquo;s skills, not only their intentions.</p>
+<p><strong>Changes in prevalence.</strong> A change in recorded prevalence is not automatically a change in underlying prevalence. Rates can rise because definitions broaden, thresholds shift, awareness and help-seeking increase, stigma falls, diagnostic practices change, or services expand. They can fall because cases are missed or because people cannot access care. Genuine changes in incidence or duration can also occur. Distinguishing these requires stable definitions, comparable measurement and evidence about recording systems &mdash; the same logic used for cross-cultural prevalence differences.</p>
+<p class="q">Application: A school reports that its four-week screen-time programme was successful because students&rsquo; self-reported online time fell. Using the concept of change, evaluate this conclusion.</p>
+<div class="reveal"><div class="reveal-question"><p>What kind of change has been demonstrated, and what evidence is missing?</p></div><div class="reveal-answer"><div><p>The programme has demonstrated a <strong>behavioural change</strong> in self-reported online time, but not a change in the outcomes that matter, such as sleep, stress, mood or academic functioning. Self-reported screen time is an indirect measure and can be distorted. Without a comparison group, the reduction could reflect ordinary term-time variation, a school-wide event or demand characteristics; without follow-up, it may not persist.</p><p>Change as a concept also directs attention to <strong>barriers</strong>: students may return to old habits when the programme ends, especially if the environment still makes scrolling easy and stress remains high. The defensible conclusion is that the programme may have changed one behaviour in the short term, but it has not shown sustained improvement in well-being. A stronger evaluation would measure relevant outcomes, include a comparison condition and follow students after the programme.</p></div></div></div>
+</div>
+
+<div class="cnc-sec">Section 5 &mdash; Measurement</div>
+<div class="concept">
+<p><strong>Definition.</strong> Measurement is the process of representing a psychological construct through observable or quantifiable indicators. Operationalisation is the decision about how a construct will be measured. A reliable measure gives consistent results; a valid measure captures what it claims to measure; neither guarantees the other.</p>
+<p><strong>Direct and indirect measurement.</strong> Direct measures record observable behaviour or performance &mdash; for example, observing how often a person checks their phone, or recording reaction time on a task. Indirect measures infer an internal state from a proxy &mdash; self-report questionnaires, interviews, physiological correlates such as cortisol or fMRI signal, or reports by others. The distinction is a matter of degree: even a direct behavioural observation is a sample of behaviour, not the construct itself, and physiological measures are indirect indicators of psychological processes. Depression cannot be observed directly; it is inferred from instruments such as the PHQ-9 or BDI-II, clinical interviews and behavioural indicators. A questionnaire score is not a diagnosis.</p>
+<p><strong>Triangulation.</strong> Triangulation uses multiple methods, sources or researchers to examine the same construct. If a questionnaire, a clinical interview, a behavioural observation and a physiological measure converge, the conclusion is stronger. If they disagree, the disagreement is informative: it may show that the construct is multifaceted, that one measure is biased, or that the methods are capturing different things. Triangulation does not guarantee truth, but it reduces dependence on a single method&rsquo;s limitations.</p>
+<p><strong>Why it matters in this unit.</strong> Problematic social-media use can be measured through self-reported screen time, app logs, questionnaires about control and impairment, or clinical interviews. Each captures something different. Prevalence estimates change when the threshold or instrument changes, and cross-cultural comparisons require evidence that the measure functions equivalently across groups.</p>
+<p class="q">Application: Two studies measure problematic social-media use differently and report very different prevalence rates. Using the concept of measurement, explain why the rates may differ and what would strengthen a comparison.</p>
+<div class="reveal"><div class="reveal-question"><p>Consider operationalisation, thresholds, samples and triangulation.</p></div><div class="reveal-answer"><div><p>The studies may be measuring different constructs or applying different thresholds. One may count any heavy use, while another requires loss of control or impairment; one may use a self-report questionnaire, while another uses app logs or a clinical interview. Sampling differences &mdash; who was recruited, who responded and which age group was studied &mdash; can also produce different rates before the underlying problem differs at all. Cultural validity is relevant when items, translations or symptom expressions do not function equivalently across groups.</p><p>A stronger comparison would use the same definition and threshold, comparable samples, and evidence that the measure is reliable and valid in each group. Triangulation with a second method, such as app data or clinical interviews, would help distinguish a genuine difference in prevalence from a difference produced by measurement. Even then, the comparison would describe the populations studied, not every individual within them.</p></div></div></div>
+</div>
+
+<div class="cnc-sec">Section 6 &mdash; Perspective</div>
+<div class="concept">
+<p><strong>Definition.</strong> A perspective is a particular way of explaining psychological phenomena, directing attention to different processes and levels of analysis. Biological, cognitive and sociocultural perspectives are not competing teams; they can describe different parts of the same causal system. But they are not interchangeable, and each has assumptions, strengths and limitations.</p>
+<p><strong>Biological.</strong> Assumes that genetic, neural, neurochemical and hormonal processes underlie disorder. Strengths: objective measures, experimental manipulations, treatments that can test biological mechanisms, and evidence such as twin concordance. Limitations: reductionism; correlation between brain activity and symptoms does not establish causation; treatment response does not prove aetiology; and biology alone does not explain why genetically similar people diverge or what the disorder means to the person.</p>
+<p><strong>Cognitive.</strong> Assumes that schemas, appraisals, attention and memory biases mediate emotional and behavioural responses. Strengths: explains individual differences in response to the same event, specifies mechanisms that can be tested, and generates effective treatments such as CBT. Limitations: cognitions may be consequences as well as causes; self-report and lab tasks have measurement limits; the origin of schemas is not fully explained; and cognitive models can underplay social and biological conditions.</p>
+<p><strong>Sociocultural.</strong> Assumes that relationships, social norms, culture, stress, stigma and access to resources shape risk, expression, diagnosis and treatment. Strengths: explains group differences and the role of context, informs prevention and cultural validity, and highlights stigma and inequality. Limitations: often correlational; broad and hard to isolate; risk of ecological fallacy (group averages do not describe individuals); and cultural explanations can obscure biological or cognitive mechanisms.</p>
+<p><strong>Interaction.</strong> The diathesis&ndash;stress model shows how the perspectives can be combined: biological vulnerability, cognitive processing and environmental stress interact. A strong answer does not declare one perspective &ldquo;most accurate&rdquo; in general; it asks what each explains, what it leaves out, and how the evidence bears on the specific claim.</p>
+<p class="q">Application: &ldquo;Because biological treatments can reduce depressive symptoms, biological explanations must be the most accurate explanations of depression.&rdquo; Evaluate this claim by comparing the three perspectives.</p>
+<div class="reveal"><div class="reveal-question"><p>Assess the claim&rsquo;s assumption, the evidence for each perspective and the value of an interactionist conclusion.</p></div><div class="reveal-answer"><div><p>The claim&rsquo;s evidence base is real: biological treatments can reduce depressive symptoms, and medication helps many patients. But treatment effectiveness does not establish the original cause. An intervention can act on a system without that system being the disorder&rsquo;s origin, so response to antidepressants does not prove that depression is a serotonin deficiency. What treatment evidence shows is that biological systems are involved in the disorder&rsquo;s expression, not that they are its complete explanation.</p><p>Biological explanations have direct evidence of their own: McGuffin et al. (1996) demonstrated genetic influence on vulnerability to MDD, but concordance below 100% shows that genetic vulnerability is not deterministic. Cognitive and environmental explanations account for what the biological account leaves open. Beck&rsquo;s model explains why the same setback produces different interpretations in different people; Brown and Harris (1978) showed that severe difficulties and losses cluster before onset. Each perspective illuminates mechanisms the others miss.</p><p>The claim is therefore weakly justified. It correctly treats biological factors as important, but &ldquo;most accurate&rdquo; falsely assumes that treatment response settles aetiology and that the perspectives compete for a single winner. The evidence better supports interaction: biological vulnerability, cognitive processing and environmental stress each explain part of the disorder, and the most accurate explanations specify how these influences combine.</p></div></div></div>
+</div>
+
+<div class="cnc-sec">Section 7 &mdash; Responsibility</div>
+<div class="concept">
+<p><strong>Definition.</strong> Responsibility concerns the ethical and social obligations that follow from studying, diagnosing, treating and communicating about psychological health. It covers the conduct of research, the use of findings and the effects of language on people&rsquo;s lives.</p>
+<p><strong>Stigmatisation.</strong> A stigma is a mark of social disgrace that can lead to stereotyping, status loss and discrimination. Mental-health labels can be stigmatising, especially when they are presented as fixed identities rather than descriptions of a condition. Stigma can reduce help-seeking and disclosure, and it can shape how others treat a person. Responsible communication uses person-first language where appropriate (&ldquo;a person with depression&rdquo; rather than &ldquo;a depressive&rdquo;), avoids sensational or deterministic labels, and distinguishes a clinical description from a moral judgment. The term &ldquo;problematic social-media use&rdquo; is itself a cautious choice: it avoids classifying every heavy user as an &ldquo;addict&rdquo;.</p>
+<p><strong>Ethical cost&ndash;benefit.</strong> Research on sensitive topics &mdash; asking adolescents about self-harm, depression or online experiences &mdash; can produce valuable knowledge but also distress, privacy risks and social harm. Ethical review weighs the potential benefits against the risks and requires informed consent and, where appropriate, assent; confidentiality; protection from harm; careful use of deception; debriefing; and support for participants. The same logic applies to treatment: benefits, side-effects, access, cost and the person&rsquo;s preferences must be considered, and a group average does not determine what is right for an individual.</p>
+<p><strong>Responsible communication.</strong> Findings can be distorted by headlines, advocacy or commercial interests. Responsible communication states what the evidence supports and what it does not, distinguishes association from causation, reports uncertainty and effect size where relevant, avoids treating group averages as individual destinies, and corrects overclaims. It also considers who might be affected by the message &mdash; patients, families, schools, policymakers and the public. A researcher who says &ldquo;social media causes depression&rdquo; on the basis of a correlation has failed this obligation, even if the underlying study was sound.</p>
+<p class="q">Application: A journalist asks you to comment on a study showing that adolescents who use social media more report more depressive symptoms. Using the concept of responsibility, explain how you would communicate the finding.</p>
+<div class="reveal"><div class="reveal-question"><p>What should you say, what should you avoid saying, and why?</p></div><div class="reveal-answer"><div><p>I would state the finding precisely: the study reports an <strong>association</strong> between greater social-media use and more depressive symptoms in the sample studied. I would avoid saying that social media &ldquo;causes&rdquo; depression, because a correlation cannot establish direction or rule out third variables such as sleep loss, loneliness, stress or existing low mood. I would also note the limits of the sample and measure: self-reported use, a particular age group and a particular questionnaire may not represent all adolescents or all forms of use.</p><p>Responsible communication would explain what the finding does and does not justify, avoid alarmist language and avoid treating a group average as a prediction about every individual. It would also consider stigma and help-seeking: the message should not blame young people or suggest that every heavy user is disordered. If the finding is reported, it should be paired with practical, evidence-based guidance and a clear statement of uncertainty.</p></div></div></div>
+</div>
+
+<div class="check-box">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>The six concepts are questions, not labels: bias, causality, change, measurement, perspective and responsibility.</li>
+<li>Bias operates in people (cognitive biases in Beck&rsquo;s model) and in research and diagnosis (sampling, researcher, cultural and diagnostic bias).</li>
+<li>Causality requires more than association; biological, cognitive and environmental factors interact, and treatment response does not prove aetiology.</li>
+<li>Change includes natural and deliberate change, barriers, and the difference between behavioural, underlying and sustained change; prevalence changes can be real or produced by measurement and recording.</li>
+<li>Measurement distinguishes direct from indirect indicators; triangulation strengthens conclusions but does not guarantee truth.</li>
+<li>Perspectives have different assumptions, strengths and limitations; compare them and combine them where the evidence supports interaction.</li>
+<li>Responsibility includes stigmatisation, ethical cost&ndash;benefit and honest communication of findings.</li>
+</ol>
+</div>
+
+<div class="check-box">
+<h3>Before You Submit</h3>
+<ul>
+<li>Have I answered the precise question asked?</li>
+<li>Have I explained the mechanism, not just named it?</li>
+<li>Have I used evidence and stated what it can and cannot show?</li>
+<li>Have I reached a conclusion the analysis supports?</li>
+</ul>
+</div>
+
+</div>
 
 <div class="slide activity-slide" data-slide="53" id="slide-53"><h2>Health and Well-being Synthesis</h2>
-<p class="slide-intro">Integrate knowledge across the unit.</p>
+<p class="slide-intro">Integrate explanations, evidence and concepts across the unit.</p>
 <div class="act-container" id="hw-evaluation-synth"></div>
 </div>
 
 
-        
 <div class="slide" data-slide="54" id="slide-54">
-<style>
-#slide-54 .rev-sec{font-size:1.08rem;font-weight:700;color:var(--text);margin:1.9rem 0 .55rem;line-height:1.35}
-#slide-54 .rev-lead{font-size:.93rem;color:var(--text-secondary);line-height:1.55;margin:.2rem 0 .8rem}
-#slide-54 .theo{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.45rem 0 1rem}
-#slide-54 .theo p{margin:0 0 .55rem;line-height:1.6;font-size:.93rem}
-#slide-54 .theo p:last-child{margin-bottom:0}
-#slide-54 .res{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.45rem 0 1rem}
-#slide-54 .res p{margin:0 0 .55rem;line-height:1.6;font-size:.93rem}
-#slide-54 .res p:last-child{margin-bottom:0}
-#slide-54 .eval{background:#F5F3FF;border:1px solid #DDD6FE;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.45rem 0 1rem}
-#slide-54 .eval p{margin:0 0 .55rem;line-height:1.6;font-size:.93rem}
-#slide-54 .eval p:last-child{margin-bottom:0}
-#slide-54 .practice{background:#FFFBEB;border:1px solid #FDE68A;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.45rem 0 1rem}
-#slide-54 .practice p{margin:0 0 .55rem;line-height:1.6;font-size:.93rem}
-#slide-54 .practice p:last-child{margin-bottom:0}
-#slide-54 .reveal{background:#FFFBEB;border:1px solid #FDE68A;border-radius:var(--radius);padding:.7rem .95rem;margin:0 0 1rem}
-#slide-54 .reveal:hover{border-color:#F1C97B}
-#slide-54 .reveal-question{display:block;font-size:.92rem;line-height:1.65;color:var(--text);text-align:left;white-space:normal;overflow-wrap:break-word}
-#slide-54 .reveal-question::after{content:'Answer';display:block;width:max-content;margin-top:.7rem;font-size:.78rem;font-weight:700;color:#B45309;background:#FFFFFF;border:1px solid #F1C97B;padding:.18rem .65rem;border-radius:4px}
-#slide-54 .reveal.open .reveal-answer{padding:.45rem .6rem .25rem}
-#slide-54 .reveal-answer{background:#FFFFFF;border-radius:6px}
-#slide-54 .reveal-answer p{margin:0 0 .55rem;line-height:1.6}
-#slide-54 .reveal-answer p:last-child{margin-bottom:0}
-#slide-54 .rev-q{font-size:.95rem;font-weight:700;color:var(--text);margin:.2rem 0 .7rem}
-#slide-54 .rev-note{font-size:.88rem;color:var(--text-secondary);line-height:1.55;margin:.2rem 0 .9rem}
-#slide-54 .rev-step{margin:0 0 .55rem;line-height:1.6}
-#slide-54 .check-box{background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:.85rem 1.05rem;margin:1.2rem 0 0}
-#slide-54 .check-box h4{font-size:.95rem;font-weight:700;margin:0 0 .5rem;color:var(--text)}
-#slide-54 .check-box ul{margin:0;padding-left:1.15rem}
-#slide-54 .check-box li{font-size:.9rem;line-height:1.6;color:var(--text);margin-bottom:.3rem}
-</style>
-<h2>Health &amp; Well-being Review &amp; Exam Practice</h2>
-<p class="slide-intro">A guided examination workshop: turning what you know about MDD and problematic social-media use into strong IB Psychology answers.</p>
-
-<div class="rev-sec">Section 1 &mdash; What Does a Strong IB Psychology Answer Look Like?</div>
-<p>Knowing a theory or remembering a study is only the beginning. Strong psychology answers use that knowledge to explain behavior, apply psychological ideas to unfamiliar situations, and evaluate what the evidence actually supports.</p>
-<p>The aim of this lesson is to practice those skills using Major Depressive Disorder and problematic social-media use.</p>
-<p>Four levels of psychological work are involved, and they are not interchangeable:</p>
-<p class="rev-step"><strong>Describing</strong> a concept states what it is: &ldquo;Beck's model proposes negative schemas and negative automatic thoughts.&rdquo; Description alone answers &ldquo;what?&rdquo;.</p>
-<p class="rev-step"><strong>Explaining</strong> a mechanism says how it works &mdash; the schema filters experience, generating interpretations that shape mood and behavior.</p>
-<p class="rev-step"><strong>Applying</strong> uses the mechanism on the specific material in front of you &mdash; the person, the study, the scenario &mdash; rather than on psychology in general.</p>
-<p class="rev-step"><strong>Evaluating</strong> judges what the evidence actually supports, states what it cannot establish, and reaches a conclusion justified by the analysis.</p>
-<div class="theo">
-<p><strong>Weak response:</strong> &ldquo;Beck's model says depression involves negative thinking.&rdquo;</p>
-<p><strong>Developed response:</strong> &ldquo;Beck's model proposes that negative schemas influence how experiences are interpreted. For example, a student who believes they are a failure may interpret one disappointing grade as evidence that they will never succeed. This can activate negative automatic thoughts and contribute to hopelessness and withdrawal, potentially maintaining depressive symptoms.&rdquo;</p>
-<p><strong>Why the second is stronger.</strong> It moves from label to mechanism (schemas filter interpretation), illustrates the mechanism with a concrete case (one disappointing grade read as global failure), and traces the psychological consequences (automatic thoughts &rarr; hopelessness &rarr; withdrawal &rarr; maintained symptoms). Each step does psychological work the label alone cannot.</p>
-</div>
-
-<div class="rev-sec">Section 2 &mdash; Selecting and Using Research Evidence</div>
-<p>Strong answers do not list every study remembered; they select the evidence that bears directly on the question and state precisely what it can and cannot show. Three studies from this unit illustrate the discipline.</p>
-<div class="res">
-<p><strong>McGuffin et al. (1996) &mdash; genetic vulnerability.</strong> <em>What it investigated:</em> whether MDD runs in families beyond shared environment, comparing monozygotic and dizygotic co-twins of people diagnosed with depression. <em>What the findings support:</em> concordance was substantially higher in monozygotic pairs, indicating genetic influence on vulnerability to MDD. <em>What they do not establish:</em> concordance below 100% shows genes are not deterministic &mdash; but twin concordance alone does not identify which environmental influences operate, or how; it licenses &ldquo;genes contribute and do not act alone,&rdquo; nothing more specific. <em>Exam contribution:</em> the evidence base for genetic vulnerability, best paired with a model that includes environmental stress.</p>
-</div>
-<div class="res">
-<p><strong>Brown and Harris (1978) &mdash; environmental adversity.</strong> <em>What it investigated:</em> the circumstances surrounding the onset of depression among working-class women in an inner-London community, using interviews about recent life events and ongoing difficulties. <em>What the findings support:</em> severe, lasting difficulties and losses were far more common before onset, and identifiable vulnerability factors &mdash; such as loss of one's own mother in childhood and lacking a close confidant &mdash; characterized women who became depressed under adversity. <em>What they do not establish:</em> the study was retrospective and correlational, so it cannot prove adversity caused the depression, and the sample limits generalizability. <em>Exam contribution:</em> evidence that environmental stress is associated with onset &mdash; the environmental half of a diathesis&ndash;stress argument.</p>
-</div>
-<div class="res">
-<p><strong>Hunt et al. (2018) &mdash; intervention effects.</strong> <em>What it investigated:</em> the effect of limiting social-media use to roughly ten minutes per platform per day, with participants randomly assigned, over three weeks. <em>What the findings support:</em> random assignment makes the groups comparable, so improvements in loneliness and depression can be attributed to the reduction in use. <em>What it does not establish:</em> three weeks of self-reported use in one experimental sample says nothing about whether effects persist, which mechanisms produced them, or whether they generalize to other populations and patterns of use. <em>Exam contribution:</em> the strongest available causal evidence that reducing social-media use can improve some outcomes short-term &mdash; not proof of long-term treatment effectiveness.</p>
-</div>
-<div class="reveal">
-<div class="reveal-question"><p><strong>Application.</strong> You are asked to advise on the claim: &ldquo;Reducing social-media use improves adolescent well-being.&rdquo; Which of the three studies would you select as your central evidence, why is it the right choice &mdash; and what would you need to say about its limits before the claim could be accepted?</p></div>
-<div class="reveal-answer">
-<div>
-<p>Hunt et al. (2018) is the only choice that can support a causal version of the claim: random assignment means the groups were comparable, so the improvement can be attributed to the reduction in use rather than to pre-existing differences. McGuffin's twin study concerns genetic vulnerability to depression, and Brown and Harris concern adversity preceding onset &mdash; neither bears on whether changing social-media behavior changes well-being, however good those studies are for other questions.</p>
-<p>The limits must then be stated: the effect was demonstrated over three weeks, in one experimental sample, with self-reported use &mdash; so the claim can be supported only as short-term and provisional. &ldquo;Improves adolescent well-being&rdquo; stated without those qualifications would overstate the evidence; stated with them, the selection shows exactly the judgment the question is testing.</p>
-</div>
-</div>
-</div>
-
-<div class="rev-sec">Section 3 &mdash; Paper 1 Section A: Explanation</div>
-<p>Section A questions call for short, mechanism-focused responses. &ldquo;Explain&rdquo; requires more than naming: it requires showing how the model's components produce the outcome. A few connected sentences often outperform a paragraph of loose summary.</p>
-<div class="practice">
-<p><strong>Practice question:</strong> &ldquo;Explain how the Diathesis&ndash;Stress Model can account for the development of Major Depressive Disorder.&rdquo;</p>
-<p class="rev-note">A practice question written in the style of Paper 1 Section A &mdash; not an official IB examination question.</p>
-<div class="reveal">
-<div class="reveal-question"><p>Attempt a concise explanation before revealing the model.</p></div>
-<div class="reveal-answer">
-<div>
-<p>The model proposes that depression arises from an interaction between a pre-existing vulnerability &mdash; the diathesis &mdash; and environmental stress. The diathesis is a predisposition that raises the probability of depression without producing it on its own; it may reflect biological factors, such as a family history of the disorder, or psychological characteristics such as pessimistic patterns of thinking. An environmental stressor is an adverse experience or circumstance &mdash; significant life events, chronic difficulties such as ongoing financial or relationship strain, or major transitions &mdash; that demands adjustment from the person.</p>
-<p>The model's central claim is that the two interact: a person carrying substantial vulnerability may remain well while life is uneventful, yet develop depressive symptoms when a stressor arrives, whereas the same stressor may have little effect on someone with little vulnerability. Vulnerability changes how stressful events are experienced and processed, which is why the same event affects different people differently.</p>
-<p>The model is probabilistic rather than deterministic: neither the diathesis nor the stressor guarantees depression, and their combination raises risk rather than ensuring the outcome. This fits the unit's evidence &mdash; McGuffin et al. (1996) found genetic influence without inevitability &mdash; and it is why the model explains depression better than an account resting on genetics or environment alone.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="eval">
-<p><strong>Why the model answer is effective.</strong> It defines both components before connecting them, explains the interaction as a mechanism (vulnerability changes how stressors are experienced), and closes by grounding the probabilistic claim in the twin evidence &mdash; answering the question asked rather than describing the model in the abstract.</p>
-</div>
-
-<div class="rev-sec">Section 4 &mdash; Paper 1 Section B: Scenario Application</div>
-<p>Section B rewards using the material in front of you: every mechanism you introduce should be tied to something the person in the scenario actually does or experiences, and more than one psychological process should be involved.</p>
-<div class="practice">
-<p><strong>Scenario.</strong> Emma is 19 and has recently moved away from home to attend university. She has a family history of depression and has been experiencing considerable academic pressure. After receiving disappointing grades, she repeatedly thinks, &ldquo;I'm not intelligent enough to succeed.&rdquo; She has started avoiding friends and spending most evenings alone.</p>
-<p>Emma has also begun checking social media whenever she feels stressed. She says scrolling sometimes makes her feel better temporarily, although she often loses sleep as a result.</p>
-<p><strong>Task:</strong> &ldquo;Explain how two psychological processes could contribute to Emma's difficulties. Use specific details from the scenario.&rdquo;</p>
-<div class="reveal">
-<div class="reveal-question"><p><strong>Model response</strong> &mdash; attempt your own explanation using two processes before revealing this one.</p></div>
-<div class="reveal-answer">
-<div>
-<p>The first process is the Diathesis&ndash;Stress interaction. Emma carries a diathesis in the form of a family history of depression &mdash; a vulnerability that raises her risk without determining her outcome. The stressors are specific and cumulative: moving away from home, sustained academic pressure, and the disappointing grades that followed. The model explains why these ordinary transitions and setbacks coincide with growing difficulties &mdash; vulnerability changes how demanding events are experienced, so the same semester that other students absorb pushes Emma toward depression.</p>
-<p>The second process is Beck's cognitive model, which explains how the stressors become sustained low mood. The recurring thought &ldquo;I'm not intelligent enough to succeed&rdquo; is a negative automatic thought arising from an underlying negative self-schema: one disappointing result is interpreted not as a setback but as confirmation of a global belief about herself. This interpretation promotes the hopelessness and withdrawal the scenario describes &mdash; avoiding friends, spending evenings alone &mdash; which in turn removes social contact and absorbing activities, potentially maintaining her low mood rather than allowing it to pass.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="eval">
-<p><strong>Why the scenario does not justify diagnosing Emma with MDD.</strong> A diagnosis requires clinical assessment: symptoms must be established in number and duration, functional impairment confirmed, and alternative explanations ruled out. The scenario describes a pattern consistent with depression, but a fictional case description is not a clinical interview &mdash; writing &ldquo;Emma has MDD&rdquo; claims more than the material licenses. The skill being tested is explaining processes, not assigning disorders.</p>
-<p><strong>A caution on negative reinforcement.</strong> Checking social media &ldquo;whenever she feels stressed&rdquo; and finding it &ldquo;sometimes&rdquo; relieving suggests a possible maintaining mechanism: if scrolling reliably removed an unpleasant state, that relief could make checking more likely in future &mdash; negative reinforcement. But relief alone does not demonstrate it. The scenario gives no evidence that checking has become more frequent over time or that relief actually increases future checking, and the report is Emma's own, self-described and qualified (&ldquo;sometimes&rdquo;). Treat it as a possible mechanism the scenario suggests &mdash; not one it establishes.</p>
-</div>
-<div class="reveal">
-<div class="reveal-question"><p><strong>Extension question:</strong> &ldquo;How might a biological explanation and a cognitive explanation complement one another rather than compete?&rdquo;</p></div>
-<div class="reveal-answer">
-<div>
-<p>The two explanations operate at different levels of the same problem, so each can supply what the other lacks. A biological account &mdash; genetic vulnerability present in Emma's family &mdash; explains why she may be more reactive to stress than others, but it cannot say what her depression is about: which experiences, interpretations and behaviors sustain it. Beck's model supplies exactly that &mdash; it identifies the schema-driven interpretation (&ldquo;I'm not intelligent enough to succeed&rdquo;) and the withdrawal that keep the low mood in place &mdash; but it treats the heightened reactivity itself as given.</p>
-<p>The diathesis&ndash;stress framework makes the complementarity explicit: the biological diathesis sets the vulnerability, cognitive processes shape the response to stress, and each perspective's evidence &mdash; family history on one side, schema-consistent interpretation and withdrawal on the other &mdash; fits the integrated account rather than competing with it. The perspectives also converge in practice: medication targeting the biological dimension and cognitive therapy targeting the interpretations could each contribute, which would be hard to explain if only one account were correct.</p>
-</div>
-</div>
-</div>
-
-<div class="rev-sec">Section 5 &mdash; Paper 1 Section C: Conceptual Argument</div>
-<p>Section C asks for a sustained argument, and the IB concepts are the tools for building one. The previous lesson introduced the six concepts; here they are used, not re-defined. The sequence from that lesson still applies:</p>
-<p class="rev-step"><strong>Claim.</strong> State a precise position the question can support or challenge.</p>
-<p class="rev-step"><strong>Relevant evidence.</strong> Select research whose design bears on the claim &mdash; and state what that design licenses.</p>
-<p class="rev-step"><strong>Conceptual analysis.</strong> Use the concept to interrogate the evidence: what can it show, what can it not, and what alternatives fit the same data?</p>
-<p class="rev-step"><strong>Qualified judgment.</strong> Conclude only as far as the analysis allows &mdash; and say so.</p>
-<div class="practice">
-<p><strong>Practice question (concept: Causality):</strong> &ldquo;To what extent can research establish that social-media use causes poorer psychological well-being?&rdquo;</p>
-<p class="rev-note">Draw on Orben and Przybylski (2019) and Hunt et al. (2018). Attempt your own answer before revealing the model.</p>
-</div>
-<div class="res">
-<p><strong>The evidence base.</strong> Orben and Przybylski (2019) examined the association between self-reported digital-technology use and well-being in very large adolescent datasets, using specification-curve analysis to test whether the negative association survived every defensible analytical choice. Hunt et al. (2018) randomly assigned participants to limit social-media use to roughly ten minutes per platform per day for three weeks, and compared their well-being outcomes with a control group.</p>
-</div>
-<div class="reveal">
-<div class="reveal-question"><p><strong>Model response</strong> &mdash; Causality.</p></div>
-<div class="reveal-answer">
-<div>
-<p>The two studies contribute fundamentally different kinds of evidence, and a causal claim can only be built on what each design actually licenses. Orben and Przybylski's findings are observational: however robust the small negative association, an association cannot separate the three stories that fit it &mdash; use worsening well-being, poorer well-being driving greater use, or third factors such as sleep loss or loneliness producing both. Hunt et al. move the question into experimental territory: random assignment makes the groups comparable, so the improvement in loneliness and depression can be attributed to the reduction in use rather than to differences that preceded it.</p>
-<p>The distinction matters for every part of the claim. The experimental evidence establishes causation only for what was actually manipulated: reduced use over three weeks, in the sample studied, on the outcomes measured. It does not establish that ordinary use causes harm, that effects persist beyond three weeks, or that the result generalizes across populations, platforms and patterns of use. &ldquo;Social-media use&rdquo; in the datasets was self-reported screen time &mdash; not the same construct as the problematic, compulsive use this unit examined &mdash; and a small average association leaves room for some individuals to be substantially affected while most are not.</p>
-<p>The qualified judgment is therefore: current research can establish that substantially reducing social-media use improved some short-term outcomes under experimental conditions, and that a small negative association between use and well-being is robust at population level &mdash; but it cannot yet establish that social-media use causes poorer psychological well-being in general. The claim exceeds the evidence; the honest answer states what each design supports and stops there.</p>
-</div>
-</div>
-</div>
-<div class="eval">
-<p><strong>Why the two studies are not interchangeable.</strong> One observes; the other manipulates. The observational study offers scale and robustness but cannot rule out reverse causality or third variables; the experiment offers causal attribution but only for its manipulation, duration and sample. Citing both as if they said the same thing discards exactly the information the concept of Causality is designed to expose.</p>
-</div>
-<div class="practice">
-<p><strong>Second prompt:</strong> &ldquo;How does the concept of Measurement influence our understanding of depression?&rdquo;</p>
-</div>
-<div class="reveal">
-<div class="reveal-question"><p>Consider the PHQ-9 and BDI-II, reliability and validity, and the difference between a questionnaire score and a diagnosis &mdash; before revealing the model.</p></div>
-<div class="reveal-answer">
-<div>
-<p>Measurement determines what we can claim to know about depression at all, because depression cannot be observed directly &mdash; it is inferred from instruments. The PHQ-9 and BDI-II operationalize depression as responses to fixed items covering mood, loss of interest, sleep and other symptoms; the operational definition chosen shapes the findings available, since instruments weight symptoms differently and may capture some presentations better than others &mdash; distress expressed mainly through physical symptoms, for example, can score low on mood-focused items.</p>
-<p>Reliability and validity constrain every conclusion built on those scores. A reliable measure gives consistent results; a valid one measures what it claims to measure &mdash; and neither guarantees the other. Regier et al. (2013) found that two clinicians applying structured criteria agreed on a diagnosis of MDD far less often than assumed, showing that even expert judgment is a measurement with error; prevalence figures and group comparisons are only as trustworthy as the measurement beneath them.</p>
-<p>The deepest influence of Measurement, though, is on the distinction between a questionnaire score and a clinical diagnosis: a score is a number produced by an instrument under fixed conditions, while a diagnosis is a clinical judgment integrating history, context and impairment. Treating scores as if they were the disorder itself inflates certainty &mdash; the concept of Measurement keeps our understanding of depression honest by marking the distance between the construct and its instruments.</p>
-</div>
-</div>
-</div>
-
-<div class="rev-sec">Section 6 &mdash; Final Challenge: Evaluate a Psychological Claim</div>
-<p>The most demanding task on this page. Evaluate how justified the claim is using relevant psychological evidence, and let the conclusion follow the analysis &mdash; not the other way round.</p>
-<div class="practice">
-<p><strong>The claim:</strong> &ldquo;Because biological treatments can reduce depressive symptoms, biological explanations must be the most accurate explanations of depression.&rdquo;</p>
-</div>
-<div class="reveal">
-<div class="reveal-question"><p>Evaluate the claim yourself before revealing the model. A sustained argument is required &mdash; not a list of strengths and limitations.</p></div>
-<div class="reveal-answer">
-<div>
-<p>The claim's evidence base is real: biological treatments can reduce depressive symptoms, and medication helps many patients. But treatment effectiveness does not establish the original cause, and the claim builds its entire conclusion on that gap. An intervention can act on a system without that system being the disorder's origin &mdash; painkillers relieve headaches that are not caused by a painkiller deficiency, and the analogous inference here, that response to antidepressants proves depression is a serotonin deficiency, is precisely the overclaim this unit warned against. What treatment evidence shows is that biological systems are involved in the disorder's expression, not that they are its explanation.</p>
-<p>Biological explanations do have direct evidence of their own: McGuffin et al. (1996) demonstrated genetic influence on vulnerability to MDD, and family-history findings point the same way. But the same evidence qualifies the claim rather than confirming it &mdash; concordance below 100% shows that genetic vulnerability is not deterministic and leaves room for other factors, without specifying how those influences operate. A claim that biology is &ldquo;the most accurate&rdquo; explanation must account for why genetically similar people diverge, and biology alone does not.</p>
-<p>Cognitive and environmental explanations account for what the biological account leaves open. Beck's model explains why the same setback produces different interpretations in different people; Brown and Harris (1978) showed that severe difficulties and losses cluster before onset, with identifiable vulnerability factors. Each perspective illuminates mechanisms the others miss &mdash; the pattern the Diathesis&ndash;Stress Model formalizes: vulnerability, stress and the cognitive processing of both interact in producing and maintaining depression.</p>
-<p>The claim is therefore weakly justified. It correctly treats biological factors as important, but &ldquo;most accurate&rdquo; falsely assumes that treatment response settles etiology and that the perspectives compete for a single winner. The evidence better supports interaction: biological treatments can reduce symptoms because biological systems are involved, while genetic, cognitive and environmental strands each explain part of the disorder &mdash; and the most accurate explanations of depression are those that specify how these influences combine.</p>
-</div>
-</div>
-</div>
-<div class="check-box">
-<h4>Before You Submit</h4>
-<ul>
-<li>Have I answered the precise question asked?</li>
-<li>Have I explained the psychological mechanism, not just named it?</li>
-<li>Have I applied the relevant details of the scenario or study?</li>
-<li>Have I selected appropriate evidence for this question?</li>
-<li>Have I explained what the evidence can and cannot establish?</li>
-<li>Have I reached a conclusion justified by the analysis?</li>
-</ul>
-</div>
-
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;margin-bottom:1rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>Retrieve by explanation, not recognition: MDD (measure/explain/treat) and PSMU (influence/evidence/intervene) as connected chains.</li><li>Select evidence that fits the argument (McGuffin for genes: 46 vs 20, below 100%) — one fitted study beats three loose ones.</li><li>Match the command term: Explain traces mechanisms; Discuss argues with evidence and counterargument; Evaluate judges with reasons.</li><li>Plan skeletons before sentences; build evaluation into the plan, not onto the essay.</li><li>Apply via interaction (diathesis–stress for Emma), never single causes, never diagnoses of fictional people.</li><li>Correct overclaims precisely: influence ≠ destiny (genes), treatment ≠ origin (SSRIs), association + order ≠ proof (life events).</li><li>Submit only what the checklist clears — exact question, applied concepts, fitted evidence, real evaluation, earned conclusion.</li></ol></div>
-
-</div>
-
-
-        
-<div class="slide activity-slide" data-slide="55" id="slide-55"><h2>Evaluate a Treatment Approach</h2>
-<p class="slide-intro">Demonstrate your understanding of treatment evaluation.</p>
-<div class="act-container" id="hw-evaluate"></div>
-</div>
-
-
-<div class="slide" data-slide="56" id="slide-56">
 <h2>HL Data Analysis &amp; Interpretation</h2>
 <p class="slide-intro">Practising data interpretation skills using Health &amp; Well-being evidence.</p>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-bottom:1.5rem;"><h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">The Data Set</h4><p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .5rem;">200 Year 11 students from two schools completed measures of social-media use, depressive symptoms, sleep quality and FOMO at one point in time.</p>
+<p style="font-size:.82rem;color:var(--text-secondary);margin:.2rem 0 .6rem;"><em>Teacher-created simulated dataset for skills practice &mdash; not published research data.</em></p>
+<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-bottom:1.5rem;"><h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">The Data Set (Simulated)</h4><p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .5rem;">200 Year 11 students from two schools completed measures of social-media use, depressive symptoms, sleep quality and FOMO at one point in time.</p>
 <p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .5rem;"><strong>Cross-sectional design:</strong> variables were measured at approximately the same point in time &mdash; useful for identifying associations, but cannot establish temporal direction or causation.</p><table style="width:100%;border-collapse:collapse;font-size:.82rem;"><tr style="background:var(--accent);color:#fff;"><th style="padding:.35rem;text-align:left;">Measure</th><th style="padding:.35rem;text-align:left;">Low (&lt;2h)<br>n=80</th><th style="padding:.35rem;text-align:left;">Moderate<br>n=70</th><th style="padding:.35rem;text-align:left;">High (&gt;4h)<br>n=50</th></tr><tr><td style="padding:.3rem;border-bottom:1px solid var(--border);">Mean depression score</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">12.3</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">14.1</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">19.7</td></tr><tr><td style="padding:.3rem;border-bottom:1px solid var(--border);">Mean sleep quality (1&ndash;10)</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">7.8</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">7.1</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">5.2</td></tr><tr><td style="padding:.3rem;border-bottom:1px solid var(--border);">% reporting FOMO often</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">15%</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">34%</td><td style="padding:.3rem;border-bottom:1px solid var(--border);">62%</td></tr><tr><td style="padding:.3rem;">Correlation (SM hours &times; depression)</td><td colspan="3" style="padding:.3rem;"><strong>r = +0.41</strong> (p &lt; .01)</td></tr></table><h4 style="font-size:.95rem;font-weight:700;margin:.75rem 0 .35rem;color:var(--text);">Selected qualitative responses:</h4><blockquote style="font-size:.82rem;color:var(--text-secondary);margin:.3rem 0;padding-left:1rem;border-left:2px solid var(--border);">&ldquo;I check my phone about 40 times a day. I know it affects my mood but I feel anxious if I don&rsquo;t know what&rsquo;s happening.&rdquo;<br>&ldquo;Seeing everyone else&rsquo;s perfect photos makes me feel like my life is boring.&rdquo;<br>&ldquo;I mostly use it to talk to friends. It helps me feel connected.&rdquo;<br>&ldquo;I tried deleting the app but I lasted two days before reinstalling.&rdquo;<br>&ldquo;Some posts inspire me but others make me feel inadequate.&rdquo;<br>&ldquo;My friends would think I was weird if I stopped posting.&rdquo;</blockquote></div>
 <div class="reveal" style="margin:0 0 1rem;"><div class="reveal-question">Before fully interpreting these scores, what information about measurement would you need?</div><div class="reveal-answer"><div><p>Consider: what instrument measured depressive symptoms (for example the PHQ-9 or BDI-II) and what its score range means; whether the measure is valid and reliable for this population; whether social-media use was self-reported or objectively recorded; how the Low / Moderate / High groups were defined; and what exactly the sleep-quality scale measures.</p><p><strong>Central takeaway:</strong> a number has meaning only in relation to how the psychological construct was operationalised and measured. A depressive-symptom questionnaire score is not a clinical diagnosis of MDD.</p></div></div></div>
 <div class="collapsible"><button class="collapsible-trigger">Task A &mdash; Interpreting Quantitative Data</button><div class="collapsible-body"><p>Study the table above carefully before revealing each answer.</p><div class="reveal"><div class="reveal-question">What PATTERN do you see between social-media use and depression scores?</div><div class="reveal-answer"><div>Depressive-symptom scores were higher across groups reporting greater social-media use: 12.3 &rarr; 14.1 &rarr; 19.7. The correlation r = +0.41 is positive and approximately moderate, indicating that greater social-media use tends to be associated with higher depressive-symptom scores in this dataset (p &lt; .01). This describes an association in this sample, not a causal effect.</div></div></div><div class="reveal"><div class="reveal-question">Does r = +0.41 prove that social media CAUSES depression?</div><div class="reveal-answer"><div><strong>No.</strong> The correlation leaves three major possibilities: (1) social-media use could influence depressive symptoms, (2) depressive symptoms could influence social-media use, or (3) a third variable could influence both &mdash; and a bidirectional relationship is also possible. Longitudinal research can help establish temporal order, while experimental research can provide stronger evidence for causality when manipulation and appropriate controls are possible. Neither design automatically proves causation.</div></div></div><div class="reveal"><div class="reveal-question">Sleep quality drops from 7.8 to 5.2 across groups. How might this relate to the depression findings?</div><div class="reveal-answer"><div>Sleep quality is also lower across groups reporting greater social-media use. This makes sleep a potentially relevant variable, but these data cannot establish whether social-media use caused poorer sleep or whether sleep mediates the relationship between social-media use and depressive symptoms. Sleep can be proposed as a possible explanation worth investigating, but these data alone do not demonstrate mediation. Observed association &ne; established mediation.</div></div></div></div></div>
@@ -5494,7 +5297,7 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
 
       <div class="lesson-nav-bottom">
         <button class="btn-prev-slide" id="prev-btn">&larr; Previous</button>
-        <span class="slide-counter" id="slide-counter">1 / 56</span>
+        <span class="slide-counter" id="slide-counter">1 / 54</span>
         <button class="btn-next-slide" id="next-btn">Next &rarr;</button>
       </div>
     </div><!-- /lesson-content -->
@@ -6157,31 +5960,12 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
   initActivity('hw-evaluation-synth', {
     type: 'synthesis',
     title: 'Health and Well-being Synthesis',
-    subtitle: 'Integrate knowledge across the unit.',
-    hints: ['Consider how biological, cognitive, and social explanations of depression connect.','Think about how the diathesis-stress model integrates multiple perspectives.','Consider how understanding causes leads to treatment and prevention.'],
-    scaffolding: 'Using the diathesis-stress model as a framework, explain how biological factors (genetics, neurotransmitters), cognitive factors (schemas, negative thinking), and social factors (stress, social media, culture) interact to influence depression. Then explain how understanding these factors informs treatment approaches.',
-    placeholder: 'Write your synthesis here (aim for 150–200 words)...',
-    modelAnswer: '<p>The diathesis-stress model provides an integrated framework for understanding depression. Biological factors create vulnerability: genetic predisposition (McGuffin et al., 1996 found 46% MZ concordance) and neurotransmitter systems (though the serotonin debate shows this is more complex than simply “low serotonin”). Cognitive factors contribute through negative schemas and the cognitive triad (Beck), which bias information processing. Social factors provide the stress triggers: stressful life events, problematic social media use through social comparison, and cultural influences on expression and diagnosis.</p><p>Understanding these interacting factors informs treatment: biological treatments (SSRIs) target neurotransmitter systems, psychological treatments (CBT) target negative schemas, and prevention strategies address social and environmental risk factors. The most effective approach likely combines multiple interventions, reflecting the multi-factorial nature of depression.</p>'
+    subtitle: 'Integrate explanations, evidence and concepts across the unit.',
+    hints: ['Use the diathesis-stress model to organise the interaction of biological, cognitive and sociocultural factors.','Distinguish association from causation and state what the evidence can and cannot show.','Connect the explanation to treatment or prevention, and note one ethical or communicative responsibility.'],
+    scaffolding: 'Using the diathesis-stress model as an organising framework, explain how biological, cognitive and sociocultural factors interact in depression. Then explain how this integrated account informs one treatment or prevention approach. Use at least two IB concepts (for example causality, perspective or responsibility) and reach a qualified conclusion.',
+    placeholder: 'Write your synthesis here (aim for 200-250 words)...',
+    modelAnswer: '<p>The diathesis-stress model treats depression as the product of an interaction rather than a single cause. Biological vulnerability - indicated by the higher monozygotic than dizygotic concordance reported by McGuffin et al. (1996), but far below 100% - raises the probability of depression without determining it. Environmental stress, such as the severe difficulties and losses documented by Brown and Harris (1978), can activate that vulnerability, while the cognitive model of Beck explains how negative schemas and biased processing shape the interpretation of those events. The perspectives are therefore complementary: biology contributes vulnerability, cognition contributes the processing that maintains low mood, and the social environment contributes stressors and resources.</p><p>This integrated account informs treatment and prevention. Biological treatments such as SSRIs target the biological dimension, CBT targets negative schemas and avoidance, and prevention can address environmental risk factors and barriers to change. The concepts qualify the conclusion: treatment response does not prove aetiology (causality), each perspective has different assumptions and limits (perspective), and findings must be communicated without overstating what the evidence supports (responsibility). A defensible conclusion is that depression is best explained and treated through interacting influences, not through a single perspective. The same logic applies to problematic social-media use, where individual vulnerability, social learning and the platform environment interact.</p>'
   });
-
-
-  initActivity('hw-evaluate', {
-    type: 'short-response',
-    title: 'Evaluate a Treatment Approach',
-    subtitle: 'Demonstrate your understanding of treatment evaluation.',
-    prompt: 'A school is considering a mindfulness program to reduce problematic social media use among teenagers. Evaluate one strength and one limitation of using a mindfulness intervention for this purpose. Refer to relevant psychological research or theory.',
-    scaffolding: 'Consider: (1) What psychological mechanism does mindfulness target? (2) How does this relate to social media use? (3) What are the methodological challenges of evaluating such a program?',
-    placeholder: 'Write your evaluation here (aim for 80–120 words)...',
-    hints: ['Mindfulness targets self-awareness and impulse control, which relate to self-regulation of screen time.','Consider internal validity issues like controlling for placebo effects or maturation.','Think about whether the results would generalize beyond the school setting.'],
-    modelAnswer: '<p>A strength of a mindfulness intervention is that it targets self-regulation, which is directly relevant to problematic social media use. Research by Throuvala et al. (2019) suggests that excessive social media use is linked to reduced self-control, making mindfulness a theoretically appropriate intervention. Mindfulness has also been shown to reduce addictive behaviors in other contexts (e.g., Bowen et al., 2014), supporting its potential effectiveness.</p><p>A limitation is the difficulty of controlling for confounding variables in a school setting. Without a proper control group, improvements could be due to maturation, placebo effects, or other concurrent interventions. Additionally, self-report measures of social media use may be unreliable, and demand characteristics could lead teenagers to underreport their use.</p>',
-    rubric: [
-      'Identifies a clear strength with reference to theory or research',
-      'Identifies a clear limitation with reference to methodology or confounds',
-      'Uses psychological terminology accurately',
-      'Provides a balanced, well-structured evaluation'
-    ]
-  });
-
 
   initActivity('hw-env-factors', {
     type: 'classification',

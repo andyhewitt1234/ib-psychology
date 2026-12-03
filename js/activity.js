@@ -146,6 +146,8 @@ function showModelAnswer(actId) {
     }
   } else if (cfg.type === 'analysis') {
     inner += '<div class="act-model-answer-text">' + cfg.modelAnswer + '</div>';
+  } else if (cfg.type === 'synthesis' && cfg.modelAnswer) {
+    inner += '<div class="act-model-answer-text">' + cfg.modelAnswer + '</div>';
   } else if (cfg.type === 'compare-contrast') {
     inner += '<div class="act-model-answer-text">' + cfg.modelComparison + '</div>';
   }
@@ -1087,7 +1089,7 @@ function renderSynthesisBody(actId, cfg) {
   if (cfg.scaffolding) {
     html += '<div class="act-scaffolding"><strong>Structure your answer:</strong> ' + cfg.scaffolding + '</div>';
   }
-  html += '<textarea class="act-textarea" id="' + actId + '-input" placeholder="' + (cfg.placeholder || 'Write your synthesis here...') + '"></textarea>';
+  html += '<textarea class="act-textarea" id="' + actId + '-input" placeholder="' + (cfg.placeholder || 'Write your synthesis here...') + '" oninput="srWordCount(\'' + actId + '\')"></textarea>';
   html += '<div class="act-word-count" id="' + actId + '-wc">0 words</div>';
   return html;
 }
