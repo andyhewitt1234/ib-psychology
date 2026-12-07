@@ -10,11 +10,28 @@
 }
 .theory-hero h1 { max-width: 780px; }
 .theory-hero .theory-subtitle { max-width: 780px; }
+.container:has(.research-card) .reveal {
+  max-width: 780px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  border: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.container:has(.research-card) .theory-primary-home + p {
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.5rem;
+}
+
 @media (max-width: 860px) {
   .theory-hero, .theory-section, .mechanism-box, .research-card,
   .strengths-limitations, .mistakes-box, .essentials-box, .scenario-box,
   .theory-nav, .theory-used-in, .theory-primary-home, .context-also-used,
-  .context-cross-ref, .act-container {
+  .context-cross-ref, .act-container, .container:has(.research-card) .reveal,
+  .container:has(.research-card) .theory-primary-home + p {
     max-width: 100%;
   }
 }
