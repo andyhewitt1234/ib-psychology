@@ -7689,13 +7689,14 @@ function updateSynthesisClaimProgress() {
 
 function handleSynthesisClaimClick(e) {
   var el = document.getElementById('lc-inline-synth-check');
-  if (!el || !el.contains(e.target)) return;
+  if (!el) return;
   var reset = e.target.closest('button[onclick*="resetActivity"]');
   if (reset) {
     claimStats = { answered: {}, choice: {} };
     setupSynthesisClaimActivity();
     return;
   }
+  if (!el.contains(e.target)) return;
   var option = e.target.closest('.act-conc-q-option');
   if (!option) return;
   var qEl = option.closest('.act-conc-q');
