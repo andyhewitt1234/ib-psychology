@@ -10,6 +10,11 @@
   <link rel="stylesheet" href="../css/theory-bank.css">
   <link rel="stylesheet" href="../css/activity.css">
   <script src="../js/activity.js"></script>
+  <style>
+    .cload-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; }
+    .cload-table th, .cload-table td { border: 1px solid var(--border); padding: .55rem .7rem; text-align: left; vertical-align: top; }
+    .cload-table th { background: var(--bg-secondary); font-weight: 700; }
+  </style>
 </head>
 <body>
   <nav class="nav">
@@ -33,8 +38,8 @@
 
       <div class="theory-hero">
         <h1>Cognitive Load Theory <span class="theory-status ib-required">IB Required</span></h1>
-        <p class="theory-subtitle">Cognitive load theory explains how the limited capacity of working memory affects learning. It proposes that instruction should manage the demands placed on working memory so that learners can devote available resources to building and automating knowledge in long-term memory.</p>
-        <div class="one-sentence">Learning is more effective when unnecessary demands are reduced and learners are supported in processing the essential elements of what they are trying to understand.</div>
+        <p class="theory-subtitle">Cognitive load theory explains why unfamiliar material can feel overwhelming and how instruction can reduce unnecessary demands on working memory.</p>
+        <div class="one-sentence">Learning is more effective when unnecessary demands are reduced and learners are supported in building knowledge in long-term memory.</div>
       </div>
 
       <div class="theory-used-in">
@@ -46,144 +51,145 @@
 
       <section class="theory-section">
         <h2>Understanding the Theory</h2>
-        <p>Cognitive load theory begins with the limited capacity of <strong>working memory</strong>, the system that temporarily holds and manipulates information during thinking and learning. Working memory can handle only a small amount of information at once, depending on the task, the learner's prior knowledge and how the information is organised. Long-term memory, by contrast, can store a large amount of organised knowledge over long periods. Learning involves building <strong>schemas</strong> in long-term memory and gradually automating them.</p>
-        <p>The theory distinguishes three broad sources. <strong>Intrinsic cognitive load</strong> comes from the complexity of the material itself, particularly the number of interacting elements that must be processed together. <strong>Extraneous cognitive load</strong> comes from the way information is presented and from activities that do not directly help learning. <strong>Germane processing</strong> refers to the effortful mental work that contributes to schema construction. Contemporary formulations do not necessarily treat germane load as a third independent category; it is often described as the resources devoted to productive processing.</p>
-        <p>Consider a beginner solving <em>3x + 5 = 20</em>. The intrinsic load is high because the learner must coordinate several interacting ideas: the equals sign, inverse operations, isolating <em>x</em> and the order of steps. If the explanation is split between a diagram and a paragraph on separate pages, searching back and forth adds extraneous load. Asking the learner to explain why subtracting 5 from both sides preserves the equality can contribute to germane processing. An experienced mathematician experiences the same equation as low in intrinsic load because the relevant knowledge is already organised.</p>
-        <p>Intrinsic load is therefore not a fixed property of the material. It depends on <strong>element interactivity</strong> and on expertise, so cognitive load theory is not simply about making work easier; it is about directing limited working-memory resources towards the processing that produces learning.</p>
+        <p>Cognitive load theory, developed by John Sweller, proposes that learning is affected by the limited capacity of our working memory.</p>
+        <p>Imagine learning to drive a manual car for the first time. You have to think about the clutch, gears, accelerator, steering, mirrors and surrounding traffic, all at the same time. It can quickly become overwhelming.</p>
+        <p>However, after several years of driving, you can perform many of these actions without consciously thinking about them. You have developed knowledge and skills stored in long-term memory, reducing the demands on your working memory.</p>
+        <p>Cognitive load theory helps explain why learning unfamiliar information can be difficult and how instruction can be designed to make learning more effective.</p>
+        <p><strong>Working memory</strong> is the mental workspace where we hold and manipulate information while we think. It is limited: we can deal with only a small amount of new information at once. <strong>Long-term memory</strong> stores organised knowledge over long periods, and that knowledge can be used with far less conscious effort. A <strong>schema</strong> is an organised network of knowledge in long-term memory.</p>
+        <p>This is why the same task feels different to a beginner and an expert: the task has not changed, but the learner's knowledge has.</p>
+
+        <h3>Intrinsic cognitive load</h3>
+        <p><strong>Intrinsic cognitive load</strong> is the mental demand created by the material or skill itself. Coordinating the clutch, accelerator and gears is demanding for a beginner because several unfamiliar actions must be performed together. An experienced driver finds it easier because the knowledge is stored in long-term memory, so intrinsic load depends on both the task and the learner's expertise.</p>
+
+        <h3>Extraneous cognitive load</h3>
+        <p><strong>Extraneous cognitive load</strong> is unnecessary mental demand created by how information is presented or how a task is designed. Imagine a driving instructor giving long, confusing instructions while a learner tries to change gears. The learner must work out what the instructions mean as well as coordinate the clutch and gears. The extra effort comes from the presentation, not the skill, so clearer and shorter instructions reduce it.</p>
+
+        <h3>Germane load and germane processing</h3>
+        <p><strong>Germane processing</strong> is productive mental effort that contributes to learning. A learner who concentrates on understanding why the clutch must be released gradually when accelerating is building useful knowledge. Unlike confusion caused by poor instructions, this effort is directed at understanding the task. Earlier versions of cognitive load theory described <strong>germane load</strong> as a third type; more recent formulations often treat germane processing as the resources devoted to productive learning rather than a separate, measurable quantity.</p>
+
+        <h3>Bringing the concepts together</h3>
+        <p>Effective instruction manages intrinsic load, reduces extraneous load and supports productive learning. It does not remove all mental effort, because a lesson that is too easy can produce fluency without understanding. The three ideas help analyse instruction, but they are not independently measurable quantities that simply add together.</p>
+        <div style="overflow-x:auto;">
+          <table class="cload-table">
+            <thead><tr><th>Concept</th><th>Simple meaning</th><th>Driving example</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Intrinsic load</strong></td><td>Mental demands of the skill itself</td><td>Coordinating the clutch and gears</td></tr>
+              <tr><td><strong>Extraneous load</strong></td><td>Unnecessary mental demands</td><td>Confusing instructions</td></tr>
+              <tr><td><strong>Germane processing</strong></td><td>Mental effort that contributes to learning</td><td>Understanding why and how to release the clutch</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section class="theory-section">
         <h2>How Does It Work?</h2>
-        <h3>Element interactivity and expertise</h3>
-        <p><strong>Element interactivity</strong> refers to the extent to which parts of a task must be processed together rather than separately. Learning a list of unrelated vocabulary items is low in element interactivity because each item can be learned on its own; understanding a chemical equation is high because the symbols, quantities and rules must be coordinated. As learners gain expertise, interacting elements become grouped into larger chunks, so the same task imposes less load.</p>
-        <p>Instructional support should therefore change as expertise develops. Novices benefit from explicit guidance, worked examples and integrated explanations. Experts may find the same support unnecessary or even distracting because they already have the relevant schema. The <strong>expertise reversal effect</strong> describes this pattern: a technique that helps novices can lose its benefit, or become harmful, as learners become more knowledgeable.</p>
 
-        <h3>Reducing extraneous load</h3>
-        <p><strong>Split attention</strong> occurs when learners must integrate information from separate sources, such as a diagram and a legend. If the sources are physically separated, the learner must search for the relevant part and hold one piece of information in working memory while looking for another. Integrating them, for example by placing labels directly on a diagram, can reduce this demand.</p>
-        <p>The <strong>redundancy effect</strong> is related. If two sources present the same information and each can be understood on its own, requiring learners to process both may add unnecessary load. The issue is not the amount of information but whether it requires useful processing or duplicates what is already available.</p>
+        <h3>Element interactivity</h3>
+        <p>Some tasks are difficult because several pieces of information must be understood together. Changing gear while steering, checking mirrors and judging speed is harder than doing one action alone because the actions interact. Cognitive load theorists call this <strong>element interactivity</strong>: the extent to which parts of a task must be processed together rather than separately. Learning unrelated words is low in element interactivity; coordinating the clutch, accelerator and gears is high. As learners gain expertise, they group elements into schemas, so the task places less demand on working memory.</p>
 
-        <h3>Worked examples and guidance</h3>
-        <p>For novices, studying a worked example can be more effective than solving an equivalent problem from scratch. Problem solving requires the learner to search for a method while also trying to understand the underlying principle, which can overload working memory. Making the solution steps visible lets the learner focus on the structure of the problem. The benefit is strongest for novices and for similar problems; as expertise increases, guidance can be faded.</p>
+        <h3>Split-attention effect</h3>
+        <p>Learning becomes unnecessarily difficult when students must repeatedly look between separate but related sources of information. This is the <strong>split-attention effect</strong>. A student studying a diagram may need to keep looking at a separate page to identify each part, holding one piece of information in working memory while searching for another. Placing explanations beside the corresponding parts reduces this search.</p>
+
+        <h3>Worked-example effect</h3>
+        <p>Beginners often benefit from studying a completed example before attempting a similar problem independently. This is the <strong>worked-example effect</strong>. In a worked example of <em>3x + 5 = 20</em>, each step is shown: subtract 5 from both sides, divide both sides by 3, and check the answer. The student sees the method without simultaneously searching for what to do next. Worked examples suit novices and problems similar to the example; they do not replace independent practice once knowledge develops.</p>
+
+        <h3>Expertise reversal effect</h3>
+        <p>Support that helps beginners can become unnecessary or distracting for experienced learners. This is the <strong>expertise reversal effect</strong>. A beginner may need detailed instructions for changing gears, whereas an experienced driver may find the same instructions distracting because the actions are automatic. Teachers therefore need to fade guidance as expertise develops.</p>
 
         <h3>Measuring cognitive load</h3>
-        <p>Cognitive load is not directly visible. Researchers use indirect measures such as subjective effort ratings, dual-task performance, eye movements and learning outcomes, each capturing a different aspect of the construct. Effort can reflect useful processing, so a high rating does not necessarily mean that learning is poor.</p>
+        <p>Cognitive load cannot be seen directly. Psychologists use indirect measures such as mental-effort ratings, task performance, eye movements and physiological responses, each capturing only part of what is happening. A task can also feel difficult for useful reasons: a challenging problem may require productive effort. Difficulty alone does not mean poor design.</p>
       </section>
-
-      <div class="act-container" id="cload-1"></div>
-      <script>initActivity('cload-1', {"type": "classification", "title": "Identify the Source of Load", "subtitle": "Decide which source of cognitive load each example best illustrates.", "items": [{"id": "a", "text": "A beginner must coordinate several interacting steps to solve an algebra equation", "bin": 0}, {"id": "b", "text": "A diagram and its explanation are placed on separate pages", "bin": 1}, {"id": "c", "text": "A student explains why a worked example works", "bin": 2}, {"id": "d", "text": "A complex physics problem with many interdependent variables", "bin": 0}, {"id": "e", "text": "Background music with lyrics during a reading task", "bin": 1}, {"id": "f", "text": "A student connects a new concept to relevant prior knowledge", "bin": 2}], "bins": [{"label": "Intrinsic load"}, {"label": "Extraneous load"}, {"label": "Germane processing"}]});</script>
-
-      <div class="reveal" style="margin:.75rem 0;">
-        <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Think: Why is intrinsic load not simply “the difficulty of the topic”?</div>
-        <div class="reveal-answer">
-          <strong>Answer:</strong> Because the load depends on the learner as well as the material. Intrinsic load reflects the number of interacting elements that must be processed together, and expertise changes how those elements are organised. A topic that overwhelms a novice may be manageable for an expert because the expert has a schema that groups the elements into larger units. The same material can therefore impose different intrinsic demands on different learners.
-        </div>
-      </div>
 
       <section class="theory-section">
         <h2>Supporting Research</h2>
-        <p>Two investigations are particularly useful. The first compares worked examples with conventional problem solving; the second examines how the physical integration of information affects learning.</p>
+        <p>Two investigations show the theory in action: one compares worked examples with conventional problem solving, the other examines how integrating related information affects learning.</p>
 
         <div class="research-card">
           <h3>Investigation 1: Sweller and Cooper (1985), Experiment 5</h3>
-          <p><strong>Aim.</strong> Sweller and Cooper investigated whether studying worked examples helps novices acquire algebra problem-solving skill more effectively than solving conventional problems. Experiment 5 asked whether the worked-example group would still perform better when both groups had the same learning time.</p>
-          <p><strong>Participants and design.</strong> The participants were 24 Year 8 students from a Sydney high school: the top eight students from each of three parallel mathematics classes. Students were matched in pairs on class-test performance, and one member of each pair was assigned to conventional problem solving and the other to worked examples, giving 12 per condition.</p>
-          <p><strong>Materials and procedure.</strong> In the acquisition phase, each conventional-problem student solved eight algebra problems. Each matched worked-example student had the same amount of time but studied as many worked examples as possible, each showing the full solution steps. Both groups then attempted test problems that were either similar or dissimilar to the acquisition problems.</p>
-          <p><strong>Findings.</strong> During acquisition, the worked-example group studied a mean of 24.92 problems, while the conventional group solved eight. On the similar test problems, the worked-example group was significantly faster (52.4 seconds versus 101.1 seconds per problem) and made fewer errors (0.13 versus 0.58 per problem). On the dissimilar problems, there was no significant difference in time (163.7 versus 183.3 seconds) or errors (1.06 versus 0.88).</p>
-          <p><strong>Interpretation.</strong> Conventional problem solving makes novices search for a method while also trying to understand the principle, which places competing demands on working memory. A worked example makes the procedure visible, so the learner can focus on the structure of the problem and begin to build a schema. The absence of a dissimilar-problem advantage suggests the examples supported schemas tied to a particular problem type rather than general problem-solving ability.</p>
-          <p><strong>Evaluation.</strong> The experiment was controlled, matched students on ability and used authentic school mathematics. However, the sample was small, the acquisition phase was short and the materials were limited to algebra. Cognitive load was not measured directly, and the similar-problem advantage may reflect surface similarity between examples and tests.</p>
+          <p><strong>Aim.</strong> Sweller and Cooper investigated whether worked examples help novices learn algebra more effectively than solving conventional problems. Experiment 5 gave both groups equal learning time.</p>
+          <p><strong>Participants.</strong> The participants were 24 Year 8 students from a Sydney high school: the top eight from each of three parallel mathematics classes. Students were matched in pairs on class-test performance and assigned to conventional problem solving or worked examples, giving 12 per condition.</p>
+          <p><strong>Procedure.</strong> Each conventional-group student solved eight algebra problems. Each matched worked-example student spent the same time studying worked examples showing full solution steps. Both groups then attempted problems similar or dissimilar to those studied.</p>
+          <p><strong>Findings.</strong> During learning, the worked-example group studied a mean of 24.92 problems, while the conventional group solved eight. On similar problems, the worked-example group was faster (52.4 versus 101.1 seconds per problem) and made fewer errors (0.13 versus 0.58). On dissimilar problems there was no significant difference in time (163.7 versus 183.3 seconds) or errors (1.06 versus 0.88).</p>
+          <p><strong>Connection to cognitive load theory.</strong> The researchers measured problems studied, solution time and errors, not cognitive load itself. Cognitive load theory explains the pattern: solving from scratch asks novices to search for a method while also trying to understand the principle, and these competing demands use working memory. A worked example makes the method visible, so the learner can focus on the problem's structure and build a schema. The advantage was limited to similar problems, suggesting the examples supported schemas tied to a particular problem type rather than general problem-solving skill.</p>
+          <p><strong>Evaluation.</strong> The experiment was controlled, matched students on ability and used authentic school mathematics. However, the sample was small, the learning phase was short, the materials were limited to algebra and cognitive load was not measured directly.</p>
         </div>
 
         <h3>Apply Your Understanding</h3>
         <div class="reveal" style="margin:.75rem 0;">
-          <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Sweller and Cooper (1985) found that novices learned algebra more efficiently from worked examples than from solving equivalent problems. Explain this finding using cognitive load theory, and identify one limit on how far it can be generalised.</div>
+          <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Sweller and Cooper (1985) found that novices learned algebra more efficiently from worked examples than from equivalent problems. Explain this using cognitive load theory and identify one limit on its generalisability.</div>
           <div class="reveal-answer">
-            <strong>Model answer:</strong> Novices solving a problem from scratch must search for a method while also trying to understand the underlying principle, which places competing demands on limited working memory. A worked example makes the solution steps visible, so the learner can concentrate on the structure of the problem and begin to build a schema. The benefit was strongest for problems similar to the examples, so it supports learning within a problem type rather than a general improvement in problem-solving ability. The findings come from algebra with short learning phases and may not generalise to every subject or age group.
+            <strong>Model answer:</strong> Novices solving a problem from scratch must search for a method while also trying to understand the principle, which places competing demands on limited working memory. A worked example makes the solution steps visible, so the learner can concentrate on the problem's structure and build a schema. The benefit was strongest for similar problems, so it supports learning within a problem type rather than general problem-solving ability. The findings come from algebra and may not generalise to every subject or age group.
           </div>
         </div>
 
         <div class="research-card">
           <h3>Investigation 2: Chandler and Sweller (1992), Experiment 2</h3>
-          <p><strong>Aim.</strong> Chandler and Sweller investigated whether the split-attention effect applies to written text as well as diagrams. Their second experiment compared a conventional research report, with method and results in separate sections, against an integrated version that placed each result alongside the procedure that produced it.</p>
-          <p><strong>Participants and design.</strong> Twenty Educational Psychology I students at the University of New South Wales were randomly allocated to the conventional or integrated version and worked individually.</p>
-          <p><strong>Materials and procedure.</strong> Both groups read a modified report of an experiment. In the conventional version, the method and results appeared in separate sections, so readers had to remember the procedure while interpreting each result. In the integrated version, each result appeared next to the description of the procedure. Students read at their own pace, knowing they would later be questioned. Reading time was recorded, and they then answered 34 questions on the content with as much time as needed but no opportunity to change an answer.</p>
-          <p><strong>Findings.</strong> The conventional group took a mean of 216 seconds to process the report, compared with 190 seconds for the integrated group. Despite spending less time reading, the integrated group answered significantly more questions correctly: a mean of 21.4 out of 34, compared with 17.5.</p>
-          <p><strong>Interpretation.</strong> When two sources must be combined to make sense of the material, their separation adds a processing cost that is not part of the content to be learned. Integrating them reduced the need to search back and forth and freed working-memory resources for understanding. This does not mean that all information should be combined; if two sources are each understandable on their own, presenting both may create redundancy.</p>
-          <p><strong>Evaluation.</strong> Random allocation and direct manipulation of the materials support a causal interpretation within the task. However, the sample was small, the students came from a single course and the reading task was short. The test measured recall of details rather than deep understanding, and the integrated version may have been clearer for reasons other than reduced search.</p>
+          <p><strong>Aim.</strong> Chandler and Sweller investigated whether the split-attention effect applies to written text as well as diagrams. Experiment 2 compared a conventional report, with method and results in separate sections, with an integrated version placing each result beside the procedure that produced it.</p>
+          <p><strong>Participants.</strong> Twenty Educational Psychology I students at the University of New South Wales were randomly allocated to the conventional or integrated version and worked individually.</p>
+          <p><strong>Procedure.</strong> Both groups read a modified report of an experiment. In the conventional version, method and results appeared in separate sections, so readers had to remember the procedure while interpreting each result. In the integrated version, each result appeared next to the relevant procedure. Students read at their own pace, knowing they would later be questioned, and their reading time was recorded. They then answered 34 questions with as much time as needed but no opportunity to change answers.</p>
+          <p><strong>Findings.</strong> The conventional group took a mean of 216 seconds to process the report, compared with 190 seconds for the integrated group. Despite reading for less time, the integrated group answered significantly more questions correctly: a mean of 21.4 out of 34, compared with 17.5.</p>
+          <p><strong>Connection to cognitive load theory.</strong> The researchers measured reading time and test scores; cognitive load was inferred rather than observed. When two sources must be combined to make sense of the material, separating them adds a processing cost that is not part of the content to be learned. Integrating them reduced the search back and forth and freed working-memory resources for understanding. This does not mean all information should be combined: if two sources are each understandable alone, presenting both may create redundancy.</p>
+          <p><strong>Evaluation.</strong> Random allocation and direct manipulation of the materials support a causal interpretation within the task. However, the sample was small, the students came from a single course and the reading task was short. The test measured recall of details rather than deep understanding.</p>
         </div>
 
         <h3>Apply Your Understanding</h3>
         <div class="reveal" style="margin:.75rem 0;">
-          <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">A student reads a report in which the method is described in one section and each result appears several pages later. Use the split-attention effect to explain why this format may make the report harder to understand, and explain why simply adding a summary would not necessarily solve the problem.</div>
+          <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">A student reads a report in which the method is described in one section and each result appears several pages later. Use the split-attention effect to explain why this format is harder to understand, and why adding a summary would not necessarily solve the problem.</div>
           <div class="reveal-answer">
-            <strong>Model answer:</strong> The method and results are mutually dependent: a result cannot be interpreted without knowing what the researchers did. When the two are separated, readers must hold the procedure in working memory while searching for the corresponding result, which adds extraneous load. Integrating each result with the relevant part of the method reduces that search and frees resources for understanding. Adding a summary may not help because it adds more text to process, and if it repeats the same information it may create redundancy rather than reduce split attention.
+            <strong>Model answer:</strong> The method and results are mutually dependent: a result cannot be interpreted without knowing what the researchers did. When they are separated, readers must hold the procedure in working memory while searching for the result, which adds extraneous load. Integrating each result with the relevant part of the method reduces that search. A summary may not help because it adds more text to process, and if it repeats the same information it may create redundancy rather than reduce split attention.
           </div>
         </div>
       </section>
 
-      <div class="act-container" id="cload-2"></div>
-      <script>initActivity('cload-2', {"type": "sequencing", "title": "Design for Cognitive Load", "subtitle": "Place the instructional design steps in a logical order.", "items": [{"id": "a", "text": "Identify the essential interacting elements learners must understand", "order": 0}, {"id": "b", "text": "Identify unnecessary search, duplication or distraction", "order": 1}, {"id": "c", "text": "Integrate mutually dependent sources of information", "order": 2}, {"id": "d", "text": "Provide worked examples or explicit guidance for novices", "order": 3}, {"id": "e", "text": "Fade guidance as learners gain expertise", "order": 4}, {"id": "f", "text": "Check learning with a task that requires understanding, not just repetition", "order": 5}]});</script>
-
-      <div class="reveal" style="margin:.75rem 0;">
-        <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Think: Why can a technique that helps a novice become unhelpful for an expert?</div>
-        <div class="reveal-answer">
-          <strong>Answer:</strong> Because expertise changes the amount of information that can be grouped into a single schema. A worked example or detailed explanation may provide essential guidance for a novice, but an expert may already have the relevant knowledge and may find the extra information redundant. Processing redundant material can add extraneous load rather than support learning. This is the expertise reversal effect: the effectiveness of an instructional technique depends on the learner's prior knowledge.
-        </div>
-      </div>
-
       <section class="theory-section">
         <h2>Strengths and Limitations</h2>
-        <p>Cognitive load theory has become influential because it connects a model of cognitive architecture to practical instructional decisions. Its limitations concern measurement, generality and the complexity of real classrooms.</p>
+        <p>Cognitive load theory is influential because it connects a model of cognitive architecture to practical instructional decisions. Its limitations concern measurement, generality and the complexity of real classrooms.</p>
         <div class="strengths-limitations">
           <div class="sl-card strengths">
             <h4>Strengths</h4>
             <ul>
-              <li><strong>It connects theory to practice.</strong> The theory generates specific instructional principles, such as integrating mutually dependent sources, using worked examples for novices and reducing redundant information.</li>
-              <li><strong>It explains expertise reversal.</strong> The theory accounts for why the same instructional method can help novices and hinder experts, which is important for differentiated teaching.</li>
-              <li><strong>It is supported by controlled experiments.</strong> Studies manipulating instructional format have shown predictable effects on learning, and the worked-example and split-attention effects have been replicated across many contexts.</li>
-              <li><strong>It clarifies the difference between effort and learning.</strong> A task can feel difficult without producing useful learning, and a task can feel fluent without producing durable knowledge.</li>            </ul>
+              <li><strong>It connects theory to practice.</strong> It generates specific principles, such as integrating dependent sources, using worked examples for novices and fading guidance.</li>
+              <li><strong>It explains expertise reversal.</strong> It accounts for why the same method can help novices and hinder experts, which matters for differentiated teaching.</li>
+              <li><strong>It is supported by controlled experiments.</strong> Sweller and Cooper (1985) and Chandler and Sweller (1992) manipulated instructional format and found predictable effects.</li>
+            </ul>
           </div>
           <div class="sl-card limitations">
             <h4>Limitations</h4>
             <ul>
-              <li><strong>Cognitive load is difficult to measure directly.</strong> Subjective ratings, dual-task measures and physiological indices are indirect, and they do not always agree with one another.</li>
-              <li><strong>The intrinsic–extraneous distinction depends on the learner.</strong> The same material can impose different demands on different people, which makes it difficult to classify load independently of prior knowledge.</li>
-              <li><strong>Germane load is contested.</strong> Contemporary formulations do not always treat it as a separate additive category, and the concept can be difficult to operationalise.</li>
-              <li><strong>Laboratory findings may not transfer directly to classrooms.</strong> Real lessons involve motivation, emotion, social interaction and long-term relationships that are difficult to capture in short experiments.</li>
-              <li><strong>The theory does not explain all learning, and it can be misused.</strong> It focuses on schema construction and automation and says less about discovery, creativity, collaboration or affective factors. Reducing extraneous load is not the same as removing all challenge, because productive difficulty can support retrieval, elaboration or transfer.</li>
+              <li><strong>Cognitive load is difficult to measure directly.</strong> Effort ratings, task performance and physiological measures are indirect and do not always agree.</li>
+              <li><strong>The intrinsic–extraneous distinction depends on the learner.</strong> The same material imposes different demands on different people, so load cannot be classified independently of prior knowledge.</li>
+              <li><strong>Findings may not transfer directly to classrooms.</strong> Real lessons involve motivation, emotion and social interaction that short experiments may not capture, and reducing load can become an excuse to remove all challenge.</li>
             </ul>
           </div>
         </div>
       </section>
 
-      <div class="act-container" id="cload-3"></div>
-      <script>initActivity('cload-3', {"type": "scenario-application", "title": "Apply Cognitive Load Theory", "subtitle": "Choose the explanation that best fits the scenario and the theory.", "questions": [{"label": "A teacher shows a diagram of the water cycle on one side of a slide and a long paragraph explaining it on the other, while also reading the paragraph aloud. Which element is most likely to create extraneous load?", "options": ["Searching between the diagram and the paragraph while the narration duplicates the text", "The complexity of the water cycle itself", "The number of stages in the cycle", "The students' existing knowledge of weather"], "correct": 0, "feedback": {"correct": "Split attention and redundant narration add demands that are not essential to understanding the cycle.", "incorrect": "Extraneous load comes from the design of the materials, especially the need to search and the duplication of information."}}, {"label": "How could the teacher reduce split attention without removing essential content?", "options": ["Place labels directly on the diagram and remove the duplicated narration", "Add more paragraphs explaining the same points", "Make the diagram smaller so it fits with the text", "Give students less time to study the slide"], "correct": 0, "feedback": {"correct": "Integrating labels into the diagram reduces search, and removing duplicated narration reduces redundancy.", "incorrect": "The aim is to integrate mutually dependent information and remove unnecessary duplication, not to add more text."}}, {"label": "Why might the redesigned materials help novices more than experts?", "options": ["Novices benefit from explicit guidance and integrated information, while experts may find it redundant", "Experts have less working-memory capacity than novices", "Experts cannot interpret diagrams", "Novices already have more prior knowledge"], "correct": 0, "feedback": {"correct": "This is the expertise reversal effect: support that helps novices can become unnecessary for experts.", "incorrect": "Experts have more organised knowledge, so detailed guidance may be redundant for them."}}]});</script>
-
       <div class="reveal" style="margin:.75rem 0;">
-        <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Think: Why is “reduce cognitive load” not a complete instructional principle?</div>
+        <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Think: A colleague says that the aim of teaching is to reduce cognitive load as much as possible. Explain why this is not a complete instructional principle.</div>
         <div class="reveal-answer">
-          <strong>Answer:</strong> Because some cognitive load is necessary for learning. Learners need to process the essential elements of the material, connect new information to prior knowledge and practise retrieving and applying what they have learned. The aim is to reduce extraneous load that does not contribute to learning, not to eliminate all effort. A task that is too easy may produce fluency without durable understanding. Effective instruction manages the balance between support and productive challenge.
+          <strong>Answer:</strong> Some mental effort is necessary for learning. Learners need to process the essential elements of the material, connect new information to prior knowledge and practise retrieving and applying what they have learned. The aim is to reduce extraneous load that does not contribute to learning, not to eliminate all effort. A task that is too easy may produce fluency without durable understanding.
         </div>
       </div>
 
       <section class="theory-section">
         <h2>Connections to IB Concepts</h2>
-        <p>Cognitive load theory connects to the six IB psychological concepts through questions about how learning is designed, measured and influenced by context. The connections below focus on what each concept adds to an evaluation of the theory.</p>
+        <p>Cognitive load theory connects to the six IB psychological concepts through questions about how learning is designed, measured and influenced by context.</p>
         <div class="strengths-limitations">
           <div class="sl-card">
             <h4>Bias</h4>
-            <p>Teachers and researchers can be biased by their own expertise: material that feels clear to an expert may impose high extraneous load on a novice. Measurement can also be biased if a single effort rating is treated as a direct measure of learning.</p>
+            <p>Teachers and researchers can be biased by their own expertise. Material that feels clear to an expert may impose high extraneous load on a novice, and a single effort rating can be mistaken for a measure of learning.</p>
           </div>
           <div class="sl-card">
             <h4>Causality</h4>
-            <p>Experiments that manipulate instructional format provide stronger causal evidence than correlational studies, and the worked-example and split-attention effects rest on controlled comparisons. However, cognitive load itself is inferred rather than directly observed.</p>
+            <p>Experiments that manipulate instructional format provide stronger causal evidence than correlational studies. The worked-example and split-attention effects rest on controlled comparisons, but cognitive load itself is inferred rather than observed.</p>
           </div>
           <div class="sl-card">
             <h4>Change</h4>
-            <p>Expertise develops over time, and the support learners need changes accordingly. Guidance may need to be faded as schemas become established, which makes the theory developmental as well as instructional.</p>
+            <p>Expertise develops over time, so the support learners need changes. Guidance may need to be faded as schemas become established, which makes the theory developmental as well as instructional.</p>
           </div>
           <div class="sl-card">
             <h4>Measurement</h4>
-            <p>Studies must decide what counts as one element of load and how much interactivity those elements have. Worked-example research often counts solution steps, while other studies vary the number of items to be held or the sources to be integrated. The definition should match the claim being made.</p>
+            <p>Researchers must decide what counts as an element of load and how to measure it. Effort ratings, reading time and test scores capture different things, so the measure should match the claim being made.</p>
           </div>
           <div class="sl-card">
             <h4>Perspective</h4>
@@ -196,23 +202,17 @@
         </div>
       </section>
 
-      <div class="act-container" id="cload-4"></div>
-      <script>initActivity('cload-4', {"type": "conclude", "title": "What Can the Evidence Establish?", "subtitle": "Choose the conclusion that best matches the research.", "questions": [{"label": "What does the worked-example research best support?", "options": ["Worked examples can improve learning efficiency for novices", "Worked examples are always better for every learner", "Cognitive load can be measured directly with one universal scale", "Experts learn best from detailed guidance"], "correct": 0, "feedback": "The benefit is strongest for novices and for problems similar to the examples. It is not universal, and expertise reversal shows that support can become redundant."}, {"label": "What does the split-attention research best support?", "options": ["Integrating mutually dependent sources can reduce extraneous load", "All information should be presented in one format", "Adding more text always improves understanding", "Separation of sources never affects learning"], "correct": 0, "feedback": "When sources must be combined to understand the material, integration can reduce search and unnecessary processing. It does not mean that every source should be merged."}, {"label": "Which conclusion is not justified by cognitive load theory?", "options": ["The theory explains all individual differences in learning", "Intrinsic load depends partly on expertise", "Extraneous load can be reduced by better design", "Germane processing contributes to schema construction"], "correct": 0, "feedback": "Cognitive load theory does not explain all individual differences. Motivation, emotion, prior experience and social context also influence learning."}]});</script>
-
       <section class="theory-section">
         <h2>Applications</h2>
         <h3>Instructional design</h3>
-        <p>Cognitive load theory supports materials that make essential information easy to process. Labels can be placed directly on diagrams, explanations can be integrated with the visual they describe, and decorative details can be removed. The aim is not to make the page visually empty but to direct attention towards information that matters, and materials should be checked with learners of different prior knowledge.</p>
+        <p>Labels can sit directly on diagrams, explanations can be integrated with the visual they describe, and decorative details can be removed. The aim is to direct attention towards information that matters, not to make a page visually empty.</p>
 
         <h3>Multimedia learning</h3>
-        <p>When using images, narration and text, the sources should be coordinated. Narration that duplicates on-screen text can create redundancy, and a diagram that appears at a different time from its explanation can create temporal split attention. Effective design presents related information together and avoids unnecessary detail, although the benefit depends on the content and the learner.</p>
+        <p>Narration that duplicates on-screen text creates redundancy, and a diagram shown at a different time from its explanation creates temporal split attention. Presenting related information together reduces unnecessary search.</p>
 
         <h3>Worked examples and fading guidance</h3>
-        <p>For novices, worked examples can make the structure of a problem visible and reduce the burden of searching for a method. As learners gain expertise, guidance can be faded and more independent problem solving introduced. Fading requires monitoring whether the learner has acquired enough knowledge to benefit from greater independence.</p>
+        <p>For novices, worked examples make the structure of a problem visible and reduce the burden of searching for a method. As learners gain expertise, guidance can be faded and more independent problem solving introduced, but this requires monitoring whether the learner has enough knowledge to benefit.</p>
       </section>
-
-      <div class="act-container" id="cload-5"></div>
-      <script>initActivity('cload-5', {"type": "spot-the-problem", "title": "Which Statements Are Genuine Limitations?", "subtitle": "Select each statement that identifies a real limitation of cognitive load theory. Some statements describe strengths or overstate the evidence.", "items": [{"text": "Cognitive load is difficult to measure directly", "isProblem": true, "explain": "Researchers rely on indirect measures such as effort ratings, dual-task performance and physiological responses."}, {"text": "Worked examples can benefit novice learners", "isProblem": false, "explain": "This is a well-supported finding, not a limitation."}, {"text": "The same material can impose different intrinsic demands on different learners", "isProblem": true, "explain": "Intrinsic load depends on element interactivity and expertise, which makes it difficult to classify independently of the learner."}, {"text": "The theory explains all individual differences in learning", "isProblem": false, "explain": "This overstates the theory. Motivation, emotion and social context also matter."}, {"text": "Germane load is difficult to operationalise and is not always treated as a separate category", "isProblem": true, "explain": "Contemporary formulations differ on whether germane load is a third additive source or a description of productive processing."}, {"text": "The theory generates practical instructional principles", "isProblem": false, "explain": "This is a strength, not a limitation."}, {"text": "Short laboratory studies may not capture the complexity of real classrooms", "isProblem": true, "explain": "Classroom learning involves motivation, relationships and long-term processes that short experiments may not represent."}]});</script>
 
       <div class="reveal" style="margin:.75rem 0;">
         <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Think: Why should a teacher not conclude that a lesson was effective simply because students found it easy?</div>
@@ -223,7 +223,7 @@
 
       <section class="theory-section">
         <h2>Scenario Application</h2>
-        <p>This activity asks you to apply cognitive load theory to a fictional classroom. Read the scenario, then write a short answer to each question before revealing the model answer. The scenario is practice, not a judgement of the teacher's competence.</p>
+        <p>This activity applies cognitive load theory to a fictional classroom. Read the scenario, then write a short answer to each question before revealing the model answer.</p>
         <div class="scenario-box">
           <h3>The water cycle slides</h3>
           <p>A teacher is preparing a lesson on the water cycle for a Year 9 class. The first slide contains a detailed diagram on the left. On the right is a long paragraph explaining each stage, which the teacher plans to read aloud while the slide is displayed. The diagram has numbered labels, but the paragraph refers to the stages by name rather than by number, so students have to search for the matching part of the diagram. The teacher also plans to add a short video clip and a decorative animated background. After the lesson, several students can repeat the names of the stages but cannot explain why condensation occurs or how the stages are connected.</p>
@@ -233,7 +233,7 @@
         <div class="reveal" style="margin:.75rem 0;">
           <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Model answer</div>
           <div class="reveal-answer">
-            The intrinsic load comes from the interacting processes students must understand: evaporation, condensation, precipitation and collection each depend on the others and on concepts such as energy and temperature. The extraneous load comes from the design. Students must search between the paragraph and the numbered diagram because the labels do not match the wording. The narration duplicates the paragraph, and the decorative animation may draw attention away from the content.
+            The intrinsic load comes from the interacting processes students must understand: evaporation, condensation, precipitation and collection each depend on the others and on ideas such as energy and temperature. The extraneous load comes from the design. Students must search between the paragraph and the numbered diagram, the narration duplicates the paragraph, and the decorative animation may draw attention away from the content.
           </div>
         </div>
 
@@ -241,7 +241,7 @@
         <div class="reveal" style="margin:.75rem 0;">
           <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Model answer</div>
           <div class="reveal-answer">
-            The teacher could integrate the explanation into the diagram by placing short labels next to the relevant stages, so students do not have to search between separate sources. The narration could explain the process in a way that complements rather than duplicates the on-screen text, and the decorative animation could be removed. The lesson could also use a guided sequence to show how the stages connect, followed by a task in which students explain the process themselves.
+            The teacher could place short labels next to the relevant stages so students do not have to search between separate sources. The narration could complement rather than duplicate the on-screen text, and the decorative animation could be removed. A guided sequence showing how the stages connect could be followed by a task in which students explain the process themselves.
           </div>
         </div>
 
@@ -249,7 +249,7 @@
         <div class="reveal" style="margin:.75rem 0;">
           <div class="reveal-question" style="cursor:pointer;padding:.5rem .75rem;background:var(--primary-light);border:1px solid var(--primary);border-radius:var(--radius);font-weight:600;font-size:.88rem;color:var(--primary);">Model answer</div>
           <div class="reveal-answer">
-            Cognitive load theory offers a plausible explanation. If students were devoting resources to searching between the diagram and the paragraph, or to processing duplicated narration and distracting animation, they may have had fewer resources to build a connected schema of the water cycle. They could repeat the names because the labels were salient, but they might not have processed the relationships between the stages. However, other explanations are possible: the students may have lacked prior knowledge about energy and temperature, or the lesson may not have required them to explain the process. The scenario does not provide enough information to determine the cause, so the theory is useful for generating hypotheses rather than as a complete explanation.
+            Cognitive load theory offers a plausible explanation. If students were devoting resources to searching between the diagram and the paragraph, or to processing duplicated narration and distracting animation, they may have had fewer resources to build a connected schema of the water cycle. They could repeat the names because the labels were salient, but they may not have processed the relationships between the stages. However, the students may also have lacked prior knowledge about energy and temperature, or the lesson may not have required them to explain the process. The scenario cannot determine the cause, so the theory is useful for generating hypotheses rather than as a complete explanation.
           </div>
         </div>
       </section>
@@ -259,13 +259,11 @@
         <div class="essentials-box">
           <ol>
             <li><strong>Cognitive load theory</strong> explains learning in relation to the limited capacity of working memory and the construction of schemas in long-term memory.</li>
-            <li><strong>Intrinsic load</strong> comes from the number of interacting elements in the material. It depends on expertise and is not a fixed property of the topic.</li>
-            <li><strong>Extraneous load</strong> comes from the design of instruction and can often be reduced.</li>
-            <li><strong>Germane processing</strong> refers to effort that contributes to schema construction, though it is not always treated as a separate additive category.</li>
-            <li><strong>Split attention</strong> occurs when learners must integrate separate sources of information. Integrating mutually dependent sources can reduce unnecessary load.</li>
-            <li><strong>Sweller and Cooper (1985)</strong> found that worked examples improved learning efficiency for novices, especially for similar problems, but the benefit is not universal.</li>
-            <li><strong>Chandler and Sweller (1992)</strong> showed that integrating mutually dependent text improved comprehension and reduced reading time compared with a split-attention format.</li>
-            <li><strong>Expertise reversal</strong> means that support which helps novices may become redundant for experts. Reducing extraneous load is not the same as removing all challenge.</li>
+            <li><strong>Intrinsic load</strong> comes from the mental demands of the task itself. It depends on the complexity of the material and the learner's prior knowledge.</li>
+            <li><strong>Extraneous load</strong> comes from unnecessary demands created by how information is presented or how a task is designed.</li>
+            <li><strong>Germane processing</strong> is productive mental effort that contributes to learning. Recent formulations do not always treat it as a separate additive type.</li>
+            <li>The <strong>split-attention, worked-example and expertise-reversal effects</strong> show how instruction can reduce unnecessary load and when support should be faded.</li>
+            <li><strong>Sweller and Cooper (1985)</strong> found that worked examples improved efficiency for novices on similar algebra problems. <strong>Chandler and Sweller (1992)</strong> found that integrating related text improved comprehension and reduced reading time.</li>
           </ol>
         </div>
       </section>
