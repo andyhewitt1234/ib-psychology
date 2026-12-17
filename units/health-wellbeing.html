@@ -396,187 +396,163 @@
 
         
 <div class="slide" data-slide="4" id="slide-4">
+<style>
+#slide-4 .hw4-sub { font-size:1.02rem; font-weight:700; margin:1.35rem 0 .45rem; color:var(--text); }
+#slide-4 .hw4-h4 { font-size:.95rem; font-weight:700; margin:1.1rem 0 .35rem; color:var(--text); }
+#slide-4 .hw4-proc { display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem; margin:.65rem 0 .9rem; }
+#slide-4 .hw4-proc > div { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:.7rem .85rem; }
+#slide-4 .hw4-proc strong { display:block; font-size:.85rem; font-weight:700; color:var(--primary); margin-bottom:.25rem; }
+#slide-4 .hw4-proc p { font-size:.87rem; line-height:1.55; margin:0; color:var(--text-secondary); }
+#slide-4 .hw4-example { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:.85rem 1rem; margin:.7rem 0 0; }
+#slide-4 .hw4-example p { font-size:.9rem; line-height:1.6; margin:0; color:var(--text); }
+#slide-4 .hw4-table-wrap { overflow-x:auto; }
+#slide-4 .hw4-table { width:100%; border-collapse:collapse; margin:.75rem 0 0; font-size:.86rem; line-height:1.5; }
+#slide-4 .hw4-table th, #slide-4 .hw4-table td { border:1px solid var(--border); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+#slide-4 .hw4-table thead th { background:var(--bg-secondary); font-weight:700; color:var(--text); }
+#slide-4 .hw4-table tbody th { background:var(--bg); font-weight:600; width:20%; color:var(--text); }
+#slide-4 .hw4-qbox { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:1.25rem 1.5rem; margin-bottom:1.5rem; }
+#slide-4 .hw4-qbox h3 { font-size:1.05rem; font-weight:700; margin:0 0 .6rem; color:var(--text); }
+#slide-4 .hw4-act { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:1.25rem 1.5rem; margin-bottom:1.5rem; }
+#slide-4 .hw4-act h3 { font-size:1.05rem; font-weight:700; margin:0 0 .5rem; color:var(--text); }
+#slide-4 .hw4-act p { font-size:.9rem; line-height:1.6; color:var(--text-secondary); margin:0; }
+@media (max-width:700px) {
+  #slide-4 .hw4-proc { grid-template-columns:1fr; }
+  #slide-4 .hw4-table { font-size:.82rem; }
+  #slide-4 .hw4-qbox, #slide-4 .hw4-act { padding:1rem 1.05rem; }
+}
+</style>
 <h2>Measuring &amp; Diagnosing Depression</h2>
-<p class="slide-intro">How depression is identified and measured &mdash; and the challenges psychologists face when turning symptoms into data and diagnoses.</p>
+<p class="slide-intro">How psychologists turn experiences such as low mood and loss of interest into information they can record and compare, and why measuring symptoms is not the same as making a diagnosis.</p>
 
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.5rem;color:var(--text);">How can psychologists measure something they cannot directly see?</h3>
-<p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin-bottom:.5rem;">Depression cannot be measured directly like height or temperature. Psychologists and clinicians therefore measure <strong>indicators</strong> of depression, such as reported symptoms, how frequently they occur, their severity, and their effect on everyday functioning.</p>
-<div style="background:var(--primary-light);border-left:3px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:.85rem 1rem;margin-top:.75rem;">
-<p style="font-size:.88rem;font-weight:600;color:var(--primary);margin-bottom:.25rem;">IB Connection &mdash; Measurement</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;"><strong>Measurement</strong> is the process of turning a psychological construct into something that can be recorded or quantified.</p>
-</div>
-</div>
+<h3 class="hw4-sub" style="margin-top:0;">Measuring depression indirectly</h3>
+<p>Imagine two people visiting a psychologist because they have been having trouble sleeping and concentrating, and they no longer enjoy activities they used to look forward to. Unlike height or body temperature, depression cannot be measured directly with a physical instrument. Instead, the psychologist asks about <strong>indicators</strong> of depression: how often symptoms occur, how severe they are, and how much they interfere with everyday life.</p>
+<p>This is what <strong>measurement</strong> means in psychology. Experiences such as low mood or loss of interest cannot be observed directly, so psychologists operationalize them by defining them in a way that can be observed and scored. Answers to questions about sleep, mood, concentration and interest become information that can be recorded, compared across people and tracked over time.</p>
 
 <div class="collapsible"><button class="collapsible-trigger">How Is Depression Identified?</button><div class="collapsible-body">
-<p><strong>Major Depressive Disorder (MDD)</strong> is identified through clinical assessment. There is currently no single biological test that can diagnose MDD.</p>
-<h3 style="font-size:.95rem;font-weight:700;margin:1rem 0 .5rem;">Clinical interviews</h3>
-<p>A clinician talks with the individual about their symptoms, how long they have lasted, their severity, their impact on everyday functioning, previous episodes, and other relevant information.</p>
-<p>Clinicians use standardized diagnostic systems to guide their assessment:</p>
-<ul>
-<li><strong>Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)</strong> &mdash; published by the American Psychiatric Association</li>
-<li><strong>International Classification of Diseases, 11th Revision (ICD-11)</strong> &mdash; published by the World Health Organization</li>
-</ul>
-<p>These systems provide standardized criteria that clinicians can use when assessing whether a person's symptoms fit a recognized disorder such as MDD.</p>
-<h3 style="font-size:.95rem;font-weight:700;margin:1rem 0 .5rem;">Self-report measures</h3>
-<p>Self-report measures ask people standardized questions about their own symptoms. Their responses can then be recorded and scored. Two widely used measures are the <strong>Patient Health Questionnaire-9 (PHQ-9)</strong> and the <strong>Beck Depression Inventory-II (BDI-II)</strong>.</p>
-<h3 style="font-size:.95rem;font-weight:700;margin:1rem 0 .5rem;">Other clinical information</h3>
-<p>Clinicians also consider:</p>
-<ul>
-<li>Symptom duration</li>
-<li>Symptom severity</li>
-<li>Impact on everyday functioning</li>
-<li>Previous episodes and history</li>
-<li>Other possible explanations for symptoms</li>
-<li>Other relevant clinical information</li>
-</ul>
-<div style="background:#fef3c7;border:1px solid #f59e0b;border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;">
-<p style="font-size:.95rem;font-weight:700;color:#92400e;margin-bottom:.35rem;">MEASUREMENT &ne; DIAGNOSIS</p>
-<p style="font-size:.9rem;line-height:1.6;color:#78350f;margin:0;">A questionnaire can measure reported depressive symptoms and contribute evidence to an assessment. A questionnaire score by itself is not the same thing as a clinical diagnosis.</p>
+<p>Psychologists and clinicians use three related but different processes when they work with depression. Keeping them separate helps explain what a questionnaire score can and cannot tell us.</p>
+<div class="hw4-proc">
+<div><strong>Measuring symptoms</strong><p>A questionnaire such as the PHQ-9 or BDI-II records how often or how severely a person reports specific symptoms over a set period. It produces a score, not a diagnosis.</p></div>
+<div><strong>Screening</strong><p>A short questionnaire is used to identify people whose scores suggest they may need further assessment. A positive screen is a signal to look more closely, not a conclusion.</p></div>
+<div><strong>Diagnosing MDD</strong><p>A clinician decides whether a person meets the standardized criteria for Major Depressive Disorder, using an interview, the pattern and duration of symptoms, everyday impairment and other clinical information.</p></div>
+</div>
+<p>There is no single biological test that can diagnose MDD. A clinical interview is therefore central. The clinician talks with the person about which symptoms are present, how long they have lasted, how severe they are, how much they affect everyday life, whether there have been previous episodes, and what else might explain the symptoms, such as another medical condition, medication or substance use, or a recent loss. They also consider the person's history and circumstances, including recent stressors and available support.</p>
+<p>To make these judgments more consistent, clinicians use standardized diagnostic systems. The <strong>Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)</strong>, published by the American Psychiatric Association, and the <strong>International Classification of Diseases, 11th Revision (ICD-11)</strong>, published by the World Health Organization, provide standardized criteria describing the symptoms, duration and impairment required for a diagnosis such as MDD.</p>
+<div class="hw4-example">
+<p><strong>A high score is not a diagnosis.</strong> Suppose a student completes the PHQ-9 and scores 18, in the moderately severe range. That score tells the clinician that the student is reporting frequent depressive symptoms, so further assessment is warranted. However, the symptoms could also be linked to grief after a bereavement, a thyroid problem, a medication side effect or disrupted sleep during exam week. The clinician would explore these possibilities before deciding whether the student meets the criteria for MDD.</p>
 </div>
 </div></div>
 
-<div class="collapsible"><button class="collapsible-trigger">How Do Depression Questionnaires Work?</button><div class="collapsible-body">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.5rem;">Patient Health Questionnaire-9 (PHQ-9)</h3>
-<ul>
-<li>The <strong>Patient Health Questionnaire-9 (PHQ-9)</strong> contains <strong>9 items</strong> relating to depressive symptoms.</li>
-<li>It asks how frequently symptoms have occurred during the <strong>previous two weeks</strong>.</li>
-<li>Responses use a four-point scale:
-  <ul>
-    <li><strong>0 &mdash; Not at all</strong></li>
-    <li><strong>1 &mdash; Several days</strong></li>
-    <li><strong>2 &mdash; More than half the days</strong></li>
-    <li><strong>3 &mdash; Nearly every day</strong></li>
-  </ul>
-</li>
-<li>Responses can be converted into numerical data and summed.</li>
-<li>Higher scores indicate greater reported depressive symptom severity.</li>
-<li>The PHQ-9 can be useful for <strong>screening and monitoring symptoms</strong>.</li>
-<li>A PHQ-9 score alone does not establish a clinical diagnosis of MDD.</li>
-</ul>
+<h3 class="hw4-sub">How Do Depression Questionnaires Work?</h3>
+<p>Self-report questionnaires ask people to answer the same set of questions in the same way. Two widely used examples are the PHQ-9 and the BDI-II. Both turn reported experiences into a numerical score, but they operationalize depressive symptoms differently.</p>
+
+<div class="collapsible"><button class="collapsible-trigger">Patient Health Questionnaire-9 (PHQ-9)</button><div class="collapsible-body">
+<p>The <strong>Patient Health Questionnaire-9 (PHQ-9)</strong> is a self-report measure of how often nine depressive symptoms have bothered a person during the previous two weeks. The nine items correspond to the nine symptom areas used to describe a major depressive episode: loss of interest or pleasure, feeling down or hopeless, sleep problems, fatigue, changes in appetite, feeling bad about oneself, difficulty concentrating, slowed or restless movement, and thoughts of death or of hurting oneself. That is why it has nine items: each one asks about a different symptom area.</p>
+<p>The two-week time frame is deliberate. It matches the two-week period used in the criteria for a major depressive episode, which asks whether several symptoms have been present during the same two weeks and represent a change from usual functioning. It also gives everyone the same window so that scores are comparable, and it captures recent symptoms rather than a single bad day.</p>
+<p>Each item is answered on the same four-point frequency scale: <strong>0</strong> = not at all, <strong>1</strong> = several days, <strong>2</strong> = more than half the days, and <strong>3</strong> = nearly every day. The nine responses are added together to give a total from 0 to 27, with higher totals indicating more frequent reported depressive symptoms. Common guides interpret scores as 0&ndash;4 minimal, 5&ndash;9 mild, 10&ndash;14 moderate, 15&ndash;19 moderately severe, and 20&ndash;27 severe.</p>
+<p>Because it is brief and scored in a standard way, the PHQ-9 can be used for <strong>screening</strong>, flagging people who may need a fuller assessment, and for <strong>monitoring</strong>, such as repeating the questionnaire during treatment to see whether reported symptoms are changing. A total score on its own does not establish a diagnosis of MDD.</p>
 </div></div>
 
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-<h3 style="font-size:1.05rem;font-weight:700;margin-bottom:.5rem;color:var(--text);">Explore the PHQ-9 as a Measurement Tool</h3>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin-bottom:1rem;">The PHQ-9 is a real psychological questionnaire. Explore how its questions and response scale turn reported experiences into numerical data. The purpose here is to understand psychological measurement, not to diagnose yourself or anyone else.</p>
+<div class="hw4-act">
+<h3>Explore the PHQ-9 as a Measurement Tool</h3>
+<p>The PHQ-9 is a real psychological questionnaire. Explore how its questions and response scale turn reported experiences into numerical data. The purpose is to understand psychological measurement, not to diagnose yourself or anyone else. You are not required to disclose your own experiences or score; you can use hypothetical responses if you prefer. If these questions raise personal concerns, speak with a trusted adult, school counsellor or health professional.</p>
 <div id="phq9-activity" style="margin-top:.75rem;"></div>
 </div>
 
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">Think about what you just did</h3>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">What did the questionnaire actually measure?</div><div class="reveal-answer"><div>The frequency of symptoms associated with depression during the previous two weeks.</div></div></div>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">Why is this an example of psychological measurement?</div><div class="reveal-answer"><div>Because experiences that cannot be directly observed, such as low mood or loss of interest, have been operationalized as standardized responses that can be recorded numerically.</div></div></div>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">What is one advantage of measuring depression this way?</div><div class="reveal-answer"><div>Everyone responds to the same questions using the same response scale, which helps standardize measurement and makes responses easier to compare.</div></div></div>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">What is one limitation?</div><div class="reveal-answer"><div>It relies on self-report. Responses may be affected by memory, interpretation of questions, willingness to report symptoms, or response bias.</div></div></div>
-<div class="reveal"><div class="reveal-question">Does the score alone prove that someone has Major Depressive Disorder?</div><div class="reveal-answer"><div><strong>NO.</strong> The PHQ-9 measures reported symptoms and can support screening or monitoring. Diagnosing MDD requires broader clinical assessment and consideration of diagnostic criteria.</div></div></div>
-</div>
-
 <div class="collapsible"><button class="collapsible-trigger">Beck Depression Inventory-II (BDI-II)</button><div class="collapsible-body">
-<ul>
-<li>The <strong>Beck Depression Inventory-II (BDI-II)</strong> contains <strong>21 self-report items</strong>.</li>
-<li>It measures the severity of depressive symptoms.</li>
-<li>Items contain statements representing increasing levels of symptom severity.</li>
-<li>Responses are converted into scores and combined into a total.</li>
-<li>Higher scores indicate greater reported depressive symptom severity.</li>
-</ul>
+<p>The <strong>Beck Depression Inventory-II (BDI-II)</strong> is a 21-item self-report measure of the severity of depressive symptoms. The items cover areas such as sadness, pessimism, loss of pleasure, guilt, self-criticism, suicidal thoughts, crying, agitation, loss of interest, indecisiveness, worthlessness, loss of energy, changes in sleep and appetite, irritability, concentration difficulty and tiredness.</p>
+<p>Its response format is different from the PHQ-9's. Instead of rating the frequency of each symptom on the same four-point scale, the BDI-II presents a group of statements for each item and asks the person to choose the one that best describes how they have been feeling during the past two weeks, including today. Most items have four statements arranged from less severe to more severe; the sleep and appetite items include extra statements to capture sleeping or eating more or less than usual. Each chosen statement has a severity value from 0 to 3, and the 21 values are added to produce a total from 0 to 63, with higher scores indicating greater reported symptom severity.</p>
+<p>Common score bands are 0&ndash;13 minimal, 14&ndash;19 mild, 20&ndash;28 moderate, and 29&ndash;63 severe. Like the PHQ-9, the BDI-II measures reported symptoms; it does not by itself diagnose MDD or identify the cause of a person's symptoms.</p>
 </div></div>
 
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-<h3 style="font-size:1.05rem;font-weight:700;margin-bottom:.5rem;color:var(--text);">Explore the BDI-II as a Measurement Tool</h3>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin-bottom:1rem;">The BDI-II uses a different approach from the PHQ-9. Instead of asking about frequency, each item presents four statements representing increasing levels of symptom severity. Select the statement that best describes how you have been feeling during the <strong>last two weeks</strong>, including today.</p>
+<div class="hw4-act">
+<h3>Explore the BDI-II as a Measurement Tool</h3>
+<p>The BDI-II uses a different approach from the PHQ-9. Instead of asking about frequency, most items present four statements representing increasing levels of symptom severity, and the sleep and appetite items offer additional options for sleeping or eating more or less than usual. Select the statement that best describes how you have been feeling during the <strong>last two weeks</strong>, including today. As with the PHQ-9, you are not required to disclose your own experiences or score; you can use hypothetical responses. If these questions raise personal concerns, speak with a trusted adult, school counsellor or health professional.</p>
 <div id="bdi2-activity" style="margin-top:.75rem;"></div>
 </div>
 
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">Compare the PHQ-9 and BDI-II</h3>
-<div class="reveal"><div class="reveal-question">If the PHQ-9 and BDI-II both measure depressive symptoms but use different questions, could they potentially produce different results?</div><div class="reveal-answer"><div>Yes. Different measures operationalize depression differently. This raises important questions about whether psychological measurement is consistent and whether it accurately measures the intended construct.</div></div></div>
+<div class="hw4-qbox">
+<h3>Comparing the PHQ-9 and BDI-II</h3>
+<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .5rem;">Both questionnaires measure reported depressive symptoms, but they operationalize those symptoms differently. The PHQ-9 asks everyone how often each of nine symptoms occurred, while the BDI-II asks people to choose among statements describing different levels of severity across 21 symptoms. Because they define and sample the construct in different ways, the same person may receive different scores on the two questionnaires. That does not make one automatically right or wrong; it shows that a score depends on how the measure was constructed.</p>
+<div class="hw4-table-wrap">
+<table class="hw4-table">
+<thead><tr><th>Feature</th><th>PHQ-9</th><th>BDI-II</th></tr></thead>
+<tbody>
+<tr><th>Number of items</th><td>9 items, one for each of the nine symptom areas of a major depressive episode.</td><td>21 items, covering a broader range of depressive symptoms.</td></tr>
+<tr><th>Time period</th><td>The previous two weeks.</td><td>The past two weeks, including today.</td></tr>
+<tr><th>Response format</th><td>The same four-point frequency scale for every item (0 = not at all to 3 = nearly every day).</td><td>Choose one statement from a group representing increasing severity, mostly four statements scored 0&ndash;3; the sleep and appetite items include extra options for more or less than usual.</td></tr>
+<tr><th>Scoring</th><td>Sum of the nine item scores, giving 0&ndash;27. Common bands: 0&ndash;4 minimal, 5&ndash;9 mild, 10&ndash;14 moderate, 15&ndash;19 moderately severe, 20&ndash;27 severe.</td><td>Sum of the 21 item scores, giving 0&ndash;63. Common bands: 0&ndash;13 minimal, 14&ndash;19 mild, 20&ndash;28 moderate, 29&ndash;63 severe.</td></tr>
+<tr><th>Purpose</th><td>Brief screening and monitoring of symptom frequency over time.</td><td>Measuring the severity of depressive symptoms in clinical and research settings.</td></tr>
+<tr><th>Limitations</th><td>Self-report, so responses depend on memory, interpretation of the questions and willingness to report symptoms; the frequency format may not capture every aspect of severity; a score is not a diagnosis.</td><td>Self-report with the same general limitations; it is a commercially published, copyrighted instrument that requires appropriate qualification and licensing; sleep, appetite and energy items can also reflect medical or lifestyle factors; a score is not a diagnosis.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 style="margin-top:1.15rem;">Think Critically About Measurement</h3>
+<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">What did the PHQ-9 actually measure, and why is this an example of psychological measurement?</div><div class="reveal-answer"><div>It measured how often nine depressive symptoms were reported over the previous two weeks. This is psychological measurement because experiences that cannot be directly observed, such as low mood or loss of interest, have been operationalized as standardized answers that can be scored and compared.</div></div></div>
+<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">What is one advantage of using the same questions and response scale for everyone, and one limitation of relying on self-report?</div><div class="reveal-answer"><div>Standardization means everyone answers the same items in the same way, which makes responses easier to compare and reduces variation caused by different questions. The limitation is that self-report depends on memory, interpretation of the questions, willingness to disclose symptoms and response bias.</div></div></div>
+<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">The PHQ-9 and BDI-II both measure depressive symptoms but use different questions and response formats. Why might they produce different results for the same person?</div><div class="reveal-answer"><div>They operationalize depressive symptoms differently: the PHQ-9 focuses on how often nine symptoms occurred, while the BDI-II asks people to choose statements describing the severity of 21 symptoms. Because each questionnaire samples and scores the construct differently, the same person may receive different scores or be described differently. This raises questions about which measure is most valid for a particular purpose.</div></div></div>
+<div class="reveal"><div class="reveal-question">Does a high score on either questionnaire prove that someone has MDD? Explain.</div><div class="reveal-answer"><div><strong>No.</strong> A high score shows that the person reported many or severe depressive symptoms, and it may indicate that further assessment is needed. It does not establish a diagnosis, which requires a clinical assessment of standardized criteria, duration, impairment and other possible explanations.</div></div></div>
 </div>
 
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">HL Application: Same Score, Different Students</h3>
-<p style="font-size:1rem;line-height:1.6;color:var(--text);margin-bottom:.75rem;">Commit to an answer before revealing the explanation.</p>
-<div class="reveal"><div class="reveal-question">Two students both receive a score of 17 on the PHQ-9. Can we conclude that they have exactly the same psychological problem, causes and treatment needs?</div><div class="reveal-answer"><div><strong>No.</strong> The same total score can result from different combinations of reported symptoms. The PHQ-9 measures depressive symptom frequency/severity; it does not identify the cause of those symptoms or determine an individual treatment plan. A clinical diagnosis requires broader assessment and additional information.</div></div></div>
-<div style="background:#fef3c7;border:1px solid #f59e0b;border-radius:var(--radius);padding:.85rem 1rem;margin-top:.75rem;">
-<p style="font-size:.88rem;font-weight:700;color:#92400e;margin:.15rem 0;">SAME SCORE &ne; SAME SYMPTOM PROFILE</p>
-<p style="font-size:.88rem;font-weight:700;color:#92400e;margin:.15rem 0;">SAME SCORE &ne; SAME CAUSE</p>
-<p style="font-size:.88rem;font-weight:700;color:#92400e;margin:.15rem 0;">SAME SCORE &ne; SAME TREATMENT NEEDS</p>
-</div>
-<div style="background:var(--primary-light);border-left:3px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:.85rem 1rem;margin-top:.75rem;">
-<p style="font-size:.88rem;font-weight:600;color:var(--primary);margin-bottom:.25rem;">IB Connection &mdash; Measurement &amp; Individual Differences</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;">The same measurement output can result from different combinations of reported symptoms. Measurement records an indirect indicator, and individual differences mean identical scores do not necessarily imply identical symptom profiles, causes or treatment needs.</p>
-</div>
+<div class="hw4-qbox">
+<h3>Same Score, Different People</h3>
+<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .6rem;">Two students both complete the PHQ-9 and both receive a total score of 17. That does not mean their experiences are the same. The total is produced by adding nine different items, each scored from 0 to 3, so there are many ways to reach 17.</p>
+<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .6rem;">For example, one student might report five symptoms nearly every day (5 &times; 3 = 15) and two further symptoms on several days (2 &times; 1 = 2), while another reports eight symptoms more than half the days (8 &times; 2 = 16) and one symptom on several days (1 &times; 1 = 1). Both totals are 17, but the first profile is concentrated in a smaller number of very frequent symptoms and the second is spread across many symptoms that occur moderately often. The two students might also have different explanations for their symptoms; one student's difficulties might reflect a major depressive episode, while another's might be linked to grief, a medical condition or severe sleep disruption. Their treatment needs could differ as well.</p>
+<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .6rem;">This is an example of why a measurement score is an indirect indicator rather than a full picture of a person. Individual differences matter: identical scores do not necessarily mean identical symptom profiles, causes or treatment needs. A clinician would need further assessment before deciding what a score means for a particular student.</p>
+<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .75rem;"><strong>Commit to an answer before revealing the explanation.</strong></p>
+<div class="reveal"><div class="reveal-question">Two students both receive a score of 17 on the PHQ-9. Can we conclude that they have exactly the same psychological problem, causes and treatment needs?</div><div class="reveal-answer"><div><strong>No.</strong> The same total score can result from different combinations of reported symptoms. The PHQ-9 measures how often depressive symptoms are reported; it does not identify the cause of those symptoms or determine an individual treatment plan. A clinical diagnosis requires broader assessment and additional information.</div></div></div>
 </div>
 
 <div class="collapsible"><button class="collapsible-trigger">Reliability</button><div class="collapsible-body">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.5rem;">Reliability = consistency</h3>
-<p><strong>Reliability</strong> asks whether psychological measurement produces reasonably consistent results.</p>
-<p>Consider this question: <strong>If the same person were assessed again, or if different clinicians assessed the same person, would the result be similar?</strong></p>
-<h3 style="font-size:1rem;font-weight:700;margin:1rem 0 .5rem;">Regier et al. (2013)</h3>
-<p>Researchers wanted to see whether people would receive the <strong>same MDD diagnosis when assessed again</strong>.</p>
-<p>MDD received a <strong>kappa score of about 0.28</strong>, which is considered <strong>low</strong>.</p>
-<p><strong>In simple terms:</strong> the diagnoses were not very consistent. A person might receive an MDD diagnosis in one assessment but not receive the same diagnosis when assessed again.</p>
-<p>This suggests that <strong>diagnosing MDD may not always be very reliable</strong>.</p>
-<p><strong>Important:</strong> A kappa of 0.28 does not mean that clinicians agreed only 28% of the time.</p>
-<p>For now, remember:</p>
-<p><strong>Low kappa score = low consistency = lower reliability.</strong></p>
-<p>This provides evidence that standardized diagnostic criteria do not guarantee perfect agreement between assessments. Reliability can also depend on the assessment procedure, sample, clinicians and context.</p>
-<div class="reveal" style="margin-top:1rem;"><div class="reveal-question">What does this show?</div><div class="reveal-answer"><div>Even when clinicians use standardized diagnostic criteria, they may not always reach the same diagnosis.</div></div></div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:.85rem 1rem;margin-top:.75rem;">
-<p style="font-size:.88rem;font-weight:700;color:var(--text);margin:.15rem 0;">STANDARDIZATION &rarr; can improve consistency</p>
-<p style="font-size:.88rem;font-weight:700;color:var(--text);margin:.15rem 0;">STANDARDIZATION &ne; perfect reliability</p>
-</div>
-<div style="background:var(--primary-light);border-left:3px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:.85rem 1rem;margin-top:1rem;">
-<p style="font-size:.88rem;font-weight:600;color:var(--primary);margin-bottom:.25rem;">IB Connection &mdash; Reliability</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;"><strong>Reliability</strong> concerns the consistency of psychological measurement or diagnosis.</p>
-</div>
+<p><strong>Reliability</strong> refers to the consistency of a measurement or assessment. If we measure the same thing twice, or if two people assess the same person using the same procedure, we expect the results to be reasonably similar.</p>
+<p>Imagine two clinicians independently assess the same person using the same diagnostic criteria. If they reach different conclusions despite assessing broadly the same symptoms, this raises questions about the reliability of the diagnostic process. The problem is not necessarily that either clinician is careless; diagnostic categories, interviews and the way information is gathered can all leave room for different judgments.</p>
+
+<h4 class="hw4-h4">Regier et al. (2013)</h4>
+<p>The DSM-5 Field Trials by Regier et al. (2013) investigated how consistently clinicians would assign selected diagnoses when the same patient was assessed by two clinicians on separate occasions. Eleven academic centers in the United States and Canada took part. Consecutive patients at each center were screened and grouped according to their existing DSM-IV diagnoses or symptom presentations. Each patient was then randomly assigned to two clinicians who interviewed them independently, and the clinicians were blind to any previous diagnosis. The researchers used <strong>kappa</strong>, a statistical measure of agreement that takes expected chance agreement into account, to estimate diagnostic reliability.</p>
+
+<h4 class="hw4-h4">What did they find for MDD?</h4>
+<p>For major depressive disorder, kappa was about <strong>0.28</strong>, which the researchers classified as questionable (their questionable range was 0.20&ndash;0.39). In practical terms, when two clinicians independently assessed the same patient using their usual clinical interview methods, they did not always agree about whether the patient had MDD: one might diagnose MDD while the other did not.</p>
+
+<h4 class="hw4-h4">What do the findings suggest?</h4>
+<p>The result suggests that diagnosing MDD through standard clinical interviews is not always highly consistent, even when clinicians are using the same standardized diagnostic criteria. It does not mean that clinicians agreed only 28% of the time. Kappa compares the agreement observed with the agreement that would be expected by chance; a kappa of 0.28 indicates relatively low agreement beyond chance, not a raw agreement rate of 28%.</p>
+<p>It is also important to distinguish this kind of <strong>diagnostic test&ndash;retest reliability</strong>, which asks whether the same person receives the same diagnosis when assessed again, from the reliability of a self-report questionnaire such as the PHQ-9 or BDI-II. Regier et al. (2013) studied diagnostic interviews, not questionnaire scores, so its findings should not be taken as evidence that those questionnaires are unreliable. Questionnaire reliability would be assessed by examining whether the questionnaire produces consistent scores when the same person completes it again, and whether its items measure a consistent construct.</p>
+
+<h4 class="hw4-h4">One important limitation</h4>
+<p>The main limitation is that the field trials studied patients who were already seeking help at academic clinical centers, with clinicians using their usual interview methods. This makes the design realistic, but it also means that the findings are tied to those particular settings, patients and interview procedures. The 0.28 figure should therefore not be assumed to apply to every clinician, patient group or diagnostic system.</p>
+
+<div class="reveal" style="margin-top:1rem;"><div class="reveal-question"><strong>Apply Your Understanding:</strong> A student argues that Regier et al. (2013) proves the PHQ-9 is unreliable because the kappa for MDD was only 0.28. Explain why this conclusion does not follow.</div><div class="reveal-answer"><div>The study examined whether two clinicians reached the same diagnosis when assessing the same patient with clinical interviews; it did not measure the consistency of PHQ-9 scores. A kappa of 0.28 describes low agreement beyond chance between diagnostic judgments, not 28% agreement, and it does not tell us how consistently the PHQ-9 or BDI-II measures symptoms. Evidence about questionnaire reliability would need to come from studies of the questionnaire itself.</div></div></div>
 </div></div>
 
 <div class="collapsible"><button class="collapsible-trigger">Validity</button><div class="collapsible-body">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.5rem;">Validity &mdash; &ldquo;accuracy&rdquo; is a helpful starting point</h3>
-<p><strong>Validity</strong> asks whether the interpretation made from a psychological measure or diagnosis is justified &mdash; particularly whether it adequately represents the construct it is intended to assess. Keeping &ldquo;accuracy&rdquo; in mind is fine as a simple memory aid, but HL answers need this fuller definition.</p>
-<p>A questionnaire may reliably produce a score, but researchers must still ask whether that score validly represents the depressive symptoms or construct they want to measure.</p>
-<p>Imagine someone reports sleep problems, exhaustion, difficulty concentrating, and appetite changes. A depression questionnaire produces a high symptom score. Does this automatically prove that depression is causing those symptoms?</p>
-<div class="reveal" style="margin-top:.75rem;"><div class="reveal-question">Does a high questionnaire score automatically prove that depression is causing the symptoms?</div><div class="reveal-answer"><div><strong>NO.</strong> Some symptoms can have several possible explanations. A high questionnaire score indicates reported depressive symptoms, but interpreting those symptoms requires additional information.</div></div></div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;">
-<p style="font-size:.9rem;font-weight:600;color:var(--text);margin-bottom:.5rem;"><strong>Reliability</strong></p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin:0;">Is the measurement reasonably consistent?</p>
-</div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:.5rem;">
-<p style="font-size:.9rem;font-weight:600;color:var(--text);margin-bottom:.5rem;"><strong>Validity</strong></p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin:0;">Does the evidence justify the interpretation we are making from the measurement?</p>
-</div>
+<p>In everyday language, we might say a measurement is valid if it is accurate. That is a useful starting point, but in psychology validity is more precise: it concerns whether the evidence supports the interpretation being made from a measurement. A score can be reliable, and therefore consistent, while still not justifying the conclusion someone wants to draw from it.</p>
+<p>Suppose a researcher designs a new questionnaire intended to measure depression, but most of its questions concern tiredness and difficulty sleeping. Someone who works night shifts might repeatedly receive a high score because their sleep schedule is disrupted, not because they are depressed. The questionnaire might produce very consistent results when the same person completes it again, so it would show reliability in that sense. Yet those consistent results would provide insufficient evidence for interpreting the score as a measure of depression. That is why reliability does not guarantee validity.</p>
+<p>This also illustrates an important distinction: a questionnaire can measure <strong>reported depressive symptoms</strong> without identifying the <strong>underlying cause</strong> of those symptoms. Sleep problems, low energy and changes in appetite can occur in depression, but they can also result from shift work, physical illness, medication or other circumstances. A questionnaire score is evidence about what a person reports; interpreting that evidence requires further information.</p>
+<div class="reveal" style="margin-top:1rem;"><div class="reveal-question"><strong>Apply Your Understanding:</strong> A clinic advertises a new &ldquo;stress test&rdquo; that mostly asks about headaches and stomach aches. Employees who complete it receive very similar scores each time they take it. A manager concludes that the test must be valid because the scores are consistent. Explain what is wrong with this conclusion.</div><div class="reveal-answer"><div>Consistent scores indicate reliability, not validity. If the questionnaire is intended to measure psychological stress but mostly asks about headaches and stomach aches, high scores could reflect other causes such as illness, tiredness or lack of sleep. The interpretation that the score measures stress is not justified simply because the scores are consistent. Evidence of validity would require showing that the scores relate to stress and are not mainly a measure of physical symptoms.</div></div></div>
 </div></div>
 
 <div class="collapsible"><button class="collapsible-trigger">Bias in Diagnosis</button><div class="collapsible-body">
-<p>Standardized criteria and questionnaires can reduce subjectivity, but they cannot automatically eliminate bias.</p>
-<h3 style="font-size:.95rem;font-weight:700;margin:1rem 0 .5rem;">Cultural factors</h3>
-<p>People from different cultural backgrounds may describe, interpret, or express psychological distress differently. This can influence whether symptoms are recognized as depression.</p>
-<h3 style="font-size:.95rem;font-weight:700;margin:1rem 0 .5rem;">Gender expectations</h3>
-<p>Social expectations surrounding gender may influence how symptoms are reported or interpreted.</p>
-<h3 style="font-size:.95rem;font-weight:700;margin:1rem 0 .5rem;">Clinician expectations</h3>
-<p>A clinician's assumptions or expectations can potentially influence how information is interpreted.</p>
-<p>Standardization can reduce subjectivity, but symptoms still have to be reported and interpreted by people. Psychological measurement and diagnosis can therefore still be influenced by context and bias.</p>
-<div style="background:var(--primary-light);border-left:3px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:.85rem 1rem;margin-top:1rem;">
-<p style="font-size:.88rem;font-weight:600;color:var(--primary);margin-bottom:.25rem;">IB Connection &mdash; Bias</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;"><strong>Bias</strong> refers to systematic distortion that can affect how research is conducted, interpreted, or applied.</p>
-</div>
+<p>Standardized criteria and questionnaires reduce subjectivity, but they cannot automatically eliminate bias. Bias here means a systematic distortion that can influence how symptoms are reported, gathered and interpreted. It does not require a clinician to be deliberately unfair; it can happen through ordinary expectations and habits of attention.</p>
+<p><strong>Cultural factors.</strong> People differ in how they describe and express distress, and clinicians differ in what they expect distress to look like. Imagine one patient who mainly reports physical problems such as headaches, stomach aches and exhaustion, and another who openly says they have felt persistently low and hopeless. If the clinician expects depression to present as sadness, they might investigate the first patient's physical symptoms and overlook depression, while recognizing it more quickly in the second. Describing distress through bodily symptoms may be more common in some cultural contexts, but it is a possible tendency, not a rule about any cultural group; people from every background can describe depression in either way.</p>
+<p><strong>Gender expectations.</strong> Social expectations about how men and women should express emotions can influence whether people feel able to report symptoms. A young man who has learned that he should not show vulnerability might minimize sadness or describe only irritability and anger; a young woman might feel more able to say she is low, or her distress might be dismissed as overly emotional. These expectations can affect both what the person chooses to report and how the clinician responds. They are potential influences rather than fixed differences between men and women.</p>
+<p><strong>Clinician expectations.</strong> A clinician's initial assumptions can influence which symptoms they ask about and how they interpret ambiguous information. For example, if a clinician knows that a patient has recently broken up with a partner, they might assume the patient is simply grieving and not ask further about how long the low mood has lasted or whether it was present before the breakup. Alternatively, a clinician who has just seen several patients with depression might interpret ordinary tiredness in the next patient as further evidence of depression. Asking all patients the same structured questions, using standardized criteria and considering alternative explanations can reduce these biases, but they do not remove them completely, because symptoms still have to be reported and interpreted by people.</p>
 </div></div>
 
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">Check Your Understanding</h3>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">What is the difference between measuring depressive symptoms and diagnosing MDD?</div><div class="reveal-answer"><div>Measurement records indicators such as symptom frequency or severity. Diagnosis involves interpreting evidence alongside diagnostic criteria and broader clinical information.</div></div></div>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">A questionnaire produces similar results when repeated. Is this mainly evidence of reliability or validity?</div><div class="reveal-answer"><div><strong>Reliability</strong> &mdash; because the measurement is producing consistent results.</div></div></div>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">Could a psychological measure be reliable but invalid?</div><div class="reveal-answer"><div><strong>Yes.</strong> A measure could consistently produce similar results without accurately measuring the psychological construct it claims to measure.</div></div></div>
-<div class="reveal"><div class="reveal-question">Why can bias still matter even when standardized diagnostic criteria are used?</div><div class="reveal-answer"><div>Because symptoms still have to be reported and interpreted, and this can be influenced by individual, cultural, and clinician factors.</div></div></div>
+<div class="hw4-qbox">
+<h3>Check Your Understanding</h3>
+<p style="font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin:0 0 .75rem;">Try to answer each question in a sentence or two before revealing the model answer.</p>
+<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">A student completes the PHQ-9 online, gets a score of 16, and tells a friend, &ldquo;This means I have MDD.&rdquo; Explain why this conclusion is not justified. Refer to what the questionnaire measured and what a diagnosis requires.</div><div class="reveal-answer"><div>The PHQ-9 measured how frequently the student reported nine depressive symptoms over the previous two weeks. A score of 16 indicates a moderately severe level of reported symptoms, which may be a reason to seek further assessment. It is not a diagnosis because MDD is diagnosed through a clinical assessment that checks standardized criteria, symptom duration and impairment, and considers other explanations such as medical conditions or recent loss. The questionnaire is a measurement tool and a possible screening step, not a substitute for that assessment.</div></div></div>
+<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">A clinic uses a short &ldquo;depression checklist&rdquo; that asks mostly about tiredness and difficulty sleeping. People who complete it tend to get very similar scores when they complete it again a week later, but people with sleep disorders often score highly. Explain which quality is supported and which is questionable.</div><div class="reveal-answer"><div>The consistent scores suggest reliability: the checklist is giving similar results on repeated occasions. Validity is questionable because the checklist may be measuring sleep-related problems rather than depression. If most questions concern tiredness and sleep, a person with a sleep disorder could score highly for reasons unrelated to depression, so the interpretation of the score as a measure of depression is not well supported. Reliability alone does not establish validity.</div></div></div>
+<div class="reveal"><div class="reveal-question">Two patients describe similar difficulties. One mainly mentions headaches and fatigue and says little about mood; the other describes feeling low and hopeless. Explain how cultural factors or clinician expectations might lead to different assessments, and how standardization can help without eliminating bias completely.</div><div class="reveal-answer"><div>A clinician might focus on physical causes for the first patient and miss possible depression, while recognizing depression more quickly in the second patient who describes low mood directly. This could happen if the clinician expects depression to look like sadness, or if the first patient expresses distress through physical symptoms. Standardized procedures such as asking every patient the same questions about mood, sleep, interest, concentration and functioning, and using the same diagnostic criteria, can make assessments more consistent. However, patients still report symptoms in their own way and clinicians still interpret them, so some bias may remain.</div></div></div>
 </div>
 
 <div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;">
 <h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3>
 <ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;">
 <li>Depression is measured indirectly through indicators such as reported symptoms.</li>
-<li>Measures such as the PHQ-9 and BDI-II operationalize depressive symptoms by converting responses into numerical data.</li>
-<li>Measurement is not the same thing as diagnosis.</li>
-<li>Reliability, validity, and bias can affect psychological measurement and diagnosis.</li>
+<li>Measures such as the PHQ-9 and BDI-II operationalize depressive symptoms by converting reported experiences into numerical data.</li>
+<li>Measuring symptoms is not the same thing as diagnosing MDD.</li>
+<li>Reliability concerns consistency.</li>
+<li>Validity concerns whether an interpretation is justified.</li>
+<li>Bias can influence symptom reporting and clinical assessment.</li>
 </ol>
 </div>
 </div>
