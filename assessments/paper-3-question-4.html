@@ -13,11 +13,11 @@
   <style>
     .p1-eyebrow { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); margin-bottom: .25rem; }
     .p1-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .6rem; margin: 1rem 0 1.25rem; }
-    .p1-stat { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .9rem; text-align: center; }
+    .p1-stat { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .9rem; text-align: left; }
     .p1-stat strong { display: block; font-size: 1.25rem; font-weight: 800; color: var(--primary); }
     .p1-stat span { font-size: .8rem; color: var(--text-secondary); font-weight: 600; }
     .p1-steps { list-style: none; padding: 0; margin: .6rem 0; }
-    .p1-steps li { padding: .35rem 0 .35rem .25rem; border-left: 3px solid var(--primary-light); margin-bottom: .3rem; padding-left: .7rem; font-size: .92rem; line-height: 1.6; }
+    .p1-steps li { padding: .35rem 0 .35rem .7rem; border-left: 3px solid var(--primary-light); margin-bottom: .5rem; font-size: .92rem; line-height: 1.65; }
     .p1-steps li strong { color: var(--primary); }
     .p1-official { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); background: var(--primary-light); padding: .2rem .6rem; border-radius: 4px; margin-bottom: .5rem; }
     .p1-teacher { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--text-secondary); background: var(--bg-secondary); padding: .2rem .6rem; border-radius: 4px; margin-bottom: .5rem; }
@@ -27,8 +27,8 @@
     .p1-mark dd ul { margin: .25rem 0 .25rem 1.1rem; padding: 0; }
     .p1-mark dd li { margin-bottom: .2rem; }
     .p1-bank { margin: .75rem 0 1.25rem; }
-    .p1-q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: .6rem; }
-    .p1-q h4 { font-size: .95rem; margin: 0 0 .3rem; }
+    .p1-q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: .75rem; }
+    .p1-q h4 { font-size: .95rem; margin: 0 0 .35rem; }
     .p1-q .p1-qtext { font-size: .92rem; line-height: 1.65; margin-bottom: .4rem; }
     .p1-q .reveal { margin-top: .5rem; }
     .rv-guide .reveal-question::after { content: 'Show'; }
@@ -36,31 +36,57 @@
     .rv-ans .reveal-question::after { content: 'Show'; }
     .rv-ans.open .reveal-question::after { content: 'Hide'; }
     .reveal-question:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-    .p1-compare { display: flex; flex-direction: column; gap: .4rem; margin: .6rem 0; }
-    .p1-compare .row { display: grid; grid-template-columns: 64px 1fr; gap: .7rem; align-items: start; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .55rem .8rem; font-size: .88rem; line-height: 1.55; }
-    .p1-compare .band { font-weight: 800; color: var(--primary); white-space: nowrap; }
-    @media (max-width: 640px) { .p1-compare .row { grid-template-columns: 1fr; } }
-    .p3-nav { display: flex; flex-wrap: wrap; gap: .4rem; max-width: 780px; margin: 1.8rem auto 1.6rem; }
-    @media (max-width: 640px) { .p3-nav { margin: 1.2rem auto 1.2rem; } }
+    .p1-compare { display: flex; flex-direction: column; gap: .4rem; margin: .6rem 0 .8rem; }
+    .p1-compare .row { display: grid; grid-template-columns: 112px 1fr; gap: .7rem; align-items: start; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .6rem .85rem; font-size: .9rem; line-height: 1.6; }
+    .p1-compare .band { font-weight: 800; color: var(--primary); overflow-wrap: break-word; }
+    @media (max-width: 640px) { .p1-compare .row { grid-template-columns: 1fr; gap: .2rem; } }
+    .p3-ex { display: block; margin-top: .25rem; font-size: .86rem; color: var(--text-secondary); line-height: 1.55; }
+    .p3-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .55rem auto .25rem; max-width: 780px; }
     .p3-nav a { font-size: .82rem; font-weight: 600; color: var(--primary); background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: .3rem .8rem; text-decoration: none; transition: all .15s; }
     .p3-nav a:hover { border-color: var(--primary); }
     .p3-nav a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
     .p3-nav a.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .theory-hero { margin-bottom: 1.05rem; }
+    .scenario-box { margin-left: auto; margin-right: auto; }
+    .scenario-box p:last-child { margin-bottom: 0; }
     .p3-fig { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem 1rem; margin: .6rem 0 .9rem; }
     .p3-fig figcaption { font-weight: 700; font-size: .95rem; color: var(--text); margin-bottom: .15rem; }
     .p3-fig .p3-source-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .3rem; }
     .p3-svgwrap { overflow-x: auto; }
     .p3-svgwrap svg { display: block; width: 100%; min-width: 440px; height: auto; font-family: inherit; }
+    .p3-svgwrap.svg-mini svg { min-width: 170px; max-width: 280px; margin-left: auto; margin-right: auto; }
     .p3-fignote { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; margin: .5rem 0 0; }
+    .p3-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     .p3-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: .4rem 0 .5rem; }
     .p3-table caption { font-weight: 700; font-size: .95rem; text-align: left; color: var(--text); padding-bottom: .35rem; }
-    .p3-table th, .p3-table td { border: 1px solid var(--border); padding: .45rem .6rem; text-align: left; }
+    .p3-table th, .p3-table td { border: 1px solid var(--border); padding: .45rem .6rem; text-align: left; vertical-align: top; line-height: 1.55; }
     .p3-table th { background: var(--bg-secondary); color: var(--primary); font-weight: 700; }
-    .p3-chain { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .6rem 0; }
-    .p3-chain .step { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: .45rem .8rem; font-size: .8rem; font-weight: 700; color: var(--primary); }
-    .p3-chain .arrow { color: var(--text-secondary); font-weight: 700; }
+    .p3-table-wide { min-width: 600px; }
+    .p3-table-mid { min-width: 440px; }
+    .p3-note { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; }
+    .p3-list { margin: .3rem 0 .7rem; padding-left: 1.25rem; }
+    .p3-list li { font-size: .92rem; line-height: 1.65; margin-bottom: .3rem; }
+    .p3-prompt { background: var(--bg); border: 1px solid var(--primary); border-left: 4px solid var(--primary); border-radius: var(--radius); padding: .75rem .95rem; margin: .6rem 0 .8rem; }
+    .p3-prompt p { font-style: italic; font-size: .92rem; margin: 0; line-height: 1.6; }
+    .p3-scale2 { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin: .5rem 0 .7rem; align-items: stretch; }
+    @media (max-width: 680px) { .p3-scale2 { grid-template-columns: 1fr; } }
     .p3-quote { margin: 0; padding: .7rem .9rem; background: var(--bg-secondary); border-left: 3px solid var(--primary); border-radius: var(--radius); font-style: italic; line-height: 1.65; font-size: .92rem; }
     .p3-quote .p3-attrib { display: block; margin-top: .4rem; font-style: normal; font-size: .8rem; color: var(--text-secondary); font-weight: 700; }
+    .p3-ma { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .5rem; margin: .5rem 0 .9rem; font-size: .85rem; font-weight: 700; color: var(--text-secondary); }
+    .p3-ma .q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .32rem .7rem; font-weight: 800; color: var(--text); white-space: nowrap; }
+    .p3-ma .q span { color: var(--primary); font-weight: 800; }
+    .p3-ma .arrow { font-weight: 800; color: var(--text-muted); }
+    .p3-ma .tot { font-weight: 800; color: var(--primary); }
+    .p3-qcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: .75rem 0 1rem; }
+    @media (max-width: 680px) { .p3-qcards { grid-template-columns: 1fr; } }
+    .p1-sect-card { display: flex; flex-direction: column; gap: .4rem; background: var(--bg); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: var(--radius); padding: 1.15rem 1.25rem; text-decoration: none; color: inherit; transition: all .18s; }
+    .p1-sect-card:hover { border-color: var(--primary); box-shadow: var(--shadow-sm); transform: translateY(-2px); color: inherit; }
+    .p1-sect-card:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .p1-sect-tag { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); }
+    .p1-sect-card h3 { font-size: 1.05rem; font-weight: 700; margin: 0; }
+    .p1-sect-purpose { font-size: .88rem; color: var(--text-secondary); line-height: 1.55; }
+    .p1-sect-marks { font-size: .82rem; font-weight: 600; color: var(--text-secondary); line-height: 1.5; border-top: 1px solid var(--border); padding-top: .5rem; margin-top: .15rem; }
+    .p1-sect-go { margin-top: auto; padding-top: .45rem; font-size: .86rem; font-weight: 700; color: var(--primary); }
   </style>
 </head>
 <body>
@@ -86,7 +112,7 @@
     <div class="breadcrumb"><a href="../index.html">Home</a> <span>/</span> <a href="index.html">Assessments</a> <span>/</span> <a href="paper-3.html">Paper 3</a> <span>/</span> Question 4</div>
 
     <div class="theory-hero">
-      <p class="p1-eyebrow">Paper 3 · Question 4</p>
+      <p class="p1-eyebrow">Paper 3 &middot; Question 4</p>
       <h1>Question 4</h1>
       <p class="theory-subtitle">Synthesis</p>
       <p style="font-size:.92rem;line-height:1.7;margin-top:.5rem;max-width:700px;">15 marks. Evaluate the central claim using at least three sources and your own psychological knowledge.</p>
@@ -101,45 +127,83 @@
     </nav>
 
     <section class="theory-section">
-      <h2>1. What is the question asking?</h2>
-      <p>Question 4 gives you a central claim and sources about one HL extension &mdash; Culture, Motivation or Technology. You interpret at least three sources, add your own psychological knowledge, and judge how far the evidence supports the claim.</p>
-      <p>The command is usually <strong>evaluate</strong> or <strong>discuss</strong>, so the question is not <em>What does each source say?</em> but <em>How strong is the overall case?</em> A response that summarises Source 1, then 2, then 3 answers a different question. The markband rewards interpretation, connections and a reasoned judgement.</p>
+      <h2>Start with a concrete example</h2>
       <div class="scenario-box">
-        <p style="margin-bottom:0;"><strong>Three sources is the minimum, not a target.</strong> Use the sources that genuinely help you judge the claim, and make the links explicit. Depth and relevance matter more than the number named.</p>
+        <p><strong>Central claim:</strong> Using technology in education negatively affects students' ability to concentrate.</p>
       </div>
+      <p>Three short findings from teacher-created sources are shown below.</p>
+      <ul class="p3-list">
+        <li><strong>Finding 1 (tablet-led lessons, mean concentration 1&ndash;10):</strong> students in tablet-led lessons rated their concentration lower, on average, than students in traditional lessons (6.3 compared with 7.1; p = .07).</li>
+        <li><strong>Finding 2 (student interview):</strong> &ldquo;Half the lesson I'm watching the timer app or the class chat instead of the work.&rdquo;</li>
+        <li><strong>Finding 3 (same interview):</strong> &ldquo;Still, some of the best explanations in the class are the videos we re-watch on our own.&rdquo;</li>
+      </ul>
+      <p>Both paragraphs below mention all three findings. Only one of them synthesises them.</p>
+      <div class="p1-compare">
+        <div class="row"><span class="band">Summary</span><span>&ldquo;Finding 1 compares concentration in tablet-led and traditional lessons and reports p = .07. Finding 2 says a student watches the timer app and the class chat. Finding 3 says that videos re-watched on their own give some of the best explanations.&rdquo; This moves through the findings one by one, but it does not judge the claim or connect them.</span></div>
+        <div class="row"><span class="band">Synthesis</span><span>&ldquo;The findings point in different directions depending on what students are doing on the device. The lower average concentration in tablet-led lessons (Finding 1) and the student's account of watching the timer app or class chat (Finding 2) are consistent with screens pulling attention away from the lesson. However, the difference in Finding 1 was not statistically significant (p = .07), and the same student describes re-watched videos as some of the best explanations. This suggests that the issue may be off-task use rather than technology itself. Working memory theory supports that reading: attending to a chat while trying to follow a lesson divides limited attention, whereas a re-watched explanation may support learning when it is used for the task.&rdquo;</span></div>
+      </div>
+      <p>Four moves turn the first paragraph into the second:</p>
+      <ul class="p3-list">
+        <li>It makes a judgement about the claim instead of listing what each finding says.</li>
+        <li>It weighs the evidence, noticing both the non-significant p-value in Finding 1 and the contrasting finding in Finding 3.</li>
+        <li>It uses psychological knowledge &mdash; the working memory model &mdash; to explain why both patterns could occur.</li>
+        <li>It reaches a conditional conclusion: the problem may be off-task use rather than technology in general.</li>
+      </ul>
     </section>
 
     <section class="theory-section">
-      <h2>2. Markscheme</h2>
-      <p><span class="p1-official">Student-friendly summary of the IB markband &mdash; Question 4</span></p>
-      <dl class="p1-mark">
-        <dt>0</dt><dd>The work does not reach a standard described by the descriptors below.</dd>
-        <dt>1&ndash;3</dt><dd><ul><li>The demands of the question are not clearly understood and the response is of limited relevance to the claim.</li><li>Knowledge and understanding relevant to the claim are limited.</li><li>Sources are described rather than interpreted, and own knowledge is limited or not relevant.</li></ul></dd>
-        <dt>4&ndash;6</dt><dd><ul><li>The demands of the question are partially understood.</li><li>Some relevant knowledge and understanding are demonstrated but lack detail.</li><li>Sources are interpreted to a limited extent and own knowledge is used to a limited extent.</li></ul></dd>
-        <dt>7&ndash;9</dt><dd><ul><li>The demands of the question are understood and partially addressed.</li><li>Relevant knowledge and understanding are demonstrated with some detail.</li><li>Sources are interpreted and used to support discussion of the claim to some extent.</li></ul></dd>
-        <dt>10&ndash;12</dt><dd><ul><li>The demands of the question are understood and addressed.</li><li>Relevant knowledge and understanding are detailed.</li><li>Sources are interpreted and used to support discussion of the claim, with critical analysis that is present but not fully developed.</li><li>Some different points of view are identified, and a conclusion is stated that is consistent with the arguments.</li></ul></dd>
-        <dt>13&ndash;15</dt><dd><ul><li>The demands of the question are understood and addressed.</li><li>Detailed and well-developed knowledge and understanding relevant to the claim are demonstrated.</li><li>There is detailed relevant discussion of the extent to which the claim is valid.</li><li>Well-developed critical analysis is demonstrated.</li><li>Relevant knowledge is used to interpret at least three sources and is used effectively to support discussion of the claim.</li><li>Different points of view are identified and evaluated.</li><li>A reasoned and clearly stated conclusion is presented that is consistent with the arguments.</li></ul></dd>
-      </dl>
-      <p class="p3-note">The bands describe the whole response, not one mark per feature; the top depends on sustained critical analysis and a conclusion that follows.</p>
+      <h2>1. What is the question asking?</h2>
+      <p>Question 4 gives you a central claim and a set of sources about one HL extension &mdash; Culture, Motivation or Technology. You interpret at least three sources, add your own psychological knowledge, and judge how far the evidence supports the claim.</p>
+      <p>The command is usually <strong>evaluate</strong> or <strong>discuss</strong>, so the question is not &ldquo;What does each source say?&rdquo; but &ldquo;How strong is the overall case?&rdquo; A response that summarises Source 1, then Source 2, then Source 3 answers a different question. The markband rewards interpretation, connections, critical analysis and a reasoned judgement.</p>
+      <p>Three sources is the minimum, not a target. Use the sources that genuinely help you judge the claim, and make the links explicit. Depth and relevance matter more than the number named.</p>
+      <p>Read the claim closely for two things: the outcome it names and how strongly it states the relationship. A claim about <strong>concentration</strong> is not automatically supported by evidence about comprehension scores, engagement, enjoyment, mental health or intrinsic motivation. For example, a comprehension test measures understanding of material rather than attention during a lesson, class engagement is participation rather than mental health, and enjoyment of reading is one indicator of interest rather than the whole of intrinsic motivation. These outcomes are related, but they are not interchangeable. A strong answer notices when a source measures something close to, but not the same as, the outcome in the claim.</p>
     </section>
 
     <section class="theory-section">
-      <h2>3. How to answer the question</h2>
-      <p><strong>Organise around the claim.</strong> Each paragraph should support it, qualify it, contradict it, or explain how far it can go. Sources are evidence, not sections to move through in order.</p>
-      <p><strong>Interpret, then connect.</strong> Say what a source shows about the claim, not just what it contains. Then connect it to another source: do they converge, and on what exactly; do they measure the same construct; does one qualify the other? Two sources that seem to agree may measure different things, and noticing that is worth more than reporting both.</p>
-      <p><strong>Add own knowledge that earns its place.</strong> A theory or study is useful only if it helps you judge the claim: by explaining a pattern, introducing a mechanism the sources did not measure, or showing a condition under which the claim holds. General description of a topic is not analysis.</p>
-      <p><strong>Weigh, then judge.</strong> Ask how directly each source addresses the claim, what its design can support, and whether it measures the construct the claim names. Identify a genuinely different point of view rather than inventing balance. End with a conclusion that states how far the evidence supports the claim, under what conditions, and with what limits.</p>
+      <h2>2. Understanding the markscheme</h2>
+      <p><span class="p1-official">Student-friendly summary of the markband &mdash; Question 4</span></p>
+      <div class="p1-compare">
+        <div class="row"><span class="band">0</span><span>The work does not reach a standard described by the descriptors below.</span></div>
+        <div class="row"><span class="band">1&ndash;3</span><span>The demands of the question are not clearly understood. Knowledge and understanding relevant to the claim are anecdotal or only marginally relevant. The response is mostly descriptive: sources are described rather than interpreted, links to the claim are unclear, there is little or no discussion of different points of view, and any conclusion is superficial or inconsistent with the response.</span></div>
+        <div class="row"><span class="band">4&ndash;6</span><span>Some demands of the question are understood. Knowledge relevant to the claim is limited or only marginally relevant, and discussion of how far the claim is valid is limited. Analysis is limited and mostly descriptive: relevant knowledge is used to interpret one or more sources, but inaccurately or without a clear link to the claim. There is little relevant discussion of different points of view, and the conclusion is simplistic.</span></div>
+        <div class="row"><span class="band">7&ndash;9</span><span>The demands of the question are understood but only partially addressed. Knowledge relevant to the claim is limited or lacks clarity, and there is some discussion of how far the claim is valid. Analysis lacks development: knowledge is used to interpret at least two sources, but the link to the claim is limited. There is some discussion of different points of view, and the conclusion is only partially supported by the evidence.</span></div>
+        <div class="row"><span class="band">10&ndash;12</span><span>The demands of the question are understood and addressed. Knowledge and understanding relevant to the claim have some detail and development, with discussion of how far the claim is valid that lacks some detail. Critical analysis is present but not fully developed: knowledge is used to interpret two or more sources to support the discussion of the claim. There is some discussion of different points of view, and the response argues to a conclusion that is consistent with the arguments.</span></div>
+        <div class="row"><span class="band">13&ndash;15</span><span>The demands of the question are understood and addressed. Detailed and well-developed knowledge and understanding relevant to the claim are demonstrated, with detailed discussion of how far the claim is valid. Well-developed critical analysis is demonstrated. Relevant knowledge is used to interpret at least three sources and supports the discussion of the claim effectively. Different points of view are identified and evaluated. The response argues to a reasoned and clearly stated conclusion that is consistent with the arguments.</span></div>
+      </div>
+      <p class="p3-note">The bands describe the whole response, not one mark per feature. The step from 10&ndash;12 to 13&ndash;15 is not simply about length or naming more sources: the top band requires detailed, well-developed critical analysis, different points of view that are evaluated, and a reasoned conclusion that follows from the discussion. This is a student-friendly paraphrase, not the official IB wording.</p>
+    </section>
+
+    <section class="theory-section">
+      <h2>3. How to answer</h2>
+      <p>Use six moves. They are a flexible sequence of thinking, not a paragraph plan: a strong answer often combines two moves in one paragraph, returns to a source later, or spends longer on whichever move matters most for the claim.</p>
+      <ol class="p1-steps">
+        <li><strong>Decode the claim.</strong> Identify the proposed cause, the outcome, the population or context, and how strongly the claim is worded (&ldquo;negatively affects&rdquo; is stronger than &ldquo;may have a negative effect&rdquo;). Decide what evidence would count for and against it.
+          <span class="p3-ex"><strong>Example:</strong> The opening claim says technology negatively affects concentration. Evidence about test scores, engagement or enjoyment is relevant only if you explain how it bears on concentration.</span>
+        </li>
+        <li><strong>Interpret each source for what it can say about the claim.</strong> Say what the source shows, what construct it measures, who took part, what the design can support, and what it cannot establish. A p-value, correlation or quotation is evidence to be interpreted, not a fact to be copied.
+          <span class="p3-ex"><strong>Example:</strong> p = .07 is above the .05 criterion, so the tablet&ndash;traditional difference in Finding 1 is not statistically significant at that threshold.</span>
+        </li>
+        <li><strong>Bring in psychological knowledge that earns its place.</strong> Use a theory or study to explain a pattern, introduce a mechanism the sources did not measure, or show a condition under which the claim holds. Use author&ndash;year citations, and include only as much theory as you need.
+          <span class="p3-ex"><strong>Example:</strong> The central executive in Baddeley and Hitch's (1974) working memory model explains why attending to a class chat while following a lesson could reduce how much of the lesson is processed.</span>
+        </li>
+        <li><strong>Connect and weigh the sources.</strong> Treat sources as evidence for the claim rather than sections to move through in order. Ask where they converge and on what exactly, where they conflict, what each one adds, and which limitations matter most.
+          <span class="p3-ex"><strong>Example:</strong> The student's account in Finding 2 (distracted by a class chat) and the lower mean in Finding 1 point the same way, but Finding 3 qualifies both.</span>
+        </li>
+        <li><strong>Consider a genuinely different view or condition.</strong> Identify benefits, differences in how technology is used, or alternative explanations, and evaluate them rather than mentioning them in passing.
+          <span class="p3-ex"><strong>Example:</strong> Re-watched videos may support learning when used for the task, so the issue may be off-task use rather than technology itself.</span>
+        </li>
+        <li><strong>Judge and conclude.</strong> State how far the evidence supports the claim, under what conditions, and with what limits. Use wording that matches the strength of the evidence, and make sure the conclusion is consistent with the argument you have built.</li>
+      </ol>
     </section>
 
     <section class="theory-section">
       <h2>4. Worked example</h2>
       <p><span class="p1-teacher">Teacher-created example</span></p>
       <div class="scenario-box">
-        <p style="margin-bottom:.3rem;"><strong>Central claim:</strong> the use of technology in education may have a negative effect on the mental health of students.</p>
+        <p><strong>Central claim:</strong> the use of technology in education may have a negative effect on the mental health of students.</p>
         <p style="margin-bottom:0;"><em>Question: To what extent can we conclude that the use of technology in education has a negative effect on the mental health of students? [15]</em></p>
       </div>
 
-      <h3>Source 1</h3>
       <figure class="p3-fig">
         <p class="p3-source-label">Source 1</p>
         <figcaption>Mean Self-Reported Test Anxiety (1&ndash;5) by Classroom Technology Level</figcaption>
@@ -170,10 +234,9 @@
             <text x="250" y="238" text-anchor="middle" font-size="10.5" fill="var(--text-secondary)">Classroom technology level</text>
           </svg>
         </div>
-        <p class="p3-fignote">Six classrooms (three per level, 132 students); classroom-level comparison, p = 0.04. Self-report.</p>
+        <p class="p3-fignote">Six classrooms (three per level, 132 students); classroom-level comparison, p = 0.04. Self-report. Whiskers show plus or minus one standard deviation.</p>
       </figure>
 
-      <h3>Source 2</h3>
       <figure class="p3-fig">
         <p class="p3-source-label">Source 2</p>
         <figcaption>Extract from a student interview</figcaption>
@@ -184,54 +247,86 @@
         <p class="p3-fignote">One voice, mixed: reports both difficulty switching off and retrieving missed work. One interview cannot establish prevalence.</p>
       </figure>
 
-      <h3>Source 3</h3>
       <figure class="p3-fig">
         <p class="p3-source-label">Source 3</p>
-        <table class="p3-table">
-          <caption>Correlations Between Daily App-Based Learning Time and Student Measures (N = 210)</caption>
-          <thead>
-            <tr><th scope="col">Measure</th><th scope="col">Pearson r</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Reported sleep duration</td><td>&minus;0.31</td></tr>
-            <tr><td>Self-reported stress</td><td>+0.24</td></tr>
-            <tr><td>Reported engagement with classes</td><td>+0.19</td></tr>
-          </tbody>
-        </table>
+        <div class="p3-tablewrap">
+          <table class="p3-table p3-table-mid">
+            <caption>Correlations Between Daily App-Based Learning Time and Student Measures (N = 210)</caption>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Pearson r</th></tr></thead>
+            <tbody>
+              <tr><td>Reported sleep duration</td><td>&minus;0.31</td></tr>
+              <tr><td>Self-reported stress</td><td>+0.24</td></tr>
+              <tr><td>Reported engagement with classes</td><td>+0.19</td></tr>
+            </tbody>
+          </table>
+        </div>
         <p class="p3-fignote">Cross-sectional data; correlations do not establish causal direction.</p>
       </figure>
 
-      <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show complete model response</div><div class="reveal-answer"><div>
-        <p>The claim that technology in education may negatively affect students' mental health is supported to some extent, but the effects depend on how technology is used and what aspect of mental health is measured.</p>
-        <p>Sources 1 and 3 provide evidence consistent with negative effects. In Source 1, students in high-technology classrooms reported higher mean test anxiety (3.4) than students in low-technology classrooms (2.8), and p = .04 indicates a statistically significant difference under the .05 criterion. The comparison was at classroom level, with only six classrooms, so other differences between classrooms could explain the result, and test anxiety is only one aspect of mental health. Source 3 links greater app-based learning time with shorter sleep (r = &minus;.31) and higher stress (r = +.24). These are associations from one time point, not causes.</p>
-        <p>Psychological knowledge suggests why such associations might occur. In Baddeley and Hitch's (1974) working memory model, the central executive coordinates attention, and switching between schoolwork and other content places competing demands on limited capacity. Cognitive load theory makes a similar point: extraneous processing can leave fewer resources for understanding. Sana, Weston and Cepeda (2013) found that students who multitasked on laptops scored 55% on an immediate comprehension test compared with 66% in a control group, which supports a mechanism by which technology could interfere with learning. Junco and Cotten (2012) also found an association between social-media multitasking and lower grades in a survey of 1,774 students, although the design was correlational. These studies did not measure mental health, and notifications, pressure to remain connected and late-night use displacing sleep are plausible mechanisms rather than findings demonstrated by the sources.</p>
-        <p>Other evidence qualifies a purely negative interpretation. In Source 2, the student describes difficulty switching off but also explains that school applications help recover missed information. Source 3 reports a positive association between app-based learning time and class engagement (r = +.19). Engagement is not good mental health, but this suggests that technology may provide educational benefits alongside difficulties. Source 2 is one participant, so it cannot show how common these effects are.</p>
-        <p>Psychological knowledge also suggests that effects may differ by purpose. Using a device for retrieval practice, feedback or access to explanations can support learning, whereas repeatedly checking notifications or comparing oneself with others may add distraction and stress. Research on cognitive offloading shows that external tools can reduce memory demands, but assisted performance is not the same as unaided learning, and the benefit depends on what the tool is used for. Without measuring how students use technology, we cannot assume any particular mechanism explains the pattern.</p>
-        <p>Overall, the claim is partly supported. Sources 1 and 3 show negative associations, while Source 2 illustrates a possible negative experience. However, the evidence also contains benefits, relies partly on self-report and correlational findings, and does not establish a causal effect on mental health. The most defensible conclusion is that educational technology may contribute to poorer wellbeing under some conditions, particularly when use interferes with rest or increases stress, but it does not justify treating technology as universally harmful.</p>
+      <h3>Plan before you write</h3>
+      <p>A quick plan keeps the response focused on the claim rather than turning into three source summaries.</p>
+      <div class="p3-tablewrap">
+        <table class="p3-table p3-table-wide">
+          <caption>Planning the response to the mental-health claim</caption>
+          <thead><tr><th scope="col">Source</th><th scope="col">What it contributes</th><th scope="col">Important limitation</th><th scope="col">Connection to the claim</th></tr></thead>
+          <tbody>
+            <tr><td>Source 1</td><td>High-tech classrooms had higher mean test anxiety than low-tech classrooms (3.4 vs 2.8 on a 1&ndash;5 scale); p = .04.</td><td>Only six classrooms, so other differences between classrooms could explain the result; test anxiety is one aspect of mental health; self-report.</td><td>Supports the claim for one mental-health indicator, but not for all students or all technology use.</td></tr>
+            <tr><td>Source 2</td><td>A student describes difficulty switching off from school apps at night, but also using them to check missed work and get unstuck.</td><td>One participant's account; cannot show how common either experience is.</td><td>Illustrates a possible harm and a possible benefit, so it qualifies a purely negative reading.</td></tr>
+            <tr><td>Source 3</td><td>App-based learning time is associated with shorter sleep (r = &minus;.31), higher stress (r = +.24) and higher class engagement (r = +.19) in 210 students.</td><td>Cross-sectional and self-report; correlations do not establish causal direction; engagement is not mental health.</td><td>Consistent with negative links to sleep and stress, but the positive link to engagement complicates the claim.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Complete model response</h3>
+      <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Complete model response</div><div class="reveal-answer"><div>
+        <p>The claim that technology in education may negatively affect students' mental health is supported to some extent, but the evidence depends on how technology is used and which aspect of mental health is measured.</p>
+        <p>Sources 1 and 3 provide evidence consistent with negative effects. In Source 1, students in high-technology classrooms reported higher mean test anxiety (3.4) than students in low-technology classrooms (2.8), and p = .04 is below the .05 criterion, so the difference is statistically significant. However, the comparison involved only six classrooms, so other differences between classrooms could explain the result, and test anxiety is only one aspect of mental health. Source 3 links greater app-based learning time with shorter sleep (r = &minus;.31) and higher stress (r = +.24). These are associations from a single time point, so they cannot show whether technology use caused poorer sleep and stress, or whether students who were already sleeping less or feeling more stressed used the apps more.</p>
+        <p>Psychological knowledge suggests a mechanism by which technology could contribute to these patterns. In Baddeley and Hitch's (1974) working memory model, the central executive coordinates attention and processing, so switching between schoolwork and other content places competing demands on limited capacity. Sana et al. (2013) found that students who multitasked on laptops scored 55% on an immediate comprehension test compared with 66% in a control group, which supports the idea that off-task technology use can interfere with learning. Junco and Cotten (2012) found an association between social-media multitasking and lower grades in a survey of 1,774 students, although the design was correlational. Neither study measured mental health, however, and mechanisms such as pressure to stay connected or late-night use displacing sleep are plausible explanations rather than findings demonstrated by the sources.</p>
+        <p>Other evidence qualifies a purely negative interpretation. In Source 2, the student describes difficulty switching off from school apps at night, but also explains that the apps help recover missed work and get unstuck when stuck. Source 3 similarly reports a positive association between app-based learning time and class engagement (r = +.19). Engagement is not the same as good mental health, but it suggests that technology may provide educational benefits alongside difficulties, and the single interview cannot show how common either experience is.</p>
+        <p>Psychological knowledge also suggests that effects may differ by purpose. A device used for retrieval practice, feedback or access to explanations can support learning, whereas repeatedly checking notifications or comparing oneself with others may add distraction and stress. The sources do not measure how students used technology, so they cannot separate these possibilities; the positive association with engagement in Source 3 is consistent with purposeful use, while the student's difficulty switching off in Source 2 points to a cost of constant access.</p>
+        <p>Overall, the claim is partly supported. Sources 1 and 3 show negative associations and Source 2 illustrates a possible negative experience, but the evidence also contains benefits, relies partly on self-report and correlational designs, and does not establish a causal effect on mental health. The most defensible conclusion is that educational technology may contribute to poorer wellbeing under some conditions, particularly when use interferes with rest or increases stress, but it does not justify treating technology as universally harmful.</p>
       </div></div></div>
-      <p>The response treats the claim as a question to be judged, interprets all three sources, uses psychological knowledge to explain and challenge the patterns, and ends with a conditional judgement. It is teacher-created, not an official IB model answer.</p>
+      <p class="p3-note">This is a teacher-created model response, not an official IB model answer.</p>
+
+      <h3>Annotated breakdown of selected passages</h3>
+      <p>These short extracts show how the model turns sources and psychological knowledge into an argument about the claim. The annotations explain the move each passage makes; they are not a template to copy.</p>
+      <div class="p3-tablewrap">
+        <table class="p3-table p3-table-wide">
+          <thead><tr><th scope="col">Passage from the model response</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+            <tr><td>&ldquo;supported to some extent, but the evidence depends on how technology is used and which aspect of mental health is measured&rdquo;</td><td>States a conditional judgement at the start and sets up the two criteria &mdash; use and construct &mdash; that the rest of the answer applies.</td></tr>
+            <tr><td>&ldquo;p = .04 is below the .05 criterion... However, the comparison involved only six classrooms&rdquo;</td><td>Interprets the statistic first, then immediately qualifies it with a design limitation that matters for the claim.</td></tr>
+            <tr><td>&ldquo;These are associations from a single time point, so they cannot show whether technology use caused poorer sleep and stress&rdquo;</td><td>Distinguishes correlation from causation and notes that the direction could run the other way.</td></tr>
+            <tr><td>&ldquo;In Baddeley and Hitch's (1974) working memory model, the central executive coordinates attention and processing... Neither study measured mental health&rdquo;</td><td>Uses psychological knowledge as a mechanism, then limits how far that knowledge supports a claim about mental health.</td></tr>
+            <tr><td>&ldquo;but also explains that the apps help recover missed work... Source 3 similarly reports a positive association... with class engagement&rdquo;</td><td>Treats a source as mixed evidence and connects it to another source, showing convergence between an interview account and a correlation.</td></tr>
+            <tr><td>&ldquo;may contribute to poorer wellbeing under some conditions... it does not justify treating technology as universally harmful&rdquo;</td><td>Ends with a reasoned, conditional conclusion that is consistent with the arguments and states the limits of the claim.</td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section class="theory-section">
-      <h2>5. Exam practice</h2>
-      <p>Each question gives you a claim and three teacher-created sources. Write your own response before revealing the model; the models are examples, not the only acceptable answers.</p>
+      <h2>5. Examination practice</h2>
+      <p>Each question gives you a claim and three teacher-created sources. Write your own response before revealing the model; the models are examples, not the only acceptable answers. As a rough guide, a developed response is usually around 350&ndash;450 words. This is not a rule or a mark requirement: a concise answer can reach the top band, and a longer one can miss it. Each model below interprets all three sources and integrates psychological knowledge.</p>
       <div class="p1-bank">
 
         <div class="p1-q">
           <h4>Practice 1 &mdash; Screen time and concentration</h4>
           <div class="scenario-box">
-            <p style="margin-bottom:0;"><strong>Central claim:</strong> screen time during the school day harms students' ability to concentrate.</p>
+            <p><strong>Central claim:</strong> screen time during the school day harms students' ability to concentrate.</p>
           </div>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 1</p>
-            <table class="p3-table">
-              <caption>Mean Self-Reported Concentration (1&ndash;10) by Lesson Format</caption>
-              <thead><tr><th scope="col">Lesson format</th><th scope="col">N</th><th scope="col">Mean</th><th scope="col">SD</th></tr></thead>
-              <tbody>
-                <tr><td>Traditional lessons</td><td>40</td><td>7.1</td><td>1.8</td></tr>
-                <tr><td>Tablet-led lessons</td><td>42</td><td>6.3</td><td>2.1</td></tr>
-              </tbody>
-            </table>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Mean Self-Reported Concentration (1&ndash;10) by Lesson Format</caption>
+                <thead><tr><th scope="col">Lesson format</th><th scope="col">N</th><th scope="col">Mean</th><th scope="col">SD</th></tr></thead>
+                <tbody>
+                  <tr><td>Traditional lessons</td><td>40</td><td>7.1</td><td>1.8</td></tr>
+                  <tr><td>Tablet-led lessons</td><td>42</td><td>6.3</td><td>2.1</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p class="p3-fignote">Independent-samples comparison: p = 0.07. Self-report measure of concentration.</p>
           </figure>
           <figure class="p3-fig">
@@ -243,40 +338,44 @@
           </figure>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 3</p>
-            <table class="p3-table">
-              <caption>Correlations Between Daily In-Class Screen Minutes and Measures (N = 180)</caption>
-              <thead><tr><th scope="col">Measure</th><th scope="col">Pearson r</th></tr></thead>
-              <tbody>
-                <tr><td>Attention test score</td><td>&minus;0.28</td></tr>
-                <tr><td>Restlessness rating</td><td>+0.26</td></tr>
-                <tr><td>Homework completion</td><td>+0.14</td></tr>
-              </tbody>
-            </table>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Correlations Between Daily In-Class Screen Minutes and Measures (N = 180)</caption>
+                <thead><tr><th scope="col">Measure</th><th scope="col">Pearson r</th></tr></thead>
+                <tbody>
+                  <tr><td>Attention test score</td><td>&minus;0.28</td></tr>
+                  <tr><td>Restlessness rating</td><td>+0.26</td></tr>
+                  <tr><td>Homework completion</td><td>+0.14</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p class="p3-fignote">Cross-sectional data. Correlations do not establish causal direction.</p>
           </figure>
           <p class="p1-qtext">To what extent can we conclude that screen time during the school day harms students' ability to concentrate? [15]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show complete model response</div><div class="reveal-answer"><div>
-            <p>The claim is supported only in part, and the qualification matters: the sources concern particular uses of screens rather than screen time as a single quantity. Source 1 reports lower mean self-reported concentration in tablet-led lessons (6.3) than traditional lessons (7.1), but p = .07 does not reach the conventional .05 criterion, so the difference is not statistically significant. The 0.8-point gap is also based on self-report, which may reflect expectations about tablets rather than measured attention. Source 3 points in the same direction with modest correlations between in-class screen minutes and lower attention-test scores (r = &minus;.28) and greater restlessness (r = +.26), but it is cross-sectional, so it cannot show that screen use produced these differences. It also reports a small positive correlation with homework completion (r = +.14), which complicates a wholly negative reading. Source 2 supplies a plausible mechanism: the student attends to a timer app or class chat instead of the work, which is consistent with divided attention. However, the same student says that re-watched videos provide some of the best explanations, showing that a screen can support learning when it is used purposefully.</p>
-            <p>Psychological knowledge helps explain both patterns. In Baddeley and Hitch's (1974) working memory model, the central executive coordinates attention and processing; switching between the lesson and a chat or timer places competing demands on those limited resources, so less of the lesson is encoded. Cognitive load theory makes a similar point: extraneous demands that are irrelevant to the learning goal consume capacity that could be used for understanding. Sana, Weston and Cepeda (2013) found that students who multitasked on laptops scored 55% on an immediate comprehension test compared with 66% in a control group, which supports the idea that off-task screen use can reduce processing. Junco and Cotten (2012) also found an association between social-media multitasking and lower grades, although their survey was correlational. Neither study measured concentration in school lessons, and neither shows that all screen use is harmful.</p>
-            <p>A genuinely different view is therefore needed. Screens can support retrieval practice, feedback and access to explanations, and Source 2's re-watched videos illustrate that possibility. The effects are likely to depend on whether the technology serves the learning goal or competes with it, and on the student's ability to regulate attention. The claim would be better stated as a claim about off-task or poorly regulated screen use, not screen time in general. Overall, the evidence suggests a modest association between distracting screen use and poorer concentration, but it is not strong enough to support a general causal claim about screen time.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Complete model response</div><div class="reveal-answer"><div>
+            <p>The claim is supported only in part, and the qualification matters: the sources concern particular uses of screens rather than screen time as a single quantity. Source 1 reports lower mean self-reported concentration in tablet-led lessons (6.3) than in traditional lessons (7.1), but p = .07 does not reach the conventional .05 criterion, so the difference is not statistically significant. The 0.8-point gap is also based on self-report, which may reflect expectations about tablets rather than measured attention. Source 3 points in the same direction, with modest correlations between in-class screen minutes and lower attention-test scores (r = &minus;.28) and greater restlessness (r = +.26), but it is cross-sectional, so it cannot show that screen use produced these differences. It also reports a small positive correlation with homework completion (r = +.14), which complicates a wholly negative reading. Source 2 supplies a plausible mechanism: the student attends to a timer app or class chat instead of the work, which is consistent with divided attention. However, the same student says that re-watched videos provide some of the best explanations, showing that a screen can support learning when it is used purposefully, and one interview cannot show how common either experience is.</p>
+            <p>Psychological knowledge helps explain both patterns. In Baddeley and Hitch's (1974) working memory model, the central executive coordinates attention and processing; switching between the lesson and a chat or timer places competing demands on limited capacity, so less of the lesson is encoded. Sana et al. (2013) found that students who multitasked on laptops scored 55% on an immediate comprehension test compared with 66% in a control group, which supports the idea that off-task screen use can reduce comprehension. Junco and Cotten (2012) found an association between social-media multitasking and lower grades in a survey of 1,774 students, although the design was correlational. Neither study measured concentration in school lessons, and neither shows that all screen use is harmful.</p>
+            <p>A genuinely different view is therefore needed. Screens can support retrieval practice, feedback and access to explanations, and Source 2's re-watched videos illustrate that possibility. The effects are likely to depend on whether the technology serves the learning goal or competes with it, and on the student's ability to regulate attention. The claim would be better stated as a claim about off-task or poorly regulated screen use, not screen time in general. Overall, the evidence suggests a modest association between distracting screen use and poorer concentration or comprehension, but it is not strong enough to support a general causal claim about screen time.</p>
           </div></div></div>
         </div>
 
         <div class="p1-q">
           <h4>Practice 2 &mdash; Culture and attributions</h4>
           <div class="scenario-box">
-            <p style="margin-bottom:0;"><strong>Central claim:</strong> cultural values shape how students attribute their academic success.</p>
+            <p><strong>Central claim:</strong> cultural values shape how students attribute their academic success.</p>
           </div>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 1</p>
-            <table class="p3-table">
-              <caption>Attribution of Academic Success (%) in Two Countries (N = 200 per Country)</caption>
-              <thead><tr><th scope="col">Attribution</th><th scope="col">Country A (individualist)</th><th scope="col">Country B (collectivist)</th></tr></thead>
-              <tbody>
-                <tr><td>Internal (effort, ability)</td><td>64%</td><td>38%</td></tr>
-                <tr><td>External (help, circumstances)</td><td>36%</td><td>62%</td></tr>
-              </tbody>
-            </table>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Attribution of Academic Success (%) in Two Countries (N = 200 per Country)</caption>
+                <thead><tr><th scope="col">Attribution</th><th scope="col">Country A (individualist)</th><th scope="col">Country B (collectivist)</th></tr></thead>
+                <tbody>
+                  <tr><td>Internal (effort, ability)</td><td>64%</td><td>38%</td></tr>
+                  <tr><td>External (help, circumstances)</td><td>36%</td><td>62%</td></tr>
+                </tbody>
+              </table>
+            </div>
           </figure>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 2</p>
@@ -287,19 +386,21 @@
           </figure>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 3</p>
-            <table class="p3-table">
-              <caption>Correlations Between Collectivism Scores and Attributions (N = 400)</caption>
-              <thead><tr><th scope="col">Attribution type</th><th scope="col">Pearson r</th></tr></thead>
-              <tbody>
-                <tr><td>External attribution</td><td>+0.55</td></tr>
-                <tr><td>Internal attribution</td><td>&minus;0.41</td></tr>
-              </tbody>
-            </table>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Correlations Between Collectivism Scores and Attributions (N = 400)</caption>
+                <thead><tr><th scope="col">Attribution type</th><th scope="col">Pearson r</th></tr></thead>
+                <tbody>
+                  <tr><td>External attribution</td><td>+0.55</td></tr>
+                  <tr><td>Internal attribution</td><td>&minus;0.41</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p class="p3-fignote">Self-report scales; correlation only. N = 400 individual participants.</p>
           </figure>
           <p class="p1-qtext">To what extent can we conclude that cultural values shape how students attribute their academic success? [15]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show complete model response</div><div class="reveal-answer"><div>
-            <p>The sources are consistent with the claim, but they support a tendency rather than a causal rule. Source 1 shows the predicted contrast: internal attributions are more common in Country A (64%) than in Country B (38%), while external attributions are more common in Country B (62%) than in Country A (36%). Source 3 supports the same pattern at the individual level: higher collectivism scores are associated with more external attribution (r = +.55) and less internal attribution (r = &minus;.41). With N = 400, correlations of this size would be unlikely to arise by chance, but statistical significance does not establish causation. Source 2 illustrates the pattern in one student's account, where success is credited to family and teachers. A single interview cannot show how common that view is.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Complete model response</div><div class="reveal-answer"><div>
+            <p>The sources are consistent with the claim, but they support a tendency rather than a causal rule. Source 1 shows the expected contrast: internal attributions are more common in Country A (64%) than in Country B (38%), while external attributions are more common in Country B (62%) than in Country A (36%). Source 3 supports the same pattern at the individual level: higher collectivism scores are associated with more external attribution (r = +.55) and less internal attribution (r = &minus;.41). The correlations are moderate to strong and run in the expected directions, but the study is correlational and both measures are self-reported; a statistical association does not establish that cultural values caused the difference. Source 2 illustrates the pattern in one student's account from Country B, where success is credited to family and teachers. A single interview cannot show how common that view is.</p>
             <p>Psychological theory offers a framework. Markus and Kitayama (1991) distinguished independent and interdependent self-construals. People who define themselves mainly through personal attributes may be more likely to explain success through their own effort or ability, whereas people who define themselves through relationships may give more weight to family, teachers and circumstances. This does not mean that every person in an individualist society makes internal attributions or that every person in a collectivist society makes external ones. Individualism and collectivism are dimensions, and there is substantial variation within cultures. Heine et al. (1999) reviewed evidence that patterns of self-enhancement differed between North American and East Asian samples, which supports treating these as group-level tendencies rather than fixed national characteristics. Hofstede's dimensions describe national averages, not individuals, so using a country label to predict a particular student would be an ecological fallacy.</p>
             <p>The claim is also limited by the research design. Two countries differ in education systems, economic conditions, school norms, examination pressure and the meaning of success, so culture is confounded with other variables. Source 3 is correlational and both attribution and collectivism are self-reported; students may interpret the scales differently across contexts. Source 2 is a single account. A genuinely different view is that the pattern reflects institutional practices rather than internalised values: schools that emphasise collaboration and family involvement may encourage external attributions regardless of national culture. The sources cannot separate these explanations. Overall, the evidence supports the claim as a modest tendency: cultural values may shape the attributions students favour, but the effect is not deterministic, the samples are not representative of whole cultures, and the designs cannot establish that culture caused the difference.</p>
           </div></div></div>
@@ -308,18 +409,20 @@
         <div class="p1-q">
           <h4>Practice 3 &mdash; Motivation and rewards</h4>
           <div class="scenario-box">
-            <p style="margin-bottom:0;"><strong>Central claim:</strong> rewarding students for reading reduces their intrinsic motivation to read.</p>
+            <p><strong>Central claim:</strong> rewarding students for reading reduces their intrinsic motivation to read.</p>
           </div>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 1</p>
-            <table class="p3-table">
-              <caption>Mean Enjoyment of Reading (1&ndash;7) After One Term</caption>
-              <thead><tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean</th><th scope="col">SD</th></tr></thead>
-              <tbody>
-                <tr><td>No reward</td><td>26</td><td>4.8</td><td>0.8</td></tr>
-                <tr><td>Points reward</td><td>27</td><td>4.4</td><td>0.8</td></tr>
-              </tbody>
-            </table>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Mean Enjoyment of Reading (1&ndash;7) After One Term</caption>
+                <thead><tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean</th><th scope="col">SD</th></tr></thead>
+                <tbody>
+                  <tr><td>No reward</td><td>26</td><td>4.8</td><td>0.8</td></tr>
+                  <tr><td>Points reward</td><td>27</td><td>4.4</td><td>0.8</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p class="p3-fignote">Independent-samples comparison: p = 0.08. Self-report measure of intrinsic motivation via enjoyment.</p>
           </figure>
           <figure class="p3-fig">
@@ -331,28 +434,29 @@
           </figure>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 3</p>
-            <table class="p3-table">
-              <caption>Correlations Between Reliance on Rewards and Reading Behaviour (N = 130)</caption>
-              <thead><tr><th scope="col">Measure</th><th scope="col">Pearson r</th></tr></thead>
-              <tbody>
-                <tr><td>Hours read per month outside school</td><td>&minus;0.35</td></tr>
-                <tr><td>Enjoyment rating</td><td>&minus;0.29</td></tr>
-              </tbody>
-            </table>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Correlations Between Reliance on Rewards and Reading Behaviour (N = 130)</caption>
+                <thead><tr><th scope="col">Measure</th><th scope="col">Pearson r</th></tr></thead>
+                <tbody>
+                  <tr><td>Hours read per month outside school</td><td>&minus;0.35</td></tr>
+                  <tr><td>Enjoyment rating</td><td>&minus;0.29</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p class="p3-fignote">Cross-sectional data. Correlations do not establish causation.</p>
           </figure>
           <p class="p1-qtext">To what extent can we conclude that rewarding students for reading reduces their intrinsic motivation to read? [15]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show complete model response</div><div class="reveal-answer"><div>
-            <p>The evidence is consistent with the claim but weaker than it implies, and it measures related constructs rather than intrinsic motivation. Source 1 reports lower mean enjoyment in the points condition (4.4) than the no-reward condition (4.8), but the difference is 0.4 points and p = .08 does not reach the .05 criterion, so it is not statistically significant. Similar standard deviations (0.8 in both groups) suggest similar variability, but overlap is not reported. Source 2 describes a student who now reads for points rather than interest, a direct account of a shift in perceived reason, although it is only one student. Source 3 links greater reliance on rewards with fewer hours read (r = &minus;.35) and lower enjoyment (r = &minus;.29), but it is cross-sectional, so students who already read less may rely more on rewards rather than rewards reducing reading.</p>
-            <p>Self-determination theory explains why rewards could have this effect: Deci and Ryan proposed that intrinsic motivation depends on autonomy, competence and relatedness. An expected, tangible reward that feels controlling can shift the perceived reason for reading from interest to obtaining the reward, reducing autonomy. This is the overjustification effect: an activity that was initially enjoyable may come to be seen as something done for an external payoff. Lepper, Greene and Nisbett (1973) found that preschool children who expected a reward for drawing later spent less free-choice time drawing (8.59%) than children in a no-reward condition (16.73%) or an unexpected-reward condition (18.09%). Deci (1971) found a similar pattern with monetary rewards, although the change was not statistically significant, and Deci, Koestner and Ryan's (1999) meta-analysis of 128 experiments found that expected tangible rewards can undermine intrinsic motivation under some conditions.</p>
-            <p>However, the effect is conditional. Deci, Koestner and Ryan (1999) also found that unexpected rewards and non-controlling positive feedback did not undermine intrinsic motivation and could support competence. Rewards may be less harmful when they provide information about progress, are not experienced as controlling, or when initial interest is low. The sources do not measure these distinctions. They also conflate three outcomes: enjoyment (Source 1), reading behaviour (Source 3's hours), and the reason for reading (Source 2). Enjoyment is not identical to intrinsic motivation, and reading more is not the same as reading for interest; a student may enjoy reading yet read less because of time pressure, or read often for points without interest.</p>
-            <p>Overall, the claim is supported as a conditional tendency rather than a universal rule. Controlling rewards can reduce interest and voluntary reading for some students, but the evidence does not show that all rewards have this effect, and the correlational and self-report data cannot establish the direction of the relationship.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Complete model response</div><div class="reveal-answer"><div>
+            <p>The evidence is consistent with the claim but weaker than it implies, and it measures related constructs rather than intrinsic motivation directly. Source 1 reports lower mean enjoyment in the points condition (4.4) than the no-reward condition (4.8), but the 0.4-point difference is not statistically significant (p = .08, above .05). The standard deviation was 0.8 in both groups. Source 2 describes a student who now reads for points rather than interest, a shift in perceived reason, although it is only one student. Source 3 links greater reliance on rewards with fewer hours read outside school (r = &minus;.35) and lower enjoyment (r = &minus;.29), but it is cross-sectional: students who already read less may rely more on rewards, rather than rewards reducing reading.</p>
+            <p>Self-determination theory (Deci &amp; Ryan, 2000) explains why rewards could have this effect. It proposes that intrinsic motivation is supported by autonomy, competence and relatedness, but these needs are not strict prerequisites and its predictions are probabilistic: a reward may undermine interest for some students without doing so for everyone. An expected, tangible reward that feels controlling can shift the reason for reading from interest to the reward, reducing autonomy; this is the overjustification effect, where an initially enjoyable activity comes to be seen as done for an external payoff. Lepper et al. (1973) found that children expecting a reward for drawing spent less free-choice time drawing (8.59%) than children with no reward (16.73%) or an unexpected reward (18.09%). In Deci's (1971) small experiment with monetary rewards (N = 24), the predicted drop in free-choice time was in the expected direction but reached only the .10 significance level, so it is suggestive rather than conclusive. Deci et al. (1999) reviewed 128 experiments and found that expected tangible rewards can undermine intrinsic motivation under some conditions.</p>
+            <p>However, the effect is conditional. Deci et al. (1999) also found that unexpected tangible rewards and non-controlling positive feedback did not undermine intrinsic motivation and could support competence. Rewards may be less harmful when they provide information about progress or are not experienced as controlling. The sources do not measure these distinctions and treat different outcomes as equivalent: enjoyment (Source 1), reading behaviour (Source 3), and the reason for reading (Source 2). Enjoyment is not intrinsic motivation, and reading more is not reading for interest: a student may enjoy reading yet read less because of time pressure, or read often for points without interest. Overall, the claim is supported as a conditional tendency, not a universal rule: controlling rewards can reduce interest and voluntary reading for some students, but not all rewards do so, and the correlational, self-report data cannot establish direction.</p>
           </div></div></div>
         </div>
 
       </div>
+      <p class="p3-note">All practice sources, questions and model answers on this page are teacher-created in the Paper 3 format. They are not official IB examination material.</p>
     </section>
-
   </div>
 </div>
 

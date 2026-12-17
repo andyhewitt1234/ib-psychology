@@ -13,11 +13,11 @@
   <style>
     .p1-eyebrow { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); margin-bottom: .25rem; }
     .p1-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .6rem; margin: 1rem 0 1.25rem; }
-    .p1-stat { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .9rem; text-align: center; }
+    .p1-stat { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .9rem; text-align: left; }
     .p1-stat strong { display: block; font-size: 1.25rem; font-weight: 800; color: var(--primary); }
     .p1-stat span { font-size: .8rem; color: var(--text-secondary); font-weight: 600; }
     .p1-steps { list-style: none; padding: 0; margin: .6rem 0; }
-    .p1-steps li { padding: .35rem 0 .35rem .25rem; border-left: 3px solid var(--primary-light); margin-bottom: .3rem; padding-left: .7rem; font-size: .92rem; line-height: 1.6; }
+    .p1-steps li { padding: .35rem 0 .35rem .7rem; border-left: 3px solid var(--primary-light); margin-bottom: .5rem; font-size: .92rem; line-height: 1.65; }
     .p1-steps li strong { color: var(--primary); }
     .p1-official { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); background: var(--primary-light); padding: .2rem .6rem; border-radius: 4px; margin-bottom: .5rem; }
     .p1-teacher { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--text-secondary); background: var(--bg-secondary); padding: .2rem .6rem; border-radius: 4px; margin-bottom: .5rem; }
@@ -27,8 +27,8 @@
     .p1-mark dd ul { margin: .25rem 0 .25rem 1.1rem; padding: 0; }
     .p1-mark dd li { margin-bottom: .2rem; }
     .p1-bank { margin: .75rem 0 1.25rem; }
-    .p1-q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: .6rem; }
-    .p1-q h4 { font-size: .95rem; margin: 0 0 .3rem; }
+    .p1-q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: .75rem; }
+    .p1-q h4 { font-size: .95rem; margin: 0 0 .35rem; }
     .p1-q .p1-qtext { font-size: .92rem; line-height: 1.65; margin-bottom: .4rem; }
     .p1-q .reveal { margin-top: .5rem; }
     .rv-guide .reveal-question::after { content: 'Show'; }
@@ -36,31 +36,57 @@
     .rv-ans .reveal-question::after { content: 'Show'; }
     .rv-ans.open .reveal-question::after { content: 'Hide'; }
     .reveal-question:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-    .p1-compare { display: flex; flex-direction: column; gap: .4rem; margin: .6rem 0; }
-    .p1-compare .row { display: grid; grid-template-columns: 64px 1fr; gap: .7rem; align-items: start; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .55rem .8rem; font-size: .88rem; line-height: 1.55; }
-    .p1-compare .band { font-weight: 800; color: var(--primary); white-space: nowrap; }
-    @media (max-width: 640px) { .p1-compare .row { grid-template-columns: 1fr; } }
-    .p3-nav { display: flex; flex-wrap: wrap; gap: .4rem; max-width: 780px; margin: 1.8rem auto 1.6rem; }
-    @media (max-width: 640px) { .p3-nav { margin: 1.2rem auto 1.2rem; } }
+    .p1-compare { display: flex; flex-direction: column; gap: .4rem; margin: .6rem 0 .8rem; }
+    .p1-compare .row { display: grid; grid-template-columns: 112px 1fr; gap: .7rem; align-items: start; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .6rem .85rem; font-size: .9rem; line-height: 1.6; }
+    .p1-compare .band { font-weight: 800; color: var(--primary); overflow-wrap: break-word; }
+    @media (max-width: 640px) { .p1-compare .row { grid-template-columns: 1fr; gap: .2rem; } }
+    .p3-ex { display: block; margin-top: .25rem; font-size: .86rem; color: var(--text-secondary); line-height: 1.55; }
+    .p3-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .55rem auto .25rem; max-width: 780px; }
     .p3-nav a { font-size: .82rem; font-weight: 600; color: var(--primary); background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: .3rem .8rem; text-decoration: none; transition: all .15s; }
     .p3-nav a:hover { border-color: var(--primary); }
     .p3-nav a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
     .p3-nav a.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .theory-hero { margin-bottom: 1.05rem; }
+    .scenario-box { margin-left: auto; margin-right: auto; }
+    .scenario-box p:last-child { margin-bottom: 0; }
     .p3-fig { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem 1rem; margin: .6rem 0 .9rem; }
     .p3-fig figcaption { font-weight: 700; font-size: .95rem; color: var(--text); margin-bottom: .15rem; }
     .p3-fig .p3-source-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .3rem; }
     .p3-svgwrap { overflow-x: auto; }
     .p3-svgwrap svg { display: block; width: 100%; min-width: 440px; height: auto; font-family: inherit; }
+    .p3-svgwrap.svg-mini svg { min-width: 170px; max-width: 280px; margin-left: auto; margin-right: auto; }
     .p3-fignote { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; margin: .5rem 0 0; }
+    .p3-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     .p3-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: .4rem 0 .5rem; }
     .p3-table caption { font-weight: 700; font-size: .95rem; text-align: left; color: var(--text); padding-bottom: .35rem; }
-    .p3-table th, .p3-table td { border: 1px solid var(--border); padding: .45rem .6rem; text-align: left; }
+    .p3-table th, .p3-table td { border: 1px solid var(--border); padding: .45rem .6rem; text-align: left; vertical-align: top; line-height: 1.55; }
     .p3-table th { background: var(--bg-secondary); color: var(--primary); font-weight: 700; }
-    .p3-chain { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .6rem 0; }
-    .p3-chain .step { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: .45rem .8rem; font-size: .8rem; font-weight: 700; color: var(--primary); }
-    .p3-chain .arrow { color: var(--text-secondary); font-weight: 700; }
+    .p3-table-wide { min-width: 600px; }
+    .p3-table-mid { min-width: 440px; }
+    .p3-note { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; }
+    .p3-list { margin: .3rem 0 .7rem; padding-left: 1.25rem; }
+    .p3-list li { font-size: .92rem; line-height: 1.65; margin-bottom: .3rem; }
+    .p3-prompt { background: var(--bg); border: 1px solid var(--primary); border-left: 4px solid var(--primary); border-radius: var(--radius); padding: .75rem .95rem; margin: .6rem 0 .8rem; }
+    .p3-prompt p { font-style: italic; font-size: .92rem; margin: 0; line-height: 1.6; }
+    .p3-scale2 { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin: .5rem 0 .7rem; align-items: stretch; }
+    @media (max-width: 680px) { .p3-scale2 { grid-template-columns: 1fr; } }
     .p3-quote { margin: 0; padding: .7rem .9rem; background: var(--bg-secondary); border-left: 3px solid var(--primary); border-radius: var(--radius); font-style: italic; line-height: 1.65; font-size: .92rem; }
     .p3-quote .p3-attrib { display: block; margin-top: .4rem; font-style: normal; font-size: .8rem; color: var(--text-secondary); font-weight: 700; }
+    .p3-ma { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .5rem; margin: .5rem 0 .9rem; font-size: .85rem; font-weight: 700; color: var(--text-secondary); }
+    .p3-ma .q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .32rem .7rem; font-weight: 800; color: var(--text); white-space: nowrap; }
+    .p3-ma .q span { color: var(--primary); font-weight: 800; }
+    .p3-ma .arrow { font-weight: 800; color: var(--text-muted); }
+    .p3-ma .tot { font-weight: 800; color: var(--primary); }
+    .p3-qcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: .75rem 0 1rem; }
+    @media (max-width: 680px) { .p3-qcards { grid-template-columns: 1fr; } }
+    .p1-sect-card { display: flex; flex-direction: column; gap: .4rem; background: var(--bg); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: var(--radius); padding: 1.15rem 1.25rem; text-decoration: none; color: inherit; transition: all .18s; }
+    .p1-sect-card:hover { border-color: var(--primary); box-shadow: var(--shadow-sm); transform: translateY(-2px); color: inherit; }
+    .p1-sect-card:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .p1-sect-tag { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); }
+    .p1-sect-card h3 { font-size: 1.05rem; font-weight: 700; margin: 0; }
+    .p1-sect-purpose { font-size: .88rem; color: var(--text-secondary); line-height: 1.55; }
+    .p1-sect-marks { font-size: .82rem; font-weight: 600; color: var(--text-secondary); line-height: 1.5; border-top: 1px solid var(--border); padding-top: .5rem; margin-top: .15rem; }
+    .p1-sect-go { margin-top: auto; padding-top: .45rem; font-size: .86rem; font-weight: 700; color: var(--primary); }
   </style>
 </head>
 <body>
@@ -86,7 +112,7 @@
     <div class="breadcrumb"><a href="../index.html">Home</a> <span>/</span> <a href="index.html">Assessments</a> <span>/</span> <a href="paper-3.html">Paper 3</a> <span>/</span> Question 3</div>
 
     <div class="theory-hero">
-      <p class="p1-eyebrow">Paper 3 · Question 3</p>
+      <p class="p1-eyebrow">Paper 3 &middot; Question 3</p>
       <h1>Question 3</h1>
       <p class="theory-subtitle">Research Considerations</p>
       <p style="font-size:.92rem;line-height:1.7;margin-top:.5rem;max-width:700px;">6 marks. Discuss the research consideration named in the question, using a qualitative source.</p>
@@ -101,142 +127,172 @@
     </nav>
 
     <section class="theory-section">
+      <h2>Start with a concrete example</h2>
+      <p>A school counsellor wanted to find out how Year 12 students experienced exam stress. Read the short research summary, then the examination-style question.</p>
+      <blockquote class="p3-quote">
+        A school counsellor at a selective secondary school interviewed 10 Year 12 students about exam stress. The counsellor had also taught several of the participants and told them that the school wanted to show how serious exam stress had become. The first interview question asked, &ldquo;How much pressure do exams put on you?&rdquo; In the report, the counsellor highlighted quotations that described feeling overwhelmed and left out accounts in which students said stress was manageable. <span class="p3-attrib">Teacher-created research summary</span>
+      </blockquote>
+      <div class="p3-prompt">
+        <p>Discuss how the researcher could reduce bias. [6]</p>
+      </div>
+      <p>A strong answer does not simply say &ldquo;avoid bias&rdquo;. It identifies a specific feature of this study, explains how bias could enter because of it, and says what the researcher could do differently. Four features of the summary are worth noticing:</p>
+      <div class="p1-compare">
+        <div class="row"><span class="band">Dual role</span><span>The counsellor taught several participants. Students may have said what they thought a teacher wanted to hear; an independent interviewer would reduce that pressure.</span></div>
+        <div class="row"><span class="band">Leading question</span><span>&ldquo;How much pressure...&rdquo; assumes that exams do put pressure on students. A neutral question such as &ldquo;How would you describe your experience of exams?&rdquo; would not steer the answer.</span></div>
+        <div class="row"><span class="band">Expectation</span><span>The counsellor expected the school to show that stress was serious, which could shape follow-up questions and interpretation. Reflexive notes and independent review of the coding would make that expectation visible.</span></div>
+        <div class="row"><span class="band">Selection</span><span>Only quotations describing feeling overwhelmed were highlighted, while accounts saying stress was manageable were left out. Including contradictory cases would give a more balanced picture.</span></div>
+      </div>
+      <p>The rest of this page shows how to turn observations like these into a full answer, whether the question names bias, credibility or transferability.</p>
+    </section>
+
+    <section class="theory-section">
       <h2>1. What is the question asking?</h2>
-      <p>The question names one consideration &mdash; credibility, bias or transferability &mdash; and you discuss that one using the qualitative source. You do not choose between them or cover all three.</p>
-      <p><strong>Credibility</strong> asks how trustworthy the interpretation is, and how it could be improved. <strong>Bias</strong> asks where the researcher's influence could enter, and how it could be reduced. <strong>Transferability</strong> asks how far the findings may be meaningful in other populations or contexts.</p>
-      <p>The source is usually qualitative: interviews, focus groups, diaries, observations or open-ended responses; an observation study is one example, not the definition.</p>
+      <p>Question 3 names one research consideration &mdash; credibility, bias or transferability &mdash; and asks you to discuss that one using the qualitative source. You do not choose between the three or cover all of them; the wording of the question tells you which one to use.</p>
+      <ul class="p3-list">
+        <li><strong>Credibility</strong> asks how trustworthy and convincing the findings are as an account of participants' experiences or the setting, and how the study could be made more credible.</li>
+        <li><strong>Bias</strong> asks where the researcher's influence could enter the data or interpretation, and how it could be reduced.</li>
+        <li><strong>Transferability</strong> asks how far the findings may be meaningful in other populations or contexts.</li>
+      </ul>
+      <p>The source is usually qualitative: interviews, focus groups, diaries, observations or open-ended responses. An observation study is one example, not the definition. Qualitative research aims at depth and meaning in a setting, so the questions are about trustworthiness, researcher influence and relevance to other contexts rather than statistical generalisation.</p>
     </section>
 
     <section class="theory-section">
-      <h2>2. Markscheme</h2>
-      <p><span class="p1-official">Student-friendly summary of the IB markband &mdash; Question 3</span></p>
-      <dl class="p1-mark">
-        <dt>0</dt><dd>The work does not reach a standard described by the descriptors below.</dd>
-        <dt>1&ndash;2</dt><dd><ul><li>Discussion shows limited understanding of the research consideration.</li><li>Reference to relevant supporting evidence from the source is limited or missing.</li></ul></dd>
-        <dt>3&ndash;4</dt><dd><ul><li>Discussion shows some understanding of the research consideration, but with some inaccuracies.</li><li>Reference to relevant supporting evidence from the source is implicit.</li></ul></dd>
-        <dt>5&ndash;6</dt><dd><ul><li>Discussion shows detailed understanding of the research consideration.</li><li>Reference to the relevant supporting evidence from the source is explicit.</li></ul></dd>
-      </dl>
-      <p class="p3-note">The middle-to-top jump is usually whether source detail is implicit or explicit. Naming a technique is not enough; show which feature of this study it applies to.</p>
+      <h2>2. Understanding the markscheme</h2>
+      <p><span class="p1-official">Student-friendly summary of the markband &mdash; Question 3</span></p>
+      <div class="p1-compare">
+        <div class="row"><span class="band">0</span><span>The work does not reach a standard described by the descriptors below.</span></div>
+        <div class="row"><span class="band">1&ndash;2</span><span>Discussion shows limited understanding of the research consideration. Reference to relevant supporting evidence from the source is limited or missing.</span></div>
+        <div class="row"><span class="band">3&ndash;4</span><span>Discussion shows some understanding of the research consideration, but with some inaccuracies. Reference to relevant supporting evidence from the source is implicit.</span></div>
+        <div class="row"><span class="band">5&ndash;6</span><span>Discussion shows detailed understanding of the research consideration. Reference to the relevant supporting evidence from the source is explicit.</span></div>
+      </div>
+      <p class="p3-note">The jump from the middle to the top band usually depends on whether source detail is implicit or explicit. Naming a technique is not enough; show which feature of this study it applies to. The same applies to what the source leaves out: if a technique is not reported, say it is not reported rather than that it was definitely not done. This is a student-friendly paraphrase, not the official IB wording.</p>
     </section>
 
     <section class="theory-section">
-      <h2>3. How to answer the question</h2>
-      <p>Refer to the source before applying the consideration. Name the specific feature &mdash; the interviewer's role, a question's wording, the number of participants, the setting &mdash; then apply the consideration and explain the consequence. For credibility and bias, say what the researcher could do differently and why it would help. For transferability, identify a plausible alternative setting and judge whether the findings would still be meaningful there.</p>
+      <h2>3. How to answer</h2>
+      <p>Use four stages whatever consideration is named. They are not a formula of four paragraphs, and there are no fixed marks attached to each stage: two or three well-developed points usually earn more than a list of every technique you can remember.</p>
+      <ol class="p1-steps">
+        <li><strong>Decode the focus.</strong> Identify exactly which consideration the question names and what it asks you to do. &ldquo;Improve credibility&rdquo;, &ldquo;avoid bias&rdquo; and &ldquo;to what extent are the findings transferable&rdquo; require different kinds of judgement, and discussing a different consideration will not earn credit.
+          <span class="p3-ex"><strong>Example:</strong> The opening question names bias, so every point must be about reducing researcher influence, not about statistical generalisation.</span>
+        </li>
+        <li><strong>Anchor it in the source.</strong> Name a specific feature: the interviewer's role, a question's wording, the number and selection of participants, the setting, how the analysis was done, how extracts were chosen, or what the source does not report.
+          <span class="p3-ex"><strong>Example:</strong> &ldquo;The interviewer had taught several of the participants.&rdquo;</span>
+        </li>
+        <li><strong>Apply the consideration.</strong> Explain the consequence of that feature. Why could it weaken trustworthiness, introduce bias, or limit how far the findings travel? For credibility and bias, say what the researcher could do differently and why it would help.
+          <span class="p3-ex"><strong>Example:</strong> &ldquo;Students may have presented themselves in a way they thought their teacher would approve of, so an independent interviewer would reduce that pressure.&rdquo;</span>
+        </li>
+        <li><strong>Reach a judgement.</strong> For transferability, compare the setting with a plausible alternative and judge how similar it is. For credibility or bias, judge how far the change would help and acknowledge its limits.
+          <span class="p3-ex"><strong>Example:</strong> &ldquo;An independent interviewer would reduce socially desirable answers, although it would not remove them entirely.&rdquo;</span>
+        </li>
+      </ol>
 
       <h3>Credibility</h3>
-      <p>Credibility concerns how trustworthy and convincing the findings are as an account of participants' experiences or the setting. If the source does not mention a technique, say it is not reported rather than that it was definitely not done.</p>
+      <p>Credibility concerns how trustworthy and convincing the findings are as an account of participants' experiences or the setting. A study can be credible without using every technique below, and a technique can be present without guaranteeing credibility. If the source does not mention a technique, say it is not reported rather than assuming it was not done.</p>
       <figure class="p3-fig">
-        <table class="p3-table">
-          <caption>Techniques that can support credibility</caption>
-          <thead><tr><th scope="col">Technique</th><th scope="col">What it involves</th></tr></thead>
-          <tbody>
-            <tr><td>Member checking</td><td>Participants are given an opportunity to review and comment on transcripts, summaries or interpretations; this can reveal misunderstandings or interpretations that do not reflect their experience.</td></tr>
-            <tr><td>Triangulation</td><td>Comparing more than one method, data source or analyst.</td></tr>
-            <tr><td>Prolonged engagement</td><td>Sustained time in the setting to understand its context.</td></tr>
-            <tr><td>Peer debriefing</td><td>A second researcher challenges the coding and interpretations.</td></tr>
-            <tr><td>Negative case analysis</td><td>Deliberately searching for cases that contradict the pattern.</td></tr>
-            <tr><td>Reflexivity</td><td>Recording how the researcher's role and expectations may shape the data.</td></tr>
-          </tbody>
-        </table>
+        <div class="p3-tablewrap">
+          <table class="p3-table p3-table-wide">
+            <caption>Techniques that can support credibility</caption>
+            <thead><tr><th scope="col">Technique</th><th scope="col">What it involves</th><th scope="col">Concrete example</th></tr></thead>
+            <tbody>
+              <tr><td>Member checking</td><td>Participants are given an opportunity to review and comment on transcripts, summaries or interpretations; this can reveal misunderstandings or interpretations that do not reflect their experience.</td><td>After analysing the interviews, the researcher sends each participant a summary of the themes drawn from their account and asks whether it reflects what they meant.</td></tr>
+              <tr><td>Triangulation</td><td>Comparing more than one method, data source or analyst to see whether accounts converge.</td><td>Compare what students say in interviews with entries in their six-week mood diary, or ask a second researcher to code a sample of the transcripts independently.</td></tr>
+              <tr><td>Prolonged engagement</td><td>Sustained time in the setting to understand its context and build trust with participants.</td><td>Spend two terms observing lessons and break times before and during interviews, so questions and interpretations are informed by the school's routines.</td></tr>
+              <tr><td>Peer debriefing</td><td>A colleague who is not involved challenges the coding and interpretations.</td><td>Present the coding to a colleague and ask why one quotation was labelled &ldquo;pressure&rdquo; rather than &ldquo;support&rdquo;; the challenge may expose an assumption.</td></tr>
+              <tr><td>Negative case analysis</td><td>Deliberately searching for cases that contradict the emerging pattern.</td><td>If most participants describe exam stress as overwhelming, look closely at the students who say it is manageable and examine what is different about their accounts.</td></tr>
+              <tr><td>Reflexivity</td><td>Recording how the researcher's role, assumptions and reactions may shape the data and the interpretation.</td><td>Keep a research diary noting how being the students' teacher might affect what they were willing to say and how the researcher read their answers.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="p3-fignote">No technique guarantees credibility. A second coder can share the first coder's assumptions, and participants may agree with an interpretation for their own reasons; credibility is strengthened, not proven.</p>
       </figure>
-      <p class="p3-note">No technique guarantees credibility; a second coder can share the first coder's assumptions.</p>
 
       <h3>Bias</h3>
-      <p>Bias can enter through the researcher, the questions, reactivity or selective interpretation. It can be reduced but not eliminated.</p>
+      <p>Bias can enter through the researcher, the questions, reactivity or selective interpretation. It can be reduced but not eliminated. A useful answer names the source of bias, shows where it appears in the source, and explains a practical response.</p>
       <figure class="p3-fig">
-        <table class="p3-table">
-          <caption>Sources of bias and practical responses</caption>
-          <thead><tr><th scope="col">Source of bias</th><th scope="col">How it enters and how to respond</th></tr></thead>
-          <tbody>
-            <tr><td>Researcher expectations</td><td>Ambiguous answers are read as confirming the expected theme; reflexive notes and independent review help.</td></tr>
-            <tr><td>Leading questions</td><td>Wording presupposes an answer; neutral, open wording reduces it.</td></tr>
-            <tr><td>Reactivity</td><td>Participants respond differently because they know who is asking; an independent interviewer helps.</td></tr>
-            <tr><td>Selective interpretation</td><td>Only quotations that fit the theme are reported; include contradictory cases.</td></tr>
-          </tbody>
-        </table>
+        <div class="p3-tablewrap">
+          <table class="p3-table p3-table-wide">
+            <caption>Sources of bias and practical responses</caption>
+            <thead><tr><th scope="col">Source of bias</th><th scope="col">How it enters</th><th scope="col">Example and practical response</th></tr></thead>
+            <tbody>
+              <tr><td>Researcher expectations</td><td>Ambiguous answers are read as confirming the expected theme, and expectations can shape which follow-up questions are asked.</td><td>A researcher who expects exam stress to be severe probes further when a student mentions pressure but moves on quickly when a student says stress is manageable. Reflexive notes and independent review of the coding make the expectation visible.</td></tr>
+              <tr><td>Leading questions</td><td>The wording presupposes an answer and steers participants towards it.</td><td>&ldquo;How much pressure do exams put on you?&rdquo; presupposes that exams are stressful. Asking &ldquo;How would you describe your experience of exams?&rdquo; and using neutral follow-ups reduces the steering.</td></tr>
+              <tr><td>Reactivity</td><td>Participants respond differently because they know who is asking or what the researcher wants.</td><td>Students interviewed by their own teacher may emphasise what they think the teacher wants to hear. An independent interviewer reduces this pressure, though it does not remove it.</td></tr>
+              <tr><td>Selective interpretation</td><td>Only quotations that fit the theme are reported, and contradictory cases are omitted.</td><td>Reporting only the &ldquo;overwhelmed&rdquo; quotations while leaving out accounts that stress was manageable. Including contradictory cases and having a second researcher review the chosen extracts reduces this risk.</td></tr>
+            </tbody>
+          </table>
+        </div>
       </figure>
 
       <h3>Transferability</h3>
-      <p>Transferability concerns whether the findings may be meaningful in another population or context. It is not statistical generalisation; a small purposive sample is not a failed survey, because the aim is depth in one setting. The judgement depends on how similar the new context is: participants, cultural and social context, the setting, and the phenomenon. Thick description &mdash; detail about participants, setting and procedures &mdash; gives a reader what is needed to judge that similarity.</p>
+      <p>Transferability concerns whether the findings may be meaningful in another population or context. It is not statistical generalisation. Statistical generalisation asks how far numerical results from a sample can be extended to a larger population, usually by relying on representative sampling and statistical inference. Qualitative research usually uses small purposive samples because the aim is depth and meaning in one setting; a small purposive sample is not a failed survey.</p>
+      <p>The judgement depends on how similar the new context is: the participants, the cultural and social context, the setting and its rules, and the phenomenon being studied. Thick description &mdash; detail about participants, setting and procedures &mdash; gives a reader what is needed to judge that similarity.</p>
+      <div class="scenario-box">
+        <p><strong>Thick description example.</strong> The study took place in one urban senior high school in Jakarta over two terms. Phone use was allowed in corridors and some lessons but not in examinations. The eight students and three teachers were selected purposively because they had direct experience of phone use at school. Participants described using phones for learning materials and quick communication, and also for distraction in class and late-night use that disrupted sleep.</p>
+      </div>
+      <p>With detail like this, a reader can judge whether a rural school with limited connectivity, a school that bans phones, or a primary school is similar enough for the findings to be informative. Transferability is a reasoned judgement about similarity, not a yes-or-no verdict based on sample size.</p>
     </section>
 
     <section class="theory-section">
       <h2>4. Worked example</h2>
-      <figure class="p3-fig">
-        <p class="p3-source-label">Qualitative source</p>
-        <figcaption>Extract from a study of smartphone use in a Jakarta senior high school</figcaption>
-        <blockquote class="p3-quote">
-          The study took place in an urban senior high school in Jakarta, Indonesia. Over two terms, the researcher carried out classroom observations and semi-structured interviews with 8 students and 3 teachers selected purposively. Participants described both positive effects of smartphone use (access to learning materials, quick communication) and negative effects (distraction in class, disrupted sleep).
-          <span class="p3-attrib">Teacher-created research summary</span>
-        </blockquote>
-      </figure>
-      <div class="scenario-box">
-        <p style="margin-bottom:0;"><em>To what extent are the findings transferable to other populations or contexts? [6]</em></p>
+      <p><span class="p1-teacher">Teacher-created example</span></p>
+      <p>The question below names transferability, so the answer has to judge how far the findings travel to other settings. It does not need to discuss credibility or bias.</p>
+      <blockquote class="p3-quote">
+        The study took place in an urban senior high school in Jakarta, Indonesia. Over two terms, the researcher carried out classroom observations and semi-structured interviews with 8 students and 3 teachers selected purposively. Participants described both positive effects of smartphone use (access to learning materials, quick communication) and negative effects (distraction in class, disrupted sleep). <span class="p3-attrib">Teacher-created research summary</span>
+      </blockquote>
+      <div class="p3-prompt">
+        <p>To what extent are the findings transferable to other populations or contexts? [6]</p>
       </div>
-      <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show model answer</div><div class="reveal-answer"><div>
+      <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Model answer</div><div class="reveal-answer"><div>
         <p>The study took place in one urban senior high school in Jakarta, with 11 purposively selected participants &mdash; 8 students and 3 teachers. The findings are most likely to transfer to comparable urban secondary schools with similar phone use, rules and classroom norms; there the mix of benefits (access to materials, quick communication) and problems (distraction, disrupted sleep) is likely to be recognisable.</p>
-        <p>Transfer to very different contexts is less certain. A rural school with limited connectivity, a primary school, or a system that bans phones would present different constraints, and the same behaviours might carry different meanings. Because the sample is small and drawn from one school, the study does not aim at statistical generalisation; the question is whether another context is similar enough for the findings to be informative.</p>
-        <p>The two-term fieldwork and the inclusion of both students and teachers give a reasonably detailed account of the setting, supporting partial transferability rather than a general claim.</p>
+        <p>Transfer to very different contexts is less certain. A rural school with limited connectivity, a primary school, or a system that bans phones would present different constraints, and the same behaviours might carry different meanings. The two-term fieldwork and the inclusion of both students and teachers give a reasonably detailed account of the setting, which supports partial transferability rather than a general claim.</p>
+        <p>The sample is small and purposive because the study aims at depth in one setting; it does not aim at statistical generalisation. The description of the setting, sample and procedures amounts to partial thick description, which gives a reader some basis for judging similarity, although details such as participants' ages and the school's phone rules are not reported. The question is therefore whether another context is similar enough for the findings to be informative, and the answer gives reasons for and against that judgement.</p>
       </div></div></div>
-      <p>The response names what constrains transfer, compares alternative settings, and reaches a judgement without treating the small sample as a defect.</p>
     </section>
 
     <section class="theory-section">
-      <h2>5. Exam practice</h2>
-      <p>Each source is teacher-created practice. Only one consideration is required; write your answer before revealing the model.</p>
+      <h2>5. Examination practice</h2>
+      <p>Each source below is teacher-created practice. Only one consideration is required in each question; write your answer before revealing the model.</p>
       <div class="p1-bank">
 
         <div class="p1-q">
           <h4>Practice 1 &mdash; Credibility</h4>
-          <figure class="p3-fig">
-            <p class="p3-source-label">Qualitative source</p>
-            <blockquote class="p3-quote">
-              Ten university students followed a mindfulness app for six weeks and kept a daily diary of their mood. A student researcher then interviewed each participant once. The interviews were transcribed and analysed by the researcher alone, using a pre-set list of themes. No participant was asked to review the transcription.
-              <span class="p3-attrib">Teacher-created research summary</span>
-            </blockquote>
-          </figure>
+          <blockquote class="p3-quote">
+            Ten university students followed a mindfulness app for six weeks and kept a daily diary of their mood. A student researcher then interviewed each participant once. The interviews were transcribed and analysed by the researcher alone, using a pre-set list of themes. No participant was asked to review the transcription. <span class="p3-attrib">Teacher-created research summary</span>
+          </blockquote>
           <p class="p1-qtext">Discuss how the researcher could improve the credibility of the findings. [6]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show model answer</div><div class="reveal-answer"><div>
-            <p>The researcher could improve credibility by asking participants to review transcript summaries or the themes drawn from their interviews. Ten students kept mood diaries and were interviewed once, but no participant checked the interpretation, so misunderstandings could go unnoticed. Agreement would not prove the findings correct, but it would reduce that risk.</p>
-            <p>Credibility could also be strengthened by independent scrutiny: the researcher analysed every interview alone, so a second researcher could review the coding and check whether unexpected themes were overlooked. The diaries and interviews provide two data sources, but the source does not say whether they were compared; examining where they converge and diverge would show whether the interpretation holds across accounts.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Model answer</div><div class="reveal-answer"><div>
+            <p>The researcher could improve credibility by asking participants to review a summary of the themes drawn from their interview. Ten students kept mood diaries and were interviewed once, but no participant was asked to review the transcripts, so misunderstandings could go unnoticed. Agreement would not prove the findings correct, but it would reduce that risk and show whether the themes reflected what participants meant.</p>
+            <p>Credibility could also be strengthened by independent scrutiny. Because the researcher analysed every interview alone with a pre-set list of themes, a second researcher could review the coding and check whether unexpected themes were overlooked. The diaries and interviews provide two data sources, but the source does not report whether they were compared; examining where they converge and diverge would show whether the interpretation holds across accounts.</p>
           </div></div></div>
         </div>
 
         <div class="p1-q">
           <h4>Practice 2 &mdash; Bias</h4>
-          <figure class="p3-fig">
-            <p class="p3-source-label">Qualitative source</p>
-            <blockquote class="p3-quote">
-              A teacher studying their own classes interviewed 12 parents about how they discuss grades at home. The interview guide emphasised whether parents &ldquo;push&rdquo; their children, and the researcher noted a strong expectation that effort-based talk would dominate. Extracts were chosen to illustrate this theme. Parents knew the researcher was their child's teacher.
-              <span class="p3-attrib">Teacher-created research summary</span>
-            </blockquote>
-          </figure>
+          <blockquote class="p3-quote">
+            A teacher studying their own classes interviewed 12 parents about how they discuss grades at home. The interview guide emphasised whether parents &ldquo;push&rdquo; their children, and the researcher noted a strong expectation that effort-based talk would dominate. Extracts were chosen to illustrate this theme. Parents knew the researcher was their child's teacher. <span class="p3-attrib">Teacher-created research summary</span>
+          </blockquote>
           <p class="p1-qtext">Discuss how the researcher could avoid bias. [6]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show model answer</div><div class="reveal-answer"><div>
-            <p>Bias could be reduced by changing who conducts the interviews. Because the interviewer was the parents' child's teacher, parents may have presented themselves favourably, emphasising effort-based talk and downplaying pressure. An independent researcher would remove that dual role and make socially desirable answers less likely.</p>
-            <p>The guide also used the loaded word &ldquo;push&rdquo;, which presupposes that parents pressure their children; neutral questions such as &ldquo;How do you talk about grades at home?&rdquo; would reduce steering. The researcher's expectation that effort-based talk would dominate is another source of bias, particularly because extracts were selected to illustrate it. Reflexive notes would make the expectation visible, and a second researcher could review the coding and chosen extracts, including contradictory cases.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Model answer</div><div class="reveal-answer"><div>
+            <p>Bias could be reduced by changing who conducts the interviews. Because the interviewer was the parents' child's teacher, parents may have presented themselves favourably, emphasising effort-based talk and downplaying pressure. An independent researcher would remove that dual role and make socially desirable answers less likely, though it would not remove the wish to present oneself well.</p>
+            <p>The interview guide also used the loaded word &ldquo;push&rdquo;, which presupposes that parents pressure their children; neutral questions such as &ldquo;How do you talk about grades at home?&rdquo; would reduce steering. The researcher's expectation that effort-based talk would dominate is another source of bias, particularly because extracts were chosen to illustrate it. Keeping reflexive notes would make that expectation visible, and a second researcher could review the coding and chosen extracts, including contradictory cases that do not fit the theme. Bias can be reduced through these steps, but not guaranteed to disappear.</p>
           </div></div></div>
         </div>
 
         <div class="p1-q">
           <h4>Practice 3 &mdash; Transferability</h4>
-          <figure class="p3-fig">
-            <p class="p3-source-label">Qualitative source</p>
-            <blockquote class="p3-quote">
-              Six students from one upper-secondary school in Helsinki took part in a one-year longitudinal interview study of motivation. The school's culture lay at the centre of the study: staff described an assessment culture low in external grading pressure, and students described motivation as largely internal.
-              <span class="p3-attrib">Teacher-created research summary</span>
-            </blockquote>
-          </figure>
+          <blockquote class="p3-quote">
+            Six students from one upper-secondary school in Helsinki took part in a one-year longitudinal interview study of motivation. The school's culture lay at the centre of the study: staff described an assessment culture low in external grading pressure, and students described motivation as largely internal. <span class="p3-attrib">Teacher-created research summary</span>
+          </blockquote>
           <p class="p1-qtext">To what extent are the findings transferable to other populations or contexts? [6]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show model answer</div><div class="reveal-answer"><div>
-            <p>The findings come from six students in one Helsinki upper-secondary school described as low in external grading pressure, where students described their motivation as largely internal. They are likely to be meaningful in comparable schools with similar assessment cultures, where students experience school as personal interest rather than a response to grades.</p>
-            <p>Transfer to settings with strong external grading pressure is less certain, because the condition that shaped these accounts would be absent and different motives might dominate. Transfer to younger pupils is also uncertain, since the study concerned adolescents. Because the sample is small and comes from one school, the study does not aim at statistical generalisation; the question is whether another context is similar enough. The description of school culture supports partial transferability.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Model answer</div><div class="reveal-answer"><div>
+            <p>The findings come from six students in one upper-secondary school in Helsinki, where staff described an assessment culture low in external grading pressure and students described their motivation as largely internal. They are likely to be meaningful in comparable schools with similar assessment cultures, where students experience school as a matter of personal interest rather than a response to grades.</p>
+            <p>Transfer to settings with strong external grading pressure is less certain, because the condition that shaped these accounts would be absent and grades might dominate. Transfer to younger pupils is also uncertain because the study concerned upper-secondary students. The small, purposive sample suits a study aiming at depth in one setting; it does not aim at statistical generalisation. The question is whether another context is similar enough for the findings to be informative, and the description of school culture supports partial transferability.</p>
           </div></div></div>
         </div>
 
       </div>
+      <p class="p3-note">All practice sources, questions and model answers on this page are teacher-created in the Paper 3 format. They are not official IB examination material.</p>
     </section>
-
   </div>
 </div>
 

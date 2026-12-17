@@ -13,11 +13,11 @@
   <style>
     .p1-eyebrow { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); margin-bottom: .25rem; }
     .p1-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .6rem; margin: 1rem 0 1.25rem; }
-    .p1-stat { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .9rem; text-align: center; }
+    .p1-stat { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .9rem; text-align: left; }
     .p1-stat strong { display: block; font-size: 1.25rem; font-weight: 800; color: var(--primary); }
     .p1-stat span { font-size: .8rem; color: var(--text-secondary); font-weight: 600; }
     .p1-steps { list-style: none; padding: 0; margin: .6rem 0; }
-    .p1-steps li { padding: .35rem 0 .35rem .25rem; border-left: 3px solid var(--primary-light); margin-bottom: .3rem; padding-left: .7rem; font-size: .92rem; line-height: 1.6; }
+    .p1-steps li { padding: .35rem 0 .35rem .7rem; border-left: 3px solid var(--primary-light); margin-bottom: .5rem; font-size: .92rem; line-height: 1.65; }
     .p1-steps li strong { color: var(--primary); }
     .p1-official { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); background: var(--primary-light); padding: .2rem .6rem; border-radius: 4px; margin-bottom: .5rem; }
     .p1-teacher { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--text-secondary); background: var(--bg-secondary); padding: .2rem .6rem; border-radius: 4px; margin-bottom: .5rem; }
@@ -27,8 +27,8 @@
     .p1-mark dd ul { margin: .25rem 0 .25rem 1.1rem; padding: 0; }
     .p1-mark dd li { margin-bottom: .2rem; }
     .p1-bank { margin: .75rem 0 1.25rem; }
-    .p1-q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: .6rem; }
-    .p1-q h4 { font-size: .95rem; margin: 0 0 .3rem; }
+    .p1-q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: .75rem; }
+    .p1-q h4 { font-size: .95rem; margin: 0 0 .35rem; }
     .p1-q .p1-qtext { font-size: .92rem; line-height: 1.65; margin-bottom: .4rem; }
     .p1-q .reveal { margin-top: .5rem; }
     .rv-guide .reveal-question::after { content: 'Show'; }
@@ -36,29 +36,57 @@
     .rv-ans .reveal-question::after { content: 'Show'; }
     .rv-ans.open .reveal-question::after { content: 'Hide'; }
     .reveal-question:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-    .p1-compare { display: flex; flex-direction: column; gap: .4rem; margin: .6rem 0; }
-    .p1-compare .row { display: grid; grid-template-columns: 64px 1fr; gap: .7rem; align-items: start; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .55rem .8rem; font-size: .88rem; line-height: 1.55; }
-    .p1-compare .band { font-weight: 800; color: var(--primary); white-space: nowrap; }
-    @media (max-width: 640px) { .p1-compare .row { grid-template-columns: 1fr; } }
-    .p3-nav { display: flex; flex-wrap: wrap; gap: .4rem; max-width: 780px; margin: 1.8rem auto 1.6rem; }
-    @media (max-width: 640px) { .p3-nav { margin: 1.2rem auto 1.2rem; } }
+    .p1-compare { display: flex; flex-direction: column; gap: .4rem; margin: .6rem 0 .8rem; }
+    .p1-compare .row { display: grid; grid-template-columns: 112px 1fr; gap: .7rem; align-items: start; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .6rem .85rem; font-size: .9rem; line-height: 1.6; }
+    .p1-compare .band { font-weight: 800; color: var(--primary); overflow-wrap: break-word; }
+    @media (max-width: 640px) { .p1-compare .row { grid-template-columns: 1fr; gap: .2rem; } }
+    .p3-ex { display: block; margin-top: .25rem; font-size: .86rem; color: var(--text-secondary); line-height: 1.55; }
+    .p3-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .55rem auto .25rem; max-width: 780px; }
     .p3-nav a { font-size: .82rem; font-weight: 600; color: var(--primary); background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: .3rem .8rem; text-decoration: none; transition: all .15s; }
     .p3-nav a:hover { border-color: var(--primary); }
     .p3-nav a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
     .p3-nav a.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .theory-hero { margin-bottom: 1.05rem; }
+    .scenario-box { margin-left: auto; margin-right: auto; }
+    .scenario-box p:last-child { margin-bottom: 0; }
     .p3-fig { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem 1rem; margin: .6rem 0 .9rem; }
     .p3-fig figcaption { font-weight: 700; font-size: .95rem; color: var(--text); margin-bottom: .15rem; }
     .p3-fig .p3-source-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .3rem; }
     .p3-svgwrap { overflow-x: auto; }
     .p3-svgwrap svg { display: block; width: 100%; min-width: 440px; height: auto; font-family: inherit; }
+    .p3-svgwrap.svg-mini svg { min-width: 170px; max-width: 280px; margin-left: auto; margin-right: auto; }
     .p3-fignote { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; margin: .5rem 0 0; }
+    .p3-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     .p3-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: .4rem 0 .5rem; }
     .p3-table caption { font-weight: 700; font-size: .95rem; text-align: left; color: var(--text); padding-bottom: .35rem; }
-    .p3-table th, .p3-table td { border: 1px solid var(--border); padding: .45rem .6rem; text-align: left; }
+    .p3-table th, .p3-table td { border: 1px solid var(--border); padding: .45rem .6rem; text-align: left; vertical-align: top; line-height: 1.55; }
     .p3-table th { background: var(--bg-secondary); color: var(--primary); font-weight: 700; }
-    .p3-chain { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .6rem 0; }
-    .p3-chain .step { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: .45rem .8rem; font-size: .8rem; font-weight: 700; color: var(--primary); }
-    .p3-chain .arrow { color: var(--text-secondary); font-weight: 700; }
+    .p3-table-wide { min-width: 600px; }
+    .p3-table-mid { min-width: 440px; }
+    .p3-note { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; }
+    .p3-list { margin: .3rem 0 .7rem; padding-left: 1.25rem; }
+    .p3-list li { font-size: .92rem; line-height: 1.65; margin-bottom: .3rem; }
+    .p3-prompt { background: var(--bg); border: 1px solid var(--primary); border-left: 4px solid var(--primary); border-radius: var(--radius); padding: .75rem .95rem; margin: .6rem 0 .8rem; }
+    .p3-prompt p { font-style: italic; font-size: .92rem; margin: 0; line-height: 1.6; }
+    .p3-scale2 { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin: .5rem 0 .7rem; align-items: stretch; }
+    @media (max-width: 680px) { .p3-scale2 { grid-template-columns: 1fr; } }
+    .p3-quote { margin: 0; padding: .7rem .9rem; background: var(--bg-secondary); border-left: 3px solid var(--primary); border-radius: var(--radius); font-style: italic; line-height: 1.65; font-size: .92rem; }
+    .p3-quote .p3-attrib { display: block; margin-top: .4rem; font-style: normal; font-size: .8rem; color: var(--text-secondary); font-weight: 700; }
+    .p3-ma { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .5rem; margin: .5rem 0 .9rem; font-size: .85rem; font-weight: 700; color: var(--text-secondary); }
+    .p3-ma .q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .32rem .7rem; font-weight: 800; color: var(--text); white-space: nowrap; }
+    .p3-ma .q span { color: var(--primary); font-weight: 800; }
+    .p3-ma .arrow { font-weight: 800; color: var(--text-muted); }
+    .p3-ma .tot { font-weight: 800; color: var(--primary); }
+    .p3-qcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: .75rem 0 1rem; }
+    @media (max-width: 680px) { .p3-qcards { grid-template-columns: 1fr; } }
+    .p1-sect-card { display: flex; flex-direction: column; gap: .4rem; background: var(--bg); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: var(--radius); padding: 1.15rem 1.25rem; text-decoration: none; color: inherit; transition: all .18s; }
+    .p1-sect-card:hover { border-color: var(--primary); box-shadow: var(--shadow-sm); transform: translateY(-2px); color: inherit; }
+    .p1-sect-card:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .p1-sect-tag { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); }
+    .p1-sect-card h3 { font-size: 1.05rem; font-weight: 700; margin: 0; }
+    .p1-sect-purpose { font-size: .88rem; color: var(--text-secondary); line-height: 1.55; }
+    .p1-sect-marks { font-size: .82rem; font-weight: 600; color: var(--text-secondary); line-height: 1.5; border-top: 1px solid var(--border); padding-top: .5rem; margin-top: .15rem; }
+    .p1-sect-go { margin-top: auto; padding-top: .45rem; font-size: .86rem; font-weight: 700; color: var(--primary); }
   </style>
 </head>
 <body>
@@ -84,7 +112,7 @@
     <div class="breadcrumb"><a href="../index.html">Home</a> <span>/</span> <a href="index.html">Assessments</a> <span>/</span> <a href="paper-3.html">Paper 3</a> <span>/</span> Question 2</div>
 
     <div class="theory-hero">
-      <p class="p1-eyebrow">Paper 3 · Question 2</p>
+      <p class="p1-eyebrow">Paper 3 &middot; Question 2</p>
       <h1>Question 2</h1>
       <p class="theory-subtitle">Data Analysis</p>
       <p style="font-size:.92rem;line-height:1.7;margin-top:.5rem;max-width:700px;">6 marks. Analyse the findings and state a conclusion supported by the data.</p>
@@ -99,80 +127,143 @@
     </nav>
 
     <section class="theory-section">
+      <h2>Start with a concrete example</h2>
+      <p>Twenty students learned a list of words in silence. A separate group of twenty learned the same list while music was playing. One hour later, every student tried to recall as many words as possible.</p>
+      <figure class="p3-fig">
+        <p class="p3-source-label">Teacher-created example</p>
+        <div class="p3-tablewrap">
+          <table class="p3-table p3-table-mid">
+            <caption>Words Recalled After Learning in Music or Silence</caption>
+            <thead><tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean words recalled</th><th scope="col">SD</th></tr></thead>
+            <tbody>
+              <tr><td>Music</td><td>20</td><td>15</td><td>3</td></tr>
+              <tr><td>Silence</td><td>20</td><td>10</td><td>3</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="p3-fignote">Teacher-created hypothetical data. An independent-samples comparison of the two conditions reported p &lt; .001.</p>
+      </figure>
+      <div class="p3-prompt">
+        <p>Analyse the findings in Source 1 and state a conclusion about the effect of background music on memory. [6]</p>
+      </div>
+      <div class="p1-compare">
+        <div class="row"><span class="band">Description</span><span>&ldquo;The music group scored 15 and the silence group scored 10. The music group scored higher.&rdquo; This reports what the numbers are, but it stops there.</span></div>
+        <div class="row"><span class="band">Analysis</span><span>&ldquo;The music group recalled on average 5 more words than the silence group (15 compared with 10). Both groups had a standard deviation of 3, so the gap is about 1.7 standard deviations, a large difference relative to the spread of the scores. With p &lt; .001, the difference is statistically significant under the .05 criterion. The findings support better recall after learning with music in this sample, although the source does not describe how students were assigned to the two conditions, so other differences between the groups cannot be ruled out.&rdquo; This uses the numbers to judge the size of the difference, its consistency and its statistical support, then states a cautious conclusion.</span></div>
+      </div>
+      <p>Question 2 asks for the second kind of answer. Every statistic is there to help you judge the pattern and how far the conclusion can go. Copying a number into a sentence is describing it; using it as evidence is analysing it.</p>
+    </section>
+
+    <section class="theory-section">
       <h2>1. What is the question asking?</h2>
-      <p>Question 2 gives you one source of findings and asks you to analyse it and state a conclusion. Analysis means using the actual numbers &mdash; means, medians, spread, correlations or a reported significance test &mdash; to identify the pattern, explain what it means, and say what can be concluded. Describing numbers without interpreting them is not analysis, and a conclusion not tied to them will not reach the top band. Leave most limitations for Questions 1 and 3.</p>
+      <p>Question 2 gives you one source of findings and asks you to analyse the data and state a conclusion. The source might be a table of means and standard deviations, a set of correlations, a graph, or a short summary of a statistical test. Analysis means using the actual numbers &mdash; means, medians, spread, correlations or a reported significance test &mdash; to identify the pattern, say what it means, and judge how strongly the data support a conclusion.</p>
+      <p>Both parts of the markband matter. An accurate analysis without a clear conclusion loses marks, and a conclusion that is not explicitly tied to the findings loses marks. Keep limitations brief and relevant; the detailed critique of sources belongs in Questions 1 and 3.</p>
     </section>
 
     <section class="theory-section">
-      <h2>2. Markscheme</h2>
-      <p><span class="p1-official">Student-friendly summary of the IB markband &mdash; Question 2</span></p>
-      <dl class="p1-mark">
-        <dt>0</dt><dd>The work does not reach a standard described by the descriptors below.</dd>
-        <dt>1&ndash;2</dt><dd><ul><li>There is limited analysis of the data, or the analysis contains inaccuracies.</li><li>A conclusion is attempted but it is not relevant.</li></ul></dd>
-        <dt>3&ndash;4</dt><dd><ul><li>Analysis of the data is accurate but lacks detail or development.</li><li>A conclusion is stated but the link to the findings lacks clarity.</li></ul></dd>
-        <dt>5&ndash;6</dt><dd><ul><li>The data is analysed in detail.</li><li>A conclusion is stated that is explicitly linked to the findings.</li></ul></dd>
-      </dl>
+      <h2>2. Understanding the markscheme</h2>
+      <p><span class="p1-official">Student-friendly summary of the markband &mdash; Question 2</span></p>
+      <div class="p1-compare">
+        <div class="row"><span class="band">0</span><span>The work does not reach a standard described by the descriptors below.</span></div>
+        <div class="row"><span class="band">1&ndash;2</span><span>There is limited analysis of the data, or the analysis contains inaccuracies. A conclusion is attempted but is not relevant.</span></div>
+        <div class="row"><span class="band">3&ndash;4</span><span>Analysis of the data is accurate but lacks detail or development. A conclusion is stated, but the link to the findings lacks clarity.</span></div>
+        <div class="row"><span class="band">5&ndash;6</span><span>The data are analysed in detail. A conclusion is stated that is explicitly linked to the findings.</span></div>
+      </div>
+      <p class="p3-note">The bands describe the whole answer, not one mark per statistic. A short answer can reach the top band if it selects the key numbers and explains what they show. This is a student-friendly paraphrase, not the official IB wording.</p>
     </section>
 
     <section class="theory-section">
-      <h2>3. How to answer the question</h2>
-      <p><strong>Identify the pattern</strong> first: one group scored higher, one variable rose as another fell, or scores were more spread out in one condition.</p>
-      <p><strong>Support it with data</strong> by quoting the values that carry the pattern. A mean difference, a pair of medians, a correlation or a p value are all legitimate evidence; you need not use every statistic.</p>
-      <p><strong>Explain what it means.</strong> A mean difference of 0.9 points tells the reader little on its own, so say whether the groups overlap, the medians agree, the spread differs, and whether the reported test supports a difference.</p>
-      <p><strong>State a conclusion</strong> that follows from the findings, matching its strength to the evidence: &ldquo;support&rdquo; for a clear, significant result, &ldquo;suggest&rdquo; for a modest or non-significant one.</p>
-      <p class="p3-note">For revision of means, spread, correlation and significance, see the <a href="../units/learning-cognition.html#slide-54">Analysing Data lesson</a>.</p>
+      <h2>3. How to answer</h2>
+      <p>Use the same four steps for any source. They are moves in your thinking rather than four separate paragraphs; in a six-mark answer they often fit into two short paragraphs.</p>
+      <ol class="p1-steps">
+        <li><strong>Identify the pattern.</strong> Say what the data show overall: one group scored higher, one variable rose as another fell, or scores were more spread out in one condition.
+          <span class="p3-ex"><strong>Example:</strong> &ldquo;Students who learned with music recalled more words on average than students who learned in silence.&rdquo;</span>
+        </li>
+        <li><strong>Support it with the data.</strong> Quote the values that carry the pattern. A mean difference, a pair of medians, a correlation or a p-value are all legitimate evidence; you do not need to use every statistic, but the ones you use must be accurate and relevant.
+          <span class="p3-ex"><strong>Example:</strong> &ldquo;Mean recall was 10 words in silence and 15 with music, with an SD of 3 in both groups.&rdquo;</span>
+        </li>
+        <li><strong>Interpret it.</strong> Judge what the numbers mean: how large is the difference relative to the spread, do the medians and SDs add anything, does the reported test meet the .05 criterion, and is the design correlational? For a correlation, state the direction and strength and do not turn it into a cause.
+          <span class="p3-ex"><strong>Example:</strong> &ldquo;A five-word gap is large relative to an SD of 3, and p &lt; .001 is below .05, so the difference is statistically significant under that criterion.&rdquo;</span>
+        </li>
+        <li><strong>State a conclusion that follows.</strong> Answer the question directly and match the strength of your wording to the evidence: &ldquo;support&rdquo; for a clear, statistically significant result; &ldquo;suggest&rdquo; or &ldquo;are consistent with&rdquo; for a modest, non-significant or correlational one. Add a brief limitation only if it affects how far the conclusion can go.
+          <span class="p3-ex"><strong>Example:</strong> &ldquo;The findings support better recall after learning with music in this sample, although assignment to conditions is not described, so causal claims remain limited.&rdquo;</span>
+        </li>
+      </ol>
+
+      <h3>The statistics you need to read</h3>
+      <p>You do not have to calculate these statistics in the examination; the source supplies them. You do need to know what each one means so that you can use it accurately.</p>
+      <div class="p3-tablewrap">
+        <table class="p3-table p3-table-wide">
+          <caption>Key statistics and what they tell you</caption>
+          <thead><tr><th scope="col">Statistic</th><th scope="col">What it tells you</th><th scope="col">Example from this page</th></tr></thead>
+          <tbody>
+            <tr><td>Mean</td><td>The arithmetic average: add all scores and divide by the number of scores. It is the balance point of the data and is pulled by extreme scores.</td><td>In the opening example, the mean was 15 words recalled with music and 10 in silence, a difference of 5 words.</td></tr>
+            <tr><td>Median</td><td>The middle score when all scores are put in order. Half the scores fall at or below it and half at or above it. Unlike the mean, it is not strongly affected by a few extreme scores.</td><td>In the worked example, both groups had a median of 4, so their middle scores were the same even though their means differed (4.2 compared with 3.3).</td></tr>
+            <tr><td>Standard deviation (SD)</td><td>A typical distance of scores from the mean. A larger SD means more spread out scores; it is in the same units as the data.</td><td>Both groups in the opening example had an SD of 3, so a five-word mean difference is large relative to the spread.</td></tr>
+            <tr><td>Correlation coefficient (r)</td><td>The direction and strength of a linear association between two variables. The sign gives the direction: positive means both variables tend to rise together, negative means one tends to fall as the other rises. The size gives strength: values closer to &minus;1 or +1 are stronger, and values near 0 are weak. It does not show causation.</td><td>In Practice 2, r = &minus;.48 between social-media time and sleep duration means more social-media time went with less sleep. A value closer to &minus;1 would indicate a stronger negative association.</td></tr>
+            <tr><td>p-value</td><td>The probability of obtaining a result at least as extreme as the one observed if the null hypothesis were true &mdash; that is, if there were no real difference or association. A small p means the data would be unlikely under that no-effect assumption. It is not the probability that the null hypothesis is true, nor the probability that the findings are simply &ldquo;due to chance&rdquo;. By convention, p below .05 is treated as statistically significant.</td><td>In the opening example, p &lt; .001 is below .05, so the difference is statistically significant. In the worked example, p = .06 is above .05, so the difference is not statistically significant at that criterion.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="p3-note">For revision of means, spread, correlation and significance with more examples, see the <a href="../units/learning-cognition.html#slide-54">Analysing Data lesson</a>.</p>
     </section>
 
     <section class="theory-section">
       <h2>4. Worked example</h2>
       <p><span class="p1-teacher">Teacher-created example</span></p>
-      <p>Students completed an OSpan working-memory task, scored from 1 to 5, with their own phone either kept away or left face up on the desk nearby.</p>
+      <p>Students completed an OSpan working-memory task scored from 1 to 5. In one condition, students kept their phone away; in the other, their own phone was left face up on the desk nearby.</p>
       <figure class="p3-fig">
         <p class="p3-source-label">Source 1</p>
-        <table class="p3-table">
-          <caption>Results of the OSpan working-memory task by phone condition</caption>
-          <thead>
-            <tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean OSpan</th><th scope="col">Median OSpan</th><th scope="col">SD</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Phone absent</td><td>24</td><td>4.2</td><td>4</td><td>1.3</td></tr>
-            <tr><td>Phone present</td><td>22</td><td>3.3</td><td>4</td><td>1.8</td></tr>
-          </tbody>
-        </table>
-        <p class="p3-fignote">An independent-samples comparison of the two conditions reported p = 0.06.</p>
+        <div class="p3-tablewrap">
+          <table class="p3-table p3-table-mid">
+            <caption>Results of the OSpan Working-Memory Task by Phone Condition</caption>
+            <thead><tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean OSpan</th><th scope="col">Median OSpan</th><th scope="col">SD</th></tr></thead>
+            <tbody>
+              <tr><td>Phone absent</td><td>24</td><td>4.2</td><td>4</td><td>1.0</td></tr>
+              <tr><td>Phone present</td><td>20</td><td>3.3</td><td>4</td><td>1.8</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="p3-fignote">Teacher-created hypothetical data. Scores are whole numbers from 1 to 5; the summary statistics and the independent-samples comparison (p = 0.06) were calculated from the constructed dataset.</p>
       </figure>
-      <div class="scenario-box">
-        <p style="margin-bottom:0;"><em>Analyse the findings shown in Source 1 and state a conclusion about the effect of smartphone presence on working memory. [6]</em></p>
+      <div class="p3-prompt">
+        <p>Analyse the findings shown in Source 1 and state a conclusion about the effect of smartphone presence on working memory. [6]</p>
       </div>
-      <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show model answer</div><div class="reveal-answer"><div>
-        <p>The phone-absent group had a higher mean OSpan score (4.2) than the phone-present group (3.3), a difference of 0.9 points on a 1&ndash;5 scale. Both groups had a median of 4, so the median does not distinguish them even though the means differ. A lower mean with the same median suggests that the distributions of scores differed, but these summary statistics alone cannot establish the exact nature of that difference.</p>
-        <p>The phone-present group also had the larger standard deviation (1.8 compared with 1.3), so its scores were more spread out. The 0.9-point difference is roughly half a standard deviation, so it is not negligible in size, but the reported p = .06 is above the .05 threshold, so it is not statistically significant under that criterion.</p>
-        <p>Overall, the findings suggest lower average working-memory performance when a phone was present, but the difference does not reach conventional significance, and the similar medians suggest considerable overlap between the groups.</p>
+      <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Model answer</div><div class="reveal-answer"><div>
+        <p>The phone-absent group had a higher mean OSpan score (4.2) than the phone-present group (3.3), a difference of 0.9 points on a 1&ndash;5 scale. Both groups had a median of 4, so the middle score was the same in each condition, but that does not mean the distributions were the same: the phone-absent group also had the smaller standard deviation (1.0 compared with 1.8), so its scores were more tightly clustered while the phone-present group's scores were more spread out. The 0.9-point difference is roughly 0.6 of a pooled standard deviation, which suggests a moderate difference rather than a trivial one.</p>
+        <p>However, the reported p = .06 is above the conventional .05 threshold, so the difference is not statistically significant at that criterion. The source also does not describe how students were assigned to the conditions, so pre-existing differences between the groups cannot be ruled out. Overall, the findings are consistent with somewhat lower average working-memory performance when a phone was present, but they are inconclusive and do not establish that the phone caused the difference.</p>
       </div></div></div>
+      <p>The model answer does three things worth copying:</p>
+      <ul class="p3-list">
+        <li>It identifies the pattern and supports it with the means, the medians and the SDs, rather than quoting numbers without using them.</li>
+        <li>It explains what the equal medians do and do not show, judges the size of the difference against the spread, and interprets p = .06 against the .05 criterion without treating it as proof of no effect.</li>
+        <li>It ends with a conclusion whose wording matches the evidence and notes that the design is not described.</li>
+      </ul>
     </section>
 
     <section class="theory-section">
-      <h2>5. Exam practice</h2>
-      <p>Each source is teacher-created practice. Write your analysis before revealing the model answer.</p>
+      <h2>5. Examination practice</h2>
+      <p>Each source below is teacher-created practice in the Paper 3 format. Write your analysis and conclusion before revealing the model answer. Each model is one strong response, not the only acceptable one.</p>
       <div class="p1-bank">
 
         <div class="p1-q">
           <h4>Practice 1 &mdash; Caffeine and reaction time</h4>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 1</p>
-            <table class="p3-table">
-              <caption>Mean reaction time (ms) on a vigilance task by caffeine condition</caption>
-              <thead><tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean</th><th scope="col">SD</th></tr></thead>
-              <tbody>
-                <tr><td>0 mg (control)</td><td>30</td><td>320</td><td>28</td></tr>
-                <tr><td>100 mg</td><td>30</td><td>303</td><td>30</td></tr>
-              </tbody>
-            </table>
-            <p class="p3-fignote">Independent-samples comparison: p = 0.03.</p>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Mean Reaction Time (ms) on a Vigilance Task by Caffeine Condition</caption>
+                <thead><tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean</th><th scope="col">SD</th></tr></thead>
+                <tbody>
+                  <tr><td>0 mg (control)</td><td>30</td><td>320</td><td>28</td></tr>
+                  <tr><td>100 mg</td><td>30</td><td>303</td><td>30</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="p3-fignote">Independent-samples comparison: p = 0.03. The source does not describe how participants were assigned to conditions.</p>
           </figure>
           <p class="p1-qtext">Analyse the findings in Source 1 and state a conclusion about caffeine and reaction time. [6]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show model answer</div><div class="reveal-answer"><div>
-            <p>The 100 mg group had a faster mean reaction time (303 ms) than the control group (320 ms), a difference of 17 ms with similar standard deviations (30 and 28 ms), indicating a similar spread of reaction times. The reported p = .03 is below .05, so the difference is statistically significant. The findings support a modest reduction in reaction time after 100 mg of caffeine.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Model answer</div><div class="reveal-answer"><div>
+            <p>The 100 mg group had a faster mean reaction time (303 ms) than the control group (320 ms), a difference of 17 ms, which is about 5% faster than the control mean. The standard deviations were similar (30 ms and 28 ms), so the spread of reaction times was comparable in the two groups. The reported p = .03 is below .05, so the difference is statistically significant at the conventional criterion. The findings support a modest link between 100 mg of caffeine and faster reaction time, although the source does not describe how participants were assigned, so it is not clear whether caffeine caused the difference.</p>
           </div></div></div>
         </div>
 
@@ -180,20 +271,22 @@
           <h4>Practice 2 &mdash; Social-media use and wellbeing</h4>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 2</p>
-            <table class="p3-table">
-              <caption>Correlations between daily social-media time and evening measures (N = 120)</caption>
-              <thead><tr><th scope="col">Measure</th><th scope="col">Pearson r</th></tr></thead>
-              <tbody>
-                <tr><td>Evening sleep duration</td><td>&minus;0.48</td></tr>
-                <tr><td>Daytime sleepiness rating</td><td>+0.52</td></tr>
-                <tr><td>Self-reported mood</td><td>&minus;0.22</td></tr>
-              </tbody>
-            </table>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Correlations Between Daily Social-Media Time and Evening Measures (N = 120)</caption>
+                <thead><tr><th scope="col">Measure</th><th scope="col">Pearson r</th></tr></thead>
+                <tbody>
+                  <tr><td>Evening sleep duration</td><td>&minus;0.48</td></tr>
+                  <tr><td>Daytime sleepiness rating</td><td>+0.52</td></tr>
+                  <tr><td>Self-reported mood (higher = better mood)</td><td>&minus;0.22</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p class="p3-fignote">Correlations from one time point.</p>
           </figure>
           <p class="p1-qtext">Analyse the correlations in Source 2 and state a conclusion about social-media time and wellbeing. [6]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show model answer</div><div class="reveal-answer"><div>
-            <p>Greater social-media time was associated with shorter sleep (r = &minus;.48), greater sleepiness (r = +.52) and lower mood (r = &minus;.22), with sleepiness the strongest and mood the weakest. All three are correlations from one time point. These correlations show the strength and direction of the associations, but they do not establish causation or which variable may influence the other. The conclusion is an association with poorer sleep and mood in this sample, not an effect.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Model answer</div><div class="reveal-answer"><div>
+            <p>More daily social-media time was associated with shorter sleep (r = &minus;.48), greater daytime sleepiness (r = +.52) and lower mood (r = &minus;.22). The association with sleepiness was the strongest, and the association with mood was the weakest, though still negative: students who spent more time on social media tended to report slightly lower mood. All three correlations come from a single time point, so they show the direction and strength of associations in this sample but cannot establish causation or show which variable influences which. The conclusion is that greater social-media use was associated with poorer sleep and lower mood among these 120 students, not that it caused those outcomes.</p>
           </div></div></div>
         </div>
 
@@ -201,25 +294,27 @@
           <h4>Practice 3 &mdash; Study breaks and retention</h4>
           <figure class="p3-fig">
             <p class="p3-source-label">Source 3</p>
-            <table class="p3-table">
-              <caption>Mean retention of study material (%) by break schedule</caption>
-              <thead><tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean retention</th><th scope="col">SD</th></tr></thead>
-              <tbody>
-                <tr><td>Continuous study</td><td>18</td><td>62%</td><td>14%</td></tr>
-                <tr><td>Scheduled breaks</td><td>17</td><td>68%</td><td>15%</td></tr>
-              </tbody>
-            </table>
+            <div class="p3-tablewrap">
+              <table class="p3-table p3-table-mid">
+                <caption>Mean Retention of Study Material (%) by Break Schedule</caption>
+                <thead><tr><th scope="col">Condition</th><th scope="col">N</th><th scope="col">Mean retention</th><th scope="col">SD</th></tr></thead>
+                <tbody>
+                  <tr><td>Continuous study</td><td>18</td><td>62%</td><td>14%</td></tr>
+                  <tr><td>Scheduled breaks</td><td>17</td><td>68%</td><td>15%</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p class="p3-fignote">No significance test or design is reported.</p>
           </figure>
           <p class="p1-qtext">Analyse the findings in Source 3 and state a conclusion about study breaks and retention. [6]</p>
-          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Show model answer</div><div class="reveal-answer"><div>
-            <p>Mean retention was 6 percentage points higher with scheduled breaks (68%) than with continuous study (62%), and both groups demonstrated similar variability (SD = 15% and 14%). However, the source reports no significance test and does not describe the design, so it cannot establish whether the difference is significant or caused by the breaks. The findings show higher mean retention with breaks but are too limited for a firm causal conclusion.</p>
+          <div class="reveal rv-ans"><div class="reveal-question" tabindex="0" role="button">Model answer</div><div class="reveal-answer"><div>
+            <p>Mean retention was 6 percentage points higher in the scheduled-breaks group (68%) than in the continuous-study group (62%), with similar standard deviations (15% and 14%), so the variability of scores was comparable. Six percentage points is a modest difference &mdash; about 68 in 100 compared with 62 in 100 &mdash; rather than a dramatic one. However, the source reports no significance test and does not describe the design, so we cannot tell whether the difference is statistically significant or whether the groups differed in other ways. The findings are consistent with slightly better retention with scheduled breaks, but they are too limited for a firm or causal conclusion.</p>
           </div></div></div>
         </div>
 
       </div>
+      <p class="p3-note">All practice sources, questions and model answers on this page are teacher-created in the Paper 3 format. They are not official IB examination material.</p>
     </section>
-
   </div>
 </div>
 

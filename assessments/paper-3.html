@@ -13,11 +13,11 @@
   <style>
     .p1-eyebrow { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); margin-bottom: .25rem; }
     .p1-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .6rem; margin: 1rem 0 1.25rem; }
-    .p1-stat { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .9rem; text-align: center; }
+    .p1-stat { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .9rem; text-align: left; }
     .p1-stat strong { display: block; font-size: 1.25rem; font-weight: 800; color: var(--primary); }
     .p1-stat span { font-size: .8rem; color: var(--text-secondary); font-weight: 600; }
     .p1-steps { list-style: none; padding: 0; margin: .6rem 0; }
-    .p1-steps li { padding: .35rem 0 .35rem .25rem; border-left: 3px solid var(--primary-light); margin-bottom: .3rem; padding-left: .7rem; font-size: .92rem; line-height: 1.6; }
+    .p1-steps li { padding: .35rem 0 .35rem .7rem; border-left: 3px solid var(--primary-light); margin-bottom: .5rem; font-size: .92rem; line-height: 1.65; }
     .p1-steps li strong { color: var(--primary); }
     .p1-official { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); background: var(--primary-light); padding: .2rem .6rem; border-radius: 4px; margin-bottom: .5rem; }
     .p1-teacher { display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--text-secondary); background: var(--bg-secondary); padding: .2rem .6rem; border-radius: 4px; margin-bottom: .5rem; }
@@ -27,8 +27,8 @@
     .p1-mark dd ul { margin: .25rem 0 .25rem 1.1rem; padding: 0; }
     .p1-mark dd li { margin-bottom: .2rem; }
     .p1-bank { margin: .75rem 0 1.25rem; }
-    .p1-q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: .6rem; }
-    .p1-q h4 { font-size: .95rem; margin: 0 0 .3rem; }
+    .p1-q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: .75rem; }
+    .p1-q h4 { font-size: .95rem; margin: 0 0 .35rem; }
     .p1-q .p1-qtext { font-size: .92rem; line-height: 1.65; margin-bottom: .4rem; }
     .p1-q .reveal { margin-top: .5rem; }
     .rv-guide .reveal-question::after { content: 'Show'; }
@@ -36,11 +36,49 @@
     .rv-ans .reveal-question::after { content: 'Show'; }
     .rv-ans.open .reveal-question::after { content: 'Hide'; }
     .reveal-question:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-    .p1-compare { display: flex; flex-direction: column; gap: .4rem; margin: .6rem 0; }
-    .p1-compare .row { display: grid; grid-template-columns: 64px 1fr; gap: .7rem; align-items: start; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .55rem .8rem; font-size: .88rem; line-height: 1.55; }
-    .p1-compare .band { font-weight: 800; color: var(--primary); white-space: nowrap; }
-    @media (max-width: 640px) { .p1-compare .row { grid-template-columns: 1fr; } }
-    .p1-sect-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 1rem; margin: .75rem 0 1rem; }
+    .p1-compare { display: flex; flex-direction: column; gap: .4rem; margin: .6rem 0 .8rem; }
+    .p1-compare .row { display: grid; grid-template-columns: 112px 1fr; gap: .7rem; align-items: start; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .6rem .85rem; font-size: .9rem; line-height: 1.6; }
+    .p1-compare .band { font-weight: 800; color: var(--primary); overflow-wrap: break-word; }
+    @media (max-width: 640px) { .p1-compare .row { grid-template-columns: 1fr; gap: .2rem; } }
+    .p3-ex { display: block; margin-top: .25rem; font-size: .86rem; color: var(--text-secondary); line-height: 1.55; }
+    .p3-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .55rem auto .25rem; max-width: 780px; }
+    .p3-nav a { font-size: .82rem; font-weight: 600; color: var(--primary); background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: .3rem .8rem; text-decoration: none; transition: all .15s; }
+    .p3-nav a:hover { border-color: var(--primary); }
+    .p3-nav a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .p3-nav a.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .theory-hero { margin-bottom: 1.05rem; }
+    .scenario-box { margin-left: auto; margin-right: auto; }
+    .scenario-box p:last-child { margin-bottom: 0; }
+    .p3-fig { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem 1rem; margin: .6rem 0 .9rem; }
+    .p3-fig figcaption { font-weight: 700; font-size: .95rem; color: var(--text); margin-bottom: .15rem; }
+    .p3-fig .p3-source-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--primary); margin-bottom: .3rem; }
+    .p3-svgwrap { overflow-x: auto; }
+    .p3-svgwrap svg { display: block; width: 100%; min-width: 440px; height: auto; font-family: inherit; }
+    .p3-svgwrap.svg-mini svg { min-width: 170px; max-width: 280px; margin-left: auto; margin-right: auto; }
+    .p3-fignote { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; margin: .5rem 0 0; }
+    .p3-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .p3-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: .4rem 0 .5rem; }
+    .p3-table caption { font-weight: 700; font-size: .95rem; text-align: left; color: var(--text); padding-bottom: .35rem; }
+    .p3-table th, .p3-table td { border: 1px solid var(--border); padding: .45rem .6rem; text-align: left; vertical-align: top; line-height: 1.55; }
+    .p3-table th { background: var(--bg-secondary); color: var(--primary); font-weight: 700; }
+    .p3-table-wide { min-width: 600px; }
+    .p3-table-mid { min-width: 440px; }
+    .p3-note { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; }
+    .p3-list { margin: .3rem 0 .7rem; padding-left: 1.25rem; }
+    .p3-list li { font-size: .92rem; line-height: 1.65; margin-bottom: .3rem; }
+    .p3-prompt { background: var(--bg); border: 1px solid var(--primary); border-left: 4px solid var(--primary); border-radius: var(--radius); padding: .75rem .95rem; margin: .6rem 0 .8rem; }
+    .p3-prompt p { font-style: italic; font-size: .92rem; margin: 0; line-height: 1.6; }
+    .p3-scale2 { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin: .5rem 0 .7rem; align-items: stretch; }
+    @media (max-width: 680px) { .p3-scale2 { grid-template-columns: 1fr; } }
+    .p3-quote { margin: 0; padding: .7rem .9rem; background: var(--bg-secondary); border-left: 3px solid var(--primary); border-radius: var(--radius); font-style: italic; line-height: 1.65; font-size: .92rem; }
+    .p3-quote .p3-attrib { display: block; margin-top: .4rem; font-style: normal; font-size: .8rem; color: var(--text-secondary); font-weight: 700; }
+    .p3-ma { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .5rem; margin: .5rem 0 .9rem; font-size: .85rem; font-weight: 700; color: var(--text-secondary); }
+    .p3-ma .q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .32rem .7rem; font-weight: 800; color: var(--text); white-space: nowrap; }
+    .p3-ma .q span { color: var(--primary); font-weight: 800; }
+    .p3-ma .arrow { font-weight: 800; color: var(--text-muted); }
+    .p3-ma .tot { font-weight: 800; color: var(--primary); }
+    .p3-qcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: .75rem 0 1rem; }
+    @media (max-width: 680px) { .p3-qcards { grid-template-columns: 1fr; } }
     .p1-sect-card { display: flex; flex-direction: column; gap: .4rem; background: var(--bg); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: var(--radius); padding: 1.15rem 1.25rem; text-decoration: none; color: inherit; transition: all .18s; }
     .p1-sect-card:hover { border-color: var(--primary); box-shadow: var(--shadow-sm); transform: translateY(-2px); color: inherit; }
     .p1-sect-card:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
@@ -49,33 +87,6 @@
     .p1-sect-purpose { font-size: .88rem; color: var(--text-secondary); line-height: 1.55; }
     .p1-sect-marks { font-size: .82rem; font-weight: 600; color: var(--text-secondary); line-height: 1.5; border-top: 1px solid var(--border); padding-top: .5rem; margin-top: .15rem; }
     .p1-sect-go { margin-top: auto; padding-top: .45rem; font-size: .86rem; font-weight: 700; color: var(--primary); }
-    @media (max-width: 640px) { .p1-sect-layout { grid-template-columns: 1fr; } }
-    .p2-refgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: .6rem; margin: .6rem 0 .75rem; }
-    .p2-refbox { background: var(--bg); border: 1px solid var(--border); border-left: 3px solid var(--primary); border-radius: var(--radius); padding: .85rem 1rem; }
-    .p2-refbox h4 { font-size: .92rem; margin: 0 0 .35rem; color: var(--primary); }
-    .p2-refbox ul { margin: 0; padding-left: 1.1rem; }
-    .p2-refbox li { margin-bottom: .2rem; font-size: .9rem; line-height: 1.55; }
-    @media (max-width: 640px) { .p2-refgrid { grid-template-columns: 1fr; } }
-    .p3-qcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: .75rem 0 1rem; }
-    @media (max-width: 680px) { .p3-qcards { grid-template-columns: 1fr; } }
-    .p3-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .55rem auto .25rem; max-width: 780px; }
-    .p3-nav a { font-size: .82rem; font-weight: 600; color: var(--primary); background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: .3rem .8rem; text-decoration: none; transition: all .15s; }
-    .p3-nav a:hover { border-color: var(--primary); }
-    .p3-nav a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
-    .p3-nav a.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-    .theory-hero { margin-bottom: 1.05rem; }
-    .scenario-box { margin-left: auto; margin-right: auto; }
-    .p3-ma { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .35rem .5rem; margin: .5rem 0 .9rem; font-size: .85rem; font-weight: 700; color: var(--text-secondary); }
-    .p3-ma .q { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .32rem .7rem; font-weight: 800; color: var(--text); white-space: nowrap; }
-    .p3-ma .q span { color: var(--primary); font-weight: 800; }
-    .p3-ma .arrow { font-weight: 800; color: var(--text-muted); }
-    .p3-ma .tot { font-weight: 800; color: var(--primary); }
-    .p3-studenguide { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; margin: -.15rem 0 .8rem; }
-    .p3-studenguide strong { color: var(--text); }
-    .theory-section .p3-ex { font-size: .8rem; color: var(--text-secondary); line-height: 1.55; font-weight: 500; }
-    .theory-section .p3-ex strong { color: var(--text-secondary); font-weight: 700; }
-    .p1-steps .p3-ex { display: block; margin-top: .12rem; }
-    .theory-section .p3-exnote { font-size: .78rem; color: var(--text-secondary); line-height: 1.5; margin: .4rem 0 .1rem; }
   </style>
 </head>
 <body>
@@ -100,10 +111,10 @@
     <div class="breadcrumb"><a href="../index.html">Home</a> <span>/</span> <a href="index.html">Assessments</a> <span>/</span> Paper 3</div>
 
     <div class="theory-hero">
-      <p class="p1-eyebrow">IB Psychology Assessment</p>
+      <p class="p1-eyebrow">IB Psychology Assessment &middot; HL only</p>
       <h1>Paper 3</h1>
       <p class="theory-subtitle">Data Analysis and Interpretation of Research Data</p>
-      <p style="font-size:.92rem;line-height:1.7;margin-top:.5rem;max-width:700px;">Four compulsory questions on a booklet of supplied research sources. These pages explain what each question asks, work through an example, and give you practice sources to try on your own.</p>
+      <p style="font-size:.92rem;line-height:1.7;margin-top:.5rem;max-width:700px;">Paper 3 gives you a booklet of research sources and four compulsory questions. These pages explain what each question asks, show you how to answer it, work through an example, and give you teacher-created practice to try on your own.</p>
     </div>
 
     <nav class="p3-nav" aria-label="Paper 3 pages">
@@ -121,9 +132,16 @@
         <div class="p1-stat"><strong>30 marks</strong><span>Total</span></div>
         <div class="p1-stat"><strong>HL only</strong><span>Level</span></div>
         <div class="p1-stat"><strong>30%</strong><span>of HL grade</span></div>
-        <div class="p1-stat"><strong>4 questions</strong><span>Compulsory</span></div>
+        <div class="p1-stat"><strong>4 questions</strong><span>All compulsory</span></div>
       </div>
-      <p>All four questions are compulsory and the marks rise sharply across the paper: three marks, then six, six and fifteen. Most of the marks therefore sit in Question 4, so it deserves the largest share of your preparation and your time in the examination.</p>
+      <div class="p3-ma" aria-label="Marks by question">
+        <span class="q">Q1 <span>3</span></span><span class="arrow">+</span>
+        <span class="q">Q2 <span>6</span></span><span class="arrow">+</span>
+        <span class="q">Q3 <span>6</span></span><span class="arrow">+</span>
+        <span class="q">Q4 <span>15</span></span><span class="arrow">=</span>
+        <span class="tot">30 marks</span>
+      </div>
+      <p>All four questions are compulsory, and the marks rise sharply across the paper: three marks, then six, six and fifteen. Question 4 alone is worth half the paper, so it deserves the largest share of your preparation and your time in the examination. Question 1 is marked on how far you develop a single issue; Questions 2 to 4 use markbands that describe the whole answer rather than one mark per point.</p>
     </section>
 
     <section class="theory-section">
@@ -132,7 +150,7 @@
         <a href="paper-3-question-1.html" class="p1-sect-card">
           <span class="p1-sect-tag">Question 1</span>
           <h3>Interpretation of Graphs</h3>
-          <p class="p1-sect-purpose">Explain one issue that limits interpretation of a source, and why it limits interpretation.</p>
+          <p class="p1-sect-purpose">Explain one issue that limits how far a source can be interpreted, and why it limits interpretation.</p>
           <p class="p1-sect-marks">3 marks</p>
           <span class="p1-sect-go">Study Question 1 &rarr;</span>
         </a>
@@ -146,7 +164,7 @@
         <a href="paper-3-question-3.html" class="p1-sect-card">
           <span class="p1-sect-tag">Question 3</span>
           <h3>Research Considerations</h3>
-          <p class="p1-sect-purpose">Discuss the research consideration named in the question &mdash; credibility, bias or transferability &mdash; using the qualitative source.</p>
+          <p class="p1-sect-purpose">Discuss the research consideration named in the question, using the qualitative source.</p>
           <p class="p1-sect-marks">6 marks</p>
           <span class="p1-sect-go">Study Question 3 &rarr;</span>
         </a>
@@ -158,15 +176,15 @@
           <span class="p1-sect-go">Study Question 4 &rarr;</span>
         </a>
       </div>
-      <p>Work through the pages in order if Paper 3 is new to you. Each one teaches a single answering approach, then hands the work over to you.</p>
+      <p>Work through the pages in order if Paper 3 is new to you. Each question page follows the same pattern: a concrete example first, then what the question is asking, how the markscheme works, how to answer, a worked example, and examination practice with model answers you can reveal.</p>
     </section>
 
     <section class="theory-section">
       <h2>About the sources</h2>
-      <p>The sources are collated around one HL extension &mdash; Culture, Motivation or Technology &mdash; and may include graphs, tables, research summaries and interview extracts. You do not choose the topic; the booklet supplies the sources and the questions. An individual question may focus on one source, while Question 4 draws on at least three.</p>
-      <p class="p3-note">The practice sources and model answers on these pages are teacher-created in the Paper 3 format. They are not official IB examination material.</p>
+      <p>The sources are collated around one HL extension, either Culture, Motivation or Technology, and may include graphs, tables, research summaries and interview extracts. You do not choose the topic; the booklet supplies the sources and the questions. Questions 1 to 3 each focus on a source or a small set of data, while Question 4 asks you to use at least three sources together with your own psychological knowledge.</p>
+      <p>Across the whole paper, the same habits earn marks: use the source in front of you, tie every claim to specific evidence, match the strength of your conclusion to what the data can support, and leave out material that does not help answer the question.</p>
+      <p class="p3-note">The practice sources, questions and model answers on these pages are teacher-created in the Paper 3 format. They are not official IB examination material, and the markscheme summaries are student-friendly paraphrases rather than official wording.</p>
     </section>
-
   </div>
 </div>
 
