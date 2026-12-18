@@ -177,6 +177,40 @@
     #slide-19 .p3g-mark li span { font-weight: 800; color: var(--primary); }
     #slide-19 .p3g-band { font-size: .88rem; line-height: 1.6; margin: 0 0 .2rem; }
     #slide-19 .p3g-band span { font-weight: 800; color: var(--primary); }
+    /* ===== SLIDE 12 BECK'S COGNITIVE MODEL: scoped to #slide-12 ===== */
+    #slide-12 .hw-s12-fig { margin: .2rem 0 1.1rem; }
+    #slide-12 .hw-s12-imgwrap { max-width: 752px; margin: 0 auto; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: var(--radius); background: #eaf4ea; }
+    #slide-12 .hw-s12-imgwrap img { display: block; width: 100%; max-width: 752px; min-width: 620px; height: auto; margin: 0 auto; }
+    #slide-12 .hw-s12-fig figcaption { max-width: 752px; margin: .45rem auto 0; font-size: .85rem; color: var(--text-secondary); line-height: 1.5; text-align: center; }
+    #slide-12 .hw-s12-swipe { display: none; }
+    #slide-12 .hw-s12-sec { font-size: 1.08rem; font-weight: 700; color: var(--text); margin: 1.6rem 0 .55rem; line-height: 1.3; }
+    #slide-12 .hw-s12-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; margin: .7rem 0 .8rem; align-items: stretch; }
+    #slide-12 .hw-s12-card { background: var(--bg-secondary); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: var(--radius); padding: .85rem 1rem; display: flex; flex-direction: column; }
+    #slide-12 .hw-s12-card h4 { font-size: .98rem; font-weight: 700; margin: 0 0 .35rem; color: var(--text); }
+    #slide-12 .hw-s12-card p { font-size: .9rem; line-height: 1.6; margin: 0 0 .55rem; color: var(--text); }
+    #slide-12 .hw-s12-card p.hw-s12-thought { margin-top: auto; margin-bottom: 0; background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 4px 4px 0; padding: .4rem .6rem; font-size: .88rem; font-style: italic; line-height: 1.5; }
+    #slide-12 .hw-s12-thought span { display: block; font-style: normal; font-size: .74rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: var(--primary); margin-bottom: .1rem; }
+    #slide-12 .hw-s12-loop { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem .9rem .7rem; margin: .8rem 0 .9rem; }
+    #slide-12 .hw-s12-loop figcaption { font-weight: 700; font-size: .93rem; color: var(--text); margin-bottom: .5rem; text-align: center; }
+    #slide-12 .hw-s12-svgwrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    #slide-12 .hw-s12-svgwrap svg { display: block; width: 100%; min-width: 620px; height: auto; margin: 0 auto; font-family: inherit; }
+    #slide-12 .hw-s12-research { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.15rem; margin: .75rem 0 .5rem; }
+    #slide-12 .hw-s12-research h4 { font-size: .95rem; font-weight: 700; margin: .9rem 0 .3rem; color: var(--text); }
+    #slide-12 .hw-s12-research h4:first-child { margin-top: 0; }
+    #slide-12 .hw-s12-research p { margin: 0 0 .5rem; line-height: 1.65; }
+    #slide-12 .hw-s12-research p:last-child { margin-bottom: 0; }
+    #slide-12 .hw-s12-apply { font-size: .98rem; font-weight: 700; margin: 1rem 0 .25rem; color: var(--text); }
+    #slide-12 .hw-s12-apply-note { font-size: .85rem; color: var(--text-secondary); margin: 0 0 .35rem; }
+    #slide-12 .hw-s12-collapsible .collapsible-body p { margin: 0 0 .55rem; }
+    #slide-12 .hw-s12-collapsible .collapsible-body p:last-child { margin-bottom: 0; }
+    #slide-12 .reveal-question { align-items: flex-start; gap: .6rem; }
+    #slide-12 .reveal-question::after { flex-shrink: 0; }
+    @media (max-width: 700px) {
+      #slide-12 .hw-s12-cards { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 668px) {
+      #slide-12 .hw-s12-swipe { display: block; font-size: .8rem; color: var(--text-secondary); text-align: center; margin: .35rem 0 0; }
+    }
 </style>
 
 </head>
@@ -1185,64 +1219,132 @@
         
 <div class="slide" data-slide="12" id="slide-12">
 <h2>Beck's Cognitive Model of Depression</h2>
-<p>Beck&rsquo;s cognitive model proposes that the way a person interprets experiences can contribute to depression.</p>
-<p>Previous experiences may contribute to underlying negative schemas &mdash; organized beliefs about ourselves and the world. These schemas can influence how new situations are interpreted and can make negative automatic thoughts more likely.</p>
 
-<div class="collapsible"><button class="collapsible-trigger">A Real-Life Example</button><div class="collapsible-body">
-<p>Imagine Sofia receives a lower grade than she expected on an important test.</p>
-<p>Sofia already has a negative schema about herself: she believes that she is not intelligent enough.</p>
-<p>Because of this underlying belief, the disappointing grade may trigger an automatic thought such as:</p>
-<p>&lsquo;I knew it. I&rsquo;m a failure.&rsquo;</p>
-<p>Another student receiving exactly the same grade might think:</p>
-<p>&lsquo;I didn&rsquo;t prepare well enough this time. I need to change how I study.&rsquo;</p>
-<p>The event is the same, but the interpretation is different. Beck&rsquo;s model focuses on how underlying beliefs can influence the meaning a person gives to experiences.</p>
+<figure class="hw-s12-fig">
+  <div class="hw-s12-imgwrap">
+    <img src="../images/beck-cognitive-triad.jpg" width="752" height="408" alt="Diagram titled &lsquo;The Architecture of Depression: Beck&rsquo;s Cognitive Triad&rsquo;. A dashed triangle with arrows links three negative views: negative view of the future (&lsquo;Nothing will ever get better&rsquo;), negative view of self (&lsquo;I am worthless&rsquo;), and negative view of the world (&lsquo;Everything is against me&rsquo;).">
+  </div>
+  <figcaption>Beck&rsquo;s negative cognitive triad: negative views of the self, the world and the future can reinforce one another.</figcaption>
+  <p class="hw-s12-swipe">Scroll sideways to view the diagram at full size.</p>
+</figure>
+
+<p>Beck&rsquo;s cognitive model proposes that the way a person interprets experiences can contribute to depression. The model does not say that people choose to think negatively. It focuses on the beliefs a person has built up from previous experiences and on how those beliefs shape the meaning of new events.</p>
+<p>Consider Sofia. She receives a lower grade than she expected on an important test. Another student with the same grade might think, &lsquo;I didn&rsquo;t prepare well enough this time. I need to change how I study.&rsquo; Sofia, though, thinks, &lsquo;I knew it. I&rsquo;m a failure.&rsquo; The grade is the same, but the interpretation is different. Beck&rsquo;s model is interested in why.</p>
+<p>Sofia has carried a belief about herself since earlier in school. Years of struggling with tests and comparing herself with classmates have contributed to a <strong>negative schema</strong>: an organised belief that she is not intelligent enough. Schemas are broad, underlying beliefs about ourselves and the world that develop from previous experiences. They can remain inactive for long periods, but a relevant event, such as a disappointing test result, can activate them.</p>
+<p>Once activated, a negative schema influences how Sofia interprets what happens. She notices the questions she found difficult and ignores the ones she answered well. The grade feels like proof of the belief she already holds, and <strong>negative automatic thoughts</strong> follow quickly: &lsquo;I&rsquo;m a failure.&rsquo; Automatic thoughts are spontaneous interpretations that appear in the moment and often feel like facts rather than interpretations, which is why they are so convincing. Beck argued that, in depression, these thoughts often cluster around three connected themes: the self, the world and the future. He called this pattern the <strong>negative cognitive triad</strong>.</p>
+
+<h3 class="hw-s12-sec">The Negative Cognitive Triad</h3>
+<p>Beck proposed that depression is often associated with negative thinking in three related areas. For Sofia, the same underlying belief feeds all three.</p>
+<div class="hw-s12-cards">
+  <div class="hw-s12-card">
+    <h4>Negative view of the self</h4>
+    <p>Sofia interprets the lower grade as proof that she is not intelligent enough. One result becomes a judgement about who she is.</p>
+    <p class="hw-s12-thought"><span>For Sofia</span>&lsquo;I&rsquo;m a failure.&rsquo;</p>
+  </div>
+  <div class="hw-s12-card">
+    <h4>Negative view of the world</h4>
+    <p>Sofia reads her surroundings as unfair or hostile. She assumes the test was designed to catch her out and that her teachers do not expect her to do well.</p>
+    <p class="hw-s12-thought"><span>For Sofia</span>&lsquo;Nothing ever works out for me.&rsquo;</p>
+  </div>
+  <div class="hw-s12-card">
+    <h4>Negative view of the future</h4>
+    <p>The disappointment stretches forward. Sofia expects the next test to go badly too, so the future looks closed off before she has tried again.</p>
+    <p class="hw-s12-thought"><span>For Sofia</span>&lsquo;I&rsquo;m never going to succeed.&rsquo;</p>
+  </div>
+</div>
+<p>These three views do not sit side by side independently. They reinforce one another. If Sofia believes she is a failure (self), she expects other people and situations to defeat her (world), and she predicts that nothing will improve (future). Each conclusion feels like further evidence for the other two, so the triad becomes a consistent way of interpreting events. The model is not describing an occasional negative thought. It proposes that persistent patterns of negative interpretation can contribute to and maintain depressive symptoms.</p>
+
+<h3 class="hw-s12-sec">How Could This Contribute to Depression?</h3>
+<p>The triad matters because it can set off a cycle that links thinking, mood and behaviour. Sofia&rsquo;s disappointing grade does more than produce a single negative thought. It lowers her mood and changes what she does next. She feels ashamed and hopeless, so she skips the next study session, avoids her friends at lunch and does not ask her teacher to explain the questions she got wrong.</p>
+<p>Each response feeds the others. Low mood makes negative interpretations feel more believable, and withdrawal removes experiences that might have challenged them. If Sofia studies less, she understands less of the next topic. If she avoids her teacher, she loses the chance to find out which questions she misunderstood. If she stops seeing friends, she has fewer pleasant experiences and less support. When the next test goes badly, the schema feels confirmed: &lsquo;I knew I wasn&rsquo;t intelligent enough.&rsquo; Negative interpretations, low mood and withdrawal therefore reinforce one another in a feedback loop.</p>
+
+<figure class="hw-s12-loop">
+  <figcaption>How negative interpretations, low mood and withdrawal can reinforce one another</figcaption>
+  <div class="hw-s12-svgwrap">
+    <svg viewBox="0 0 760 404" role="img" aria-label="Feedback loop diagram. A stressful event, such as a disappointing grade, activates negative interpretations: I am a failure, nothing ever works out, I will never succeed. These contribute to low mood, shame and hopelessness, which leads to behavioural withdrawal: studying less, avoiding friends and not asking the teacher for help. Fewer positive experiences and fewer chances to test the beliefs then strengthen the negative schema, and the cycle repeats." xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="hw12-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#1a56db"/>
+        </marker>
+      </defs>
+
+      <rect x="220" y="18" width="320" height="64" rx="10" fill="#e8eefb" stroke="#1a56db" stroke-width="1.5"/>
+      <text x="380" y="44" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">Stressful event</text>
+      <text x="380" y="66" text-anchor="middle" font-size="14" fill="#334155">Sofia receives a disappointing grade</text>
+
+      <rect x="478" y="150" width="266" height="112" rx="10" fill="#e8eefb" stroke="#1a56db" stroke-width="1.5"/>
+      <text x="611" y="178" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">Negative interpretations</text>
+      <text x="611" y="202" text-anchor="middle" font-size="14" font-style="italic" fill="#1e293b">&lsquo;I&rsquo;m a failure.&rsquo;</text>
+      <text x="611" y="222" text-anchor="middle" font-size="14" font-style="italic" fill="#1e293b">&lsquo;Nothing ever works out.&rsquo;</text>
+      <text x="611" y="242" text-anchor="middle" font-size="14" font-style="italic" fill="#1e293b">&lsquo;I&rsquo;ll never succeed.&rsquo;</text>
+
+      <rect x="220" y="318" width="320" height="68" rx="10" fill="#e8eefb" stroke="#1a56db" stroke-width="1.5"/>
+      <text x="380" y="344" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">Low mood</text>
+      <text x="380" y="366" text-anchor="middle" font-size="14" fill="#334155">shame, hopelessness, loss of motivation</text>
+
+      <rect x="16" y="150" width="266" height="112" rx="10" fill="#e8eefb" stroke="#1a56db" stroke-width="1.5"/>
+      <text x="149" y="178" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">Behavioural withdrawal</text>
+      <text x="149" y="204" text-anchor="middle" font-size="14" fill="#334155">studies less, avoids friends</text>
+      <text x="149" y="224" text-anchor="middle" font-size="14" fill="#334155">and stops asking for help</text>
+
+      <text x="380" y="207" text-anchor="middle" font-size="13.5" font-style="italic" fill="#64748b">The cycle repeats</text>
+
+      <path d="M540 50 C596 52, 636 92, 628 146" fill="none" stroke="#1a56db" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hw12-arrow)"/>
+      <path d="M622 262 C662 306, 606 332, 546 336" fill="none" stroke="#1a56db" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hw12-arrow)"/>
+      <path d="M220 342 C152 348, 96 320, 116 266" fill="none" stroke="#1a56db" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hw12-arrow)"/>
+      <path d="M140 150 C126 98, 160 62, 218 60" fill="none" stroke="#1a56db" stroke-width="2.2" stroke-linecap="round" marker-end="url(#hw12-arrow)"/>
+
+      <text x="696" y="128" text-anchor="middle" font-size="13" fill="#475569">activates the schema</text>
+      <text x="16" y="40" font-size="13" fill="#475569">Fewer positive experiences</text>
+      <text x="16" y="56" font-size="13" fill="#475569">and fewer chances to test</text>
+      <text x="16" y="72" font-size="13" fill="#475569">the beliefs, so the schema</text>
+      <text x="16" y="88" font-size="13" fill="#475569">is strengthened</text>
+    </svg>
+  </div>
+</figure>
+
+<p>It helps to separate two processes here. The model describes how depression may <strong>develop</strong>: previous experiences can contribute to negative schemas, and when a stressor activates those schemas, negative interpretations and low mood become more likely. It also describes how depressive symptoms may be <strong>maintained</strong>: once low mood and withdrawal begin, the cycle keeps them going by reducing positive experiences and opportunities to test negative beliefs. Beck&rsquo;s model is especially strong at explaining this second process, which is why it is often described as a model of maintenance as well as vulnerability.</p>
+<p>Negative thinking does not inevitably lead to major depressive disorder (MDD), however. Many people have negative thoughts or a pessimistic outlook without becoming depressed, and depression also involves biological, social and environmental factors. The model describes a process that can increase or maintain distress. It is not a certain pathway to a diagnosis.</p>
+
+<div class="collapsible hw-s12-collapsible"><button class="collapsible-trigger">Strengths and Limitations</button><div class="collapsible-body">
+<p><strong>Strengths.</strong> The model gives a clear psychological explanation of how interpretation, mood and behaviour connect. It helps explain why two students receiving the same grade may respond very differently, without assuming that the event itself determines the emotional outcome. It also has practical value: if negative interpretations contribute to depressive symptoms, psychologists can help people identify and examine them. This idea provided the theoretical basis for cognitive behavioural therapy (CBT). Finally, the model generates testable predictions, and research has found associations between negative thinking and depression.</p>
+<p><strong>Limitations.</strong> Causality is difficult to establish. Negative thinking and depression can influence each other: negative schemas and automatic thoughts may contribute to low mood, but being depressed can also make negative thoughts more frequent and more convincing. A correlation cannot tell us which came first. Schemas are also inferred rather than directly observed, so researchers rely on questionnaires, interviews and self-report, and beliefs reported during a depressive episode may reflect current mood rather than a stable vulnerability.</p>
+<p>The model is not a complete explanation of every case. Biological vulnerability, stressful experiences, loss, social circumstances and other factors also contribute, and people with depression do not all show the same pattern of negative thinking. It is best seen as an evidence-supported explanation of one important process involved in depression, not as a complete account of its causes.</p>
 </div></div>
 
-<div class="collapsible"><button class="collapsible-trigger">The Negative Cognitive Triad</button><div class="collapsible-body">
-<p>Beck proposed that depression is often associated with negative thinking in three related areas:</p>
-<p><strong>The self:</strong> negative beliefs about who I am.</p>
-<p>For Sofia:</p>
-<p>&lsquo;I&rsquo;m a failure.&rsquo;</p>
-<p><strong>The world:</strong> negative beliefs about experiences or the environment around me.</p>
-<p>For Sofia:</p>
-<p>&lsquo;Nothing ever works out for me.&rsquo;</p>
-<p><strong>The future:</strong> negative expectations about what will happen next.</p>
-<p>For Sofia:</p>
-<p>&lsquo;I&rsquo;m never going to succeed.&rsquo;</p>
-<p>These three patterns form the negative cognitive triad.</p>
-<p>The important idea is not simply that someone has an occasional negative thought. The model proposes that persistent patterns of negative interpretation can contribute to and maintain depressive symptoms.</p>
+<div class="collapsible hw-s12-collapsible"><button class="collapsible-trigger">Research Evidence</button><div class="collapsible-body">
+<p>Research on Beck&rsquo;s model asks two different questions. Studies of <strong>cognitive vulnerability</strong> test whether negative beliefs or thinking styles measured before an episode predict who later becomes depressed. Studies of <strong>concurrent association</strong> ask whether negative thinking is more common among people who are already depressed. The second kind of evidence is consistent with the model, but on its own it cannot show whether negative thinking contributed to the depression, resulted from it, or both.</p>
+
+<div class="hw-s12-research">
+<h4>Alloy et al. (2006): Does negative cognitive style predict later depression?</h4>
+<p><strong>Aim.</strong> To test whether negative cognitive styles predict the first onset and recurrence of depressive disorders, and whether any link is specific to depression.</p>
+<p><strong>Participants.</strong> The study followed 347 first-year university students who had no psychiatric disorder at the start. They were selected from a larger screening sample as high risk or low risk on the basis of their scores on two questionnaires: the Dysfunctional Attitudes Scale and the Cognitive Style Questionnaire. High-risk students scored in the highest quartile on both measures; low-risk students scored in the lowest quartile on both.</p>
+<p><strong>Method and procedure.</strong> This was a prospective study. The cognitive measures were completed first, and participants were then followed for two and a half years. Structured interviews were used to identify episodes of major depression, minor depression and hopelessness depression, as well as other disorders. Because cognitive style was measured before the follow-up, the design can show whether negative thinking predicted later depression rather than merely accompanying it.</p>
+<p><strong>Findings.</strong> High-risk participants had odds of major, minor and hopelessness depression that were 3.5 to 6.8 times greater than the odds for low-risk participants. Negative cognitive styles predicted both first onsets and recurrences of major depression and hopelessness depression. The groups did not differ in their rates of anxiety disorders that were not accompanied by depression, although high-risk participants were more likely to develop anxiety alongside depression.</p>
+<p><strong>Relevance to Beck&rsquo;s model.</strong> The findings are consistent with the idea that a negative cognitive style is a vulnerability factor that can precede depression, and the largely specific link to depression fits Beck&rsquo;s claim that negative schemas are particularly relevant to depression. The study measured dysfunctional attitudes and cognitive style, which are related to, but not identical with, Beck&rsquo;s concept of a schema.</p>
+<p><strong>Important methodological limitations.</strong> Participants were not randomly assigned to the high- and low-risk groups, so the design is correlational. The groups may differ in other unmeasured ways, such as earlier adversity, personality or social circumstances. The sample was limited to university students, and the measures relied on self-report questionnaires. The study therefore shows that negative cognitive style predicts later depression. It does not prove that negative thinking causes depression, or that changing that style would prevent the disorder.</p>
+</div>
+<h4 class="hw-s12-apply">Apply Your Understanding</h4>
+<p class="hw-s12-apply-note">Try to answer before revealing the model answer.</p>
+<div class="reveal"><div class="reveal-question">A researcher measures negative cognitive style and depressive symptoms in the same students at one point in time and finds a strong positive correlation. Explain why this result cannot establish that negative cognitive style is a vulnerability factor for depression. Then explain how Alloy et al.&rsquo;s (2006) design addresses this problem.</div><div class="reveal-answer"><div>A correlation measured at a single point in time cannot show which variable came first. Students who are already depressed may report more negative beliefs because of their current mood, so the association could reflect depression shaping thinking rather than negative cognitive style increasing the risk of depression. Alloy et al. (2006) measured cognitive style first, selected students who had no psychiatric disorder at the start, and then followed them for two and a half years. Because the cognitive assessment came before any depressive episode, the study can show that negative cognitive style predicted later onset. Even so, the design was not an experiment, so it does not prove causation.</div></div></div>
+
+<div class="hw-s12-research">
+<h4>Miranda et al. (1990): Does current mood change the beliefs people report?</h4>
+<p><strong>Aim.</strong> To test whether endorsement of dysfunctional beliefs depends on a person&rsquo;s current mood state, both in people who are currently depressed and in people who have recovered from depression.</p>
+<p><strong>Participants.</strong> Two studies were reported. The first included 47 depressed psychiatric patients. The second included 41 people who were not currently depressed: 14 who had experienced a depressive episode in the past and 27 who had never been depressed.</p>
+<p><strong>Method and procedure.</strong> In the first study, patients completed measures of dysfunctional beliefs while their mood fluctuated naturally over the day. This allowed the researchers to compare beliefs at times when mood was worst with beliefs at times when mood was best. The second study tested the same prediction in people who were not currently depressed: 14 who had experienced a depressive episode in the past and 27 who had never been depressed. The researchers examined whether reports of dysfunctional beliefs changed with mood state in these two groups.</p>
+<p><strong>Findings.</strong> In the first study, reports of dysfunctional beliefs varied significantly with diurnal mood fluctuations. Dysfunctional thinking increased when mood was worst and decreased when mood was best. In the second study, reports of dysfunctional beliefs varied with mood state in the 14 people who had previously been depressed, but not in the 27 who had never been depressed.</p>
+<p><strong>Relevance to Beck&rsquo;s model.</strong> The findings support two ideas in Beck&rsquo;s model. First, negative thinking is closely tied to current mood: when people feel worse, they endorse more negative beliefs, which helps explain why negative thinking is associated with existing depression. Second, mood-linked changes appeared only in people with a history of depression. This is consistent with the idea that a latent vulnerability, such as a negative schema, can be activated by low mood even after recovery. However, the study did not measure schemas directly, and the sample sizes were small.</p>
+<p><strong>Important methodological limitations.</strong> The samples were small, especially in the second study, and participants were not randomly assigned. The studies measured self-reported dysfunctional beliefs rather than schemas directly, and the design was correlational: it shows that mood and reported beliefs vary together, not that mood causes negative thinking. The second study also did not follow participants over time to see who became depressed again, so it does not show that mood-linked beliefs predict relapse.</p>
+</div>
+<h4 class="hw-s12-apply">Apply Your Understanding</h4>
+<p class="hw-s12-apply-note">Try to answer before revealing the model answer.</p>
+<div class="reveal"><div class="reveal-question">A cross-sectional study finds that adults currently diagnosed with depression score much higher on a measure of negative beliefs than adults who are not depressed. Using Miranda et al. (1990), explain why this finding should not be treated as proof that negative beliefs caused their depression.</div><div class="reveal-answer"><div>Miranda et al. (1990) found that reports of dysfunctional beliefs changed as mood changed: patients endorsed more negative beliefs when their mood was worst and fewer when their mood was best. People who are currently depressed are therefore likely to report more negative beliefs partly because they are in a low mood at the time of testing. A cross-sectional difference may reflect depression influencing thinking rather than thinking causing depression. The finding is consistent with Beck&rsquo;s model, but it cannot establish the direction of the relationship. Prospective or longitudinal evidence is needed to test whether negative thinking predicts later depression.</div></div></div>
+
+<p><strong>Supporting evidence.</strong> Gotlib and Joormann (2010) reviewed research showing that depression is associated with biased processing of negative information, including increased elaboration of negative material and difficulty disengaging from it. This supports the idea that biased processing helps maintain depression, although much of the evidence comes from people who are already depressed. Rueger and Malecki (2011) followed 497 middle school students prospectively and examined attributional style, stress and perceived parental support. Boys with a pessimistic attributional style and low or moderate parental support reported more depressive symptoms under high stress than boys with high support, while girls with a pessimistic attributional style and low or moderate support reported more depressive symptoms than girls with an optimistic style, regardless of stress level. Attributional style is related to, but not the same as, Beck&rsquo;s concept of a schema, and the study measured depressive symptoms rather than diagnosed episodes of MDD.</p>
 </div></div>
 
-<div class="collapsible"><button class="collapsible-trigger">How Could This Contribute to Depression?</button><div class="collapsible-body">
-<p>If Sofia repeatedly interprets setbacks as evidence that she is worthless, that the world is against her and that her future is hopeless, these interpretations may contribute to persistent low mood, hopelessness and withdrawal.</p>
-<p>Withdrawal can also reduce opportunities for positive experiences. For example, if Sofia stops studying, seeing friends or participating in activities because she expects failure, she may experience fewer events that challenge her negative beliefs.</p>
-<p>This helps explain how patterns of thinking and behavior may reinforce one another over time.</p>
-</div></div>
-
-<div class="collapsible"><button class="collapsible-trigger">What Is the Value of Beck&rsquo;s Model?</button><div class="collapsible-body">
-<p>Beck&rsquo;s model is valuable because it provides a clear psychological explanation for how patterns of interpretation may contribute to depression.</p>
-<p>It can help explain why two people experiencing a similar event may respond differently. The event itself does not automatically determine the emotional outcome; existing beliefs can influence how the event is interpreted.</p>
-<p>The model also has practical value. If negative interpretations contribute to depressive symptoms, psychologists can try to identify and change these patterns. This idea helped provide the theoretical basis for cognitive behavioral therapy (CBT).</p>
-<p>Research has also found associations between negative thinking patterns and depression, providing support for the idea that cognition is relevant to the disorder.</p>
-</div></div>
-
-<div class="collapsible"><button class="collapsible-trigger">What Can&rsquo;t the Model Tell Us?</button><div class="collapsible-body">
-<p>One limitation is that negative thinking and depression can influence each other.</p>
-<p>For example, negative schemas and automatic thoughts may contribute to the development or maintenance of depressive symptoms.</p>
-<p>But experiencing depression may also make negative thoughts more frequent.</p>
-<p>This makes causality difficult to establish. If negative thinking and depression occur together, we cannot automatically conclude that the thinking caused the disorder.</p>
-<p>Beck&rsquo;s model is therefore useful for understanding an important psychological process involved in depression, but it is not a complete explanation of every case. Biological vulnerability, stressful experiences and other factors may also contribute.</p>
-</div></div>
-
-<div class="collapsible"><button class="collapsible-trigger">Research Evidence</button><div class="collapsible-body">
-<p>Gotlib and Joormann (2010) reviewed extensive evidence that people with depression show biased attention towards negative stimuli, biased memory for negative events, and difficulty disengaging from negative material, supporting Beck&rsquo;s claim that biased processing maintains depression.</p>
-<p>Rueger and colleagues (2011) found that negative cognitive styles predicted depression in adolescents, supporting the idea that schemas can develop early and predispose individuals to depression when activated by stress.</p>
-</div></div>
-
-
-
-
-<div class="reveal"><div class="reveal-question">Sofia and Daniel both receive the same disappointing test result. Sofia thinks, &lsquo;I&rsquo;m useless and I&rsquo;ll never succeed,&rsquo; while Daniel thinks, &lsquo;I need to prepare differently next time.&rsquo; How would Beck&rsquo;s model explain why the same event might affect them differently?</div><div class="reveal-answer"><div>Beck&rsquo;s model proposes that underlying schemas influence how people interpret events. Sofia may have an existing negative schema about herself, so the disappointing grade activates automatic negative thoughts about herself and her future. Daniel interprets the same event as a specific problem that can be changed. The different interpretations could therefore contribute to different emotional responses even though the external event was the same.</div></div></div>
+<div class="reveal"><div class="reveal-question">Sofia&rsquo;s classmate receives the same disappointing grade but thinks, &lsquo;I didn&rsquo;t prepare well enough this time. I need to change how I study.&rsquo; How would Beck&rsquo;s model explain why the same result might affect them differently?</div><div class="reveal-answer"><div>Beck&rsquo;s model proposes that underlying schemas influence how people interpret events. Sofia already has a negative schema about herself, so the disappointing grade activates automatic negative thoughts about herself, her world and her future. Her classmate interprets the same result as a specific problem that can be changed. The different interpretations could therefore contribute to different emotional responses even though the external event was the same.</div></div></div>
 
 </div>
 
