@@ -158,6 +158,64 @@
 }
 
 </style>
+<style>
+    /* ===== Brain Development sequence (slides 2, 3, 5, 7, 9): local presentation ===== */
+    .hd-bd-lead { font-size: .93rem; line-height: 1.68; color: var(--text-secondary); margin: 0 0 .7rem; max-width: 82ch; }
+    .hd-bd-lead strong { color: var(--text); }
+    .hd-bd-sub { font-size: 1.05rem; font-weight: 700; color: var(--text); margin: 1.4rem 0 .5rem; line-height: 1.4; }
+    .hd-bd-table-wrap { overflow-x: auto; margin: .6rem 0 .9rem; }
+    .hd-bd-table { width: 100%; border-collapse: collapse; font-size: .88rem; line-height: 1.55; }
+    .hd-bd-table th, .hd-bd-table td { border: 1px solid var(--border); padding: .55rem .7rem; text-align: left; vertical-align: top; }
+    .hd-bd-table th { background: var(--primary-light); color: var(--text); font-weight: 700; }
+    .hd-bd-table td { color: var(--text-secondary); }
+    .hd-bd-table td strong { color: var(--text); }
+    .hd-bd-cards { display: grid; gap: .7rem; margin: .6rem 0 .9rem; }
+    .hd-bd-cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hd-bd-cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .hd-bd-card { background: var(--bg-secondary); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: var(--radius); padding: .8rem .95rem; }
+    .hd-bd-card h4 { font-size: .93rem; font-weight: 700; margin: 0 0 .4rem; color: var(--text); }
+    .hd-bd-card p { font-size: .87rem; line-height: 1.58; color: var(--text-secondary); margin: 0 0 .4rem; }
+    .hd-bd-card p:last-child { margin-bottom: 0; }
+    .hd-bd-label { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--primary); margin: 0 0 .1rem; }
+    .hd-bd-note { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .75rem .95rem; margin: .7rem 0 .9rem; }
+    .hd-bd-note p { font-size: .9rem; line-height: 1.62; color: var(--text); margin: 0; }
+    .hd-bd-figure { margin: .7rem 0 1rem; border: 1px solid var(--border); border-radius: var(--radius); padding: .75rem; background: #fff; overflow-x: auto; }
+    .hd-bd-figure svg { display: block; width: 100%; height: auto; min-width: 620px; }
+    .hd-bd-figcaption { font-size: .8rem; line-height: 1.5; color: var(--text-muted); margin: .5rem 0 0; }
+    .hd-bd-snapshot { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; margin: .6rem 0 .9rem; }
+    .hd-bd-snapshot > div { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .65rem .75rem; }
+    .hd-bd-snapshot span { display: block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--primary); margin-bottom: .2rem; }
+    .hd-bd-snapshot p { font-size: .84rem; line-height: 1.5; color: var(--text-secondary); margin: 0; }
+    .hd-bd-timeline { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; margin: .6rem 0 .9rem; }
+    .hd-bd-timeline > div { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .75rem .85rem; }
+    .hd-bd-timeline h4 { font-size: .9rem; font-weight: 700; color: var(--text); margin: 0 0 .35rem; }
+    .hd-bd-timeline p { font-size: .85rem; line-height: 1.55; color: var(--text-secondary); margin: 0; }
+    .hd-bd-network { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: .4rem; align-items: stretch; margin: .7rem 0 .5rem; }
+    .hd-bd-network > div { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .65rem .7rem; font-size: .84rem; line-height: 1.5; color: var(--text-secondary); }
+    .hd-bd-network > div strong { display: block; color: var(--text); font-size: .88rem; margin-bottom: .2rem; }
+    .hd-bd-network > span { align-self: center; color: var(--primary); font-weight: 700; font-size: 1rem; }
+    .hd-bd-app { background: var(--primary-light); border: 1px solid var(--primary); border-radius: var(--radius); padding: .9rem 1rem; margin: .9rem 0; }
+    .hd-bd-app h4 { font-size: .95rem; font-weight: 700; color: var(--text); margin: 0 0 .4rem; }
+    .hd-bd-app > p { font-size: .9rem; line-height: 1.62; color: var(--text); margin: 0 0 .55rem; }
+    .hd-bd-app .reveal { background: #fff; margin: .55rem 0 0; }
+    .hd-bd-app .reveal + p { margin-top: .9rem; }
+    .hd-bd-app .reveal-question { font-size: .88rem; line-height: 1.55; }
+    .hd-bd-app .reveal-answer div { font-size: .88rem; line-height: 1.62; color: var(--text-secondary); }
+    .hd-bd-evidence { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1rem; margin-top: 1rem; }
+    .hd-bd-evidence h4 { font-size: .95rem; font-weight: 700; margin: 0 0 .3rem; color: var(--text); }
+    .hd-bd-evidence > p { font-size: .85rem; color: var(--text-secondary); margin: 0 0 .7rem; }
+    .hd-bd-summary { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-top: 1rem; }
+    .hd-bd-summary h3 { font-size: 1rem; font-weight: 700; margin: 0 0 .5rem; color: var(--text); }
+    .hd-bd-summary ol { margin: 0; padding-left: 1.2rem; }
+    .hd-bd-summary li { font-size: .88rem; line-height: 1.6; color: var(--text-secondary); margin: 0 0 .3rem; }
+    @media (max-width: 760px) {
+      .hd-bd-cards-2, .hd-bd-cards-3, .hd-bd-snapshot, .hd-bd-timeline { grid-template-columns: 1fr; }
+      .hd-bd-network { grid-template-columns: 1fr; }
+      .hd-bd-network > span { text-align: center; transform: rotate(90deg); }
+      .hd-bd-figure svg { min-width: 560px; }
+      .hd-bd-figure::before { content: "Scroll sideways to view the full diagram"; display: block; font-size: .76rem; font-weight: 600; color: var(--text-muted); margin-bottom: .35rem; }
+    }
+    </style>
 </head>
 <body>
 
@@ -480,71 +538,506 @@
 </div>
 <div class="slide" data-slide="2" id="slide-2">
 <h2>What Does Development Mean?</h2>
-<p class="slide-intro">Key concepts for understanding psychological development.</p>
-<div class="collapsible"><button class="collapsible-trigger">Core Concepts</button><div class="collapsible-body"><ul><li><strong>Development:</strong> progressive changes in abilities, behaviour, and understanding over time<br><span style="font-size:.85rem;color:var(--text-muted);">Example: a toddler babbles single words, then builds two-word phrases, then full sentences with grammar &mdash; each stage building on the last.</span></li><li><strong>Maturation:</strong> biologically influenced developmental changes that create readiness for new abilities<br><span style="font-size:.85rem;color:var(--text-muted);">Example: changes in the nervous system, muscles and body help make sitting, standing and walking possible. Infants usually follow broadly similar developmental sequences, but the exact timing also varies with individual and environmental factors.</span></li><li><strong>Continuity:</strong> gradual, incremental change (like a plant growing taller)<br><span style="font-size:.85rem;color:var(--text-muted);">Example: vocabulary grows steadily month by month &mdash; each new word adds to the total without changing what a word IS.</span></li><li><strong>Qualitative change:</strong> real shifts in kind, not just amount<br><span style="font-size:.85rem;color:var(--text-muted);">Example: a preoperational child thinks flattening clay reduces its amount; a concrete-operational child knows it stays the same &mdash; different KIND of thinking.</span></li><li><strong>Individual differences:</strong> people develop at different rates and in different ways<br><span style="font-size:.85rem;color:var(--text-muted);">Example: one toddler walks at 10 months; another at 15 months &mdash; both within normal range, both walking equally well eventually.</span></li></ul></div></div><div class="collapsible"><button class="collapsible-trigger">Three Interacting Influences</button><div class="collapsible-body"><ul><li><strong>Biological:</strong> genetics, brain maturation, hormones, critical periods<br><span style="font-size:.85rem;color:var(--text-muted);">Example: genetic and hormonal processes strongly influence the timing of puberty, while factors such as nutrition, health and environment can also affect when development occurs. Culture then influences what adolescence and independence look like socially.</span></li><li><strong>Environmental:</strong> experiences, parenting, education, adversity<br><span style="font-size:.85rem;color:var(--text-muted);">Example: two identical twins raised apart develop different vocabularies depending on the language richness of their respective homes.</span></li><li><strong>Sociocultural:</strong> culture, language, social norms, peer groups<br><span style="font-size:.85rem;color:var(--text-muted);">Example: children raised in multigenerational households learn different social norms than those in nuclear families.</span></li></ul><p>Development usually reflects interaction rather than a simple nature-versus-nurture choice. Biological maturation can create readiness or constraints, while experience and sociocultural context influence how developmental potential is expressed.</p><p>The same biological potential leads to different outcomes depending on environment and culture.</p><div class="reveal"><div class="reveal-question">Quick check: a toddler raised bilingual reaches language milestones on the same timetable as monolingual toddlers, yet ends up with two languages. Split that outcome into maturation versus environment.</div><div class="reveal-answer"><div><strong>Maturation</strong> supplies the readiness timetable (brain areas for language prime on schedule). <strong>Environment</strong> fills in WHICH languages. Same biological window, different cultural input &mdash; interaction in one example.</div></div></div>
-<div class="reveal"><div class="reveal-question">A newborn walks earlier than another but talks later. Is that evidence AGAINST maturation timetables?</div><div class="reveal-answer"><div>No &mdash; individual differences sit comfortably within maturation: biological timetables set typical RANGES, not identical dates, and exact timing can also be influenced by individual and environmental factors. Different systems also mature on partly independent schedules.</div></div></div><div class="reveal"><div class="reveal-question">Which lens would you cite for: (a) puberty timing, (b) vocabulary size, (c) politeness norms?</div><div class="reveal-answer"><div>(a) Biological/maturation; (b) environmental/learning input; (c) sociocultural norms. Most real outcomes blend all three &mdash; which is why integration earns top marks.</div></div></div><div class="reveal"><div class="reveal-question">Two children begin walking at different ages. One student says, &ldquo;That proves walking is environmental rather than maturational.&rdquo; What is wrong with this conclusion?</div><div class="reveal-answer"><div>Individual differences in timing do not disprove maturation. Biological development creates the physical and neurological readiness for walking, but the exact timing can also be influenced by health, experience, opportunity for movement and other environmental factors. The strongest developmental explanation therefore considers interaction rather than treating biology and environment as competing explanations.</div></div></div></div></div><div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.5rem;color:var(--text);">Why definitions matter</h3><p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0;">IB answers reward precision: calling something &ldquo;maturation&rdquo; when it is learned (or vice-versa) changes which evidence you must cite.</p></div><div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>Development = psychological change across time.</li><li>Maturation = biologically influenced developmental change/readiness.</li><li>Continuous development = gradual quantitative change.</li><li>Qualitative change = change in the nature or organisation of thinking/behaviour.</li><li>Biological, environmental and sociocultural influences interact.</li><li>Individual differences mean developmental patterns are not identical for everyone.</li></ol></div><div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;"><h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check &mdash; core definitions</h4><p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Classify each claim before revealing.</p><div class="act-container" id="hd-ev-concepts"></div></div>
+<p class="slide-intro">What psychological development is, and how maturation, learning and context fit together.</p>
+
+<p class="hd-bd-lead">A 14-month-old can point to a dog, say a few words and take several steps before falling. A year later, the same child may run across a playground, ask questions and tell a short story about what happened at nursery. Psychologists describe these changes as <strong>development</strong>: relatively lasting changes in abilities, thinking and behaviour that occur across time. Development is not simply improvement. Children also lose some early abilities, such as infant reflexes, and development can involve decline after illness, injury or adversity.</p>
+
+<p class="hd-bd-lead">Several terms help psychologists describe these changes precisely. The table below gives working definitions and examples. The distinctions matter because they point to different explanations and different kinds of evidence.</p>
+
+<div class="hd-bd-table-wrap">
+<table class="hd-bd-table">
+<thead><tr><th>Term</th><th>Working definition</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><strong>Development</strong></td><td>Relatively lasting change in abilities, thinking or behaviour over time.</td><td>A child moves from single words to combining words into short sentences.</td></tr>
+<tr><td><strong>Maturation</strong></td><td>Biologically guided change that creates readiness for new abilities; it is influenced by both genetic and environmental factors.</td><td>Changes in balance, leg strength and motor control help walking become possible.</td></tr>
+<tr><td><strong>Continuous development</strong></td><td>Gradual, incremental change in amount or degree.</td><td>Vocabulary grows steadily as a child learns more words.</td></tr>
+<tr><td><strong>Qualitative change</strong></td><td>Change in the kind or organisation of thinking or behaviour, not just in amount.</td><td>A child who thought the amount of water changed when it was poured into a taller glass later understands that the amount is conserved.</td></tr>
+<tr><td><strong>Individual differences</strong></td><td>Variation between people in the rate, path or expression of development.</td><td>One child walks at 10 months and another at 15 months; both are within the usual range.</td></tr>
+</tbody>
+</table>
 </div>
+
+<h3 class="hd-bd-sub">Maturation is not the same as learning</h3>
+<p class="hd-bd-lead"><strong>Maturation</strong> refers to biologically guided changes that make new abilities possible. <strong>Learning</strong> refers to relatively lasting change produced by experience, practice or instruction. The two are not independent. A child needs maturational readiness to walk, but also needs opportunities to move, balance and practise. A child needs a developing auditory and language system to learn spoken language, but also needs to hear people speaking. Calling every change &ldquo;maturation&rdquo; hides the role of experience; calling every change &ldquo;learning&rdquo; hides the role of biological readiness.</p>
+
+<div class="hd-bd-note"><p>This distinction helps psychologists explain why some changes appear without explicit teaching and follow broadly similar sequences across cultures, while other changes vary with practice, input and context. It also cautions against assuming that a change will happen automatically because it is maturational, or that it can be produced by teaching at any age.</p></div>
+
+<h3 class="hd-bd-sub">Biological, environmental and sociocultural influences</h3>
+<p class="hd-bd-lead">Language development shows how these influences overlap. A baby is born with an auditory system and brain networks that are prepared to detect patterns in speech. In everyday interaction, caregivers and other people speak to the baby, respond to sounds and gestures, and model the language of their community. The baby&rsquo;s babbling and early words are shaped by those responses. By the time the child is learning to read, the same biological capacity, accumulated experience and cultural context are still working together.</p>
+
+<div class="hd-bd-cards hd-bd-cards-3">
+<div class="hd-bd-card"><h4>Biological</h4><p>Hearing, brain development and motor control for speech provide the biological basis for language. These capacities develop through an interaction between genetic factors and the child&rsquo;s environment, including prenatal and postnatal health.</p></div>
+<div class="hd-bd-card"><h4>Environmental</h4><p>The amount and quality of language a child hears matters. Responsive adults, conversation, stories and opportunities to practise give the child input to work with.</p></div>
+<div class="hd-bd-card"><h4>Sociocultural</h4><p>Culture shapes which language or languages a child learns, who speaks to infants, and what counts as appropriate communication in different settings.</p></div>
+</div>
+
+<p class="hd-bd-lead">These influences are not separate boxes. A child who is deaf and born to hearing parents, for example, may have a similar biological capacity for language to a hearing child but receive different input unless signed language is made available. A multilingual child may hear two languages from birth and develop both, while another child learns one language at home and another at school. The developmental outcome depends on how biological readiness, experience and cultural context come together, not on any one influence acting alone.</p>
+
+<div class="hd-bd-app">
+<h4>Apply Your Understanding</h4>
+<p>A 16-month-old has just started walking. Her parents have been encouraging her to hold their hands and practise across the living room. Her cousin walked at 11 months without any special encouragement. How would you use the distinction between maturation and learning to explain the difference, and why is it misleading to say that one child&rsquo;s walking is &ldquo;purely biological&rdquo; and the other&rsquo;s is &ldquo;purely learned&rdquo;?</p>
+<div class="reveal"><div class="reveal-question">Explain the contribution of readiness and practice, and evaluate the &ldquo;purely biological&rdquo; and &ldquo;purely learned&rdquo; labels.</div><div class="reveal-answer"><div><p>Maturation contributes to both children&rsquo;s readiness to walk: changes in balance, strength and motor control make walking possible. Practice and encouragement can also affect when a child first walks and how confident the child becomes. The cousin&rsquo;s earlier walking does not show that the first child lacks biological readiness, and the first child&rsquo;s practice does not show that walking is purely learned. Both children are developing within a broad typical range, and the difference is likely to reflect a combination of maturational timing, experience and individual variation.</p></div></div></div>
+</div>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>Development refers to relatively lasting psychological change across time, not only improvement.</li>
+<li>Maturation is biologically guided change that creates readiness; it is not the same as learning, and the two interact.</li>
+<li>Continuous development involves gradual quantitative change; qualitative change involves a shift in the kind or organisation of thinking or behaviour.</li>
+<li>Individual differences mean developmental patterns and timings vary between people.</li>
+<li>Biological, environmental and sociocultural influences overlap; language development shows how they work together.</li>
+</ol>
+</div>
+
+<div class="hd-bd-evidence">
+<h4>Evidence Check &mdash; core concepts</h4>
+<p>Classify each claim before revealing the feedback.</p>
+<div class="act-container" id="hd-ev-concepts"></div>
+</div>
+</div>
+
 <div class="slide" data-slide="3" id="slide-3">
 <h2>Brain Maturation</h2>
-<p class="slide-intro">How the brain changes during development &mdash; tested longitudinally.</p>
-<p>Brain maturation refers to biologically guided changes in the developing brain.</p>
-<p>Different neural systems mature at different rates. These changes can affect abilities such as attention, memory, emotional regulation and decision-making.</p>
-<p>However, maturation does not occur separately from experience. Development reflects an interaction between biological change and the environments in which the developing brain is used.</p>
-<div class="collapsible"><button class="collapsible-trigger">A Real-Life Example</button><div class="collapsible-body"><p>Imagine a young child and an adolescent are both asked to ignore distractions while completing a difficult task.</p><p>The adolescent may be better able to maintain attention, plan what to do and control an immediate response.</p><p>One reason is that brain systems involved in executive functions continue to mature across childhood and adolescence.</p><p>But age alone does not determine performance. Experience, sleep, stress, motivation, education and individual differences can also affect how well each person performs.</p><p>Brain maturation therefore helps explain developmental change without implying that behaviour is controlled by biology alone.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Different Systems, Different Timetables</button><div class="collapsible-body"><p>Brain development does not occur everywhere at the same rate.</p><p>Systems involved in basic sensory and motor functions tend to mature relatively early, while some networks involved in planning, inhibition and other executive functions continue developing for much longer.</p><p>This helps psychologists understand why some psychological abilities show different developmental trajectories.</p><p>However, a difference in brain maturation should not automatically be treated as the cause of every age-related behavioural difference. Behaviour also depends on learning, experience and context.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Giedd et al.: Tracking the Developing Brain</button><div class="collapsible-body"><p>Giedd and colleagues used repeated MRI scans to study how the brain changes across childhood and adolescence.</p><p>Their longitudinal research showed that brain development follows changing trajectories rather than simply increasing steadily in size. Different regions and tissues show different patterns of development over time.</p><p>This provides evidence that brain maturation is a prolonged and dynamic process.</p><p>A major strength of longitudinal research is that researchers can track developmental change over time rather than comparing only different age groups.</p><p>However, MRI shows patterns of brain structure; it does not by itself prove that a particular brain change caused a particular behaviour.</p></div></div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;"><h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check &mdash; Giedd et al. longitudinal MRI</h4><p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Decide what the design licenses.</p><div class="act-container" id="hd-ev-giedd"></div></div>
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>Brain maturation continues throughout childhood and adolescence; different regions and networks follow different developmental trajectories.</li><li>Sensory/motor systems generally develop earlier, while networks involved in complex executive control show more prolonged development.</li><li>Giedd et al. (1999) used longitudinal structural MRI and provided important evidence that brain structure continues changing across childhood and adolescence.</li><li>Grey- and white-matter development reflects processes including synaptic refinement and myelination; developmental change is NOT simply &ldquo;brain growth.&rdquo;</li><li>Longitudinal research measures within-person change but does not automatically establish causation.</li><li>Brain maturation may contribute to adolescent behaviour, but complex behaviour emerges from interacting biological, cognitive and sociocultural influences.</li></ol></div>
+<p class="slide-intro">How biologically guided brain changes contribute to developing abilities.</p>
+
+<p class="hd-bd-lead">Imagine a 6-year-old and a 16-year-old doing the same task: watching a screen and pressing a button whenever a particular shape appears, while ignoring distracting pictures. The adolescent may find it easier to keep attention on the target, hold the rule in mind and stop an impulsive response. One reason is that brain systems supporting these abilities continue to change across childhood and adolescence. Age is not the whole explanation, however. The older participant may also have more experience with similar tasks, more effective strategies, better sleep or stronger motivation. Brain maturation is one contribution among several.</p>
+
+<p class="hd-bd-lead"><strong>Brain maturation</strong> refers to biologically guided changes in the brain&rsquo;s structure and functioning that unfold with age and support developing abilities. It is not simply an increase in brain size. It includes changes in grey matter, white matter and the connections between regions, and it continues well beyond infancy.</p>
+
+<h3 class="hd-bd-sub">Executive functions</h3>
+<p class="hd-bd-lead"><strong>Executive functions</strong> are the mental processes that help people guide behaviour towards a goal. They include planning, maintaining attention, holding information in mind, inhibiting an immediate response and switching flexibly between rules. These functions depend on networks that include the prefrontal cortex and its connections with other regions. They support everyday activities such as following a recipe, waiting for a turn or revising a plan when something goes wrong.</p>
+
+<h3 class="hd-bd-sub">Different developmental timetables</h3>
+<p class="hd-bd-lead">Brain development does not happen everywhere at the same rate. Systems involved in basic sensory and motor functions tend to mature relatively early, which fits the infant&rsquo;s need to see, hear, move and explore. Networks involved in planning, inhibition and other executive functions develop over a more prolonged period. This is one reason why a young child may have well-developed visual perception while still finding it difficult to wait, plan ahead or resist a tempting distraction.</p>
+
+<div class="hd-bd-timeline">
+<div><h4>Relatively early</h4><p>Sensory and motor systems, such as those supporting vision, hearing and basic movement, show substantial development in infancy and early childhood.</p></div>
+<div><h4>More prolonged</h4><p>Association networks that integrate information across regions continue to develop through childhood and adolescence.</p></div>
+<div><h4>No universal finishing age</h4><p>Executive networks continue to change into adulthood, but the timing varies between people and between different aspects of control. There is no single age at which the brain is &ldquo;finished&rdquo;.</p></div>
 </div>
+
+<p class="hd-bd-lead">These timetables describe broad patterns, not fixed deadlines. A difference in brain maturation should not be treated as the automatic cause of every age-related difference in behaviour. Performance also depends on learning, experience, motivation, sleep, stress and the demands of the situation.</p>
+
+<h3 class="hd-bd-sub">Grey matter, white matter and myelination</h3>
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card"><h4>Grey matter</h4><p>Grey matter contains neuron cell bodies, dendrites and synapses. Developmental changes in grey matter volume are influenced by synaptic refinement and other processes, not just by the addition or loss of neurons.</p></div>
+<div class="hd-bd-card"><h4>White matter and myelination</h4><p>White matter consists mainly of axons covered by myelin, a fatty sheath that helps signals travel quickly and efficiently. Myelination continues during childhood and adolescence and contributes to faster communication between brain regions.</p></div>
+</div>
+
+<h3 class="hd-bd-sub">Giedd et al. (1999): tracking brain development</h3>
+<p class="hd-bd-lead">Giedd and colleagues investigated how brain structure changes across childhood and adolescence. Their aim was to map age-related changes in cortical grey matter and white matter rather than relying on a single snapshot of different age groups.</p>
+
+<div class="hd-bd-snapshot">
+<div><span>Participants</span><p>145 children and adolescents (89 males, 56 females), aged 4 to 22 years.</p></div>
+<div><span>Scans</span><p>243 structural MRI scans. The number of scans is larger than the number of participants because many participants were scanned more than once.</p></div>
+<div><span>Design</span><p>Longitudinal. Repeated scans allowed the researchers to track change within the same individuals over time.</p></div>
+<div><span>Measure</span><p>Structural MRI, analysed to estimate volumes of cortical grey matter and white matter.</p></div>
+</div>
+
+<p class="hd-bd-lead">White matter volume increased in an approximately linear way across the age range. Cortical grey matter followed a different pattern, and the pattern differed by lobe. Frontal and parietal grey matter increased before adolescence and then decreased, with peak values around age 12. Temporal lobe grey matter peaked later, around age 16. Occipital grey matter continued to increase through age 20.</p>
+
+<div class="hd-bd-table-wrap">
+<table class="hd-bd-table">
+<thead><tr><th>Region or tissue</th><th>Pattern reported by Giedd et al. (1999)</th></tr></thead>
+<tbody>
+<tr><td>White matter</td><td>Approximately linear increase across the age range studied.</td></tr>
+<tr><td>Frontal and parietal cortical grey matter</td><td>Increase before adolescence, then decrease; peak around age 12.</td></tr>
+<tr><td>Temporal cortical grey matter</td><td>Peak around age 16.</td></tr>
+<tr><td>Occipital cortical grey matter</td><td>Continued increase through age 20.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="hd-bd-lead">The study is important because it shows that brain maturation is prolonged and regionally uneven. Different parts of the cortex follow different trajectories, which is consistent with the idea that different abilities develop on different timetables. The longitudinal design is a major strength: by scanning the same participants repeatedly, the researchers could examine change over time rather than comparing separate age groups. The large number of scans and the wide age range also provide a detailed picture of the period studied.</p>
+
+<p class="hd-bd-lead">The findings have limits. Structural MRI measures properties of brain tissue indirectly; it does not count synapses or show what individual neurons are doing. The results describe group-level patterns, so they do not tell us exactly what is happening in one child&rsquo;s brain. The study also cannot establish that a particular change in brain structure caused a particular change in behaviour. To link brain development to behaviour, researchers need additional measures and designs.</p>
+
+<div class="hd-bd-app">
+<h4>Apply Your Understanding</h4>
+<p>A 13-year-old performs worse than a 19-year-old on a task that requires ignoring distractions. A teacher concludes, &ldquo;This proves that the 13-year-old&rsquo;s prefrontal cortex is immature.&rdquo; Using the Giedd et al. study and your knowledge of brain maturation, evaluate this conclusion.</p>
+<div class="reveal"><div class="reveal-question">What could explain the age difference besides prefrontal maturation, and what can structural MRI evidence actually support?</div><div class="reveal-answer"><div><p>Prefrontal maturation is a plausible contribution, because executive networks continue to develop through adolescence. However, the teacher&rsquo;s conclusion goes beyond the evidence. The two participants differ in age but may also differ in task experience, strategy, motivation, sleep, anxiety and familiarity with the testing situation. Giedd et al. described average changes in brain structure; their findings do not show that one adolescent&rsquo;s prefrontal cortex caused a particular performance difference. A stronger conclusion would say that prolonged prefrontal development may contribute to the age difference, while other factors also need to be considered.</p></div></div></div>
+</div>
+
+<div class="hd-bd-evidence">
+<h4>Evidence Check &mdash; Giedd et al. (1999)</h4>
+<p>Decide what the longitudinal design and structural MRI findings can support.</p>
+<div class="act-container" id="hd-ev-giedd"></div>
+</div>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>Brain maturation refers to biologically guided changes in brain structure and functioning that support developing abilities.</li>
+<li>Executive functions include planning, attention, inhibition and flexible control; they depend on networks that include the prefrontal cortex.</li>
+<li>Sensory and motor systems tend to mature earlier, while executive networks develop over a longer period; there is no single finishing age.</li>
+<li>Grey matter changes reflect synaptic refinement and other processes; white matter and myelination support faster communication between regions.</li>
+<li>Giedd et al. (1999) used longitudinal structural MRI with 145 participants and 243 scans, aged 4 to 22, and found regionally different grey-matter trajectories and an approximately linear increase in white matter.</li>
+<li>Structural MRI is indirect and cannot establish that a brain change caused a behavioural change.</li>
+</ol>
+</div>
+</div>
+
 <div class="slide activity-slide" data-slide="4" id="slide-4"><h2>Brain Development Processes</h2>
 <p class="slide-intro">Classify each description by the brain development process it describes.</p>
 <div class="act-container" id="hd-brain-classify"></div>
 </div>
 <div class="slide" data-slide="5" id="slide-5">
 <h2>Synaptogenesis &amp; Synaptic Pruning</h2>
-<p class="slide-intro">How the brain builds and refines its connections &mdash; counted synapse by synapse.</p>
-<p>During development, the brain forms large numbers of connections between neurons. The formation of these connections is called synaptogenesis.</p>
-<p>As development continues, some connections are strengthened while others are reduced or eliminated through synaptic pruning.</p>
-<p>These processes help neural networks become organised through the interaction of biological development and experience.</p>
-<div class="collapsible"><button class="collapsible-trigger">Why Would the Brain Remove Connections?</button><div class="collapsible-body"><p>More connections do not automatically mean a more effective brain.</p><p>Connections that are repeatedly used may be strengthened, while some that are used less may be reduced.</p><p>For example, repeated practice of a skill can strengthen the neural systems involved in performing it efficiently.</p><p>Pruning therefore should not be understood simply as &lsquo;losing brain cells.&rsquo; It is part of the organisation and refinement of developing neural networks.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Experience Matters</button><div class="collapsible-body"><p>Brain development is shaped partly by what neural systems are repeatedly required to do.</p><p>A child who repeatedly practises language, movement, music, problem-solving or social interaction is repeatedly activating particular networks.</p><p>This does not mean that experience can produce any developmental outcome at any time. Biological maturation and developmental timing also matter.</p><p>The important idea is that brain development reflects an interaction between maturation and experience.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Research Evidence</button><div class="collapsible-body"><p>Huttenlocher &amp; Dabholkar (1997) measured how synaptic density changes with age by examining human brain tissue at different points in development. They found that synaptic density in the visual cortex peaks within the first year of life and then falls as connections are pruned, while density in the prefrontal cortex peaks years later and prunes gradually through adolescence. Different regions therefore follow different developmental timetables.</p><p>This provides direct evidence that synaptic development and pruning follow organised developmental patterns &mdash; although these data cannot show how synaptic density causes particular behaviours.</p></div></div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;"><h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check &mdash; synaptic counting</h4><p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Interpret the density curves.</p><div class="act-container" id="hd-ev-huttenlocher"></div></div>
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>Synaptogenesis = formation/overproduction of synaptic connections.</li><li>Pruning = selective reduction/refinement of connections.</li><li>Development involves both biological regulation and experience-dependent neural activity.</li><li>Different cortical regions follow different developmental timelines.</li><li>Huttenlocher &amp; Dabholkar (1997) provide direct post-mortem anatomical evidence, but these data do not establish how synaptic density causes particular behaviours.</li></ol></div>
+<p class="slide-intro">How the developing brain builds connections and then refines them.</p>
+
+<p class="hd-bd-lead">A newborn can detect light and movement, but recognising a caregiver&rsquo;s face and reaching accurately for a toy take months. During that time, neurons in the visual and motor systems form large numbers of connections. Some connections carry useful signals and become stronger; others are weakened or eliminated. This combination of construction and refinement helps explain how a relatively undifferentiated nervous system becomes organised into networks that support perception, movement and learning.</p>
+
+<p class="hd-bd-lead">A <strong>neuron</strong> is a cell that receives, integrates and transmits information. A <strong>synapse</strong> is the junction where one neuron communicates with another. Synapses are not the same as neurons: a single neuron can form many synaptic connections, and pruning removes synapses rather than indiscriminately destroying neurons.</p>
+
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card"><h4>Neuron</h4><p>A nerve cell. Dendrites receive signals, the cell body integrates them, and the axon carries signals towards other cells.</p></div>
+<div class="hd-bd-card"><h4>Synapse</h4><p>The communication point between neurons. A synapse can be strengthened, weakened or eliminated without the neurons themselves being destroyed.</p></div>
 </div>
+
+<h3 class="hd-bd-sub">Synaptogenesis and synaptic pruning</h3>
+<p class="hd-bd-lead"><strong>Synaptogenesis</strong> is the formation of new synapses. In early development, the brain produces many more synapses than it will retain in adulthood. <strong>Synaptic pruning</strong> is the selective weakening or elimination of synapses. Pruning is not random damage: it is part of the process by which neural networks become more specialised and efficient. Both processes can occur at the same time in different regions or in different populations of synapses, so the overall number of synapses can rise in one period and fall in another.</p>
+
+<div class="hd-bd-figure">
+<svg viewBox="0 0 900 300" role="img" aria-label="Three-panel schematic of a neural network. Panel one shows a few neurons with a small number of synapses. Panel two shows the same neurons with many additional synapses formed. Panel three shows some connections strengthened and others weakened or eliminated." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect x="0" y="8" width="290" height="258" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="305" y="8" width="290" height="258" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="610" y="8" width="290" height="258" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+
+  <!-- Panel 1 -->
+  <text x="16" y="30" font-size="14" font-weight="700" fill="#1e293b">1. Initial network</text>
+  <text x="16" y="48" font-size="11.5" fill="#475569">A few synapses connect neurons.</text>
+  <g stroke="#1a56db" stroke-width="2" fill="none">
+    <line x1="75" y1="105" x2="58" y2="88"/><line x1="75" y1="105" x2="57" y2="113"/><line x1="75" y1="105" x2="88" y2="88"/><line x1="75" y1="105" x2="90" y2="112"/>
+    <line x1="210" y1="90" x2="193" y2="73"/><line x1="210" y1="90" x2="192" y2="98"/><line x1="210" y1="90" x2="225" y2="73"/><line x1="210" y1="90" x2="227" y2="95"/>
+    <line x1="140" y1="200" x2="123" y2="183"/><line x1="140" y1="200" x2="122" y2="208"/><line x1="140" y1="200" x2="155" y2="183"/><line x1="140" y1="200" x2="158" y2="205"/>
+  </g>
+  <circle cx="75" cy="105" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+  <circle cx="210" cy="90" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+  <circle cx="140" cy="200" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+  <line x1="88" y1="103" x2="197" y2="91" stroke="#0d9488" stroke-width="2"/>
+  <line x1="207" y1="103" x2="146" y2="189" stroke="#0d9488" stroke-width="2"/>
+  <circle cx="142" cy="97" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="177" cy="145" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="30" y="245" font-size="11" fill="#94a3b8">Neuron = blue circle; synapse = teal dot.</text>
+
+  <!-- Panel 2 -->
+  <g transform="translate(305,0)">
+    <text x="16" y="30" font-size="14" font-weight="700" fill="#1e293b">2. Synaptogenesis</text>
+    <text x="16" y="48" font-size="11.5" fill="#475569">Many more synapses form.</text>
+    <g stroke="#1a56db" stroke-width="2" fill="none">
+      <line x1="75" y1="105" x2="58" y2="88"/><line x1="75" y1="105" x2="57" y2="113"/><line x1="75" y1="105" x2="88" y2="88"/><line x1="75" y1="105" x2="90" y2="112"/>
+      <line x1="210" y1="90" x2="193" y2="73"/><line x1="210" y1="90" x2="192" y2="98"/><line x1="210" y1="90" x2="225" y2="73"/><line x1="210" y1="90" x2="227" y2="95"/>
+      <line x1="140" y1="200" x2="123" y2="183"/><line x1="140" y1="200" x2="122" y2="208"/><line x1="140" y1="200" x2="155" y2="183"/><line x1="140" y1="200" x2="158" y2="205"/>
+    </g>
+    <circle cx="28" cy="140" r="8" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="272" cy="140" r="8" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="260" cy="228" r="8" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="30" cy="228" r="8" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <line x1="36" y1="138" x2="62" y2="106" stroke="#0d9488" stroke-width="2"/>
+    <line x1="264" y1="138" x2="219" y2="97" stroke="#0d9488" stroke-width="2"/>
+    <line x1="253" y1="222" x2="153" y2="204" stroke="#0d9488" stroke-width="2"/>
+    <line x1="38" y1="222" x2="127" y2="204" stroke="#0d9488" stroke-width="2"/>
+    <circle cx="75" cy="105" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="210" cy="90" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="140" cy="200" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <line x1="88" y1="103" x2="197" y2="91" stroke="#0d9488" stroke-width="2"/>
+    <line x1="207" y1="103" x2="146" y2="189" stroke="#0d9488" stroke-width="2"/>
+    <line x1="131" y1="189" x2="84" y2="117" stroke="#0d9488" stroke-width="2"/>
+    <circle cx="50" cy="122" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="241" cy="117" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="203" cy="213" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="82" cy="213" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="142" cy="97" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="177" cy="145" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="108" cy="153" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="16" y="250" font-size="11" fill="#94a3b8">More synapses, more possible pathways.</text>
+  </g>
+
+  <!-- Panel 3 -->
+  <g transform="translate(610,0)">
+    <text x="16" y="30" font-size="14" font-weight="700" fill="#1e293b">3. Refinement</text>
+    <text x="16" y="48" font-size="11.5" fill="#475569">Active synapses strengthen;</text>
+    <text x="16" y="62" font-size="11.5" fill="#475569">others are weakened or eliminated.</text>
+    <g stroke="#1a56db" stroke-width="2" fill="none">
+      <line x1="75" y1="105" x2="58" y2="88"/><line x1="75" y1="105" x2="57" y2="113"/><line x1="75" y1="105" x2="88" y2="88"/><line x1="75" y1="105" x2="90" y2="112"/>
+      <line x1="210" y1="90" x2="193" y2="73"/><line x1="210" y1="90" x2="192" y2="98"/><line x1="210" y1="90" x2="225" y2="73"/><line x1="210" y1="90" x2="227" y2="95"/>
+      <line x1="140" y1="200" x2="123" y2="183"/><line x1="140" y1="200" x2="122" y2="208"/><line x1="140" y1="200" x2="155" y2="183"/><line x1="140" y1="200" x2="158" y2="205"/>
+    </g>
+    <circle cx="28" cy="140" r="8" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="272" cy="140" r="8" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="260" cy="228" r="8" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="30" cy="228" r="8" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <line x1="36" y1="138" x2="62" y2="106" stroke="#0d9488" stroke-width="2"/>
+    <circle cx="50" cy="122" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <line x1="264" y1="138" x2="219" y2="97" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="241" cy="117" r="4.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="253" y1="222" x2="181" y2="208" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="217" cy="215" r="4.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <circle cx="75" cy="105" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="210" cy="90" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <circle cx="140" cy="200" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+    <line x1="88" y1="103" x2="197" y2="91" stroke="#0d9488" stroke-width="5"/>
+    <line x1="207" y1="103" x2="146" y2="189" stroke="#0d9488" stroke-width="5"/>
+    <circle cx="142" cy="97" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="177" cy="145" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+    <line x1="131" y1="189" x2="84" y2="117" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="108" cy="153" r="4.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="16" y="250" font-size="11" fill="#94a3b8">Neurons remain; some synapses are removed.</text>
+  </g>
+
+  <!-- Legend -->
+  <line x1="20" y1="287" x2="50" y2="287" stroke="#0d9488" stroke-width="5"/>
+  <circle cx="35" cy="287" r="5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="58" y="291" font-size="11" fill="#475569">Strengthened synapse</text>
+  <line x1="220" y1="287" x2="250" y2="287" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="235" cy="287" r="4.5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="258" y="291" font-size="11" fill="#475569">Weakened or eliminated synapse</text>
+  <circle cx="520" cy="287" r="7" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
+  <text x="534" y="291" font-size="11" fill="#475569">Neuron (cell body)</text>
+</svg>
+<p class="hd-bd-figcaption">Simplified schematic of network refinement. The three panels show an initial network, the formation of additional synapses, and the selective strengthening or weakening of connections. Neurons remain present; pruning removes synapses, not whole neurons indiscriminately.</p>
+</div>
+
+<h3 class="hd-bd-sub">More synapses do not automatically mean a better network</h3>
+<p class="hd-bd-lead">A network&rsquo;s effectiveness depends on the organisation of its connections, not simply on their number. Useful connections need to be strengthened, inappropriate ones need to be weakened, and signals need to be coordinated across regions. Myelination also affects how quickly signals travel. A brain with a very dense but poorly organised set of connections would not necessarily process information more effectively than a brain with fewer, better-targeted connections.</p>
+
+<div class="hd-bd-table-wrap">
+<table class="hd-bd-table">
+<thead><tr><th>Process</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td><strong>Formation</strong></td><td>New synapses are created between neurons.</td></tr>
+<tr><td><strong>Strengthening</strong></td><td>Frequently active synapses become more effective; this can involve changes in the strength of transmission.</td></tr>
+<tr><td><strong>Weakening</strong></td><td>Some synapses become less effective, reducing their influence on the network.</td></tr>
+<tr><td><strong>Elimination</strong></td><td>Some synapses are removed altogether. This is pruning at the level of individual connections.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="hd-bd-lead">It is tempting to summarise pruning as &ldquo;use it or lose it&rdquo;. Neural activity does contribute to which synapses persist, but pruning is not only a consequence of disuse. Biological programmes, competition between synapses and developmental timing also matter, and some elimination occurs without being explained by simple disuse. The phrase captures part of the story, but it is too simple to describe the whole process.</p>
+
+<h3 class="hd-bd-sub">Huttenlocher and Dabholkar (1997): counting synapses across development</h3>
+<p class="hd-bd-lead">Huttenlocher and Dabholkar investigated whether synapse formation and elimination follow the same timetable in different cortical regions. They examined post-mortem human cortical tissue from prenatal development into adolescence and compared two areas: the auditory cortex (Heschl&rsquo;s gyrus) and the prefrontal cortex (middle frontal gyrus).</p>
+
+<p class="hd-bd-lead">The researchers counted synapses in defined volumes of tissue, giving an estimate of synaptic density at each age. This was a cross-sectional design: different individuals contributed tissue at different ages, so the researchers did not follow the same person over time. They could not watch individual synapses being eliminated. Instead, they inferred changes in synaptic density from tissue from different ages.</p>
+
+<div class="hd-bd-table-wrap">
+<table class="hd-bd-table">
+<thead><tr><th>Region</th><th>Reported pattern</th></tr></thead>
+<tbody>
+<tr><td>Auditory cortex (Heschl&rsquo;s gyrus)</td><td>Synaptic density increased rapidly after synapse formation began, peaked around 3 months after birth, and then declined. Net elimination was largely complete by about age 12.</td></tr>
+<tr><td>Prefrontal cortex (middle frontal gyrus)</td><td>The peak occurred later, after 15 months of age, and net elimination continued into mid-adolescence.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="hd-bd-lead">The study therefore found regional differences in the timing of synaptogenesis and pruning. Synapse formation occurred alongside dendritic and axonal growth and the myelination of subcortical white matter. The auditory cortex reached its peak and completed net elimination earlier than the middle frontal gyrus. This is consistent with the broader idea that sensory systems mature earlier than association and executive networks, although the study itself focused on two regions.</p>
+
+<p class="hd-bd-lead">A strength of the study is that it provides direct evidence from human cortical tissue across a wide developmental range, rather than relying only on animal models or indirect imaging. The regional comparison is also valuable: it shows that &ldquo;the brain&rdquo; does not follow a single timetable. The main limitations follow from the design. The tissue came from different individuals, so age-related differences may be influenced by differences between those individuals, their medical histories or the condition of the tissue. The number of synapses counted in a sample of tissue is an estimate of density, not a complete map of a person&rsquo;s brain. And the findings do not show that a particular change in synaptic density caused a particular change in behaviour.</p>
+
+<div class="hd-bd-app">
+<h4>Apply Your Understanding</h4>
+<p>A parent reads a headline: &ldquo;The teenage brain loses millions of synapses.&rdquo; She concludes that the adolescent brain is deteriorating. Using Huttenlocher and Dabholkar (1997) and the concept of synaptic pruning, evaluate this conclusion.</p>
+<div class="reveal"><div class="reveal-question">Explain what a decline in synaptic density represents and how far the study can support a conclusion about adolescent brain development.</div><div class="reveal-answer"><div><p>The headline describes a real pattern but misrepresents what it means. Huttenlocher and Dabholkar found that synaptic density in the middle frontal gyrus declined after its early peak and that net elimination continued into mid-adolescence. This decline is consistent with synaptic pruning, which is part of network refinement rather than deterioration. Pruning involves the selective weakening or elimination of some synapses, and it can contribute to more efficient processing. However, the study was cross-sectional and examined tissue from different individuals, so it cannot show how pruning affects any one adolescent&rsquo;s thinking or behaviour. The conclusion that the adolescent brain is simply deteriorating is not supported.</p></div></div></div>
+</div>
+
+<div class="hd-bd-evidence">
+<h4>Evidence Check &mdash; synaptic counting</h4>
+<p>Use the reported regional patterns to evaluate each statement.</p>
+<div class="act-container" id="hd-ev-huttenlocher"></div>
+</div>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>A neuron is a nerve cell; a synapse is a junction where neurons communicate.</li>
+<li>Synaptogenesis is the formation of new synapses; synaptic pruning is the selective weakening or elimination of synapses.</li>
+<li>Early development involves overproduction of synapses followed by refinement, but the two processes can overlap and more synapses do not automatically mean a better network.</li>
+<li>Formation, strengthening, weakening and elimination are related but distinct processes.</li>
+<li>Huttenlocher and Dabholkar (1997) studied post-mortem human tissue: auditory cortex density peaked around 3 months and net elimination was largely complete by about age 12; middle frontal gyrus peaked after 15 months and elimination continued into mid-adolescence.</li>
+<li>The study was cross-sectional, so it cannot track individual change or establish that synaptic density caused behaviour.</li>
+</ol>
+</div>
+</div>
+
 <div class="slide activity-slide" data-slide="6" id="slide-6"><h2>Synaptogenesis or Pruning?</h2>
 <p class="slide-intro">Classify each brain development process.</p>
 <div class="act-container" id="hd-synapse-classify"></div>
 </div>
 <div class="slide" data-slide="7" id="slide-7">
 <h2>The Developing Brain: Key Regions</h2>
-<p class="slide-intro">Brain regions whose development helps explain psychological change.</p>
-<div class="collapsible"><button class="collapsible-trigger">Prefrontal Cortex</button><div class="collapsible-body"><p>The prefrontal cortex forms part of <strong>networks involved in executive functions</strong> such as planning, inhibition, working memory and decision-making. These networks continue developing across adolescence and into young adulthood.<br><span style="font-size:.85rem;color:var(--text-muted);">Example: an adolescent can solve abstract maths problems yet sometimes struggle to weigh long-term consequences in a socially intense moment &mdash; the skill and the context are both part of the explanation.</span></p><p>The prefrontal cortex makes important contributions to executive control, but it does <strong>not</strong> single-handedly control behaviour.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Hippocampus</button><div class="collapsible-body"><p>The hippocampus is especially important for the <strong>formation and organisation of certain long-term memories</strong> and for spatial processing. It continues developing during childhood and adolescence and <strong>interacts with other brain regions</strong> during learning and memory.<br><span style="font-size:.85rem;color:var(--text-muted);">Example: healthy development of memory networks supports the gradual accumulation of knowledge across the school years.</span></p><p>Prolonged or severe stress has been associated with changes in hippocampal structure and memory-related functioning. Stress hormones such as cortisol are one possible mechanism, but human evidence does not justify saying that cortisol simply &ldquo;damages the hippocampus&rdquo; in every stressed child.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Amygdala</button><div class="collapsible-body"><p>The amygdala <strong>contributes to detecting and processing emotionally significant information</strong>, including potential threats and rewards. It interacts with prefrontal and other neural systems involved in interpreting and regulating emotional responses.<br><span style="font-size:.85rem;color:var(--text-muted);">Example: a critical text can quickly produce an emotional reaction, but evaluating whether the message was really meant as criticism involves wider networks.</span></p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">From Regions to Networks</button><div class="collapsible-body"><p>Brain regions do not work independently. For example, successful emotional regulation can involve communication between prefrontal regions, the amygdala and other neural systems. Memory similarly depends on interactions between the hippocampus and distributed cortical networks.</p><p><strong>Localisation helps identify important contributions of particular structures, but reducing a complex behaviour to one region is an example of biological reductionism.</strong></p><p>During adolescence, systems involved in emotion, reward and executive control follow different developmental trajectories. Their interaction may contribute to changes in emotional responding and risk-related decision-making, particularly in socially or emotionally intense situations.</p></div></div>
-<div class="reveal"><div class="reveal-question">A 15-year-old becomes extremely angry after receiving a critical message online. Someone explains, &ldquo;That happened because the teenager&rsquo;s amygdala is developed but the prefrontal cortex is not.&rdquo; Evaluate this explanation.</div><div class="reveal-answer"><div>The explanation identifies relevant neural systems but is too reductionist. Emotional processing and executive control involve interacting networks, and the prefrontal cortex is developing rather than simply &ldquo;undeveloped.&rdquo; The teenager&rsquo;s interpretation of the message, previous experiences, peer context, emotional arousal and individual differences may also influence the response. Brain maturation may contribute without being the sole cause.</div></div></div>
-<div class="reveal"><div class="reveal-question">A brain-imaging study finds that adolescents showing greater activity in a particular region also take more risks in a laboratory task. Can researchers conclude that activity in that region CAUSED the risk-taking?</div><div class="reveal-answer"><div>Not from an association alone. The neural measure and behaviour may be related, but correlation does not establish that one caused the other. Other neural systems, individual differences and situational factors may contribute.</div></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Evaluation</button><div class="collapsible-body"><p><strong>Strength:</strong> brain imaging and developmental neuroscience allow researchers to examine biological changes associated with psychological development.</p><p><strong>Limitation &mdash; Reductionism:</strong> complex behaviours cannot usually be explained by one brain structure.</p><p><strong>Limitation &mdash; Causality:</strong> associations between brain development and behaviour do not automatically demonstrate causation.</p><p><strong>Limitation &mdash; Individual differences:</strong> developmental patterns describe averages; individuals do not all mature at identical rates.</p></div></div>
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>Prefrontal regions contribute to executive-control networks.</li><li>The hippocampus is important for memory formation and spatial processing.</li><li>The amygdala contributes to processing emotionally significant information.</li><li>These structures work through interacting neural networks rather than independently.</li><li>Different neural systems follow different developmental trajectories.</li><li>Brain development can contribute to adolescent behaviour without determining it.</li><li>Avoid biological reductionism and unjustified causal claims.</li></ol></div>
+<p class="slide-intro">How prefrontal, hippocampal and amygdala networks contribute to behaviour.</p>
+
+<p class="hd-bd-lead">A 15-year-old is scrolling through messages when a friend sends a blunt reply: &ldquo;Fine. Don&rsquo;t bother coming.&rdquo; Within seconds she feels a surge of anger, remembers a previous argument, wonders whether the friendship is ending, and types a reply she may later regret. No single brain region produces that sequence. The amygdala contributes to the emotional significance of the message, the hippocampus brings related memories to mind, and the prefrontal cortex contributes to interpreting the message and regulating the response. Other systems support language, attention and arousal. Behaviour emerges from interacting networks, not from one structure acting alone.</p>
+
+<div class="hd-bd-figure">
+<svg viewBox="0 0 800 430" role="img" aria-label="Simplified lateral view of the brain with a cut-away window in the temporal lobe. The prefrontal cortex is shaded at the front, the amygdala is an almond-shaped structure near the front of the temporal lobe, and the hippocampus is a curved structure behind it." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- brainstem and cerebellum -->
+  <path d="M 452 326 L 470 406 L 497 406 L 490 322 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="525" cy="316" rx="58" ry="34" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <path d="M 480 306 Q 510 300 540 312 M 478 320 Q 512 314 548 326 M 488 334 Q 518 330 548 338" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- cerebrum -->
+  <path d="M 130 210 C 115 150 160 92 245 78 C 330 64 430 74 500 104 C 570 134 610 182 598 232 C 586 282 535 318 468 334 C 400 350 318 344 258 324 C 198 304 148 268 130 210 Z" fill="#f8fafc" stroke="#475569" stroke-width="2.5"/>
+  <!-- frontal region -->
+  <path d="M 130 210 C 120 160 155 112 216 88 C 236 106 248 140 246 178 C 238 212 214 238 180 248 C 155 242 140 228 130 210 Z" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+  <!-- faint sulci for orientation -->
+  <g fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round">
+    <path d="M 330 96 C 312 138 302 180 312 226"/>
+    <path d="M 405 108 C 428 150 434 195 420 240"/>
+    <path d="M 478 128 C 500 165 500 205 482 250"/>
+  </g>
+  <!-- temporal cut-away window -->
+  <ellipse cx="355" cy="270" rx="96" ry="48" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <!-- hippocampus -->
+  <path d="M 350 286 C 362 264 398 258 428 270 C 444 277 443 292 428 296 C 414 300 402 292 394 284" fill="none" stroke="#0d9488" stroke-width="14" stroke-linecap="round"/>
+  <!-- amygdala -->
+  <ellipse cx="324" cy="284" rx="15" ry="12" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <!-- labels and leader lines -->
+  <line x1="170" y1="68" x2="184" y2="140" stroke="#1e40af" stroke-width="1.8"/>
+  <circle cx="184" cy="140" r="3" fill="#1e40af"/>
+  <text x="22" y="62" font-size="15" font-weight="700" fill="#1e40af">Prefrontal cortex</text>
+  <text x="22" y="79" font-size="11.5" fill="#475569">outer surface at the front</text>
+  <line x1="300" y1="396" x2="322" y2="296" stroke="#b45309" stroke-width="1.8"/>
+  <circle cx="322" cy="296" r="3" fill="#b45309"/>
+  <text x="236" y="414" font-size="14" font-weight="700" fill="#b45309">Amygdala</text>
+  <line x1="395" y1="398" x2="404" y2="292" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="404" cy="292" r="3" fill="#0f766e"/>
+  <text x="362" y="414" font-size="14" font-weight="700" fill="#0f766e">Hippocampus</text>
+  <text x="624" y="300" font-size="11" fill="#64748b">Cut-away window:</text>
+  <text x="624" y="315" font-size="11" fill="#64748b">structures inside the</text>
+  <text x="624" y="330" font-size="11" fill="#64748b">temporal lobe</text>
+</svg>
+<p class="hd-bd-figcaption">Simplified lateral view with a cut-away window into the temporal lobe. The prefrontal cortex is on the outer surface at the front of the brain; the hippocampus and amygdala are internal structures. The diagram is not to scale.</p>
 </div>
+
+<h3 class="hd-bd-sub">Three regions and their contributions</h3>
+<div class="hd-bd-cards hd-bd-cards-3">
+<div class="hd-bd-card">
+<h4>Prefrontal cortex</h4>
+<p><span class="hd-bd-label">Location</span>Front part of the frontal lobes, behind the forehead.</p>
+<p><span class="hd-bd-label">Main functions</span>Executive functions: planning, working memory, inhibiting immediate responses and flexibly controlling behaviour.</p>
+<p><span class="hd-bd-label">Developmental relevance</span>Prefrontal networks show prolonged development through adolescence and into adulthood. This contributes to gradual improvements in planning and self-control, but it does not mean adolescents cannot make good decisions.</p>
+<p><span class="hd-bd-label">Example</span>Waiting before replying to an angry message, or considering how a decision will affect next week as well as today.</p>
+</div>
+<div class="hd-bd-card">
+<h4>Hippocampus</h4>
+<p><span class="hd-bd-label">Location</span>Medial temporal lobe, deep inside the brain.</p>
+<p><span class="hd-bd-label">Main functions</span>Formation and organisation of certain long-term memories, and spatial processing such as navigating and remembering locations.</p>
+<p><span class="hd-bd-label">Developmental relevance</span>Supports the development of memory and spatial abilities through childhood and adolescence. It interacts with wider cortical networks. Prolonged or severe stress has been associated with changes in hippocampal structure and function, but human evidence does not justify saying that cortisol simply &ldquo;damages the hippocampus&rdquo; in every stressed child.</p>
+<p><span class="hd-bd-label">Example</span>Remembering the route to a new school or where a previous conversation with a friend took place.</p>
+</div>
+<div class="hd-bd-card">
+<h4>Amygdala</h4>
+<p><span class="hd-bd-label">Location</span>Anterior medial temporal lobe, close to the hippocampus.</p>
+<p><span class="hd-bd-label">Main functions</span>Detecting and processing emotionally significant information, including potential threats and rewards, and learning about emotionally salient events.</p>
+<p><span class="hd-bd-label">Developmental relevance</span>It changes through childhood and adolescence and works through connections with the prefrontal cortex and other regions. Describing it as &ldquo;fully developed&rdquo; while other systems lag behind oversimplifies the evidence.</p>
+<p><span class="hd-bd-label">Example</span>Noticing a friend&rsquo;s sharp tone or a facial expression that seems threatening, and feeling alert or anxious before working out why.</p>
+</div>
+</div>
+
+<h3 class="hd-bd-sub">From regions to networks</h3>
+<p class="hd-bd-lead">Return to the blunt message. The amygdala may quickly register the message as socially threatening or important. The hippocampus may retrieve memories of earlier disagreements, which shape how the message is understood. The prefrontal cortex may generate alternative interpretations (&ldquo;she might be having a bad day&rdquo;) and help inhibit an impulsive reply. These processes interact rather than forming a fixed sequence. Emotional significance can influence what is remembered, memory can change how a message is interpreted, and prefrontal control can modulate emotional responding.</p>
+
+<div class="hd-bd-network">
+<div><strong>Amygdala</strong>Flags emotional significance</div><span>&#8596;</span>
+<div><strong>Hippocampus</strong>Retrieves related memories and context</div><span>&#8596;</span>
+<div><strong>Prefrontal cortex</strong>Interprets the situation and regulates the response</div>
+</div>
+<p class="hd-bd-lead">The arrows are bidirectional because the influence runs in both directions. The three structures are also connected with many other regions, including reward, language and attention networks. A full explanation of the teenager&rsquo;s reaction would include those systems, her previous experiences, the social meaning of the message and the context in which she read it.</p>
+
+<h3 class="hd-bd-sub">Evaluating region-based explanations</h3>
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card"><h4>Biological reductionism</h4><p>Complex behaviour such as emotional regulation or risk-taking cannot be explained by one brain region alone. Region-based explanations are useful starting points, but they become reductionist when they ignore interacting networks and psychological processes.</p></div>
+<div class="hd-bd-card"><h4>Correlation and causation</h4><p>A statistical association between brain activity or structure and behaviour does not show that the brain measure caused the behaviour. Both may be influenced by experience, arousal, task demands or other factors.</p></div>
+<div class="hd-bd-card"><h4>Individual differences</h4><p>Developmental patterns describe averages. People differ in the rate and pattern of brain development, and the same structure does not produce identical behaviour in everyone.</p></div>
+<div class="hd-bd-card"><h4>Environmental and social influences</h4><p>Sleep, stress, relationships, culture, expectations and opportunities shape how neural systems function. A complete explanation considers how biological and social influences interact over development.</p></div>
+</div>
+
+<div class="hd-bd-app">
+<h4>Apply Your Understanding</h4>
+<p>A 15-year-old becomes extremely angry after receiving a critical message online. Someone explains, &ldquo;That happened because the teenager&rsquo;s amygdala is developed but the prefrontal cortex is not.&rdquo; Evaluate this explanation.</p>
+<div class="reveal"><div class="reveal-question">Identify what the explanation gets right, then explain why it is too simple.</div><div class="reveal-answer"><div><p>The explanation identifies relevant systems: the amygdala contributes to emotional significance, and prefrontal networks involved in interpreting and regulating responses continue to develop through adolescence. However, it is too reductionist. The prefrontal cortex is developing rather than simply &ldquo;undeveloped&rdquo;, and the amygdala is not a fully formed emotional centre operating alone; both work within networks that change over development. The teenager&rsquo;s interpretation of the message, previous experiences of friendship, emotional arousal, sleep, peer context and individual differences may all influence her reaction. Brain development may contribute without being the sole cause.</p></div></div></div>
+<p>A brain-imaging study finds that adolescents who show greater activity in a particular region also take more risks in a laboratory task. Can the researchers conclude that activity in that region caused the risk-taking?</p>
+<div class="reveal"><div class="reveal-question">Explain what an association can and cannot establish.</div><div class="reveal-answer"><div><p>No. The finding is a correlation: adolescents with greater activity in that region also took more risks, but this does not show that the activity caused the risk-taking. Both could be influenced by another factor, such as how exciting the task felt, how the adolescent interpreted the situation, sleep or individual differences. The brain region may be part of a network involved in risk-taking without being the cause of the behaviour. A longitudinal design that tracks both activity and risk-taking over time, or a well-controlled intervention, could provide stronger evidence about direction, although neither would automatically establish a single cause.</p></div></div></div>
+</div>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>Prefrontal cortex: executive functions such as planning, working memory, inhibition and flexible control; its networks develop over a prolonged period.</li>
+<li>Hippocampus: formation and organisation of certain long-term memories and spatial processing; it interacts with wider cortical networks.</li>
+<li>Amygdala: detecting and processing emotionally significant information, including potential threats and rewards.</li>
+<li>These regions work through interacting networks; no single structure is exclusively responsible for complex behaviour.</li>
+<li>Brain development can contribute to adolescent behaviour without determining it; explanations must also consider experience, context and individual differences.</li>
+<li>Avoid biological reductionism and unjustified causal claims from correlational evidence.</li>
+</ol>
+</div>
+</div>
+
 <div class="slide activity-slide" data-slide="8" id="slide-8"><h2>Match the Brain Region</h2>
 <p class="slide-intro">Match each function or finding to the brain region it describes.</p>
 <div class="act-container" id="hd-regions-classify"></div>
 </div>
 <div class="slide" data-slide="9" id="slide-9">
 <h2>Neuroplasticity &amp; Development</h2>
-<p class="slide-intro">Why the developing brain is especially responsive to experience.</p>
-<p>Neuroplasticity is the brain&rsquo;s ability to change its organisation or functioning in response to experience.</p>
-<p>Plasticity is especially important during development because experience can strengthen, modify and reorganise developing neural networks.</p>
-<p>This helps explain how learning and environmental experience can contribute to developmental change.</p>
-<div class="collapsible"><button class="collapsible-trigger">A Real-Life Example</button><div class="collapsible-body"><p>Imagine a child learning to play the piano.</p><p>At first, coordinating both hands, reading music and controlling timing requires considerable effort.</p><p>With repeated practice, the neural systems involved are repeatedly activated and become more efficiently organised.</p><p>The child&rsquo;s improving performance is therefore not simply the result of &lsquo;getting older.&rsquo; Experience is contributing to changes in the systems supporting the skill.</p><p>This illustrates the developmental importance of neuroplasticity: experience can contribute to changes in how the brain functions.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Two Ways Experience Can Matter</button><div class="collapsible-body"><p>Psychologists sometimes distinguish between two ways experience can influence development.</p><p><strong>Experience-expectant plasticity</strong> involves experiences that developing brains normally expect to receive, such as visual input, language exposure and ordinary social interaction.</p><p><strong>Experience-dependent plasticity</strong> involves changes associated with experiences that differ between individuals, such as learning a musical instrument or developing a specialised skill.</p><p>This distinction helps explain why some experiences are important for typical development while other experiences contribute to individual differences.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Rosenzweig et al.: Experience Can Change the Brain</button><div class="collapsible-body"><p>Rosenzweig, Bennett and Diamond randomly assigned young rats to housing conditions that differed in the amount of stimulation available.</p><p>Rats in enriched environments were housed in groups with toys and other opportunities for exploration and activity, while rats in less stimulating environments were housed individually with little opportunity for social interaction, exploration or play.</p><p>After the housing period, measurable brain differences were found: animals in the enriched conditions developed heavier, thicker cortex than animals in the less stimulating conditions.</p><p>These measurable differences provide evidence that experience can contribute to biological change in the brain.</p><p>Animal research provides controlled evidence that experience can influence brain development, but findings from rats cannot simply be assumed to describe complex human development in exactly the same way.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Does Plasticity Mean the Brain Can Change Without Limits?</button><div class="collapsible-body"><p>No.</p><p>Neuroplasticity means that experience can change the developing brain; it does not mean that every experience has the same effect at every age.</p><p>Some neural systems are particularly responsive to particular kinds of experience during certain periods of development.</p><p>This leads to an important question: does the timing of experience matter?</p></div></div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;"><h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check &mdash; Rosenzweig enriched-vs-impoverished</h4><p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Cause, generalisability, magnitude.</p><div class="act-container" id="hd-ev-plastic"></div></div>
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>Neuroplasticity = capacity for neural change.</li><li>Experience-expectant plasticity involves common developmental input; experience-dependent plasticity reflects individual experience.</li><li>Plasticity occurs across the lifespan but varies with developmental timing and neural system.</li><li>Rosenzweig et al. provides experimental animal evidence that environmental conditions can alter brain development.</li><li>Random assignment strengthens causal inference but does not magically eliminate every difference.</li><li>Animal evidence gives stronger experimental control but requires caution when generalising to humans.</li><li>Plasticity means responsiveness &mdash; NOT unlimited change or guaranteed recovery.</li></ol></div>
+<p class="slide-intro">How experience contributes to changes in the developing brain.</p>
+
+<p class="hd-bd-lead">A child learning the piano begins by coordinating two hands, reading notes and keeping time. It feels clumsy and effortful. After months of practice, the same piece feels smoother and the child can pay attention to expression rather than every finger movement. Psychologists describe the underlying capacity as <strong>neuroplasticity</strong>: the nervous system&rsquo;s capacity to change its organisation or functioning in response to experience and other influences. The piano example illustrates the concept, but improved performance is not direct evidence of a measured change in the brain. To demonstrate neural change, researchers need to measure the brain before and after experience.</p>
+
+<p class="hd-bd-lead">Plasticity is especially important during development because experience can strengthen, modify and reorganise developing neural networks. It continues across the lifespan, but its scope and effects vary with the neural system, the timing of experience and the individual&rsquo;s history.</p>
+
+<h3 class="hd-bd-sub">Two ways experience contributes</h3>
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card"><h4>Experience-expectant plasticity</h4><p>Developing systems respond to environmental inputs that are typically available during development, such as visual input or exposure to spoken language. The system is prepared to use information that most infants encounter.</p><p><em>Example:</em> the visual system uses patterned light to refine connections involved in seeing.</p></div>
+<div class="hd-bd-card"><h4>Experience-dependent plasticity</h4><p>Neural changes are tied to particular experiences or learning opportunities that vary between individuals, such as learning a musical instrument or a specialised skill.</p><p><em>Example:</em> piano practice may change the organisation of sensorimotor networks supporting the skill.</p></div>
 </div>
+
+<p class="hd-bd-lead">The distinction is a useful way to think about different kinds of developmental input, not a claim that there are two completely separate biological mechanisms. Both involve activity-dependent changes in neural connections, and both interact with biological maturation.</p>
+
+<h3 class="hd-bd-sub">Rosenzweig et al. (1962): environmental complexity and the brain</h3>
+<p class="hd-bd-lead">Rosenzweig and colleagues investigated whether living in a more complex, stimulating environment produces measurable changes in the brain. They used 84 male rats from four strains, organised into 42 littermate pairs. At weaning, around 25 days after birth, one rat from each pair was randomly assigned to an enriched condition and the other to an isolated condition.</p>
+
+<div class="hd-bd-snapshot">
+<div><span>Animals</span><p>84 male rats from four strains (S1, S3, K and RCH), arranged as 42 littermate pairs.</p></div>
+<div><span>Design</span><p>One rat from each pair was randomly assigned to the enriched condition; its littermate went to the isolated condition.</p></div>
+<div><span>Enriched condition</span><p>Groups of ten in a large cage with toys, daily handling, daily exploration of a maze and some formal training.</p></div>
+<div><span>Isolated condition</span><p>Individual cages, reduced lighting, no contact with other rats, minimal handling and no exploration or training.</p></div>
+</div>
+
+<p class="hd-bd-lead">Both groups had free access to food and water. The animals remained in their conditions until they were sacrificed at about 105 days of age, roughly 80 days after weaning. The researchers then dissected the brains, weighed cortical and subcortical tissue, and measured cholinesterase activity.</p>
+
+<p class="hd-bd-lead">The enriched animals had cerebral cortex that was about 4% heavier than their isolated littermates. The difference was statistically significant for sensory cortex, total dorsal cortex and total cortex. Subcortical weights were slightly lower in the enriched animals, and total brain weight differed by less than 1%. The groups also differed in cholinesterase activity. The design supports a causal conclusion that the housing conditions produced measurable anatomical and chemical differences, although it cannot identify which part of the enriched environment was responsible.</p>
+
+<p class="hd-bd-lead">Random assignment and the use of littermate pairs strengthen causal inference: the two groups were created by the researchers rather than differing because of pre-existing characteristics. The controlled housing conditions and direct tissue measures are further strengths. The study also has important limitations. The enriched and isolated conditions differed in several ways at once, including social contact, physical stimulation, handling, training and lighting, so the experiment cannot isolate which ingredient produced the changes. The animals were rats, so the findings cannot simply be transferred to complex human psychological development. The procedures reflect the animal-research standards of the early 1960s; contemporary research would require explicit ethical justification and welfare safeguards. The results also do not show that the same magnitude of change would occur in children exposed to a richer environment.</p>
+
+<div class="hd-bd-app">
+<h4>Apply Your Understanding</h4>
+<p>A school advertises &ldquo;brain training&rdquo; sessions and claims that, because the brain is plastic, every child will benefit equally and improve in all subjects. Using Rosenzweig et al. (1962) and the concept of neuroplasticity, evaluate this claim.</p>
+<div class="reveal"><div class="reveal-question">Consider what the animal evidence shows, what it does not show, and why individual outcomes may differ.</div><div class="reveal-answer"><div><p>Neuroplasticity means that experience can change neural organisation, so it is plausible that structured learning activities could have some effect. However, the claim goes well beyond the evidence. Rosenzweig et al. found that enriched housing was followed by measurable brain differences in rats, but the enriched condition differed from isolation in several ways, including social contact, exploration, handling and training. The study cannot identify which component mattered, and it did not measure school achievement or transfer to other subjects. Rats are not humans, and the findings do not show that every child would benefit equally. Plasticity varies with the task, the child&rsquo;s prior knowledge, motivation, age and the quality of instruction, so a universal claim about all subjects is not justified.</p></div></div></div>
+</div>
+
+<div class="hd-bd-evidence">
+<h4>Evidence Check &mdash; enriched housing</h4>
+<p>Use the design and findings to evaluate each claim.</p>
+<div class="act-container" id="hd-ev-plastic"></div>
+</div>
+
+<h3 class="hd-bd-sub">The limits of neuroplasticity</h3>
+<p class="hd-bd-lead">Neuroplasticity does not mean that the brain can change without limits or recover fully from every injury or deprivation. Plasticity varies with age, neural system and the type of experience. Some systems are especially responsive during particular developmental periods, and the effects of experience are not always reversible. The next page examines critical and sensitive periods, which help explain why the timing of experience matters.</p>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>Neuroplasticity is the nervous system&rsquo;s capacity to change its organisation or functioning in response to experience and other influences.</li>
+<li>Improved performance illustrates plasticity but is not direct evidence of a measured neural change.</li>
+<li>Experience-expectant and experience-dependent plasticity are useful distinctions, not completely separate biological mechanisms.</li>
+<li>Rosenzweig et al. (1962) used 84 male rats in 42 littermate pairs, randomly assigning one of each pair to enriched or isolated housing for about 80 days; enriched rats had about 4% heavier cortex.</li>
+<li>The conditions differed in several ways, and animal findings cannot simply be generalised to complex human development.</li>
+<li>Plasticity is not unlimited and does not guarantee recovery; timing and the neural system matter.</li>
+</ol>
+</div>
+</div>
+
 <div class="slide activity-slide" data-slide="10" id="slide-10"><h2>Brain Development: Key Processes</h2>
 <p class="slide-intro">Complete the key processes of brain development.</p>
 <div class="act-container" id="hd-brain-fill"></div>
@@ -3031,8 +3524,8 @@
     type: 'fill-blank',
     title: 'Brain Development: Key Processes',
     subtitle: 'Complete the definitions of brain development processes.',
-    hints: ['Synaptogenesis is the formation of new connections.','Pruning removes unused connections.','Myelination speeds up neural transmission.'],
-    passage: 'During brain development, ___BLANK_0___ refers to the formation of new synaptic connections between neurons, increasing the complexity of neural networks. ___BLANK_1___ is the process by which unused synaptic connections are eliminated, making neural pathways more efficient. ___BLANK_2___ is the formation of a myelin sheath around axons, which increases the speed of neural transmission.',
+    hints: ['Synaptogenesis is the formation of new synapses.','Pruning weakens or eliminates some synapses as networks are refined.','Myelination speeds up neural transmission.'],
+    passage: 'During brain development, ___BLANK_0___ refers to the formation of new synaptic connections between neurons, increasing the complexity of neural networks. ___BLANK_1___ is the process by which some synaptic connections are weakened or eliminated, making neural pathways more efficient. ___BLANK_2___ is the formation of a myelin sheath around axons, which increases the speed of neural transmission.',
     blanks: [
       { options: ['Synaptogenesis', 'Pruning', 'Myelination', 'Lateralisation'], answer: 'Synaptogenesis' },
       { options: ['Pruning', 'Synaptogenesis', 'Neurogenesis', 'Dendritic branching'], answer: 'Pruning' },
@@ -3222,15 +3715,15 @@
       type: 'classification',
       title: 'Synaptogenesis or Pruning?',
       subtitle: 'Classify each brain development process.',
-      hints: ['Synaptogenesis builds connections; pruning eliminates unused ones.','Some descriptions involve both processes working in sequence.'],
+      hints: ['Synaptogenesis forms new synapses; pruning weakens or eliminates some synapses.','Some descriptions involve both processes working together.','Pruning is selective refinement, not indiscriminate neuron loss.'],
       bins: [ { label: 'Synaptogenesis' }, { label: 'Synaptic Pruning' }, { label: 'Both' } ],
       items: [
-        { id: 'b1', text: 'A newborn forms millions of new neural connections per second in the first years of life', bin: 0 },
-        { id: 'b2', text: 'Unused neural connections are removed during adolescence', bin: 1 },
-        { id: 'b3', text: 'The brain overproduces synapses in early childhood, then removes unused ones', bin: 2 },
-        { id: 'b4', text: 'Experience strengthens certain neural pathways through repeated activation', bin: 0 },
-        { id: 'b5', text: 'The prefrontal cortex loses grey matter during the teenage years', bin: 1 },
-        { id: 'b6', text: 'Early childhood enrichment leads to denser neural networks', bin: 0 }
+        { id: 'b1', text: 'Large numbers of new synapses form during early development, producing denser networks than in adulthood', bin: 0 },
+        { id: 'b2', text: 'Some synapses are weakened or eliminated during childhood and adolescence as networks are refined', bin: 1 },
+        { id: 'b3', text: 'The brain overproduces synapses in early development and later removes some of them', bin: 2 },
+        { id: 'b4', text: 'New synapses form in some circuits while existing synapses in other circuits are pruned', bin: 2 },
+        { id: 'b5', text: 'Grey-matter volume in prefrontal regions tends to decline during adolescence, consistent with synaptic refinement', bin: 1 },
+        { id: 'b6', text: 'Experience contributes to the selective elimination of some synapses while useful connections are retained', bin: 1 }
       ]
     });
 
@@ -3441,48 +3934,66 @@
       type: 'classification',
       title: 'Brain Development Processes',
       subtitle: 'Classify each description by the brain development process it describes.',
-      hints: ['Myelination concerns speed of neural transmission.','Synaptogenesis builds connections; pruning removes them.','Experience determines which connections survive pruning.'],
+      hints: ['Myelination concerns the speed of neural transmission.','Synaptogenesis builds synapses; pruning refines networks.','Pruning is not indiscriminate neuron destruction.'],
       bins: [ { label: 'Myelination' }, { label: 'Synaptogenesis' }, { label: 'Synaptic Pruning' } ],
       items: [
-        { id: 'b1', text: 'Formation of vast numbers of new synaptic connections during early development', bin: 1 },
-        { id: 'b2', text: 'Elimination of rarely used connections so networks become more efficient', bin: 2 },
+        { id: 'b1', text: 'Formation of large numbers of new synaptic connections during early development', bin: 1 },
+        { id: 'b2', text: 'Selective weakening or elimination of some synapses as neural networks are refined', bin: 2 },
         { id: 'b3', text: 'Formation of a fatty sheath around axons that speeds up neural transmission', bin: 0 },
-        { id: 'b4', text: 'Explains why processing speed and reaction time keep improving into the mid-20s', bin: 0 },
-        { id: 'b5', text: "'Use it or lose it' - circuits activated by experience are kept, the rest are removed", bin: 2 },
-        { id: 'b6', text: 'Produces a huge overproduction of connections in infancy, far more than the adult brain keeps', bin: 1 }
+        { id: 'b4', text: 'Myelin formation contributes to faster neural transmission and more efficient processing', bin: 0 },
+        { id: 'b5', text: 'Some synapses are weakened or eliminated while neural activity contributes to which connections persist', bin: 2 },
+        { id: 'b6', text: 'Early development involves a large overproduction of synapses, more than the adult brain retains', bin: 1 }
       ]
     });
 
   initActivity('hd-ev-giedd', {
     type: 'conclude',
     title: 'Evidence Check: Giedd et al. (1999)',
-    subtitle: 'What does repeated-MRI mapping license?',
-    hints: ['Base answers on the study just taught.','Watch for causality and generalisability traps.','One number beats three adjectives.'],
+    subtitle: 'What do repeated structural MRI scans support?',
+    hints: ['Base answers on the findings actually reported.','Structural MRI measures brain tissue indirectly.','A longitudinal design tracks change within the same people.'],
     questions: [
-      { label: 'Repeated scans of the SAME ~145 children show prefrontal grey matter thinning into the early twenties. Justified conclusion?', options: ['Prefrontal development continues into the early twenties in typical brains','Thin prefrontal cortex causes risky teenage behaviour','Scanners measure thinking directly'], correct: 1, feedback: 'Longitudinal within-person tracking maps the timeline; linking thickness to behaviour requires additional measures.' },
-      { label: 'Cross-sectional alternative: scan 100 different 5-year-olds and 100 different 19-year-olds once each. Main weakness vs Giedd?', options: ['Cheaper','Cannot separate developmental change from cohort differences between the two groups','MRI is unsafe for children'], correct: 1, feedback: 'Between-group snapshots mix age with generation effects; longitudinal design avoids that confound.' }
+      { label: 'Giedd et al. (1999) scanned 145 participants aged 4 to 22, some more than once. Which conclusion is best supported?',
+        options: ['Cortical grey matter followed different trajectories in different lobes, while white matter increased approximately linearly','Prefrontal thinning caused risky teenage behaviour','The scans directly measured synapse numbers'],
+        correct: 0,
+        feedback: 'The study described regional grey-matter trajectories and a linear increase in white matter; it did not count synapses or test causal effects on behaviour.' },
+      { label: 'A cross-sectional alternative would scan 100 different 5-year-olds and 100 different 19-year-olds once each. What is its main weakness compared with Giedd et al.?',
+        options: ['It would be cheaper','It cannot separate age-related change from differences between the two age groups','MRI is unsafe for children'],
+        correct: 1,
+        feedback: 'Between-group snapshots mix age with cohort and individual differences; the longitudinal design tracks change within the same participants.' }
     ]
   });
 
   initActivity('hd-ev-huttenlocher', {
     type: 'conclude',
     title: 'Evidence Check: Synaptic Counting',
-    subtitle: 'Read the density curves.',
-    hints: ['Base answers on the study just taught.','Watch for causality and generalisability traps.','One number beats three adjectives.'],
+    subtitle: 'Interpret the regional patterns.',
+    hints: ['Base answers on the study just taught.','The study compared auditory and prefrontal regions.','Density counts do not establish causal effects on behaviour.'],
     questions: [
-      { label: 'Visual-cortex density peaks near 150% of adult levels in infancy, then falls. What process does the fall represent?', options: ['Damage from learning','Experience-driven pruning retaining used circuits and eliminating unused ones','Cell death from overcrowding'], correct: 1, feedback: 'Blooming provides surplus; pruning sculpts it &mdash; use-it-or-lose-it at cellular scale.' },
-      { label: 'Prefrontal peaks arrive years after visual peaks. Best exam implication?', options: ['Prefrontal regions are unimportant','Region-specific timing explains why higher-order functions (planning) mature latest &mdash; matching behavioural timelines','Counting errors occurred'], correct: 1, feedback: 'Regional schedules align with functional milestones &mdash; anatomy and behaviour converging.' }
+      { label: 'In Huttenlocher and Dabholkar (1997), synaptic density in the auditory cortex peaked around 3 months after birth and then declined. What does the decline most plausibly represent?',
+        options: ['Damage caused by learning','Selective weakening and elimination of synapses as the network is refined','Death of most cortical neurons'],
+        correct: 1,
+        feedback: 'A decline in synaptic density is consistent with synaptic pruning, which refines networks. It is not indiscriminate neuron destruction.' },
+      { label: 'The study compared the auditory cortex with the middle frontal gyrus. What is the main implication?',
+        options: ['Both regions followed identical timetables','Different cortical regions followed different timetables, with prefrontal refinement continuing later','The study focused on the visual cortex'],
+        correct: 1,
+        feedback: 'The auditory cortex peaked around 3 months and net elimination was largely complete by about age 12; the middle frontal gyrus peaked after 15 months and elimination continued into mid-adolescence.' }
     ]
   });
 
   initActivity('hd-ev-plastic', {
     type: 'conclude',
-    title: 'Evidence Check: Enriched Rats',
+    title: 'Evidence Check: Enriched Housing',
     subtitle: 'Causal claims from the cage.',
-    hints: ['Base answers on the study just taught.','Watch for causality and generalisability traps.','One number beats three adjectives.'],
+    hints: ['Rosenzweig et al. (1962) used 42 littermate pairs.','Enriched and isolated conditions differed in several ways.','Animal findings require cautious generalisation to humans.'],
     questions: [
-      { label: 'Random assignment to enriched vs impoverished housing produced thicker cortex. Why is this CAUSAL?', options: ['Rats are simple organisms','Manipulation + random assignment isolate environment as the differing factor','Cortices were weighed twice'], correct: 1, feedback: 'Only experiments combine manipulation with controlled comparison; surveys cannot.' },
-      { label: 'Applying the finding to classroom design, the cautious wording is:', options: ['Enrichment guarantees genius','Stimulation appears to support cortical development in rats &mdash; human analogue plausible but unproven at these magnitudes','Ignore animal data entirely'], correct: 1, feedback: 'Principle transfers; exact magnitudes and mechanisms require human research.' }
+      { label: 'Rosenzweig et al. (1962) randomly assigned one rat from each littermate pair to enriched housing and the other to isolated housing. Why does this strengthen causal inference?',
+        options: ['Rats are simple organisms','Manipulation plus random assignment reduce pre-existing differences between the conditions','Cortices were weighed twice'],
+        correct: 1,
+        feedback: 'Random assignment and littermate pairs make the groups comparable before the manipulation, so differences can be attributed to the housing conditions rather than pre-existing characteristics.' },
+      { label: 'Enriched rats had cortex about 4% heavier than isolated littermates. Which application to education is most cautious?',
+        options: ['Enrichment guarantees genius','Environmental stimulation produced measurable cortical differences in rats, but the size and mechanism of effects in human learning are uncertain','Animal data should be ignored entirely'],
+        correct: 1,
+        feedback: 'The experiment supports a causal claim in rats while differing in several ways at once. It does not establish the magnitude or mechanism of enrichment effects in children.' }
     ]
   });
 
@@ -3501,15 +4012,15 @@
       type: 'classification',
       title: 'Match the Brain Region',
       subtitle: 'Match each function or finding to the brain region it describes.',
-      hints: ['Think about which region matures last.','One region is especially vulnerable to chronic stress hormones.','One region matures earlier than the others and drives emotional responses.'],
+      hints: ['One region is central to executive functions.','One region is important for memory and spatial processing.','One region processes emotionally significant information.'],
       bins: [ { label: 'Prefrontal Cortex' }, { label: 'Hippocampus' }, { label: 'Amygdala' } ],
       items: [
-        { id: 'g1', text: 'Matures last - not fully developed until the mid-20s', bin: 0 },
-        { id: 'g2', text: 'Critical for forming new memories; vulnerable to chronic stress via cortisol', bin: 1 },
-        { id: 'g3', text: 'Detects threat and processes fear; matures earlier than the prefrontal cortex', bin: 2 },
-        { id: 'g4', text: 'Its prolonged maturation helps explain adolescent risk-taking and impulsive decisions', bin: 0 },
-        { id: 'g5', text: 'Damage or shrinkage here impairs storing new episodic memories', bin: 1 },
-        { id: 'g6', text: 'Strong emotional responses here can outpace slower-maturing impulse control systems', bin: 2 }
+        { id: 'g1', text: 'Its networks show prolonged development, with executive control continuing to mature through adolescence and into adulthood', bin: 0 },
+        { id: 'g2', text: 'Important for forming and organising long-term memories; prolonged stress has been associated with changes in this region', bin: 1 },
+        { id: 'g3', text: 'Detects and processes emotionally significant information, including potential threats', bin: 2 },
+        { id: 'g4', text: 'Prolonged development of its networks may contribute to adolescent decision-making, especially in emotionally intense situations', bin: 0 },
+        { id: 'g5', text: 'Damage here can impair the formation of new episodic memories', bin: 1 },
+        { id: 'g6', text: 'Rapid emotional reactions, such as a surge of alarm at a sharp tone, can occur before slower executive control has fully processed a situation', bin: 2 }
       ]
     });
 
@@ -3517,16 +4028,16 @@
     type: 'conclude',
     title: 'Evidence Check: Development Concepts',
     subtitle: 'Classify each statement precisely.',
-    hints: ['Maturation follows the biological timetable.','Learning requires specific experience.','Culture shapes norms and expectations.'],
+    hints: ['Continuous change adds to or extends an existing ability.','Qualitative change alters the kind or organisation of thinking or behaviour.','Biological readiness and language input work together.'],
     questions: [
-      { label: 'Walking typically emerges around the first birthday across cultures. Best classification?',
-        options: ['Purely environmental achievement','Maturation unfolding on a biological timetable','A cultural invention'],
+      { label: 'Over a year, a child gradually learns many new words. Later, the same child begins to reason about abstract ideas in a new way. Which statement best describes these changes?',
+        options: ['Both changes are purely quantitative','Vocabulary growth is largely continuous, while the shift in reasoning is a qualitative change','Both changes are examples of maturation alone'],
         correct: 1,
-        feedback: 'Cross-cultural similarity plus fixed timing points to maturational unfolding.' },
-      { label: 'A child raised without hearing exposure delays first sign use until exposed. What does this show?',
-        options: ['Maturation alone drives language','Experience is required to fill biologically prepared windows &mdash; interaction again','Signing is not language'],
+        feedback: 'Vocabulary growth adds to an existing repertoire, so it is largely continuous. Reasoning in a new way involves a change in the kind or organisation of thinking, which is qualitative.' },
+      { label: 'A deaf child born to hearing parents is not exposed to a signed language until age 3. Sign language develops after exposure begins. What does this illustrate?',
+        options: ['Maturation alone drives language','Language capacity depends on biological readiness and appropriate experience, showing interaction','Experience alone drives language, regardless of biological readiness'],
         correct: 1,
-        feedback: 'Capacity was ready; input supplied the content. Classic gene-environment interaction in one case.' }
+        feedback: 'Biological readiness is not enough on its own: the child needs accessible language input. The two influences work together.' }
     ]
   });
 
