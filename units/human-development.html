@@ -273,6 +273,92 @@
       .hd-bd-match-select { min-width: 0; width: 100%; }
       .hd-bd-match-actions { margin-top: .7rem; }
     }
+
+    /* ===== Brain Development inline interactive activities (slides 3, 5, 9) ===== */
+    .hd-bd-task { background: var(--bg-secondary); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: var(--radius); padding: .9rem 1rem; margin: .85rem 0 1rem; }
+    .hd-bd-task-head { margin-bottom: .7rem; }
+    .hd-bd-task-label { display: inline-block; font-size: .67rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--primary); background: var(--primary-light); border-radius: 999px; padding: .18rem .55rem; margin-bottom: .3rem; }
+    .hd-bd-task-title { font-size: .98rem; font-weight: 700; color: var(--text); margin: 0 0 .25rem; line-height: 1.35; }
+    .hd-bd-task-help { font-size: .85rem; line-height: 1.55; color: var(--text-secondary); margin: 0; max-width: 84ch; }
+    .hd-bd-task-wrap { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; background: #fff; }
+    .hd-bd-task-wrap:focus-visible { outline: 3px solid rgba(37,99,235,.35); outline-offset: 2px; }
+    .hd-bd-task-table { min-width: 680px; margin: 0; }
+    .hd-bd-task-table th, .hd-bd-task-table td { border-left: 0; border-right: 0; }
+    .hd-bd-task-table thead th { border-top: 0; }
+    .hd-bd-task-table tbody th { background: var(--bg-secondary); color: var(--text); font-weight: 700; width: 23%; }
+    .hd-bd-task-table tbody td { width: 77%; }
+    .hd-bd-task-table tbody tr:last-child th, .hd-bd-task-table tbody tr:last-child td { border-bottom: 0; }
+    .hd-bd-task-select { width: 100%; min-width: 250px; max-width: 100%; font: inherit; font-size: .86rem; line-height: 1.45; color: var(--text); background: #fff; border: 1px solid #94a3b8; border-radius: 8px; padding: .42rem 2rem .42rem .55rem; cursor: pointer; }
+    .hd-bd-task-select:focus-visible { outline: 3px solid rgba(37,99,235,.35); outline-offset: 2px; border-color: var(--primary); }
+    .hd-bd-task-chosen { margin: .4rem 0 0; padding-left: .55rem; border-left: 2px solid #cbd5e1; font-size: .8rem; line-height: 1.5; color: var(--text-secondary); }
+    .hd-bd-task-chosen:empty { display: none; }
+    .hd-bd-task-feedback { margin: .35rem 0 0; font-size: .79rem; line-height: 1.45; font-weight: 600; }
+    .hd-bd-task-feedback:empty { display: none; }
+    .hd-bd-task-feedback.is-correct { color: #166534; }
+    .hd-bd-task-feedback.is-incorrect { color: #b91c1c; }
+    .hd-bd-task-row-correct td { background: #f0fdf4; }
+    .hd-bd-task-row-incorrect td { background: #fef2f2; }
+    .hd-bd-task-row-correct .hd-bd-task-select { border-color: #16a34a; }
+    .hd-bd-task-row-incorrect .hd-bd-task-select { border-color: #dc2626; }
+    .hd-bd-task-table tr.hd-bd-task-row-correct th { box-shadow: inset 4px 0 0 #16a34a; }
+    .hd-bd-task-table tr.hd-bd-task-row-incorrect th { box-shadow: inset 4px 0 0 #dc2626; }
+    .hd-bd-task-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: .65rem; }
+    .hd-bd-task-btn { font-family: inherit; font-size: .86rem; font-weight: 700; line-height: 1.2; padding: .62rem 1.05rem; border-radius: 8px; border: 1px solid transparent; cursor: pointer; transition: background .15s ease, border-color .15s ease, box-shadow .15s ease; }
+    .hd-bd-task-btn:focus-visible { outline: 3px solid rgba(37,99,235,.35); outline-offset: 2px; }
+    .hd-bd-task-btn-check { background: var(--primary); color: #fff; box-shadow: 0 2px 6px rgba(37,99,235,.25); }
+    .hd-bd-task-btn-check:hover { background: #1d4ed8; }
+    .hd-bd-task-btn-reset { background: #fff; color: var(--text); border-color: #94a3b8; }
+    .hd-bd-task-btn-reset:hover { background: var(--bg-secondary); border-color: var(--text-muted); }
+    .hd-bd-task-status { margin: .6rem 0 0; font-size: .85rem; line-height: 1.55; font-weight: 600; color: var(--text-secondary); }
+    .hd-bd-task-status:empty { display: none; }
+    .hd-bd-task-status.is-success { color: #166534; }
+    .hd-bd-task-status.is-error { color: #b91c1c; }
+    .hd-bd-task-status.is-info { color: #1e40af; }
+    .hd-bd-timelines { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+    .hd-bd-timeline-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: .75rem .8rem; }
+    .hd-bd-timeline-card h5 { font-size: .9rem; font-weight: 700; color: var(--text); margin: 0 0 .45rem; line-height: 1.35; }
+    .hd-bd-timeline-card ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+    .hd-bd-timeline-step { border-left: 3px solid #cbd5e1; padding: .1rem 0 .1rem .65rem; }
+    .hd-bd-timeline-step.hd-bd-task-row-correct { border-left-color: #16a34a; background: #f0fdf4; border-radius: 0 8px 8px 0; }
+    .hd-bd-timeline-step.hd-bd-task-row-incorrect { border-left-color: #dc2626; background: #fef2f2; border-radius: 0 8px 8px 0; }
+    .hd-bd-timeline-step .hd-bd-task-select { min-width: 0; }
+    .hd-bd-timeline-label { display: block; font-size: .69rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--primary); margin-bottom: .22rem; }
+    .hd-bd-seq-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+    .hd-bd-seq-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .55rem; align-items: center; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: .55rem .65rem; }
+    .hd-bd-seq-item.is-correct { border-color: #16a34a; background: #f0fdf4; }
+    .hd-bd-seq-item.is-incorrect { border-color: #dc2626; background: #fef2f2; }
+    .hd-bd-seq-num { display: inline-flex; align-items: center; justify-content: center; width: 1.65rem; height: 1.65rem; border-radius: 50%; background: var(--primary-light); color: var(--primary); font-size: .8rem; font-weight: 700; }
+    .hd-bd-seq-item.is-correct .hd-bd-seq-num { background: #dcfce7; color: #166534; }
+    .hd-bd-seq-item.is-incorrect .hd-bd-seq-num { background: #fee2e2; color: #b91c1c; }
+    .hd-bd-seq-text { margin: 0; font-size: .88rem; line-height: 1.5; color: var(--text); }
+    .hd-bd-seq-feedback { margin: .2rem 0 0; font-size: .78rem; line-height: 1.4; font-weight: 600; }
+    .hd-bd-seq-feedback:empty { display: none; }
+    .hd-bd-seq-item.is-correct .hd-bd-seq-feedback { color: #166534; }
+    .hd-bd-seq-item.is-incorrect .hd-bd-seq-feedback { color: #b91c1c; }
+    .hd-bd-seq-controls { display: flex; flex-direction: column; gap: .3rem; }
+    .hd-bd-seq-btn { font-family: inherit; font-size: .76rem; font-weight: 700; line-height: 1.2; color: var(--text); background: #fff; border: 1px solid #94a3b8; border-radius: 6px; padding: .45rem .65rem; cursor: pointer; white-space: nowrap; }
+    .hd-bd-seq-btn:hover:not(:disabled) { background: var(--bg-secondary); border-color: var(--text-muted); }
+    .hd-bd-seq-btn:focus-visible { outline: 3px solid rgba(37,99,235,.35); outline-offset: 2px; }
+    .hd-bd-seq-btn:disabled { opacity: .35; cursor: default; }
+    @media (max-width: 780px) {
+      .hd-bd-task-wrap { border: 0; border-radius: 0; overflow-x: visible; background: transparent; }
+      .hd-bd-task-table { display: block; min-width: 0; width: 100%; }
+      .hd-bd-task-table thead { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+      .hd-bd-task-table tbody { display: block; }
+      .hd-bd-task-table tbody tr { display: block; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); margin: 0 0 .6rem; overflow: hidden; }
+      .hd-bd-task-table tbody tr:last-child { margin-bottom: 0; }
+      .hd-bd-task-table tbody th, .hd-bd-task-table tbody td { display: block; width: auto; border-top: 0; border-left: 0; border-right: 0; border-bottom: 1px solid var(--border); }
+      .hd-bd-task-table tbody tr:last-child th { border-bottom: 1px solid var(--border); }
+      .hd-bd-task-table tbody td:last-child { border-bottom: 0; }
+      .hd-bd-task-table tbody td::before { content: "Reported developmental trajectory"; display: block; font-size: .67rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--primary); margin: 0 0 .25rem; }
+      .hd-bd-task-table tbody th { box-shadow: none; }
+      .hd-bd-task-table tbody tr.hd-bd-task-row-correct th { box-shadow: inset 4px 0 0 #16a34a; }
+      .hd-bd-task-table tbody tr.hd-bd-task-row-incorrect th { box-shadow: inset 4px 0 0 #dc2626; }
+      .hd-bd-task-select { min-width: 0; width: 100%; }
+      .hd-bd-timelines { grid-template-columns: 1fr; }
+      .hd-bd-seq-item { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
+      .hd-bd-seq-controls { grid-column: 2; flex-direction: row; flex-wrap: wrap; }
+    }
 </style>
 </head>
 <body>
@@ -715,7 +801,7 @@
 <div><span>Measure</span><p>Structural MRI used to estimate lobar volumes of cortical grey matter and white matter.</p></div>
 </div>
 
-<p class="hd-bd-lead">White matter volume increased in an approximately linear way with age. The net increase across the age range was about 12%, and the increase was smaller in females than in males. Cortical grey matter followed nonlinear trajectories that differed by lobe. Frontal and parietal grey matter increased during pre-adolescence and then declined, with model-estimated peaks around age 12 in males and about one year earlier in females. Temporal grey matter peaked later, around age 16 in both sexes, with a slight decline thereafter. Occipital grey matter increased approximately linearly across the age range, with no significant plateau or decline through age 20.</p>
+<p class="hd-bd-lead">Overall, the findings show that different brain regions follow different developmental trajectories rather than changing at one uniform rate. The table summarises the reported pattern for white matter and for each cortical lobe.</p>
 
 <div class="hd-bd-table-wrap">
 <table class="hd-bd-table">
@@ -729,9 +815,67 @@
 </tbody>
 </table>
 </div>
-<p class="hd-bd-figcaption">The table reports model-estimated peaks from the fitted curves. These are approximate group-level estimates, not universal milestones for individual children.</p>
+<p class="hd-bd-figcaption">The table reports model-estimated peaks from the fitted curves. These are approximate group-level estimates, not universal milestones for individual children. Curve shapes did not differ significantly between males and females, although absolute cortical grey matter volume was about 10% larger in males; females reached the frontal and parietal peaks slightly earlier, as shown in the table.</p>
 
-<p class="hd-bd-lead">The shapes of the regional curves did not differ significantly between males and females, but absolute cortical grey matter volume was about 10% larger in males, and females reached the frontal and parietal peaks slightly earlier. The study therefore shows that brain maturation is prolonged and regionally uneven: different cortical regions follow different trajectories.</p>
+<div class="hd-bd-task" id="hd-giedd-match">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-giedd-match-title">Reconstruct the Findings</h4>
+    <p class="hd-bd-task-help" id="hd-giedd-match-help">Match each region or tissue to the developmental trajectory reported by Giedd et al. (1999). Focus on the overall pattern rather than memorising exact peak ages. Each trajectory can be used once; selecting one already placed in another row swaps the two. You can change any match and check again.</p>
+  </div>
+  <div class="hd-bd-task-wrap" role="region" aria-label="Reconstruct the Findings matching table" aria-describedby="hd-giedd-match-help" tabindex="0">
+    <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-giedd-match-help">
+      <thead><tr><th scope="col">Region or tissue</th><th scope="col">Reported developmental trajectory</th></tr></thead>
+      <tbody>
+        <tr data-hd-row data-label="White matter" data-answer="traj-white">
+          <th scope="row"><strong>White matter</strong></th>
+          <td>
+            <select class="hd-bd-task-select" id="hd-giedd-select-0" aria-label="Reported developmental trajectory for White matter" aria-describedby="hd-giedd-feedback-0"></select>
+            <p class="hd-bd-task-chosen" id="hd-giedd-chosen-0" aria-hidden="true"></p>
+            <p class="hd-bd-task-feedback" id="hd-giedd-feedback-0"></p>
+          </td>
+        </tr>
+        <tr data-hd-row data-label="Frontal cortical grey matter" data-answer="traj-frontal">
+          <th scope="row"><strong>Frontal cortical grey matter</strong></th>
+          <td>
+            <select class="hd-bd-task-select" id="hd-giedd-select-1" aria-label="Reported developmental trajectory for Frontal cortical grey matter" aria-describedby="hd-giedd-feedback-1"></select>
+            <p class="hd-bd-task-chosen" id="hd-giedd-chosen-1" aria-hidden="true"></p>
+            <p class="hd-bd-task-feedback" id="hd-giedd-feedback-1"></p>
+          </td>
+        </tr>
+        <tr data-hd-row data-label="Parietal cortical grey matter" data-answer="traj-parietal">
+          <th scope="row"><strong>Parietal cortical grey matter</strong></th>
+          <td>
+            <select class="hd-bd-task-select" id="hd-giedd-select-2" aria-label="Reported developmental trajectory for Parietal cortical grey matter" aria-describedby="hd-giedd-feedback-2"></select>
+            <p class="hd-bd-task-chosen" id="hd-giedd-chosen-2" aria-hidden="true"></p>
+            <p class="hd-bd-task-feedback" id="hd-giedd-feedback-2"></p>
+          </td>
+        </tr>
+        <tr data-hd-row data-label="Temporal cortical grey matter" data-answer="traj-temporal">
+          <th scope="row"><strong>Temporal cortical grey matter</strong></th>
+          <td>
+            <select class="hd-bd-task-select" id="hd-giedd-select-3" aria-label="Reported developmental trajectory for Temporal cortical grey matter" aria-describedby="hd-giedd-feedback-3"></select>
+            <p class="hd-bd-task-chosen" id="hd-giedd-chosen-3" aria-hidden="true"></p>
+            <p class="hd-bd-task-feedback" id="hd-giedd-feedback-3"></p>
+          </td>
+        </tr>
+        <tr data-hd-row data-label="Occipital cortical grey matter" data-answer="traj-occipital">
+          <th scope="row"><strong>Occipital cortical grey matter</strong></th>
+          <td>
+            <select class="hd-bd-task-select" id="hd-giedd-select-4" aria-label="Reported developmental trajectory for Occipital cortical grey matter" aria-describedby="hd-giedd-feedback-4"></select>
+            <p class="hd-bd-task-chosen" id="hd-giedd-chosen-4" aria-hidden="true"></p>
+            <p class="hd-bd-task-feedback" id="hd-giedd-feedback-4"></p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-giedd-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-giedd-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-giedd-status" role="status" aria-live="polite"></p>
+</div>
 
 <p class="hd-bd-lead">The longitudinal design is a major strength. By scanning the same participants repeatedly, the researchers could model change over time rather than compare separate age groups. The large number of scans, the wide age range and the lobar analysis also provide a detailed picture of cortical and white matter development.</p>
 
@@ -765,12 +909,7 @@
 
 <p class="hd-bd-lead">Newborns can detect light and movement and already show some capacity to recognise familiar faces. Over the following months and years, visual discrimination becomes more precise, hand-eye coordination improves, and reaching for an object becomes more accurate. During this period, neurons in the visual and motor systems form large numbers of synapses; some connections become more effective, others become less effective, and some are eliminated. This combination of construction and refinement helps explain how a relatively undifferentiated nervous system becomes organised into networks that support perception, movement and learning.</p>
 
-<p class="hd-bd-lead">A <strong>neuron</strong> is a cell that receives, integrates and transmits information. A <strong>synapse</strong> is the junction where one neuron communicates with another. Synapses are not the same as neurons: a single neuron can form many synaptic connections, and pruning removes synapses rather than indiscriminately destroying neurons.</p>
-
-<div class="hd-bd-cards hd-bd-cards-2">
-<div class="hd-bd-card"><h4>Neuron</h4><p>A nerve cell. Dendrites receive signals, the cell body integrates them, and the axon carries signals towards other cells.</p></div>
-<div class="hd-bd-card"><h4>Synapse</h4><p>The communication point between neurons. Transmission at a synapse can be strengthened or weakened, and the synapse can later be eliminated without the neurons themselves being destroyed.</p></div>
-</div>
+<p class="hd-bd-lead">A <strong>neuron</strong> is a nerve cell that receives, integrates and transmits information: dendrites receive signals, the cell body integrates them, and the axon carries signals towards other cells. A <strong>synapse</strong> is the junction where one neuron communicates with another. Synapses are not the same as neurons: a single neuron can form many synaptic connections, and pruning removes selected synapses rather than destroying neurons indiscriminately. Transmission at a synapse can be strengthened or weakened, and the synapse can later be eliminated while the neurons remain.</p>
 
 <h3 class="hd-bd-sub">Synaptogenesis, strengthening, weakening and pruning</h3>
 <p class="hd-bd-lead"><strong>Synaptogenesis</strong> is the formation of new synapses. In early development, the brain produces many more synapses than it will retain in adulthood. <strong>Synaptic strengthening</strong> is an increase in the effectiveness of synaptic transmission at a synapse, while <strong>synaptic weakening</strong> is a decrease in that effectiveness. Weakening may precede elimination and can make a synapse less influential, but weakening alone is not pruning: the synapse is still present. <strong>Synaptic pruning</strong> is the selective elimination of synaptic connections. Pruning is not random damage: it is part of the process by which neural networks become more specialised and efficient. Formation and elimination can occur at the same time in different regions or populations of synapses, so the overall number of synapses can rise in one period and fall in another.</p>
@@ -926,6 +1065,55 @@
 <p class="hd-bd-lead">The study therefore found regional differences in the timing of synaptogenesis and net synapse elimination. Synapse formation occurred alongside dendritic and axonal growth and the myelination of subcortical white matter. The auditory cortex reached its maximum and completed net elimination earlier than the middle frontal gyrus. This is consistent with the broader idea that sensory systems mature earlier than association and executive networks, although the study itself compared only two regions.</p>
 
 <p class="hd-bd-lead">A strength of the study is that it provides direct evidence from human cortical tissue across a wide developmental range, rather than relying only on animal models or indirect imaging. The regional comparison is also valuable: it shows that &ldquo;the brain&rdquo; does not follow a single timetable. The main limitations follow from the design. The tissue came from different individuals, so age-related differences may be influenced by differences between those individuals, their medical histories or the condition of the tissue. Counts from a sample of tissue estimate synaptic density rather than providing a complete map of a person&rsquo;s brain. The findings also do not show that a particular change in synaptic density caused a particular change in behaviour.</p>
+
+<div class="hd-bd-task" id="hd-hutten-match">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-hutten-match-title">Reconstruct the Developmental Timelines</h4>
+    <p class="hd-bd-task-help" id="hd-hutten-match-help">Place each reported finding at the correct point on the two regional timelines. These are approximate research findings from one cross-sectional study, not universal developmental deadlines. Each finding can be used once; selecting one already placed in another position swaps the two. You can change any placement and check again.</p>
+  </div>
+  <div class="hd-bd-timelines">
+    <div class="hd-bd-timeline-card">
+      <h5>Auditory cortex (Heschl&rsquo;s gyrus)</h5>
+      <ol>
+        <li class="hd-bd-timeline-step" data-hd-row data-label="Auditory cortex: peak in synaptic density" data-answer="tl-aud-peak">
+          <span class="hd-bd-timeline-label">Approximate peak in synaptic density</span>
+          <select class="hd-bd-task-select" id="hd-hutten-select-0" aria-label="Approximate peak in synaptic density for the auditory cortex" aria-describedby="hd-hutten-feedback-0"></select>
+          <p class="hd-bd-task-chosen" id="hd-hutten-chosen-0" aria-hidden="true"></p>
+          <p class="hd-bd-task-feedback" id="hd-hutten-feedback-0"></p>
+        </li>
+        <li class="hd-bd-timeline-step" data-hd-row data-label="Auditory cortex: timing of net synaptic elimination" data-answer="tl-aud-end">
+          <span class="hd-bd-timeline-label">Reported timing of net synaptic elimination</span>
+          <select class="hd-bd-task-select" id="hd-hutten-select-1" aria-label="Reported timing of net synaptic elimination for the auditory cortex" aria-describedby="hd-hutten-feedback-1"></select>
+          <p class="hd-bd-task-chosen" id="hd-hutten-chosen-1" aria-hidden="true"></p>
+          <p class="hd-bd-task-feedback" id="hd-hutten-feedback-1"></p>
+        </li>
+      </ol>
+    </div>
+    <div class="hd-bd-timeline-card">
+      <h5>Prefrontal cortex (middle frontal gyrus)</h5>
+      <ol>
+        <li class="hd-bd-timeline-step" data-hd-row data-label="Middle frontal gyrus: peak in synaptic density" data-answer="tl-mf-peak">
+          <span class="hd-bd-timeline-label">Approximate peak in synaptic density</span>
+          <select class="hd-bd-task-select" id="hd-hutten-select-2" aria-label="Approximate peak in synaptic density for the middle frontal gyrus" aria-describedby="hd-hutten-feedback-2"></select>
+          <p class="hd-bd-task-chosen" id="hd-hutten-chosen-2" aria-hidden="true"></p>
+          <p class="hd-bd-task-feedback" id="hd-hutten-feedback-2"></p>
+        </li>
+        <li class="hd-bd-timeline-step" data-hd-row data-label="Middle frontal gyrus: timing of net synaptic elimination" data-answer="tl-mf-end">
+          <span class="hd-bd-timeline-label">Reported timing of net synaptic elimination</span>
+          <select class="hd-bd-task-select" id="hd-hutten-select-3" aria-label="Reported timing of net synaptic elimination for the middle frontal gyrus" aria-describedby="hd-hutten-feedback-3"></select>
+          <p class="hd-bd-task-chosen" id="hd-hutten-chosen-3" aria-hidden="true"></p>
+          <p class="hd-bd-task-feedback" id="hd-hutten-feedback-3"></p>
+        </li>
+      </ol>
+    </div>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-hutten-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-hutten-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-hutten-status" role="status" aria-live="polite"></p>
+</div>
 
 <div class="hd-bd-app">
 <h4>Apply Your Understanding</h4>
@@ -1095,6 +1283,76 @@
 <p class="hd-bd-lead">The enriched animals had cerebral cortex that was about 4% heavier than their isolated littermates. The difference was statistically significant for sensory cortex, total dorsal cortex and total cortex. Subcortical weights were slightly lower in the enriched animals, and total brain weight differed by less than 1%. The groups also differed in cholinesterase activity. The design supports a causal conclusion that the housing conditions produced measurable anatomical and chemical differences, although it cannot identify which part of the enriched environment was responsible.</p>
 
 <p class="hd-bd-lead">Random assignment and the use of littermate pairs strengthen causal inference: the two groups were created by the researchers rather than differing because of pre-existing characteristics. The controlled housing conditions and direct post-mortem tissue measures are further strengths. The study also has important limitations. The enriched and isolated conditions differed in several ways at once, including social contact, physical stimulation, handling, training and lighting, so the experiment cannot isolate which ingredient produced the changes. The animals were rats, so the findings cannot simply be transferred to complex human psychological development. The procedures reflect the animal-research standards of the early 1960s; contemporary research would require explicit ethical justification and welfare safeguards. The results also do not show that the same magnitude of change would occur in children exposed to a richer environment.</p>
+
+<div class="hd-bd-task hd-bd-sequence" id="hd-rosenzweig-sequence">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-rosenzweig-sequence-title">Reconstruct the Experiment</h4>
+    <p class="hd-bd-task-help" id="hd-rosenzweig-sequence-help">Put the main steps of Rosenzweig et al. (1962) in the order the researchers carried them out. Use the Move up and Move down buttons to reorder the steps, then check your sequence. You can keep adjusting the order and check again.</p>
+  </div>
+  <ol class="hd-bd-seq-list" aria-label="Steps of Rosenzweig et al. (1962) in your current order">
+    <li class="hd-bd-seq-item" data-hd-step data-step="housing" data-order="3">
+      <span class="hd-bd-seq-num" aria-hidden="true">1</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Expose the rats to enriched or isolated environments.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Expose the rats to enriched or isolated environments."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Expose the rats to enriched or isolated environments."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="compare" data-order="5">
+      <span class="hd-bd-seq-num" aria-hidden="true">2</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Compare cortical weights and cholinesterase activity.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Compare cortical weights and cholinesterase activity."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Compare cortical weights and cholinesterase activity."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="pair" data-order="1">
+      <span class="hd-bd-seq-num" aria-hidden="true">3</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Organise the rats into littermate pairs.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Organise the rats into littermate pairs."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Organise the rats into littermate pairs."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="collect" data-order="4">
+      <span class="hd-bd-seq-num" aria-hidden="true">4</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Collect and examine brain tissue.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Collect and examine brain tissue."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Collect and examine brain tissue."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="allocate" data-order="2">
+      <span class="hd-bd-seq-num" aria-hidden="true">5</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Randomly allocate one rat from each pair to each housing condition.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Randomly allocate one rat from each pair to each housing condition."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Randomly allocate one rat from each pair to each housing condition."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+  </ol>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-rosenzweig-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-rosenzweig-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-rosenzweig-status" role="status" aria-live="polite"></p>
+</div>
 
 <div class="hd-bd-app">
 <h4>Apply Your Understanding</h4>
@@ -4626,6 +4884,365 @@
 
   populate(shuffle(examples.map(function (example) { return example.id; }), examples.map(function (example) { return example.id; })));
   syncValues();
+})();
+</script>
+
+<script>
+(function () {
+  function sameOrder(a, b) {
+    if (!b || a.length !== b.length) return false;
+    for (var i = 0; i < a.length; i++) {
+      if (a[i] !== b[i]) return false;
+    }
+    return true;
+  }
+
+  function shuffle(items, avoidLists, keyFn) {
+    var order = items.slice();
+    var avoids = avoidLists || [];
+    var key = keyFn || function (item) { return item; };
+    var attempts = 0;
+    var keys = [];
+    do {
+      for (var i = order.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var temp = order[i];
+        order[i] = order[j];
+        order[j] = temp;
+      }
+      keys = order.map(key);
+      attempts++;
+    } while (order.length > 1 && attempts < 80 && avoids.some(function (avoid) { return sameOrder(keys, avoid); }));
+    return order;
+  }
+
+  function initHdMatch(config) {
+    var root = document.getElementById(config.rootId);
+    if (!root) return;
+
+    var rows = Array.prototype.slice.call(root.querySelectorAll('[data-hd-row]'));
+    if (!rows.length) return;
+
+    var itemById = {};
+    config.items.forEach(function (item) { itemById[item.id] = item; });
+
+    var selects = rows.map(function (row) { return row.querySelector('.hd-bd-task-select'); });
+    var chosenDisplays = rows.map(function (row) { return row.querySelector('.hd-bd-task-chosen'); });
+    var feedbacks = rows.map(function (row) { return row.querySelector('.hd-bd-task-feedback'); });
+    var checkButton = root.querySelector('[data-hd-check]');
+    var resetButton = root.querySelector('[data-hd-reset]');
+    var statusElement = root.querySelector('.hd-bd-task-status');
+    var currentOrder = [];
+    var lastValues = selects.map(function () { return ''; });
+
+    function label(index) {
+      return rows[index].getAttribute('data-label') || ('row ' + (index + 1));
+    }
+
+    function syncValues() {
+      lastValues = selects.map(function (select) { return select.value; });
+    }
+
+    function setStatus(message, tone) {
+      statusElement.textContent = message;
+      statusElement.className = 'hd-bd-task-status' + (message && tone ? ' is-' + tone : '');
+    }
+
+    function clearRowState() {
+      rows.forEach(function (row, index) {
+        row.classList.remove('hd-bd-task-row-correct', 'hd-bd-task-row-incorrect');
+        feedbacks[index].textContent = '';
+        feedbacks[index].className = 'hd-bd-task-feedback';
+      });
+    }
+
+    function syncChosenDisplays() {
+      chosenDisplays.forEach(function (display, index) {
+        var value = selects[index].value;
+        display.textContent = value ? itemById[value].text : '';
+      });
+    }
+
+    function populate(order) {
+      currentOrder = order.slice();
+      selects.forEach(function (select) {
+        select.innerHTML = '';
+        var placeholder = document.createElement('option');
+        placeholder.value = '';
+        placeholder.textContent = config.placeholder;
+        select.appendChild(placeholder);
+        order.forEach(function (id) {
+          var option = document.createElement('option');
+          option.value = id;
+          option.textContent = itemById[id].text;
+          select.appendChild(option);
+        });
+        select.value = '';
+      });
+      syncChosenDisplays();
+    }
+
+    selects.forEach(function (select, index) {
+      select.addEventListener('change', function () {
+        var oldValue = lastValues[index];
+        var newValue = select.value;
+        var swappedWith = -1;
+
+        if (newValue) {
+          for (var j = 0; j < selects.length; j++) {
+            if (j !== index && selects[j].value === newValue) {
+              selects[j].value = oldValue;
+              swappedWith = j;
+              break;
+            }
+          }
+        }
+
+        syncValues();
+        syncChosenDisplays();
+        clearRowState();
+
+        if (swappedWith !== -1) {
+          if (selects[swappedWith].value) {
+            setStatus('That selection was already used for ' + label(swappedWith) + ', so the two rows have been swapped. Check the new matches before checking your answers.', 'info');
+          } else {
+            setStatus('That selection was moved from ' + label(swappedWith) + ' to ' + label(index) + '. ' + label(swappedWith) + ' now needs a selection.', 'info');
+          }
+        } else if (!newValue) {
+          setStatus('Selection cleared for ' + label(index) + '.', 'info');
+        } else {
+          setStatus('', '');
+        }
+      });
+    });
+
+    checkButton.addEventListener('click', function () {
+      var missing = 0;
+      var used = {};
+      var duplicate = false;
+
+      selects.forEach(function (select) {
+        var value = select.value;
+        if (!value) {
+          missing++;
+        } else if (used[value]) {
+          duplicate = true;
+        } else {
+          used[value] = true;
+        }
+      });
+
+      if (duplicate) {
+        setStatus(config.duplicate || 'Each option can be used only once. Choose different selections before checking.', 'error');
+        return;
+      }
+
+      if (missing) {
+        clearRowState();
+        setStatus(config.incomplete(missing, rows.length), 'error');
+        return;
+      }
+
+      var correctCount = 0;
+      rows.forEach(function (row, index) {
+        var isCorrect = selects[index].value === row.getAttribute('data-answer');
+        row.classList.remove('hd-bd-task-row-correct', 'hd-bd-task-row-incorrect');
+        feedbacks[index].classList.remove('is-correct', 'is-incorrect');
+        if (isCorrect) {
+          correctCount++;
+          row.classList.add('hd-bd-task-row-correct');
+          feedbacks[index].textContent = config.correctFeedback(label(index));
+          feedbacks[index].classList.add('is-correct');
+        } else {
+          row.classList.add('hd-bd-task-row-incorrect');
+          feedbacks[index].textContent = config.incorrectFeedback(label(index));
+          feedbacks[index].classList.add('is-incorrect');
+        }
+      });
+
+      if (correctCount === rows.length) {
+        setStatus(config.complete, 'success');
+      } else if (correctCount === 0) {
+        setStatus(config.none(rows.length), 'error');
+      } else {
+        setStatus(config.partial(correctCount, rows.length), 'info');
+      }
+    });
+
+    resetButton.addEventListener('click', function () {
+      clearRowState();
+      var ids = config.items.map(function (item) { return item.id; });
+      populate(shuffle(ids, [currentOrder, ids]));
+      syncValues();
+      setStatus(config.reset, 'info');
+    });
+
+    var ids = config.items.map(function (item) { return item.id; });
+    populate(shuffle(ids, [ids]));
+    syncValues();
+  }
+
+  function initHdSequence(config) {
+    var root = document.getElementById(config.rootId);
+    if (!root) return;
+
+    var list = root.querySelector('.hd-bd-seq-list');
+    if (!list) return;
+
+    var items = Array.prototype.slice.call(list.querySelectorAll('[data-hd-step]'));
+    var total = items.length;
+    var checkButton = root.querySelector('[data-hd-check]');
+    var resetButton = root.querySelector('[data-hd-reset]');
+    var statusElement = root.querySelector('.hd-bd-task-status');
+
+    function stepId(item) {
+      return item.getAttribute('data-step');
+    }
+
+    var canonical = items.slice().sort(function (a, b) {
+      return Number(a.getAttribute('data-order')) - Number(b.getAttribute('data-order'));
+    }).map(stepId);
+
+    function currentIds() {
+      return Array.prototype.slice.call(list.children).map(stepId);
+    }
+
+    function setStatus(message, tone) {
+      statusElement.textContent = message;
+      statusElement.className = 'hd-bd-task-status' + (message && tone ? ' is-' + tone : '');
+    }
+
+    function clearRowState() {
+      items.forEach(function (item) {
+        item.classList.remove('is-correct', 'is-incorrect');
+        var feedback = item.querySelector('.hd-bd-seq-feedback');
+        if (feedback) feedback.textContent = '';
+      });
+    }
+
+    function syncPositions() {
+      Array.prototype.forEach.call(list.children, function (item, index) {
+        item.querySelector('.hd-bd-seq-num').textContent = index + 1;
+        item.querySelector('.hd-bd-seq-up').disabled = index === 0;
+        item.querySelector('.hd-bd-seq-down').disabled = index === total - 1;
+      });
+    }
+
+    function applyOrder(arr) {
+      arr.forEach(function (item) { list.appendChild(item); });
+      syncPositions();
+    }
+
+    function moveItem(item, direction) {
+      var index = Array.prototype.indexOf.call(list.children, item);
+      var targetIndex = index + direction;
+      if (targetIndex < 0 || targetIndex >= total) return;
+      var target = list.children[targetIndex];
+      if (direction < 0) {
+        list.insertBefore(item, target);
+      } else {
+        list.insertBefore(target, item);
+      }
+      clearRowState();
+      syncPositions();
+      setStatus('', '');
+      var preferred = direction < 0 ? item.querySelector('.hd-bd-seq-up') : item.querySelector('.hd-bd-seq-down');
+      if (preferred.disabled) {
+        preferred = direction < 0 ? item.querySelector('.hd-bd-seq-down') : item.querySelector('.hd-bd-seq-up');
+      }
+      preferred.focus();
+    }
+
+    items.forEach(function (item) {
+      item.querySelector('.hd-bd-seq-up').addEventListener('click', function () { moveItem(item, -1); });
+      item.querySelector('.hd-bd-seq-down').addEventListener('click', function () { moveItem(item, 1); });
+    });
+
+    checkButton.addEventListener('click', function () {
+      clearRowState();
+      var correctCount = 0;
+      Array.prototype.forEach.call(list.children, function (item, index) {
+        var isCorrect = stepId(item) === canonical[index];
+        item.classList.add(isCorrect ? 'is-correct' : 'is-incorrect');
+        var feedback = item.querySelector('.hd-bd-seq-feedback');
+        feedback.textContent = isCorrect ? 'Correct position.' : 'Not the right position yet.';
+        if (isCorrect) correctCount++;
+      });
+      if (correctCount === total) {
+        setStatus(config.complete, 'success');
+      } else if (correctCount === 0) {
+        setStatus(config.none, 'error');
+      } else {
+        setStatus(config.partial(correctCount, total), 'info');
+      }
+    });
+
+    resetButton.addEventListener('click', function () {
+      clearRowState();
+      var previous = currentIds();
+      applyOrder(shuffle(items.slice(), [previous, canonical], stepId));
+      setStatus(config.reset, 'info');
+    });
+
+    applyOrder(shuffle(items.slice(), [canonical], stepId));
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll('.hd-bd-match-select, .hd-bd-task-select')).forEach(function (select) {
+    select.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowUp' || event.key === 'ArrowDown' || event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.stopPropagation();
+      }
+    });
+  });
+
+  initHdMatch({
+    rootId: 'hd-giedd-match',
+    placeholder: 'Choose a developmental trajectory\u2026',
+    items: [
+      { id: 'traj-white', text: 'Approximately linear increase across the age range, with a smaller net increase in females than in males.' },
+      { id: 'traj-frontal', text: 'Increases during pre-adolescence, then declines; peaks around age 11\u201312, slightly earlier in females.' },
+      { id: 'traj-parietal', text: 'Rises and declines with steeper slopes than frontal grey matter; peaks earlier, around age 10\u201312.' },
+      { id: 'traj-temporal', text: 'Reaches a later maximum and then shows a slight decline; peaks around age 16\u201317.' },
+      { id: 'traj-occipital', text: 'Approximately linear increase across the age range; continues through age 20 with no significant decline or plateau.' }
+    ],
+    incomplete: function (missing) {
+      return 'Match all five tissues and regions before checking. ' + missing + (missing === 1 ? ' row still needs' : ' rows still need') + ' a trajectory.';
+    },
+    correctFeedback: function (label) { return 'Correct. This is the trajectory reported for ' + label + '.'; },
+    incorrectFeedback: function (label) { return 'Not quite. Review the trajectory reported for ' + label + ' and choose again.'; },
+    complete: 'All five matches are correct. The table now pairs each region or tissue with its reported pattern; the approximate peak ages remain in the table above.',
+    none: function (total) { return 'None of the ' + total + ' matches is correct yet. Review the patterns in the table, change the selections and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' correct. Review the red rows, change those matches and check again.'; },
+    reset: 'Activity reset. All selections are cleared and the trajectories have been reshuffled.'
+  });
+
+  initHdMatch({
+    rootId: 'hd-hutten-match',
+    placeholder: 'Choose a finding\u2026',
+    items: [
+      { id: 'tl-aud-peak', text: 'Around 3 months after birth' },
+      { id: 'tl-aud-end', text: 'By about age 12' },
+      { id: 'tl-mf-peak', text: 'After 15 months of age' },
+      { id: 'tl-mf-end', text: 'Extended into mid-adolescence' }
+    ],
+    incomplete: function (missing, total) {
+      return 'Place all ' + total + ' findings in the timelines before checking. ' + missing + (missing === 1 ? ' position still needs' : ' positions still need') + ' a finding.';
+    },
+    correctFeedback: function (label) { return 'Correct. This matches the reported finding for ' + label + '.'; },
+    incorrectFeedback: function (label) { return 'Not quite. Review the reported finding for ' + label + ' and choose again.'; },
+    complete: 'All four findings are in the right timeline positions. The auditory cortex peaked around 3 months after birth and its phase of net elimination had ended by about age 12; the middle frontal gyrus peaked after 15 months and net elimination extended into mid-adolescence. These are approximate research findings, not universal deadlines.',
+    none: function (total) { return 'None of the ' + total + ' positions is correct yet. Re-read the two regional timelines, change the placements and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' positions correct. Review the red positions, change those placements and check again.'; },
+    reset: 'Activity reset. All placements are cleared and the findings have been reshuffled.'
+  });
+
+  initHdSequence({
+    rootId: 'hd-rosenzweig-sequence',
+    complete: 'All five steps are in the correct order. Littermate pairs and random assignment controlled pre-existing differences before the housing conditions were applied; after about 80 days, the researchers compared post-mortem cortical weights and cholinesterase activity.',
+    none: 'None of the steps is in the right position yet. Start by asking what the researchers had to do before any rat could be assigned to a housing condition.',
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' steps in the right position. Green rows are correct; reorder the others and check again.'; },
+    reset: 'Activity reset. The steps have been reshuffled and the feedback is cleared.'
+  });
 })();
 </script>
 
