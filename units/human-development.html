@@ -340,6 +340,9 @@
     .hd-bd-seq-btn:hover:not(:disabled) { background: var(--bg-secondary); border-color: var(--text-muted); }
     .hd-bd-seq-btn:focus-visible { outline: 3px solid rgba(37,99,235,.35); outline-offset: 2px; }
     .hd-bd-seq-btn:disabled { opacity: .35; cursor: default; }
+    .hd-bd-figure.hd-bd-figure-compact { padding: .55rem; }
+    .hd-bd-figure.hd-bd-figure-compact svg { min-width: 500px; }
+    .hd-bd-task .hd-bd-figure { margin: .55rem 0 .75rem; }
     @media (max-width: 780px) {
       .hd-bd-task-wrap { border: 0; border-radius: 0; overflow-x: visible; background: transparent; }
       .hd-bd-task-table { display: block; min-width: 0; width: 100%; }
@@ -350,7 +353,12 @@
       .hd-bd-task-table tbody th, .hd-bd-task-table tbody td { display: block; width: auto; border-top: 0; border-left: 0; border-right: 0; border-bottom: 1px solid var(--border); }
       .hd-bd-task-table tbody tr:last-child th { border-bottom: 1px solid var(--border); }
       .hd-bd-task-table tbody td:last-child { border-bottom: 0; }
-      .hd-bd-task-table tbody td::before { content: "Reported developmental trajectory"; display: block; font-size: .67rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--primary); margin: 0 0 .25rem; }
+      .hd-bd-task-table tbody td::before { display: block; font-size: .67rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--primary); margin: 0 0 .25rem; }
+      #hd-giedd-match .hd-bd-task-table tbody td::before { content: "Reported developmental pattern"; }
+      .hd-bd-neuron .hd-bd-task-table tbody td::before { content: "Structure"; }
+      #hd-regions-locate .hd-bd-task-table tbody td::before { content: "Structure"; }
+      .hd-bd-anatomy .hd-bd-task-table tbody td::before { content: "Your selection"; }
+      .hd-bd-experience .hd-bd-task-table tbody td::before { content: "Route of plasticity"; }
       .hd-bd-task-table tbody th { box-shadow: none; }
       .hd-bd-task-table tbody tr.hd-bd-task-row-correct th { box-shadow: inset 4px 0 0 #16a34a; }
       .hd-bd-task-table tbody tr.hd-bd-task-row-incorrect th { box-shadow: inset 4px 0 0 #dc2626; }
@@ -358,6 +366,7 @@
       .hd-bd-timelines { grid-template-columns: 1fr; }
       .hd-bd-seq-item { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
       .hd-bd-seq-controls { grid-column: 2; flex-direction: row; flex-wrap: wrap; }
+      .hd-bd-figure.hd-bd-figure-compact svg { min-width: 460px; }
     }
 </style>
 </head>
@@ -686,10 +695,41 @@
 
 <p class="hd-bd-lead">A 14-month-old can point to a dog, say a few words and take several steps before falling. A year later, the same child may run across a playground, ask questions and tell a short story about what happened at nursery. Psychologists describe these changes as <strong>development</strong>: relatively lasting changes in abilities, thinking and behaviour that occur across time. Development is not simply improvement. Children also lose some early abilities, such as infant reflexes, and development can involve decline after illness, injury or adversity.</p>
 
-<p class="hd-bd-lead">Several terms help psychologists describe these changes precisely. The table keeps the terms and working definitions visible; match each example to the concept it most directly illustrates.</p>
+<p class="hd-bd-lead">Some changes alter how a child understands a situation, not just how much the child knows. Imagine that the same amount of water is poured from a short, wide glass into a tall, narrow glass. The water looks higher in the tall glass, even though no water has been added or removed. A younger child may focus on the higher water level and say that the tall glass now holds more. An older child can understand that the amount stays the same because the water has only changed container. The change is in the kind of reasoning the child uses, not simply in the number of facts the child can remember.</p>
+
+<div class="hd-bd-figure">
+<svg viewBox="0 0 760 270" role="img" aria-label="Two-stage diagram of a water-pouring demonstration. Before pouring, two identical short, wide glasses contain equal amounts of water. One glass is poured into a tall, narrow glass. After pouring, the short, wide glass is empty while the water in the tall, narrow glass reaches a higher level. The amount of water is unchanged; only the shape of the container has changed." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect x="1" y="1" width="758" height="268" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="28" y="30" font-size="15" font-weight="700" fill="#1e293b">Before</text>
+  <text x="446" y="30" font-size="15" font-weight="700" fill="#1e293b">After</text>
+
+  <path d="M 88 82 L 148 82 L 142 176 Q 141 184 133 184 L 103 184 Q 95 184 94 176 Z" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <path d="M 91 124 L 145 124 L 141 174 Q 140 181 133 181 L 103 181 Q 96 181 95 174 Z" fill="#93c5fd"/>
+  <path d="M 193 82 L 253 82 L 247 176 Q 246 184 238 184 L 208 184 Q 200 184 199 176 Z" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <path d="M 196 124 L 250 124 L 246 174 Q 245 181 238 181 L 208 181 Q 201 181 200 174 Z" fill="#93c5fd"/>
+  <text x="170" y="215" text-anchor="middle" font-size="12.5" fill="#334155">Two identical short, wide glasses</text>
+  <text x="170" y="233" text-anchor="middle" font-size="12.5" fill="#334155">contain the same amount of water.</text>
+
+  <path d="M 286 132 C 312 100 356 100 384 130" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 383 116 L 397 134 L 374 136 Z" fill="#2563eb"/>
+  <text x="339" y="77" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1e40af">Pour one glass</text>
+  <text x="339" y="94" text-anchor="middle" font-size="12.5" fill="#1e40af">into the tall, narrow glass.</text>
+
+  <path d="M 430 96 L 490 96 L 484 186 Q 483 194 475 194 L 445 194 Q 437 194 436 186 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+  <text x="460" y="218" text-anchor="middle" font-size="12" fill="#64748b">Now empty</text>
+
+  <path d="M 550 52 L 598 52 L 592 184 Q 591 192 583 192 L 565 192 Q 557 192 556 184 Z" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <path d="M 553 98 L 595 98 L 590 183 Q 589 189 583 189 L 565 189 Q 559 189 558 183 Z" fill="#93c5fd"/>
+  <text x="554" y="218" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1e40af">Water looks higher here</text>
+  <text x="554" y="236" text-anchor="middle" font-size="12.5" fill="#334155">Same amount of water; none was added.</text>
+</svg>
+<p class="hd-bd-figcaption">The short, wide glass and the tall, narrow glass hold the same amount of water after pouring. The water level is higher in the tall glass because the glass is narrower, not because there is more water.</p>
+</div>
+
+<p class="hd-bd-lead">Several terms help psychologists describe these changes precisely. The table keeps the terms and working definitions visible. Match each example to the concept it most directly illustrates; some examples could fit more than one concept, so choose the best fit.</p>
 
 <div class="hd-bd-match" id="hd-bd-match">
-<p class="hd-bd-match-help" id="hd-bd-match-help">Match each example to the term it most directly illustrates. Some examples could fit more than one concept, so choose the best fit. Each example can be used once; choosing one already placed in another row swaps the two. You can change any selection before checking, then retry incorrect matches.</p>
+<p class="hd-bd-match-help" id="hd-bd-match-help">Match each example to the term it most directly illustrates. Each example can be used once; choosing one already placed in another row swaps the two. You can change any selection before checking, then retry incorrect matches.</p>
 <div class="hd-bd-table-wrap hd-bd-match-wrap" role="region" aria-label="Core concepts matching table" tabindex="0">
 <table class="hd-bd-table hd-bd-match-table" id="hd-bd-match-table" aria-describedby="hd-bd-match-help">
 <thead><tr><th scope="col">Term</th><th scope="col">Working definition</th><th scope="col">Example</th></tr></thead>
@@ -771,25 +811,206 @@
 
 <p class="hd-bd-lead"><strong>Brain maturation</strong> refers to biologically guided changes in the brain&rsquo;s structure and functioning that unfold with age and support developing abilities. It is not simply an increase in brain size. It includes changes in grey matter, white matter and the connections between regions, and it continues well beyond infancy.</p>
 
-<h3 class="hd-bd-sub">Executive functions</h3>
-<p class="hd-bd-lead"><strong>Executive functions</strong> are the mental processes that help people guide behaviour towards a goal. They include planning, maintaining attention, holding information in mind, inhibiting an immediate response and switching flexibly between rules. These functions depend on networks that include the prefrontal cortex and its connections with other regions. They support everyday activities such as following a recipe, waiting for a turn or revising a plan when something goes wrong.</p>
+<h3 class="hd-bd-sub">The four lobes of the cerebral cortex</h3>
+<p class="hd-bd-lead">Most of what people recognise as the brain is the cerebrum. Its outer layer, the <strong>cerebral cortex</strong>, is divided into four lobes in each hemisphere: the frontal, parietal, temporal and occipital lobes. Each lobe makes particular contributions to perception, movement and thinking, and the labels below name the principal functions taught at this level.</p>
 
-<h3 class="hd-bd-sub">Different developmental timetables</h3>
-<p class="hd-bd-lead">Brain development does not happen everywhere at the same rate. Systems involved in basic sensory and motor functions tend to mature relatively early, which fits the infant&rsquo;s need to see, hear, move and explore. Networks involved in planning, inhibition and other executive functions develop over a more prolonged period. This is one reason why a young child may have well-developed visual perception while still finding it difficult to wait, plan ahead or resist a tempting distraction.</p>
-
-<div class="hd-bd-timeline">
-<div><h4>Relatively early</h4><p>Sensory and motor systems, such as those supporting vision, hearing and basic movement, show substantial development in infancy and early childhood.</p></div>
-<div><h4>More prolonged</h4><p>Association networks that integrate information across regions continue to develop through childhood and adolescence.</p></div>
-<div><h4>No universal finishing age</h4><p>Executive networks continue to change into adulthood, but the timing varies between people and between different aspects of control. There is no single age at which the brain is &ldquo;finished&rdquo;.</p></div>
+<div class="hd-bd-figure">
+<svg viewBox="0 0 760 405" role="img" aria-label="Simplified lateral view of the brain with the front on the left. The frontal lobe is shaded blue at the front, the parietal lobe amber at the top and upper back, the temporal lobe pink below the frontal and parietal lobes, and the occipital lobe green at the rear. The cerebellum and brainstem are shown in light grey beneath the back of the cerebrum." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <clipPath id="hd-bd-cerebrum-clip">
+      <path d="M 78 198 C 68 138 108 84 190 66 C 260 50 350 54 430 76 C 520 100 610 149 640 214 C 650 269 605 309 535 322 C 465 334 395 322 345 304 C 285 309 215 296 165 268 C 115 244 88 226 78 198 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M 372 300 L 386 372 Q 392 384 406 384 L 432 384 Q 444 384 446 372 L 452 312 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <ellipse cx="480" cy="330" rx="58" ry="34" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <path d="M 436 322 Q 470 315 505 328 M 438 334 Q 472 328 510 340 M 446 346 Q 476 341 504 350" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <g clip-path="url(#hd-bd-cerebrum-clip)">
+    <rect x="50" y="40" width="620" height="310" fill="#dbeafe"/>
+    <path d="M 330 40 L 570 40 L 570 100 C 562 150 548 195 528 230 C 450 222 380 214 296 202 C 310 150 330 100 330 40 Z" fill="#fef3c7"/>
+    <path d="M 570 40 L 680 40 L 680 340 L 500 340 L 528 230 C 548 195 562 150 570 100 Z" fill="#dcfce7"/>
+    <path d="M 150 250 C 205 244 255 226 296 202 C 380 214 450 222 528 230 C 520 250 505 285 500 340 L 150 340 Z" fill="#fce7f3"/>
+    <path d="M 330 50 C 330 100 310 150 296 202" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M 296 202 C 380 214 450 222 528 230" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <path d="M 570 100 C 562 150 548 195 528 230" fill="none" stroke="#ffffff" stroke-width="3"/>
+  </g>
+  <path d="M 78 198 C 68 138 108 84 190 66 C 260 50 350 54 430 76 C 520 100 610 149 640 214 C 650 269 605 309 535 322 C 465 334 395 322 345 304 C 285 309 215 296 165 268 C 115 244 88 226 78 198 Z" fill="none" stroke="#334155" stroke-width="2.5"/>
+  <line x1="118" y1="38" x2="190" y2="122" stroke="#1e40af" stroke-width="1.8"/>
+  <circle cx="190" cy="122" r="3" fill="#1e40af"/>
+  <text x="34" y="31" font-size="15" font-weight="700" fill="#1e40af">Frontal lobe</text>
+  <line x1="500" y1="38" x2="438" y2="116" stroke="#92400e" stroke-width="1.8"/>
+  <circle cx="438" cy="116" r="3" fill="#92400e"/>
+  <text x="470" y="31" font-size="15" font-weight="700" fill="#92400e">Parietal lobe</text>
+  <line x1="646" y1="132" x2="592" y2="204" stroke="#166534" stroke-width="1.8"/>
+  <circle cx="592" cy="204" r="3" fill="#166534"/>
+  <text x="650" y="142" font-size="15" font-weight="700" fill="#166534">Occipital</text>
+  <text x="650" y="160" font-size="15" font-weight="700" fill="#166534">lobe</text>
+  <line x1="285" y1="368" x2="354" y2="271" stroke="#9d174d" stroke-width="1.8"/>
+  <circle cx="354" cy="271" r="3" fill="#9d174d"/>
+  <text x="190" y="389" font-size="15" font-weight="700" fill="#9d174d">Temporal lobe</text>
+  <text x="606" y="377" font-size="10.5" fill="#64748b">Cerebellum and brainstem</text>
+  <text x="606" y="391" font-size="10.5" fill="#64748b">lie beneath the cerebrum.</text>
+</svg>
+<p class="hd-bd-figcaption">Simplified lateral view with the front of the brain on the left. Coloured areas show the approximate positions of the four lobes of the cerebral cortex; the cerebellum and brainstem are separate structures beneath the cerebrum. The diagram is not to scale.</p>
 </div>
 
-<p class="hd-bd-lead">These timetables describe broad patterns, not fixed deadlines. A difference in brain maturation should not be treated as the automatic cause of every age-related difference in behaviour; performance also depends on the factors noted above and on the demands of the task.</p>
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card"><h4>Frontal lobe</h4><p>Principal functions include voluntary movement, planning and decision-making, and some aspects of speech production. The prefrontal cortex, at the very front, is especially important for executive functions.</p></div>
+<div class="hd-bd-card"><h4>Parietal lobe</h4><p>Principal functions include processing touch, temperature and body position, directing spatial attention and integrating information from the senses.</p></div>
+<div class="hd-bd-card"><h4>Temporal lobe</h4><p>Principal functions include hearing and auditory processing, language comprehension and memory functions supported by structures deep inside it, including the hippocampus and amygdala.</p></div>
+<div class="hd-bd-card"><h4>Occipital lobe</h4><p>Principal function is visual processing: receiving and interpreting information about shape, colour, motion and location from the eyes.</p></div>
+</div>
+
+<p class="hd-bd-lead">These are principal contributions rather than isolated jobs. The lobes work together in <strong>interconnected networks</strong>: seeing an object, reaching for it and naming it links occipital, parietal, frontal and temporal regions. The <strong>prefrontal cortex</strong> is the front portion of the frontal lobe, behind the forehead. It acts as a key part of wider networks supporting <strong>executive functions</strong>, which we return to after considering the brain&rsquo;s two main types of tissue.</p>
 
 <h3 class="hd-bd-sub">Grey matter, white matter and myelination</h3>
-<div class="hd-bd-cards hd-bd-cards-2">
-<div class="hd-bd-card"><h4>Grey matter</h4><p>Grey matter contains neuron cell bodies, dendrites and synapses. Developmental changes in grey matter volume are influenced by synaptic refinement and other processes, not just by the addition or loss of neurons.</p></div>
-<div class="hd-bd-card"><h4>White matter and myelination</h4><p>White matter consists mainly of axons covered by myelin, a fatty sheath that helps signals travel quickly and efficiently. Myelination continues during childhood and adolescence and contributes to faster communication between brain regions.</p></div>
+<p class="hd-bd-lead">To understand what changes inside these regions, distinguish the brain&rsquo;s two main types of tissue. Both contain <strong>neurons</strong>, or nerve cells. A neuron has a <strong>cell body</strong>, which contains the nucleus and integrates incoming signals; branching fibres called dendrites, which receive signals from other neurons; and usually one <strong>axon</strong>, a long projection that carries signals away from the cell body towards other cells. Many axons are wrapped in <strong>myelin</strong>, a fatty sheath that speeds up transmission along the axon.</p>
+
+<div class="hd-bd-table-wrap">
+<table class="hd-bd-table">
+<thead><tr><th>Feature</th><th>Grey matter</th><th>White matter</th></tr></thead>
+<tbody>
+<tr><td><strong>Main location</strong></td><td>Outer layer of the cerebral cortex, plus some deep clusters of neurons.</td><td>Beneath the cortex, forming bundles of connecting nerve fibres.</td></tr>
+<tr><td><strong>Main components</strong></td><td>Neuron cell bodies, dendrites and synapses, along with supporting cells.</td><td>Mainly axons, many covered by myelin, and supporting cells.</td></tr>
+<tr><td><strong>What changes during development</strong></td><td>Volume changes in the cortex are influenced by synapse formation and pruning, dendrite changes and other cellular processes &mdash; not simply by adding or losing neurons.</td><td>White matter volume generally increases through childhood and adolescence, and myelination continues into early adulthood in some regions.</td></tr>
+<tr><td><strong>Contribution to networks</strong></td><td>Provides the receiving, integrating and signal-generating machinery of cortical circuits.</td><td>Provides faster, more reliable transmission between regions, helping distributed networks coordinate.</td></tr>
+</tbody>
+</table>
 </div>
+
+<p class="hd-bd-lead">The two tissues interact. A network&rsquo;s communication depends on neurons in grey matter generating signals and myelinated axons in white matter carrying those signals efficiently between regions. Experience can influence both synaptic organisation and myelination, and the two sets of changes support one another during development. This is why brain maturation is better described as changes in <em>networks</em> than as a simple increase in the amount of brain tissue.</p>
+
+<h3 class="hd-bd-sub">Interactive anatomy check</h3>
+<div class="hd-bd-task hd-bd-anatomy" id="hd-bd-anatomy">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-bd-anatomy-title">Label the Lobes, Match Functions and Sort the Tissue</h4>
+    <p class="hd-bd-task-help" id="hd-bd-anatomy-help">Complete all three parts, then check your answers. In Part 1, use the lettered diagram to name each lobe. In Part 2, match each lobe to its principal functions. In Part 3, decide whether each description refers to grey or white matter. You can change any selection and check again, or reset to clear every answer and reshuffle the lists.</p>
+  </div>
+  <div class="hd-bd-anatomy-part">
+    <h5>Part 1 &middot; Label the lobes</h5>
+    <div class="hd-bd-figure hd-bd-figure-compact">
+      <svg viewBox="0 0 700 350" role="img" aria-label="Simplified lateral view of the brain for a labelling task, with four blank coloured regions marked A at the frontal lobe, B at the parietal lobe, C at the temporal lobe and D at the occipital lobe." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+        <defs>
+          <clipPath id="hd-anatomy-cerebrum-clip">
+            <path d="M 78 198 C 68 138 108 84 190 66 C 260 50 350 54 430 76 C 520 100 610 149 640 214 C 650 269 605 309 535 322 C 465 334 395 322 345 304 C 285 309 215 296 165 268 C 115 244 88 226 78 198 Z"/>
+          </clipPath>
+        </defs>
+        <path d="M 372 300 L 386 372 Q 392 384 406 384 L 432 384 Q 444 384 446 372 L 452 312 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+        <ellipse cx="480" cy="330" rx="58" ry="34" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+        <g clip-path="url(#hd-anatomy-cerebrum-clip)">
+          <rect x="50" y="40" width="620" height="310" fill="#dbeafe"/>
+          <path d="M 330 40 L 570 40 L 570 100 C 562 150 548 195 528 230 C 450 222 380 214 296 202 C 310 150 330 100 330 40 Z" fill="#fef3c7"/>
+          <path d="M 570 40 L 680 40 L 680 340 L 500 340 L 528 230 C 548 195 562 150 570 100 Z" fill="#dcfce7"/>
+          <path d="M 150 250 C 205 244 255 226 296 202 C 380 214 450 222 528 230 C 520 250 505 285 500 340 L 150 340 Z" fill="#fce7f3"/>
+          <path d="M 330 50 C 330 100 310 150 296 202" fill="none" stroke="#ffffff" stroke-width="3"/>
+          <path d="M 296 202 C 380 214 450 222 528 230" fill="none" stroke="#ffffff" stroke-width="3"/>
+          <path d="M 570 100 C 562 150 548 195 528 230" fill="none" stroke="#ffffff" stroke-width="3"/>
+        </g>
+        <path d="M 78 198 C 68 138 108 84 190 66 C 260 50 350 54 430 76 C 520 100 610 149 640 214 C 650 269 605 309 535 322 C 465 334 395 322 345 304 C 285 309 215 296 165 268 C 115 244 88 226 78 198 Z" fill="none" stroke="#334155" stroke-width="2.5"/>
+        <circle cx="190" cy="142" r="19" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>
+        <text x="190" y="149" text-anchor="middle" font-size="19" font-weight="700" fill="#1e293b">A</text>
+        <circle cx="435" cy="142" r="19" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>
+        <text x="435" y="149" text-anchor="middle" font-size="19" font-weight="700" fill="#1e293b">B</text>
+        <circle cx="355" cy="274" r="19" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>
+        <text x="355" y="281" text-anchor="middle" font-size="19" font-weight="700" fill="#1e293b">C</text>
+        <circle cx="588" cy="215" r="19" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>
+        <text x="588" y="222" text-anchor="middle" font-size="19" font-weight="700" fill="#1e293b">D</text>
+      </svg>
+    </div>
+    <div class="hd-bd-task-wrap" role="region" aria-label="Label the lobes table" aria-describedby="hd-bd-anatomy-help" tabindex="0">
+      <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-bd-anatomy-help">
+        <thead><tr><th scope="col">Marker and position</th><th scope="col">Lobe</th></tr></thead>
+        <tbody>
+          <tr data-hd-group-row data-group="lobes" data-label="Marker A" data-answer="frontal" data-explanation="The frontal lobe sits at the front of the cerebrum, behind the forehead.">
+            <th scope="row"><span class="hd-bd-anatomy-marker">A</span> Front of the brain</th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-0" aria-label="Lobe marked A" aria-describedby="hd-anatomy-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-0"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="lobes" data-label="Marker B" data-answer="parietal" data-explanation="The parietal lobe lies behind the frontal lobe at the top of the brain.">
+            <th scope="row"><span class="hd-bd-anatomy-marker">B</span> Top, behind the frontal lobe</th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-1" aria-label="Lobe marked B" aria-describedby="hd-anatomy-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-1"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="lobes" data-label="Marker C" data-answer="temporal" data-explanation="The temporal lobe lies below the frontal and parietal lobes, near the ear.">
+            <th scope="row"><span class="hd-bd-anatomy-marker">C</span> Lower side, beneath the frontal and parietal lobes</th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-2" aria-label="Lobe marked C" aria-describedby="hd-anatomy-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-2"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="lobes" data-label="Marker D" data-answer="occipital" data-explanation="The occipital lobe is at the back of the brain.">
+            <th scope="row"><span class="hd-bd-anatomy-marker">D</span> Rear of the brain</th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-3" aria-label="Lobe marked D" aria-describedby="hd-anatomy-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-3"></p></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="hd-bd-anatomy-part">
+    <h5>Part 2 &middot; Match each lobe to its principal functions</h5>
+    <div class="hd-bd-task-wrap" role="region" aria-label="Lobe and function matching table" aria-describedby="hd-bd-anatomy-help" tabindex="0">
+      <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-bd-anatomy-help">
+        <thead><tr><th scope="col">Lobe</th><th scope="col">Principal functions</th></tr></thead>
+        <tbody>
+          <tr data-hd-group-row data-group="functions" data-label="Frontal lobe" data-answer="frontal-fn" data-explanation="The frontal lobe includes the primary motor cortex and prefrontal cortex and contributes to movement, planning, decision-making and speech production.">
+            <th scope="row"><strong>Frontal lobe</strong></th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-4" aria-label="Principal functions of the frontal lobe" aria-describedby="hd-anatomy-feedback-4"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-4"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="functions" data-label="Parietal lobe" data-answer="parietal-fn" data-explanation="The parietal lobe processes touch, temperature and body position and contributes to spatial attention and sensory integration.">
+            <th scope="row"><strong>Parietal lobe</strong></th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-5" aria-label="Principal functions of the parietal lobe" aria-describedby="hd-anatomy-feedback-5"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-5"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="functions" data-label="Temporal lobe" data-answer="temporal-fn" data-explanation="The temporal lobe processes sound and language and contains structures important for memory.">
+            <th scope="row"><strong>Temporal lobe</strong></th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-6" aria-label="Principal functions of the temporal lobe" aria-describedby="hd-anatomy-feedback-6"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-6"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="functions" data-label="Occipital lobe" data-answer="occipital-fn" data-explanation="The occipital lobe is mainly devoted to visual processing.">
+            <th scope="row"><strong>Occipital lobe</strong></th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-7" aria-label="Principal functions of the occipital lobe" aria-describedby="hd-anatomy-feedback-7"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-7"></p></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="hd-bd-anatomy-part">
+    <h5>Part 3 &middot; Grey or white matter?</h5>
+    <div class="hd-bd-task-wrap" role="region" aria-label="Grey and white matter table" aria-describedby="hd-bd-anatomy-help" tabindex="0">
+      <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-bd-anatomy-help">
+        <thead><tr><th scope="col">Description</th><th scope="col">Tissue</th></tr></thead>
+        <tbody>
+          <tr data-hd-group-row data-group="tissue" data-label="Description 1" data-answer="grey" data-explanation="Grey matter is rich in neuron cell bodies, dendrites and synapses and forms the outer cortex.">
+            <th scope="row">Forms the outer cortex and contains neuron cell bodies, dendrites and synapses</th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-8" aria-label="Tissue described as forming the outer cortex and containing cell bodies, dendrites and synapses" aria-describedby="hd-anatomy-feedback-8"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-8"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="tissue" data-label="Description 2" data-answer="white" data-explanation="White matter consists mainly of axons, many myelinated, beneath the cortex.">
+            <th scope="row">Consists mainly of bundles of axons, many wrapped in myelin</th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-9" aria-label="Tissue described as bundles of axons wrapped in myelin" aria-describedby="hd-anatomy-feedback-9"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-9"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="tissue" data-label="Description 3" data-answer="grey" data-explanation="Grey matter volume is influenced by synaptic formation and refinement and other changes in neurons and supporting cells.">
+            <th scope="row">Its volume can change as synapses form or are pruned and other cellular changes occur</th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-10" aria-label="Tissue whose volume changes with synapse formation and pruning" aria-describedby="hd-anatomy-feedback-10"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-10"></p></td>
+          </tr>
+          <tr data-hd-group-row data-group="tissue" data-label="Description 4" data-answer="white" data-explanation="White matter and myelination support fast communication between brain regions.">
+            <th scope="row">Myelination speeds transmission along these fibres and helps regions communicate</th>
+            <td><select class="hd-bd-task-select" id="hd-anatomy-select-11" aria-label="Tissue whose myelination speeds transmission between regions" aria-describedby="hd-anatomy-feedback-11"></select><p class="hd-bd-task-feedback" id="hd-anatomy-feedback-11"></p></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-bd-anatomy-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-bd-anatomy-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-bd-anatomy-status" role="status" aria-live="polite"></p>
+</div>
+
+<h3 class="hd-bd-sub">Executive functions</h3>
+<p class="hd-bd-lead"><strong>Executive functions</strong> are the mental processes that help people guide thought and behaviour towards a goal. They depend on the prefrontal cortex and on networks connecting it with other cortical and subcortical regions. Four commonly discussed aspects are working memory, inhibitory control, cognitive flexibility and planning.</p>
+
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card"><h4>Working memory</h4><p>Holding information in mind and using it while working on a task. A 6-year-old may remember &ldquo;shoes by the door and cup in the kitchen&rdquo; for a few moments; a 16-year-old can hold a multi-step science procedure in mind while carrying it out.</p></div>
+<div class="hd-bd-card"><h4>Inhibitory control</h4><p>Stopping an automatic or impulsive response. A 6-year-old may have to wait rather than blurt out an answer or touch a wrapped present; a 16-year-old may pause before sending an angry message or ignore a phone notification while studying.</p></div>
+<div class="hd-bd-card"><h4>Cognitive flexibility</h4><p>Switching between rules, strategies or perspectives when the situation changes. A 6-year-old may sort blocks by colour and then switch to sorting by shape; a 16-year-old may abandon a maths method that is not working and try another approach.</p></div>
+<div class="hd-bd-card"><h4>Planning</h4><p>Setting a goal, working out the steps and monitoring progress. A 6-year-old may gather what is needed to bake with an adult; a 16-year-old may organise a revision timetable or plan a journey with several changes.</p></div>
+</div>
+
+<p class="hd-bd-lead">Return to the 6-year-old and 16-year-old doing the shape task. The older participant may keep the target rule in working memory more reliably, inhibit the urge to press for a distracting picture and adjust strategy after a mistake. These abilities are supported by prefrontal and association networks that continue to develop through adolescence and into adulthood. Sensory and motor systems tend to develop relatively early, whereas executive networks follow a more prolonged course, with no single age at which the brain is &ldquo;finished&rdquo;. Development is gradual and uneven, so a young child can have well-developed perception while still finding it hard to wait or plan ahead, and an adolescent may plan well in calm situations but act impulsively when emotions or peers are involved.</p>
 
 <h3 class="hd-bd-sub">Giedd et al. (1999): tracking brain development</h3>
 <p class="hd-bd-lead">Giedd and colleagues investigated how brain structure changes across childhood and adolescence. Their aim was to map age-related changes in cortical grey matter and white matter rather than relying on a single snapshot of different age groups.</p>
@@ -801,36 +1022,75 @@
 <div><span>Measure</span><p>Structural MRI used to estimate lobar volumes of cortical grey matter and white matter.</p></div>
 </div>
 
-<p class="hd-bd-lead">Overall, the findings show that different brain regions follow different developmental trajectories rather than changing at one uniform rate. The table summarises the reported pattern for white matter and for each cortical lobe.</p>
+<p class="hd-bd-lead">Overall, the findings show that different brain regions follow different developmental paths rather than changing at one uniform rate. The table gives the approximate pattern for white matter and for each cortical lobe.</p>
 
 <div class="hd-bd-table-wrap">
 <table class="hd-bd-table">
-<thead><tr><th>Region or tissue</th><th>Pattern reported by Giedd et al. (1999)</th></tr></thead>
+<thead><tr><th>Region or tissue</th><th>Approximate pattern reported by Giedd et al. (1999)</th></tr></thead>
 <tbody>
-<tr><td><strong>White matter</strong></td><td>Approximately linear increase across the age range; net increase about 12%, smaller in females than in males.</td></tr>
-<tr><td><strong>Frontal cortical grey matter</strong></td><td>Increases during pre-adolescence, then declines; model-estimated maximum at about 12.1 years in males and 11.0 years in females.</td></tr>
-<tr><td><strong>Parietal cortical grey matter</strong></td><td>Similar rise and decline, with steeper pre- and post-adolescent slopes than frontal grey matter; model-estimated maximum at about 11.8 years in males and 10.2 years in females.</td></tr>
-<tr><td><strong>Temporal cortical grey matter</strong></td><td>Reaches a later maximum and then shows a slight decline; model-estimated peak at about 16.5 years in males and 16.7 years in females.</td></tr>
-<tr><td><strong>Occipital cortical grey matter</strong></td><td>Approximately linear increase across the age range; continued increase through age 20, with no significant decline or plateau.</td></tr>
+<tr><td><strong>White matter</strong></td><td>Increases roughly steadily across the age range.</td></tr>
+<tr><td><strong>Frontal cortical grey matter</strong></td><td>Rises during childhood, peaks around age 11&ndash;12, then declines.</td></tr>
+<tr><td><strong>Parietal cortical grey matter</strong></td><td>Also rises and then declines, peaking around age 10&ndash;12; its rise and fall are slightly earlier and more pronounced than in frontal grey matter.</td></tr>
+<tr><td><strong>Temporal cortical grey matter</strong></td><td>Rises to a later peak around age 16&ndash;17, then shows a slight decline.</td></tr>
+<tr><td><strong>Occipital cortical grey matter</strong></td><td>Increases roughly steadily through age 20, with no clear decline or plateau.</td></tr>
 </tbody>
 </table>
 </div>
-<p class="hd-bd-figcaption">The table reports model-estimated peaks from the fitted curves. These are approximate group-level estimates, not universal milestones for individual children. Curve shapes did not differ significantly between males and females, although absolute cortical grey matter volume was about 10% larger in males; females reached the frontal and parietal peaks slightly earlier, as shown in the table.</p>
 
+<div class="hd-bd-figure">
+<svg viewBox="0 0 760 390" role="img" aria-label="Schematic line graph of the approximate developmental patterns reported by Giedd et al. (1999). The horizontal axis shows approximate age from 4 to 20 years. White matter and occipital grey matter increase roughly steadily. Frontal and parietal grey matter rise to peaks around ages 10 to 12 and then decline. Temporal grey matter rises to a later peak around ages 16 to 17 and then declines slightly. The curves are schematic and are not plotted data points." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect x="1" y="1" width="758" height="388" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="84" y="27" font-size="13" font-weight="700" fill="#1e293b">Approximate patterns reported by Giedd et al. (1999)</text>
+  <text x="84" y="47" font-size="11" fill="#64748b">Teaching schematic: curve shapes only; not plotted data values.</text>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="80" y1="90" x2="720" y2="90"/>
+    <line x1="80" y1="160" x2="720" y2="160"/>
+    <line x1="80" y1="230" x2="720" y2="230"/>
+  </g>
+  <line x1="80" y1="300" x2="720" y2="300" stroke="#475569" stroke-width="1.8"/>
+  <line x1="80" y1="60" x2="80" y2="300" stroke="#475569" stroke-width="1.8"/>
+  <g font-size="11.5" fill="#475569" text-anchor="middle">
+    <text x="110" y="319">4</text><line x1="110" y1="300" x2="110" y2="306" stroke="#475569"/>
+    <text x="255" y="319">8</text><line x1="255" y1="300" x2="255" y2="306" stroke="#475569"/>
+    <text x="400" y="319">12</text><line x1="400" y1="300" x2="400" y2="306" stroke="#475569"/>
+    <text x="545" y="319">16</text><line x1="545" y1="300" x2="545" y2="306" stroke="#475569"/>
+    <text x="690" y="319">20</text><line x1="690" y1="300" x2="690" y2="306" stroke="#475569"/>
+  </g>
+  <text x="400" y="340" text-anchor="middle" font-size="12" fill="#334155">Approximate age (years)</text>
+  <text x="19" y="180" text-anchor="middle" font-size="12" fill="#334155" transform="rotate(-90 19 180)">Relative volume (schematic)</text>
+  <path d="M 110 248 L 690 138" fill="none" stroke="#475569" stroke-width="2.6"/>
+  <path d="M 110 232 L 690 178" fill="none" stroke="#15803d" stroke-width="2.6"/>
+  <path d="M 110 225 C 210 170 300 128 380 130 C 470 132 580 180 690 230" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+  <path d="M 110 236 C 200 180 275 118 346 120 C 430 123 560 190 690 250" fill="none" stroke="#b45309" stroke-width="2.6"/>
+  <path d="M 110 252 C 250 237 430 150 545 118 C 590 108 640 118 690 142" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+  <g font-size="11.5" fill="#334155">
+    <line x1="84" y1="360" x2="112" y2="360" stroke="#475569" stroke-width="2.6"/><text x="118" y="364">White matter</text>
+    <line x1="208" y1="360" x2="236" y2="360" stroke="#2563eb" stroke-width="2.6"/><text x="242" y="364">Frontal grey</text>
+    <line x1="330" y1="360" x2="358" y2="360" stroke="#b45309" stroke-width="2.6"/><text x="364" y="364">Parietal grey</text>
+    <line x1="462" y1="360" x2="490" y2="360" stroke="#7c3aed" stroke-width="2.6"/><text x="496" y="364">Temporal grey</text>
+    <line x1="598" y1="360" x2="626" y2="360" stroke="#15803d" stroke-width="2.6"/><text x="632" y="364">Occipital grey</text>
+  </g>
+</svg>
+<p class="hd-bd-figcaption">Schematic summary of the reported patterns, drawn to show rise, peak and decline rather than exact values. The curves are not plotted measurements, and the approximate ages come from the table above.</p>
+</div>
+
+<div class="hd-bd-note"><p><strong>Supplementary model estimates.</strong> The fitted curves placed the frontal grey-matter peaks at about 12.1 years in males and 11.0 years in females, the parietal peaks at about 11.8 and 10.2 years, and the temporal peaks at about 16.5 and 16.7 years. Absolute cortical grey-matter volume averaged about 10% larger in males, although the shapes of the curves did not differ significantly by sex. White matter showed a net increase of about 12% overall, smaller on average in females than in males. These are approximate model-estimated group patterns, not individual deadlines.</p></div>
+
+<h3 class="hd-bd-sub">Check the reported patterns</h3>
 <div class="hd-bd-task" id="hd-giedd-match">
   <div class="hd-bd-task-head">
     <span class="hd-bd-task-label">Interactive activity</span>
-    <h4 class="hd-bd-task-title" id="hd-giedd-match-title">Reconstruct the Findings</h4>
-    <p class="hd-bd-task-help" id="hd-giedd-match-help">Match each region or tissue to the developmental trajectory reported by Giedd et al. (1999). Focus on the overall pattern rather than memorising exact peak ages. Each trajectory can be used once; selecting one already placed in another row swaps the two. You can change any match and check again.</p>
+    <h4 class="hd-bd-task-title" id="hd-giedd-match-title">Reconstruct the Reported Patterns</h4>
+    <p class="hd-bd-task-help" id="hd-giedd-match-help">Match each region or tissue to the approximate developmental pattern reported by Giedd et al. (1999). Focus on the overall pattern rather than memorising peak ages. Each pattern can be used once; selecting one already placed in another row swaps the two. You can change any match and check again.</p>
   </div>
-  <div class="hd-bd-task-wrap" role="region" aria-label="Reconstruct the Findings matching table" aria-describedby="hd-giedd-match-help" tabindex="0">
+  <div class="hd-bd-task-wrap" role="region" aria-label="Reported developmental patterns matching table" aria-describedby="hd-giedd-match-help" tabindex="0">
     <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-giedd-match-help">
-      <thead><tr><th scope="col">Region or tissue</th><th scope="col">Reported developmental trajectory</th></tr></thead>
+      <thead><tr><th scope="col">Region or tissue</th><th scope="col">Reported developmental pattern</th></tr></thead>
       <tbody>
         <tr data-hd-row data-label="White matter" data-answer="traj-white">
           <th scope="row"><strong>White matter</strong></th>
           <td>
-            <select class="hd-bd-task-select" id="hd-giedd-select-0" aria-label="Reported developmental trajectory for White matter" aria-describedby="hd-giedd-feedback-0"></select>
+            <select class="hd-bd-task-select" id="hd-giedd-select-0" aria-label="Reported developmental pattern for White matter" aria-describedby="hd-giedd-feedback-0"></select>
             <p class="hd-bd-task-chosen" id="hd-giedd-chosen-0" aria-hidden="true"></p>
             <p class="hd-bd-task-feedback" id="hd-giedd-feedback-0"></p>
           </td>
@@ -838,7 +1098,7 @@
         <tr data-hd-row data-label="Frontal cortical grey matter" data-answer="traj-frontal">
           <th scope="row"><strong>Frontal cortical grey matter</strong></th>
           <td>
-            <select class="hd-bd-task-select" id="hd-giedd-select-1" aria-label="Reported developmental trajectory for Frontal cortical grey matter" aria-describedby="hd-giedd-feedback-1"></select>
+            <select class="hd-bd-task-select" id="hd-giedd-select-1" aria-label="Reported developmental pattern for Frontal cortical grey matter" aria-describedby="hd-giedd-feedback-1"></select>
             <p class="hd-bd-task-chosen" id="hd-giedd-chosen-1" aria-hidden="true"></p>
             <p class="hd-bd-task-feedback" id="hd-giedd-feedback-1"></p>
           </td>
@@ -846,7 +1106,7 @@
         <tr data-hd-row data-label="Parietal cortical grey matter" data-answer="traj-parietal">
           <th scope="row"><strong>Parietal cortical grey matter</strong></th>
           <td>
-            <select class="hd-bd-task-select" id="hd-giedd-select-2" aria-label="Reported developmental trajectory for Parietal cortical grey matter" aria-describedby="hd-giedd-feedback-2"></select>
+            <select class="hd-bd-task-select" id="hd-giedd-select-2" aria-label="Reported developmental pattern for Parietal cortical grey matter" aria-describedby="hd-giedd-feedback-2"></select>
             <p class="hd-bd-task-chosen" id="hd-giedd-chosen-2" aria-hidden="true"></p>
             <p class="hd-bd-task-feedback" id="hd-giedd-feedback-2"></p>
           </td>
@@ -854,7 +1114,7 @@
         <tr data-hd-row data-label="Temporal cortical grey matter" data-answer="traj-temporal">
           <th scope="row"><strong>Temporal cortical grey matter</strong></th>
           <td>
-            <select class="hd-bd-task-select" id="hd-giedd-select-3" aria-label="Reported developmental trajectory for Temporal cortical grey matter" aria-describedby="hd-giedd-feedback-3"></select>
+            <select class="hd-bd-task-select" id="hd-giedd-select-3" aria-label="Reported developmental pattern for Temporal cortical grey matter" aria-describedby="hd-giedd-feedback-3"></select>
             <p class="hd-bd-task-chosen" id="hd-giedd-chosen-3" aria-hidden="true"></p>
             <p class="hd-bd-task-feedback" id="hd-giedd-feedback-3"></p>
           </td>
@@ -862,7 +1122,7 @@
         <tr data-hd-row data-label="Occipital cortical grey matter" data-answer="traj-occipital">
           <th scope="row"><strong>Occipital cortical grey matter</strong></th>
           <td>
-            <select class="hd-bd-task-select" id="hd-giedd-select-4" aria-label="Reported developmental trajectory for Occipital cortical grey matter" aria-describedby="hd-giedd-feedback-4"></select>
+            <select class="hd-bd-task-select" id="hd-giedd-select-4" aria-label="Reported developmental pattern for Occipital cortical grey matter" aria-describedby="hd-giedd-feedback-4"></select>
             <p class="hd-bd-task-chosen" id="hd-giedd-chosen-4" aria-hidden="true"></p>
             <p class="hd-bd-task-feedback" id="hd-giedd-feedback-4"></p>
           </td>
@@ -877,24 +1137,26 @@
   <p class="hd-bd-task-status" id="hd-giedd-status" role="status" aria-live="polite"></p>
 </div>
 
-<p class="hd-bd-lead">The longitudinal design is a major strength. By scanning the same participants repeatedly, the researchers could model change over time rather than compare separate age groups. The large number of scans, the wide age range and the lobar analysis also provide a detailed picture of cortical and white matter development.</p>
+<p class="hd-bd-lead">The results fit the broader idea that sensory and motor regions tend to mature relatively early while association regions, especially prefrontal networks, continue to develop for longer. They also show that &ldquo;brain development&rdquo; is not one process: white matter increases while some cortical grey matter first increases and then declines. A decline in grey-matter volume does not on its own prove that neurons are being lost or that every decline is caused by synaptic pruning; changes in synapses, dendrites, myelination at the boundary and other cellular processes can all contribute.</p>
+
+<p class="hd-bd-lead">The longitudinal design is a major strength. By scanning the same participants repeatedly, the researchers could model change over time rather than compare separate age groups. The large number of scans, the wide age range and the lobar analysis provide a detailed picture of cortical and white-matter development.</p>
 
 <p class="hd-bd-lead">Important limits remain. Structural MRI estimates tissue volumes indirectly; it does not count synapses, show what individual neurons are doing or identify which cellular change produced a difference in volume. The curves are statistical estimates of group-level patterns, not direct readings of one child&rsquo;s brain or universal milestones. The design also cannot establish that a brain change caused a particular behavioural change; linking brain development to behaviour requires additional measures and designs.</p>
 
 <div class="hd-bd-app">
 <h4>Apply Your Understanding</h4>
 <p>A 13-year-old performs worse than a 19-year-old on a task that requires ignoring distractions. A teacher concludes, &ldquo;This proves that the 13-year-old&rsquo;s prefrontal cortex is immature.&rdquo; Using the Giedd et al. study and your knowledge of brain maturation, evaluate this conclusion.</p>
-<div class="reveal"><div class="reveal-question">What could explain the age difference besides prefrontal maturation, and what can structural MRI evidence actually support?</div><div class="reveal-answer"><div><p>Prefrontal maturation is a plausible contribution, because frontal cortical and association networks continue to develop through adolescence. However, the teacher&rsquo;s conclusion goes beyond the evidence. The two participants differ in age, but they may also differ on the other factors noted at the start, such as task experience, strategy, motivation and sleep, as well as in anxiety or familiarity with the testing situation. Giedd et al. described average, model-estimated changes in lobar brain structure across a sample; they did not measure this 13-year-old&rsquo;s prefrontal cortex, and their findings do not show that a brain change caused this performance difference. A stronger conclusion would say that prolonged frontal development may contribute to the age difference, while other factors also need to be considered.</p></div></div></div>
+<div class="reveal"><div class="reveal-question">What could explain the age difference besides prefrontal maturation, and what can structural MRI evidence actually support?</div><div class="reveal-answer"><div><p>Prefrontal maturation is a plausible contribution, because frontal cortical and association networks continue to develop through adolescence. However, the teacher&rsquo;s conclusion goes beyond the evidence. The two participants differ in age, but they may also differ on the other factors noted at the start, such as task experience, strategy, motivation and sleep, as well as anxiety or familiarity with the testing situation. Giedd et al. described average, model-estimated changes in lobar brain structure across a sample; they did not measure this 13-year-old&rsquo;s prefrontal cortex, and their findings do not show that a brain change caused this performance difference. A stronger conclusion would say that prolonged frontal development may contribute to the age difference, while other factors also need to be considered.</p></div></div></div>
 </div>
 
 <div class="hd-bd-summary">
 <h3>What Should I Remember?</h3>
 <ol>
 <li>Brain maturation refers to biologically guided changes in brain structure and functioning that support developing abilities; it is not simply an increase in brain size.</li>
-<li>Executive functions include planning, working memory, inhibition and flexible control; sensory and motor systems tend to develop earlier, while executive networks develop over a prolonged period with no single finishing age.</li>
-<li>Grey matter changes reflect synaptic refinement and other processes; white matter and myelination support faster communication between regions.</li>
-<li>Giedd et al. (1999) used longitudinal structural MRI with 145 participants and 243 scans aged about 4 to 22. White matter increased roughly linearly; frontal and parietal grey matter peaked around age 12 in males and 10&ndash;11 in females, temporal grey matter around age 16, and occipital grey matter increased through age 20. These are approximate group-level estimates.</li>
-<li>Structural MRI is indirect and group-level: it does not directly count synapses or establish that a brain change caused a behavioural change.</li>
+<li>The cerebral cortex has four lobes: frontal (movement, planning and speech), parietal (touch, spatial attention and sensory integration), temporal (hearing, language and memory functions) and occipital (vision). They work in interconnected networks.</li>
+<li>Grey matter contains neuron cell bodies, dendrites and synapses; white matter contains mainly axons, many myelinated. Grey-matter changes reflect synaptic refinement and other processes, while myelination speeds communication between regions.</li>
+<li>Executive functions include working memory, inhibitory control, cognitive flexibility and planning. They depend on prefrontal and distributed networks that continue developing through adolescence and into adulthood, with no single finishing age.</li>
+<li>Giedd et al. (1999) used longitudinal structural MRI with 145 participants and 243 scans aged about 4 to 22. White matter increased roughly steadily; frontal and parietal grey matter peaked around age 11&ndash;12 and 10&ndash;12 respectively, temporal grey matter around 16&ndash;17, and occipital grey matter increased through age 20. These are approximate group-level estimates; MRI is indirect and cannot prove that a brain change caused a behavioural change.</li>
 </ol>
 </div>
 </div>
@@ -909,9 +1171,149 @@
 
 <p class="hd-bd-lead">Newborns can detect light and movement and already show some capacity to recognise familiar faces. Over the following months and years, visual discrimination becomes more precise, hand-eye coordination improves, and reaching for an object becomes more accurate. During this period, neurons in the visual and motor systems form large numbers of synapses; some connections become more effective, others become less effective, and some are eliminated. This combination of construction and refinement helps explain how a relatively undifferentiated nervous system becomes organised into networks that support perception, movement and learning.</p>
 
-<p class="hd-bd-lead">A <strong>neuron</strong> is a nerve cell that receives, integrates and transmits information: dendrites receive signals, the cell body integrates them, and the axon carries signals towards other cells. A <strong>synapse</strong> is the junction where one neuron communicates with another. Synapses are not the same as neurons: a single neuron can form many synaptic connections, and pruning removes selected synapses rather than destroying neurons indiscriminately. Transmission at a synapse can be strengthened or weakened, and the synapse can later be eliminated while the neurons remain.</p>
+<h3 class="hd-bd-sub">How neurons communicate</h3>
+<p class="hd-bd-lead">A <strong>neuron</strong> is a nerve cell that receives, integrates and transmits information. Its branching <strong>dendrites</strong> receive signals from other neurons. The <strong>cell body</strong> contains the nucleus and integrates those incoming signals. If the neuron is sufficiently activated, a signal travels along its <strong>axon</strong> towards the <strong>axon terminals</strong>, which pass the message on to another neuron across a <strong>synapse</strong>. A synapse is the junction where one neuron communicates with another; it is not the same thing as a neuron. A single neuron can form many synapses, and a synapse can be strengthened, weakened or eliminated while the neurons themselves remain.</p>
 
-<h3 class="hd-bd-sub">Synaptogenesis, strengthening, weakening and pruning</h3>
+<div class="hd-bd-figure">
+<svg viewBox="0 0 760 330" role="img" aria-label="Labelled schematic of a neuron. Branching dendrites extend from the cell body, which contains a nucleus and integrates signals. A long axon carries the signal to several axon terminals. One terminal faces the dendrite of the next neuron across a synapse, the junction where the two neurons communicate." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect x="1" y="1" width="758" height="328" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g stroke="#0d9488" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 204 146 L 165 115 L 120 100"/>
+    <path d="M 165 115 L 150 78 L 118 68"/>
+    <path d="M 150 78 L 172 56"/>
+    <path d="M 204 172 L 160 178 L 112 170"/>
+    <path d="M 160 178 L 130 198 L 95 204"/>
+    <path d="M 222 190 L 214 232 L 185 255"/>
+    <path d="M 214 232 L 235 260"/>
+    <path d="M 185 255 L 160 274"/>
+    <path d="M 222 132 L 238 95 L 222 66"/>
+    <path d="M 238 95 L 270 82"/>
+    <path d="M 238 95 L 260 110"/>
+  </g>
+  <ellipse cx="222" cy="160" rx="29" ry="33" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="222" cy="160" r="10" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+  <path d="M 251 160 C 330 153 460 168 565 160" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linecap="round"/>
+  <g stroke="#c2410c" stroke-width="3.2" fill="none" stroke-linecap="round">
+    <path d="M 565 160 C 585 150 598 130 614 122"/>
+    <path d="M 565 160 C 595 158 618 146 638 141"/>
+    <path d="M 565 160 C 590 170 608 184 620 202"/>
+    <path d="M 565 160 C 580 175 586 200 592 218"/>
+  </g>
+  <g fill="#fb923c" stroke="#c2410c" stroke-width="1.5">
+    <circle cx="617" cy="120" r="6"/>
+    <circle cx="641" cy="140" r="6"/>
+    <circle cx="623" cy="205" r="6"/>
+    <circle cx="593" cy="221" r="6"/>
+  </g>
+  <path d="M 664 108 C 676 140 676 190 662 224" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <text x="660" y="246" font-size="10.5" fill="#64748b">dendrite of next neuron</text>
+  <line x1="112" y1="48" x2="158" y2="100" stroke="#0f766e" stroke-width="1.8"/>
+  <circle cx="158" cy="100" r="3" fill="#0f766e"/>
+  <text x="26" y="34" font-size="14" font-weight="700" fill="#0f766e">Dendrites</text>
+  <text x="26" y="50" font-size="11" fill="#475569">receive signals from other neurons</text>
+  <line x1="112" y1="276" x2="204" y2="190" stroke="#1d4ed8" stroke-width="1.8"/>
+  <circle cx="204" cy="190" r="3" fill="#1d4ed8"/>
+  <text x="26" y="289" font-size="14" font-weight="700" fill="#1d4ed8">Cell body</text>
+  <text x="26" y="305" font-size="11" fill="#475569">integrates incoming signals</text>
+  <line x1="392" y1="66" x2="392" y2="152" stroke="#6d28d9" stroke-width="1.8"/>
+  <circle cx="392" cy="152" r="3" fill="#6d28d9"/>
+  <text x="330" y="38" font-size="14" font-weight="700" fill="#6d28d9">Axon</text>
+  <text x="330" y="54" font-size="11" fill="#475569">carries the signal away from the cell body</text>
+  <line x1="558" y1="278" x2="590" y2="224" stroke="#c2410c" stroke-width="1.8"/>
+  <circle cx="590" cy="224" r="3" fill="#c2410c"/>
+  <text x="526" y="291" font-size="14" font-weight="700" fill="#c2410c">Axon terminals</text>
+  <text x="526" y="307" font-size="11" fill="#475569">pass the message on</text>
+  <line x1="654" y1="68" x2="651" y2="140" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="651" cy="140" r="3" fill="#334155"/>
+  <text x="604" y="40" font-size="14" font-weight="700" fill="#334155">Synapse</text>
+  <text x="604" y="56" font-size="11" fill="#475569">junction with the next neuron</text>
+</svg>
+<p class="hd-bd-figcaption">Simplified neuron and synapse. Dendrites receive signals, the cell body integrates them, and the axon carries the signal to axon terminals, which pass it across a synapse to the next neuron. Real neurons vary greatly in shape and branching; the diagram is not to scale.</p>
+</div>
+
+<h3 class="hd-bd-sub">Label the neuron</h3>
+<div class="hd-bd-task hd-bd-neuron" id="hd-neuron-labels">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-neuron-labels-title">Match Each Marker to the Neuron Structure</h4>
+    <p class="hd-bd-task-help" id="hd-neuron-labels-help">The diagram marks five structures with numbers. Choose the correct name for each position, then check your answers. Each name can be used once; selecting one already used in another row swaps the two. Change any choice and check again, or reset to clear and reshuffle the names.</p>
+  </div>
+  <div class="hd-bd-figure hd-bd-figure-compact">
+    <svg viewBox="0 0 720 290" role="img" aria-label="Unlabelled neuron diagram with numbered markers: marker 1 is on a dendrite, marker 2 is on the cell body, marker 3 is on the axon, marker 4 is on the axon terminals and marker 5 is at the synapse beside the next neuron." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <rect x="1" y="1" width="718" height="288" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+      <g stroke="#0d9488" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 184 130 L 145 99 L 100 84"/>
+        <path d="M 145 99 L 130 62 L 98 52"/>
+        <path d="M 130 62 L 152 40"/>
+        <path d="M 184 156 L 140 162 L 92 154"/>
+        <path d="M 140 162 L 110 182 L 75 188"/>
+        <path d="M 202 174 L 194 216 L 165 239"/>
+        <path d="M 194 216 L 215 244"/>
+        <path d="M 165 239 L 140 258"/>
+        <path d="M 202 116 L 218 79 L 202 50"/>
+        <path d="M 218 79 L 250 66"/>
+        <path d="M 218 79 L 240 94"/>
+      </g>
+      <ellipse cx="202" cy="144" rx="29" ry="33" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+      <circle cx="202" cy="144" r="10" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+      <path d="M 231 144 C 310 137 440 152 545 144" fill="none" stroke="#7c3aed" stroke-width="6" stroke-linecap="round"/>
+      <g stroke="#c2410c" stroke-width="3.2" fill="none" stroke-linecap="round">
+        <path d="M 545 144 C 565 134 578 114 594 106"/>
+        <path d="M 545 144 C 575 142 598 130 618 125"/>
+        <path d="M 545 144 C 570 154 588 168 600 186"/>
+        <path d="M 545 144 C 560 159 566 184 572 202"/>
+      </g>
+      <g fill="#fb923c" stroke="#c2410c" stroke-width="1.5">
+        <circle cx="597" cy="104" r="6"/>
+        <circle cx="621" cy="124" r="6"/>
+        <circle cx="603" cy="189" r="6"/>
+        <circle cx="573" cy="205" r="6"/>
+      </g>
+      <path d="M 650 94 C 662 126 662 174 648 208" fill="none" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+      <g>
+        <circle cx="130" cy="86" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/><text x="130" y="91" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">1</text>
+        <circle cx="204" cy="144" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/><text x="204" y="149" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">2</text>
+        <circle cx="365" cy="144" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/><text x="365" y="149" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">3</text>
+        <circle cx="596" cy="186" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/><text x="596" y="191" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">4</text>
+        <circle cx="638" cy="142" r="14" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/><text x="638" y="147" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">5</text>
+      </g>
+    </svg>
+  </div>
+  <div class="hd-bd-task-wrap" role="region" aria-label="Neuron labelling table" aria-describedby="hd-neuron-labels-help" tabindex="0">
+    <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-neuron-labels-help">
+      <thead><tr><th scope="col">Marker</th><th scope="col">Structure</th></tr></thead>
+      <tbody>
+        <tr data-hd-row data-label="Position 1" data-answer="dendrites" data-explanation="Dendrites are the branching fibres that receive signals from other neurons.">
+          <th scope="row"><span class="hd-bd-anatomy-marker">1</span> Branching fibres around the cell body</th>
+          <td><select class="hd-bd-task-select" id="hd-neuron-select-0" aria-label="Structure marked 1" aria-describedby="hd-neuron-feedback-0"></select><p class="hd-bd-task-chosen" id="hd-neuron-chosen-0" aria-hidden="true"></p><p class="hd-bd-task-feedback" id="hd-neuron-feedback-0"></p></td>
+        </tr>
+        <tr data-hd-row data-label="Position 2" data-answer="cell-body" data-explanation="The cell body contains the nucleus and integrates incoming signals.">
+          <th scope="row"><span class="hd-bd-anatomy-marker">2</span> Central part containing the nucleus</th>
+          <td><select class="hd-bd-task-select" id="hd-neuron-select-1" aria-label="Structure marked 2" aria-describedby="hd-neuron-feedback-1"></select><p class="hd-bd-task-chosen" id="hd-neuron-chosen-1" aria-hidden="true"></p><p class="hd-bd-task-feedback" id="hd-neuron-feedback-1"></p></td>
+        </tr>
+        <tr data-hd-row data-label="Position 3" data-answer="axon" data-explanation="The axon is the long fibre that carries the signal away from the cell body.">
+          <th scope="row"><span class="hd-bd-anatomy-marker">3</span> Long fibre carrying the signal away</th>
+          <td><select class="hd-bd-task-select" id="hd-neuron-select-2" aria-label="Structure marked 3" aria-describedby="hd-neuron-feedback-2"></select><p class="hd-bd-task-chosen" id="hd-neuron-chosen-2" aria-hidden="true"></p><p class="hd-bd-task-feedback" id="hd-neuron-feedback-2"></p></td>
+        </tr>
+        <tr data-hd-row data-label="Position 4" data-answer="axon-terminals" data-explanation="Axon terminals are the endings that pass the message on to the next neuron.">
+          <th scope="row"><span class="hd-bd-anatomy-marker">4</span> Endings that pass the signal on</th>
+          <td><select class="hd-bd-task-select" id="hd-neuron-select-3" aria-label="Structure marked 4" aria-describedby="hd-neuron-feedback-3"></select><p class="hd-bd-task-chosen" id="hd-neuron-chosen-3" aria-hidden="true"></p><p class="hd-bd-task-feedback" id="hd-neuron-feedback-3"></p></td>
+        </tr>
+        <tr data-hd-row data-label="Position 5" data-answer="synapse" data-explanation="The synapse is the junction where one neuron communicates with another.">
+          <th scope="row"><span class="hd-bd-anatomy-marker">5</span> Junction with the next neuron</th>
+          <td><select class="hd-bd-task-select" id="hd-neuron-select-4" aria-label="Structure marked 5" aria-describedby="hd-neuron-feedback-4"></select><p class="hd-bd-task-chosen" id="hd-neuron-chosen-4" aria-hidden="true"></p><p class="hd-bd-task-feedback" id="hd-neuron-feedback-4"></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-neuron-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-neuron-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-neuron-status" role="status" aria-live="polite"></p>
+</div>
+
+<h3 class="hd-bd-sub">From new synapses to selective elimination</h3>
 <p class="hd-bd-lead"><strong>Synaptogenesis</strong> is the formation of new synapses. In early development, the brain produces many more synapses than it will retain in adulthood. <strong>Synaptic strengthening</strong> is an increase in the effectiveness of synaptic transmission at a synapse, while <strong>synaptic weakening</strong> is a decrease in that effectiveness. Weakening may precede elimination and can make a synapse less influential, but weakening alone is not pruning: the synapse is still present. <strong>Synaptic pruning</strong> is the selective elimination of synaptic connections. Pruning is not random damage: it is part of the process by which neural networks become more specialised and efficient. Formation and elimination can occur at the same time in different regions or populations of synapses, so the overall number of synapses can rise in one period and fall in another.</p>
 
 <div class="hd-bd-figure">
@@ -920,7 +1322,6 @@
   <rect x="305" y="8" width="290" height="258" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
   <rect x="610" y="8" width="290" height="258" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
 
-  <!-- Panel 1 -->
   <text x="16" y="30" font-size="14" font-weight="700" fill="#1e293b">1. Initial network</text>
   <text x="16" y="48" font-size="11.5" fill="#475569">A few synapses connect neurons.</text>
   <g stroke="#1a56db" stroke-width="2" fill="none">
@@ -937,7 +1338,6 @@
   <circle cx="177" cy="145" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
   <text x="30" y="245" font-size="11" fill="#94a3b8">Neuron = blue circle; synapse = teal dot.</text>
 
-  <!-- Panel 2 -->
   <g transform="translate(305,0)">
     <text x="16" y="30" font-size="14" font-weight="700" fill="#1e293b">2. Synaptogenesis</text>
     <text x="16" y="48" font-size="11.5" fill="#475569">Many more synapses form.</text>
@@ -970,7 +1370,6 @@
     <text x="16" y="250" font-size="11" fill="#94a3b8">More synapses, more possible pathways.</text>
   </g>
 
-  <!-- Panel 3 -->
   <g transform="translate(610,0)">
     <text x="16" y="30" font-size="14" font-weight="700" fill="#1e293b">3. Refinement</text>
     <text x="16" y="48" font-size="11.5" fill="#475569">Strengthening, weakening and</text>
@@ -980,12 +1379,9 @@
       <line x1="210" y1="90" x2="193" y2="73"/><line x1="210" y1="90" x2="192" y2="98"/><line x1="210" y1="90" x2="225" y2="73"/><line x1="210" y1="90" x2="227" y2="95"/>
       <line x1="140" y1="200" x2="123" y2="183"/><line x1="140" y1="200" x2="122" y2="208"/><line x1="140" y1="200" x2="155" y2="183"/><line x1="140" y1="200" x2="158" y2="205"/>
     </g>
-    <!-- Strengthened connections: thick solid teal -->
     <line x1="88" y1="103" x2="197" y2="91" stroke="#0f766e" stroke-width="5"/>
     <line x1="207" y1="103" x2="146" y2="189" stroke="#0f766e" stroke-width="5"/>
-    <!-- Weakened connection: thin solid amber, still present -->
     <line x1="131" y1="189" x2="84" y2="117" stroke="#b45309" stroke-width="1.8"/>
-    <!-- Eliminated connections: dashed grey with crosses -->
     <line x1="36" y1="138" x2="62" y2="106" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
     <line x1="45" y1="118" x2="53" y2="126" stroke="#64748b" stroke-width="1.8"/>
     <line x1="53" y1="118" x2="45" y2="126" stroke="#64748b" stroke-width="1.8"/>
@@ -998,11 +1394,9 @@
     <line x1="38" y1="222" x2="127" y2="204" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
     <line x1="78" y1="209" x2="86" y2="217" stroke="#64748b" stroke-width="1.8"/>
     <line x1="86" y1="209" x2="78" y2="217" stroke="#64748b" stroke-width="1.8"/>
-    <!-- Markers for synapses that remain -->
     <circle cx="108" cy="153" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.2"/>
     <circle cx="142" cy="97" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
     <circle cx="177" cy="145" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
-    <!-- Neurons -->
     <circle cx="75" cy="105" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
     <circle cx="210" cy="90" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
     <circle cx="140" cy="200" r="13" fill="#dbeafe" stroke="#1a56db" stroke-width="2"/>
@@ -1013,7 +1407,6 @@
     <text x="16" y="250" font-size="11" fill="#94a3b8">Neurons remain; some synapses are eliminated.</text>
   </g>
 
-  <!-- Legend -->
   <line x1="20" y1="287" x2="50" y2="287" stroke="#0f766e" stroke-width="5"/>
   <circle cx="35" cy="287" r="5" fill="#0d9488" stroke="#ffffff" stroke-width="1.5"/>
   <text x="58" y="291" font-size="11" fill="#475569">Strengthened synapse</text>
@@ -1030,9 +1423,6 @@
 <p class="hd-bd-figcaption">Simplified schematic of network refinement. Panel 1 shows a small initial set of synapses; panel 2 shows synaptogenesis, the formation of many new synapses; panel 3 distinguishes strengthening (thicker teal connection), weakening (thinner amber connection that remains) and elimination (dashed grey connection marked with a cross, representing pruning). Neurons remain present; pruning eliminates selected synapses, not whole neurons indiscriminately.</p>
 </div>
 
-<h3 class="hd-bd-sub">More synapses do not automatically mean a better network</h3>
-<p class="hd-bd-lead">A network&rsquo;s effectiveness depends on the organisation of its connections, not simply on their number. Transmission at some synapses becomes more effective, at others less effective, and some connections are eliminated; signals also need to be coordinated across regions. Myelination affects how quickly signals travel. A brain with a very dense but poorly organised set of connections would not necessarily process information more effectively than a brain with fewer, better-targeted connections.</p>
-
 <div class="hd-bd-table-wrap">
 <table class="hd-bd-table">
 <thead><tr><th>Process</th><th>What happens</th><th>Key distinction</th></tr></thead>
@@ -1045,12 +1435,24 @@
 </table>
 </div>
 
+<h3 class="hd-bd-sub">Why refinement matters for development</h3>
+<p class="hd-bd-lead">A network&rsquo;s effectiveness depends on the organisation of its connections, not simply on their number. Transmission at some synapses becomes more effective, at others less effective, and some connections are eliminated; signals also need to be coordinated across regions. Myelination affects how quickly signals travel. A brain with a very dense but poorly organised set of connections would not necessarily process information more effectively than a brain with fewer, better-targeted connections.</p>
+
 <p class="hd-bd-lead">It is tempting to summarise refinement as &ldquo;use it or lose it&rdquo; or to say that frequently active synapses automatically become stronger. Activity patterns can contribute to strengthening or weakening, but the outcome depends on the timing, nature and biological context of the activity; frequent activation does not automatically strengthen every synapse. Pruning is not only a consequence of disuse: biological programmes, competition between synapses and developmental timing also matter, and some elimination occurs without being explained by simple disuse. The phrase captures part of the story, but it is too simple to describe the whole process.</p>
 
 <h3 class="hd-bd-sub">Huttenlocher and Dabholkar (1997): counting synapses across development</h3>
+<p class="hd-bd-lead">To understand this study, four terms need to be clear first. <strong>Synaptic density</strong> is an estimate of how many synapses are present in a sample of cortical tissue; it is not a count of every synapse in the whole brain. The <strong>auditory cortex</strong>, including Heschl&rsquo;s gyrus, is the part of the temporal lobe that processes sound and hearing. The <strong>middle frontal gyrus</strong> is part of the prefrontal cortex and contributes to higher cognitive functions. <strong>Post-mortem tissue examination</strong> means examining brain tissue after death, usually under a microscope, to estimate features such as synaptic density.</p>
+
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card"><h4>Synaptic density</h4><p>An estimate of how many synapses are present in a sample of cortical tissue. Researchers count synapses in small samples and use this to estimate density at a given age.</p></div>
+<div class="hd-bd-card"><h4>Regions compared</h4><p>The auditory cortex (Heschl&rsquo;s gyrus), a temporal-lobe region for hearing, is compared with the middle frontal gyrus, part of the prefrontal cortex.</p></div>
+<div class="hd-bd-card"><h4>Post-mortem tissue examination</h4><p>Brain tissue obtained after death is examined microscopically. The study compared tissue from different people at different ages, not the same person over time.</p></div>
+<div class="hd-bd-card"><h4>What density estimates can and cannot show</h4><p>Counts from small tissue samples describe the sampled tissue. They cannot show how an individual&rsquo;s synapses changed over time or directly measure thinking and behaviour.</p></div>
+</div>
+
 <p class="hd-bd-lead">Huttenlocher and Dabholkar investigated whether synapse formation and elimination follow the same timetable in different cortical regions. They examined post-mortem human cortical tissue ranging from prenatal development into adolescence and compared two regions: the auditory cortex (Heschl&rsquo;s gyrus) and the prefrontal cortex (middle frontal gyrus).</p>
 
-<p class="hd-bd-lead">The researchers counted synapses in defined volumes of tissue, giving an estimate of synaptic density at each age. This was a cross-sectional design: different individuals contributed tissue at different ages, so the researchers did not follow the same person over time. They could not watch individual synapses being eliminated. Instead, they inferred changes in synaptic density from tissue from different ages.</p>
+<p class="hd-bd-lead">The researchers examined the tissue under a microscope and counted synaptic contacts in small samples, giving an estimate of synaptic density at each age. This was a cross-sectional design: different individuals contributed tissue at different ages, so the researchers did not follow the same person over time. They could not watch individual synapses being eliminated. Instead, they inferred changes in synaptic density from tissue from different ages.</p>
 
 <div class="hd-bd-table-wrap">
 <table class="hd-bd-table">
@@ -1124,7 +1526,7 @@
 <div class="hd-bd-summary">
 <h3>What Should I Remember?</h3>
 <ol>
-<li>A neuron is a nerve cell; a synapse is the junction where one neuron communicates with another.</li>
+<li>A neuron has dendrites that receive signals, a cell body that integrates them and an axon that carries signals to axon terminals. A synapse is the junction where one neuron communicates with another; neurons can form many synapses.</li>
 <li>Synaptogenesis is the formation of new synapses. Synaptic strengthening is an increase in the effectiveness of synaptic transmission, and synaptic weakening is a decrease in that effectiveness.</li>
 <li>Synaptic pruning is the selective elimination of synaptic connections. Weakening may precede elimination, but weakening alone is not pruning.</li>
 <li>Early development involves overproduction of synapses followed by refinement; formation, strengthening, weakening and elimination can overlap, and more synapses do not automatically make a better network.</li>
@@ -1143,29 +1545,23 @@
 
 <p class="hd-bd-lead">A 15-year-old is scrolling through messages when a friend sends a blunt reply: &ldquo;Fine. Don&rsquo;t bother coming.&rdquo; Within seconds she feels a surge of anger, remembers a previous argument, wonders whether the friendship is ending, and types a reply she may later regret. How do different brain structures contribute to such a complex emotional response?</p>
 
+<p class="hd-bd-lead">The four lobes described on the Brain Maturation page give the outer landmarks. The three regions examined here are not extra lobes. The <strong>prefrontal cortex</strong> is the front part of the frontal lobe, on the outer surface behind the forehead. The <strong>hippocampus</strong> and <strong>amygdala</strong> are deeper structures inside the medial temporal lobe, on the inner side of the temporal lobe described earlier. Their positions help explain why they connect with both temporal-lobe functions such as memory and emotion and with wider cortical networks.</p>
+
 <div class="hd-bd-figure">
 <svg viewBox="0 0 800 430" role="img" aria-label="Simplified lateral view of the brain with the front of the brain on the left and a cut-away window in the temporal lobe. The prefrontal cortex is shaded at the front, the amygdala is an almond-shaped structure near the front of the temporal lobe, and the hippocampus is a curved structure behind it." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
-  <!-- brainstem and cerebellum -->
   <path d="M 452 326 L 470 406 L 497 406 L 490 322 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
   <ellipse cx="525" cy="316" rx="58" ry="34" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
   <path d="M 480 306 Q 510 300 540 312 M 478 320 Q 512 314 548 326 M 488 334 Q 518 330 548 338" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
-  <!-- cerebrum -->
   <path d="M 130 210 C 115 150 160 92 245 78 C 330 64 430 74 500 104 C 570 134 610 182 598 232 C 586 282 535 318 468 334 C 400 350 318 344 258 324 C 198 304 148 268 130 210 Z" fill="#f8fafc" stroke="#475569" stroke-width="2.5"/>
-  <!-- frontal region -->
   <path d="M 130 210 C 120 160 155 112 216 88 C 236 106 248 140 246 178 C 238 212 214 238 180 248 C 155 242 140 228 130 210 Z" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
-  <!-- faint sulci for orientation -->
   <g fill="none" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round">
     <path d="M 330 96 C 312 138 302 180 312 226"/>
     <path d="M 405 108 C 428 150 434 195 420 240"/>
     <path d="M 478 128 C 500 165 500 205 482 250"/>
   </g>
-  <!-- temporal cut-away window -->
   <ellipse cx="355" cy="270" rx="96" ry="48" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="7 5"/>
-  <!-- hippocampus -->
   <path d="M 350 286 C 362 264 398 258 428 270 C 444 277 443 292 428 296 C 414 300 402 292 394 284" fill="none" stroke="#0d9488" stroke-width="14" stroke-linecap="round"/>
-  <!-- amygdala -->
   <ellipse cx="324" cy="284" rx="15" ry="12" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
-  <!-- labels and leader lines -->
   <line x1="170" y1="68" x2="184" y2="140" stroke="#1e40af" stroke-width="1.8"/>
   <circle cx="184" cy="140" r="3" fill="#1e40af"/>
   <text x="22" y="62" font-size="15" font-weight="700" fill="#1e40af">Prefrontal cortex</text>
@@ -1180,32 +1576,81 @@
   <text x="624" y="315" font-size="11" fill="#64748b">structures inside the</text>
   <text x="624" y="330" font-size="11" fill="#64748b">temporal lobe</text>
 </svg>
-<p class="hd-bd-figcaption">Simplified lateral view with the front of the brain on the left and a cut-away window into the temporal lobe. The prefrontal cortex is on the outer surface at the front of the brain; the hippocampus and amygdala are internal structures of the medial temporal lobe. The diagram is not to scale.</p>
+<p class="hd-bd-figcaption">Simplified lateral view with the front of the brain on the left and a cut-away window into the temporal lobe. The prefrontal cortex is on the outer surface of the frontal lobe at the front of the brain; the hippocampus and amygdala are internal structures of the medial temporal lobe. The diagram is not to scale.</p>
 </div>
 
 <h3 class="hd-bd-sub">Three regions and their contributions</h3>
 <div class="hd-bd-cards hd-bd-cards-3">
 <div class="hd-bd-card">
 <h4>Prefrontal cortex</h4>
-<p><span class="hd-bd-label">Location</span>Front part of the frontal lobes, behind the forehead.</p>
-<p><span class="hd-bd-label">Main functions</span>Executive functions: planning, working memory, inhibiting immediate responses and flexibly controlling behaviour.</p>
+<p><span class="hd-bd-label">Location</span>Front part of the frontal lobe, behind the forehead; part of the outer cortical surface.</p>
+<p><span class="hd-bd-label">Main functions</span>Part of the executive networks introduced on the Brain Maturation page: planning, working memory, inhibiting immediate responses and flexibly controlling behaviour.</p>
 <p><span class="hd-bd-label">Developmental relevance</span>Prefrontal networks show prolonged development through adolescence and into adulthood. This contributes to gradual improvements in planning and self-control, but it does not mean adolescents cannot make good decisions.</p>
 <p><span class="hd-bd-label">Example</span>Waiting before replying to an angry message, or considering how a decision will affect next week as well as today.</p>
 </div>
 <div class="hd-bd-card">
 <h4>Hippocampus</h4>
-<p><span class="hd-bd-label">Location</span>Medial temporal lobe, deep inside the brain.</p>
+<p><span class="hd-bd-label">Location</span>Deep inside the medial temporal lobe; not a separate lobe on the outer surface.</p>
 <p><span class="hd-bd-label">Main functions</span>Formation and organisation of certain long-term memories, and spatial processing such as navigating and remembering locations.</p>
 <p><span class="hd-bd-label">Developmental relevance</span>Supports the development of memory and spatial abilities through childhood and adolescence and interacts with wider cortical networks. Prolonged or severe stress has been associated with changes in hippocampal structure and function, but human evidence does not show that stress inevitably damages the hippocampus.</p>
 <p><span class="hd-bd-label">Example</span>Remembering the route to a new school or where a previous conversation with a friend took place.</p>
 </div>
 <div class="hd-bd-card">
 <h4>Amygdala</h4>
-<p><span class="hd-bd-label">Location</span>Anterior medial temporal lobe, close to the hippocampus.</p>
+<p><span class="hd-bd-label">Location</span>Anterior medial temporal lobe, close to the hippocampus and also deep inside the temporal lobe.</p>
 <p><span class="hd-bd-label">Main functions</span>Detecting and processing emotionally significant information, including potential threats and rewards, and learning about emotionally salient events.</p>
 <p><span class="hd-bd-label">Developmental relevance</span>It changes through childhood and adolescence and works through connections with the prefrontal cortex and other regions. Describing it as &ldquo;fully developed&rdquo; while other systems lag behind oversimplifies the evidence.</p>
 <p><span class="hd-bd-label">Example</span>Noticing a friend&rsquo;s sharp tone or a facial expression that seems threatening, and feeling alert or anxious before working out why.</p>
 </div>
+</div>
+
+<h3 class="hd-bd-sub">Locate the three regions</h3>
+<div class="hd-bd-task" id="hd-regions-locate">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-regions-locate-title">Where Is Each Structure?</h4>
+    <p class="hd-bd-task-help" id="hd-regions-locate-help">The unlabelled diagram marks three positions with numbers. Match each position to the structure it shows. Each structure can be used once; selecting one already placed in another row swaps the two. Check your answers, change any match and try again, or reset to clear and reshuffle the choices.</p>
+  </div>
+  <div class="hd-bd-figure hd-bd-figure-compact">
+    <svg viewBox="0 0 700 380" role="img" aria-label="Unlabelled lateral view of the brain with numbered markers. Marker 1 is in the shaded prefrontal region at the front, marker 2 is on the amygdala deep in the anterior medial temporal lobe, and marker 3 is on the hippocampus behind the amygdala inside the temporal lobe." xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+      <path d="M 402 296 L 418 368 L 444 368 L 438 292 Z" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+      <ellipse cx="470" cy="300" rx="54" ry="32" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+      <path d="M 128 196 C 114 140 154 86 230 72 C 310 58 402 68 466 96 C 532 124 570 168 558 214 C 547 262 500 296 438 310 C 374 324 298 320 242 302 C 186 284 140 250 128 196 Z" fill="#f8fafc" stroke="#475569" stroke-width="2.5"/>
+      <path d="M 128 196 C 118 150 150 104 206 82 C 224 98 234 130 232 166 C 225 198 202 222 172 232 C 148 226 136 212 128 196 Z" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+      <ellipse cx="336" cy="250" rx="90" ry="45" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="7 5"/>
+      <path d="M 332 265 C 344 244 378 239 406 250 C 420 257 419 271 406 275 C 392 279 381 271 374 263" fill="none" stroke="#0d9488" stroke-width="13" stroke-linecap="round"/>
+      <ellipse cx="306" cy="264" rx="14" ry="11" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+      <g>
+        <circle cx="178" cy="150" r="15" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/><text x="178" y="155" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">1</text>
+        <circle cx="298" cy="264" r="15" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/><text x="298" y="269" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">2</text>
+        <circle cx="386" cy="270" r="15" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/><text x="386" y="275" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">3</text>
+      </g>
+    </svg>
+  </div>
+  <div class="hd-bd-task-wrap" role="region" aria-label="Brain region location table" aria-describedby="hd-regions-locate-help" tabindex="0">
+    <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-regions-locate-help">
+      <thead><tr><th scope="col">Marker</th><th scope="col">Structure</th></tr></thead>
+      <tbody>
+        <tr data-hd-row data-label="Position 1" data-answer="pfc" data-explanation="The prefrontal cortex is the shaded outer region at the front of the frontal lobe.">
+          <th scope="row"><span class="hd-bd-anatomy-marker">1</span> Shaded region at the front</th>
+          <td><select class="hd-bd-task-select" id="hd-regions-select-0" aria-label="Structure marked 1" aria-describedby="hd-regions-feedback-0"></select><p class="hd-bd-task-chosen" id="hd-regions-chosen-0" aria-hidden="true"></p><p class="hd-bd-task-feedback" id="hd-regions-feedback-0"></p></td>
+        </tr>
+        <tr data-hd-row data-label="Position 2" data-answer="amygdala" data-explanation="The amygdala is the almond-shaped structure near the front of the medial temporal lobe.">
+          <th scope="row"><span class="hd-bd-anatomy-marker">2</span> Almond-shaped structure near the front of the medial temporal lobe</th>
+          <td><select class="hd-bd-task-select" id="hd-regions-select-1" aria-label="Structure marked 2" aria-describedby="hd-regions-feedback-1"></select><p class="hd-bd-task-chosen" id="hd-regions-chosen-1" aria-hidden="true"></p><p class="hd-bd-task-feedback" id="hd-regions-feedback-1"></p></td>
+        </tr>
+        <tr data-hd-row data-label="Position 3" data-answer="hippocampus" data-explanation="The hippocampus is the curved structure behind the amygdala, deep in the medial temporal lobe.">
+          <th scope="row"><span class="hd-bd-anatomy-marker">3</span> Curved structure behind marker 2, deep in the temporal lobe</th>
+          <td><select class="hd-bd-task-select" id="hd-regions-select-2" aria-label="Structure marked 3" aria-describedby="hd-regions-feedback-2"></select><p class="hd-bd-task-chosen" id="hd-regions-chosen-2" aria-hidden="true"></p><p class="hd-bd-task-feedback" id="hd-regions-feedback-2"></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-regions-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-regions-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-regions-status" role="status" aria-live="polite"></p>
 </div>
 
 <h3 class="hd-bd-sub">From regions to networks</h3>
@@ -1237,11 +1682,11 @@
 <div class="hd-bd-summary">
 <h3>What Should I Remember?</h3>
 <ol>
+<li>The prefrontal cortex is part of the frontal lobe on the outer surface; the hippocampus and amygdala lie deep inside the medial temporal lobe. They are not separate lobes.</li>
 <li>Prefrontal cortex: executive functions such as planning, working memory, inhibition and flexible control; its networks develop over a prolonged period.</li>
 <li>Hippocampus: formation and organisation of certain long-term memories and spatial processing; it interacts with wider cortical networks.</li>
 <li>Amygdala: detecting and processing emotionally significant information, including potential threats and rewards.</li>
-<li>These regions work through interacting networks; no single structure produces complex emotional behaviour, and brain development does not determine behaviour without experience, context and individual differences.</li>
-<li>Region-based explanations risk biological reductionism, and correlations between brain measures and behaviour do not establish causation.</li>
+<li>These regions work through interacting networks; no single structure produces complex emotional behaviour, and correlations between brain measures and behaviour do not establish causation.</li>
 </ol>
 </div>
 </div>
@@ -1256,33 +1701,71 @@
 
 <p class="hd-bd-lead">A child learning the piano begins by coordinating two hands, reading notes and keeping time. It feels clumsy and effortful. After months of practice, the same piece feels smoother and the child can pay attention to expression rather than every finger movement. Psychologists describe the underlying capacity as <strong>neuroplasticity</strong>: the nervous system&rsquo;s capacity to change its organisation or functioning in response to experience and other influences.</p>
 
-<p class="hd-bd-lead">The piano example illustrates the concept, but improved performance is not in itself direct evidence of a measured change in the brain: the child may also have developed better strategies or simply become more practised at the task. Researchers investigate experience-related neural change by measuring the same individuals over time, or by comparing appropriately controlled groups exposed to different experiences. The strength of the conclusion depends on the design and measurements: a longitudinal study can track change within the same person, whereas a controlled comparison can support a causal inference about the manipulated experience. Rosenzweig et al., for example, compared post-mortem brain tissue from rats raised in enriched or isolated housing.</p>
+<p class="hd-bd-lead">The piano example illustrates the concept, but improved performance is not in itself direct evidence of a measured change in the brain: the child may also have developed better strategies or simply become more practised at the task. Researchers investigate experience-related neural change by measuring the same individuals over time, or by comparing appropriately controlled groups exposed to different experiences. The strength of the conclusion depends on the design and measurements: a longitudinal study can track change within the same person, whereas a controlled comparison can support a causal inference about the manipulated experience. Rosenzweig et al., for example, compared brain tissue from rats raised in enriched or isolated housing.</p>
 
 <p class="hd-bd-lead">Plasticity is especially important during development because experience can strengthen, modify and reorganise developing neural networks. It continues across the lifespan, but its scope and effects vary with the neural system, the timing of experience and the individual&rsquo;s history.</p>
 
 <h3 class="hd-bd-sub">Two ways experience contributes</h3>
 <div class="hd-bd-cards hd-bd-cards-2">
-<div class="hd-bd-card"><h4>Experience-expectant plasticity</h4><p>Developing systems respond to environmental inputs that are typically available during development, such as visual input or exposure to spoken language. The system is prepared to use information that most infants encounter.</p><p><em>Example:</em> the visual system uses patterned light to refine connections involved in seeing.</p></div>
-<div class="hd-bd-card"><h4>Experience-dependent plasticity</h4><p>Neural changes are tied to particular experiences or learning opportunities that vary between individuals, such as learning a musical instrument or a specialised skill.</p><p><em>Example:</em> piano practice may change the organisation of sensorimotor networks supporting the skill.</p></div>
+<div class="hd-bd-card"><h4>Experience-expectant plasticity</h4><p>Developing systems respond to environmental inputs that are typically available during development, such as visual input or exposure to spoken language. The system is prepared to use information that most infants encounter. For example, the visual system uses patterned light to refine connections involved in seeing.</p></div>
+<div class="hd-bd-card"><h4>Experience-dependent plasticity</h4><p>Neural changes are tied to particular experiences or learning opportunities that vary between individuals, such as learning a musical instrument or a specialised skill. Piano practice, for example, may change the organisation of sensorimotor networks supporting the skill.</p></div>
 </div>
 
 <p class="hd-bd-lead">The distinction is a useful way to think about different kinds of developmental input, not a claim that there are two completely separate biological mechanisms. Both involve activity-dependent changes in neural connections, and both interact with biological maturation.</p>
 
-<h3 class="hd-bd-sub">Rosenzweig et al. (1962): environmental complexity and the brain</h3>
-<p class="hd-bd-lead">Rosenzweig and colleagues investigated whether living in a more complex, stimulating environment produces measurable changes in the brain. They used 84 male rats from four strains, organised into 42 littermate pairs. At weaning, around 25 days after birth, one rat from each pair was randomly assigned to an enriched condition and the other to an isolated condition.</p>
-
-<div class="hd-bd-snapshot">
-<div><span>Animals</span><p>84 male rats from four strains (S1, S3, K and RCH), arranged as 42 littermate pairs.</p></div>
-<div><span>Design</span><p>One rat from each pair was randomly assigned to the enriched condition; its littermate went to the isolated condition.</p></div>
-<div><span>Enriched condition</span><p>Groups of ten in a large cage with toys, daily handling, daily exploration of a maze and some formal training.</p></div>
-<div><span>Isolated condition</span><p>Individual cages, reduced lighting, no contact with other rats, minimal handling and no exploration or training.</p></div>
+<div class="hd-bd-task hd-bd-experience" id="hd-experience-match">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-experience-match-title">Experience-Expectant or Experience-Dependent?</h4>
+    <p class="hd-bd-task-help" id="hd-experience-match-help">Decide which route of plasticity each situation illustrates. Each option can be chosen more than once. Check your answers, use the feedback to revise any errors, then check again or reset.</p>
+  </div>
+  <div class="hd-bd-task-wrap" role="region" aria-label="Route of plasticity classification table" aria-describedby="hd-experience-match-help" tabindex="0">
+    <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-experience-match-help">
+      <thead><tr><th scope="col">Situation</th><th scope="col">Route of plasticity</th></tr></thead>
+      <tbody>
+        <tr data-hd-group-row data-group="route" data-label="Patterned light" data-answer="expectant" data-explanation="The visual system is prepared for patterned light, an input that is typically available during early development.">
+          <th scope="row">Infant visual circuits use the patterned light normally present in everyday surroundings to refine connections involved in seeing</th>
+          <td><select class="hd-bd-task-select" id="hd-exp-select-0" aria-label="Route of plasticity for patterned light" aria-describedby="hd-exp-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-exp-feedback-0"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="route" data-label="Piano practice" data-answer="dependent" data-explanation="Piano practice is a particular learning experience that varies between children rather than an input every developing brain necessarily encounters.">
+          <th scope="row">A child&rsquo;s daily piano practice gradually organises the sensorimotor circuits that coordinate finger movement</th>
+          <td><select class="hd-bd-task-select" id="hd-exp-select-1" aria-label="Route of plasticity for piano practice" aria-describedby="hd-exp-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-exp-feedback-1"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="route" data-label="Everyday conversation" data-answer="expectant" data-explanation="Exposure to spoken language is a typical environmental input that developing language systems are prepared to use.">
+          <th scope="row">A baby&rsquo;s developing auditory system uses ordinary conversation heard at home to tune to the speech sounds of the home language</th>
+          <td><select class="hd-bd-task-select" id="hd-exp-select-2" aria-label="Route of plasticity for everyday conversation" aria-describedby="hd-exp-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-exp-feedback-2"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="route" data-label="A new city" data-answer="dependent" data-explanation="Learning the layout of a particular city reflects an individual experience, not an input guaranteed for every developing brain.">
+          <th scope="row">A teenager learns the particular streets and landmarks of a new city by cycling there every day, and spatial networks represent that individual experience</th>
+          <td><select class="hd-bd-task-select" id="hd-exp-select-3" aria-label="Route of plasticity for learning a new city" aria-describedby="hd-exp-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-exp-feedback-3"></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-experience-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-experience-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-experience-status" role="status" aria-live="polite"></p>
 </div>
 
-<p class="hd-bd-lead">Both groups had free access to food and water. The animals remained in their conditions until they were sacrificed at about 105 days of age, roughly 80 days after weaning. The researchers then dissected the brains, weighed cortical and subcortical tissue, and measured cholinesterase activity.</p>
+<h3 class="hd-bd-sub">Rosenzweig et al. (1962): environmental complexity and the brain</h3>
+<p class="hd-bd-lead">Rosenzweig and colleagues investigated whether living in a more complex, stimulating environment produces measurable changes in the brain. They used 84 male rats, organised into 42 <strong>littermate pairs</strong>: each pair consisted of two male pups born in the same litter, to the same mother in the same pregnancy. At weaning, around 25 days after birth, one rat from each pair was assigned at random to an enriched condition and its littermate to an isolated condition.</p>
 
-<p class="hd-bd-lead">The enriched animals had cerebral cortex that was about 4% heavier than their isolated littermates. The difference was statistically significant for sensory cortex, total dorsal cortex and total cortex. Subcortical weights were slightly lower in the enriched animals, and total brain weight differed by less than 1%. The groups also differed in cholinesterase activity. The design supports a causal conclusion that the housing conditions produced measurable anatomical and chemical differences, although it cannot identify which part of the enriched environment was responsible.</p>
+<p class="hd-bd-lead">Using littermate pairs helps control for pre-existing biological differences. Littermates share their prenatal environment, their mother and much of their genetic background, although they are not genetically identical. Comparing one rat from a pair with its brother, rather than with an unrelated rat, means the two animals were already broadly similar before the housing conditions began. Random assignment then decides which brother receives which condition, so the researchers do not choose the animals for each group. Any later difference between the enriched and isolated groups is therefore less easily explained by pre-existing differences between the rats.</p>
 
-<p class="hd-bd-lead">Random assignment and the use of littermate pairs strengthen causal inference: the two groups were created by the researchers rather than differing because of pre-existing characteristics. The controlled housing conditions and direct post-mortem tissue measures are further strengths. The study also has important limitations. The enriched and isolated conditions differed in several ways at once, including social contact, physical stimulation, handling, training and lighting, so the experiment cannot isolate which ingredient produced the changes. The animals were rats, so the findings cannot simply be transferred to complex human psychological development. The procedures reflect the animal-research standards of the early 1960s; contemporary research would require explicit ethical justification and welfare safeguards. The results also do not show that the same magnitude of change would occur in children exposed to a richer environment.</p>
+<div class="hd-bd-snapshot">
+<div><span>Animals</span><p>84 male rats, arranged into 42 littermate pairs.</p></div>
+<div><span>Design</span><p>One rat from each pair was randomly assigned to the enriched condition; its littermate went to the isolated condition.</p></div>
+<div><span>Enriched condition</span><p>Groups of ten in a large cage with toys, daily handling, daily exploration of a maze and some formal training.</p></div>
+<div><span>Isolated condition</span><p>Individual cages with reduced lighting, no contact with other rats, minimal handling and no exploration or training.</p></div>
+</div>
+
+<p class="hd-bd-lead">Both groups had free access to food and water. The animals remained in their conditions until they were about 105 days old, roughly 80 days after weaning, when they were sacrificed and their brains were examined after death. The researchers weighed the <strong>cerebral cortex</strong> &mdash; the outer layer of the cerebrum, where neuron cell bodies, dendrites and synapses are concentrated &mdash; separately from subcortical tissue. They also measured the activity of <strong>cholinesterase</strong>, an enzyme that breaks down acetylcholine, a chemical messenger used at many synapses in the brain. Measuring cholinesterase activity gives an indirect indication of the chemistry of synapses; it does not directly measure learning or count synapses.</p>
+
+<p class="hd-bd-lead">Because the researchers measured the brain tissue directly after the housing period, a difference between groups is evidence of a physical difference in the brain. The enriched animals had a cerebral cortex that was about 4% heavier than that of their isolated littermates. The difference was statistically significant for sensory cortex and for total cortical weight. Subcortical weights were slightly lower in the enriched animals, and total brain weight differed by less than 1%, so the result was not simply that the enriched rats had larger brains overall. The groups also differed in cholinesterase activity. The tissue measures show that the housing conditions were associated with measurable neural differences; they do not show which cellular features produced the difference in weight, such as changes in dendrites or synapses.</p>
+
+<p class="hd-bd-lead">Random assignment and the use of littermate pairs strengthen causal inference: the two groups were created by the researchers and were similar before the conditions were applied. The direct post-mortem tissue measures provide further strength because they measured the brain itself rather than relying only on behaviour. The study also has important limitations. The enriched and isolated conditions differed in several ways at once, including social contact, physical stimulation, handling, training and lighting, so the experiment cannot isolate which ingredient produced the changes. The researchers did not measure learning or cognitive performance, so the findings do not show that the heavier cortex made the enriched rats smarter. The animals were rats, so the findings cannot simply be transferred to complex human psychological development. The procedures reflect the animal-research standards of the early 1960s; contemporary research would require explicit ethical justification and welfare safeguards. The results also do not show that the same magnitude of change would occur in children exposed to a richer environment.</p>
 
 <div class="hd-bd-task hd-bd-sequence" id="hd-rosenzweig-sequence">
   <div class="hd-bd-task-head">
@@ -1327,12 +1810,12 @@
     <li class="hd-bd-seq-item" data-hd-step data-step="collect" data-order="4">
       <span class="hd-bd-seq-num" aria-hidden="true">4</span>
       <div class="hd-bd-seq-main">
-        <p class="hd-bd-seq-text">Collect and examine brain tissue.</p>
+        <p class="hd-bd-seq-text">Collect and examine brain tissue after death.</p>
         <p class="hd-bd-seq-feedback"></p>
       </div>
       <div class="hd-bd-seq-controls">
-        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Collect and examine brain tissue."><span aria-hidden="true">&uarr;</span> Up</button>
-        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Collect and examine brain tissue."><span aria-hidden="true">&darr;</span> Down</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Collect and examine brain tissue after death."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Collect and examine brain tissue after death."><span aria-hidden="true">&darr;</span> Down</button>
       </div>
     </li>
     <li class="hd-bd-seq-item" data-hd-step data-step="allocate" data-order="2">
@@ -1357,7 +1840,7 @@
 <div class="hd-bd-app">
 <h4>Apply Your Understanding</h4>
 <p>A school advertises &ldquo;brain training&rdquo; sessions and claims that, because the brain is plastic, every child will benefit equally and improve in all subjects. Using Rosenzweig et al. (1962) and the concept of neuroplasticity, evaluate this claim.</p>
-<div class="reveal"><div class="reveal-question">Consider what the animal evidence shows, what it does not show, and why individual outcomes may differ.</div><div class="reveal-answer"><div><p>Neuroplasticity means that experience can change neural organisation, so it is plausible that structured learning activities could have some effect. However, the claim goes well beyond the evidence. Rosenzweig et al. found that enriched housing was followed by measurable brain differences in rats, but the enriched condition differed from isolation in several ways, including social contact, exploration, handling and training. The study cannot identify which component mattered, and it did not measure school achievement or transfer to other subjects. Rats are not humans, and the findings do not show that every child would benefit equally. Plasticity varies with the task, the child&rsquo;s prior knowledge, motivation, age and the quality of instruction, so a universal claim about all subjects is not justified.</p></div></div></div>
+<div class="reveal"><div class="reveal-question">Consider what the animal evidence shows, what it does not show, and why individual outcomes may differ.</div><div class="reveal-answer"><div><p>Neuroplasticity means that experience can change neural organisation, so it is plausible that structured learning activities could have some effect. However, the claim goes well beyond the evidence. Rosenzweig et al. found that enriched housing was followed by measurable brain differences in rats, but the enriched condition differed from isolation in several ways, including social contact, exploration, handling and training. The study cannot identify which component mattered, did not measure learning or cognitive performance, and did not test transfer to school subjects. Rats are not humans, and the findings do not show that every child would benefit equally. Plasticity varies with the task, the child&rsquo;s prior knowledge, motivation, age and the quality of instruction, so a universal claim about all subjects is not justified.</p></div></div></div>
 </div>
 
 <h3 class="hd-bd-sub">The limits of neuroplasticity</h3>
@@ -1369,8 +1852,8 @@
 <li>Neuroplasticity is the nervous system&rsquo;s capacity to change its organisation or functioning in response to experience and other influences.</li>
 <li>Improved performance illustrates possible plasticity but is not direct evidence of neural change. Stronger evidence comes from measuring the same individuals over time or comparing appropriately controlled groups, with conclusions limited by the design and measurements.</li>
 <li>Experience-expectant plasticity involves inputs typically available in development; experience-dependent plasticity involves individual experiences and learning. Both interact with biological maturation.</li>
-<li>Rosenzweig et al. (1962) randomly assigned one rat from each of 42 littermate pairs (84 male rats) to enriched or isolated housing for about 80 days; enriched rats had about 4% heavier cortex. Random assignment and post-mortem tissue measures support causal inference in rats, but the conditions differed in several ways and animal findings cannot be transferred directly to humans.</li>
-<li>Plasticity is not unlimited: it varies with age, neural system and experience, and does not guarantee recovery.</li>
+<li>Rosenzweig et al. (1962) randomly assigned one rat from each of 42 littermate pairs (84 male rats) to enriched or isolated housing for about 80 days. Littermate pairs and random assignment reduce pre-existing differences between groups; enriched rats had about 4% heavier cerebral cortex.</li>
+<li>Direct tissue measurement shows a physical neural difference, but the conditions differed in several ways, learning was not measured, and the findings in rats cannot be transferred directly to humans. Plasticity is not unlimited and does not guarantee recovery.</li>
 </ol>
 </div>
 </div>
@@ -4916,6 +5399,14 @@
     return order;
   }
 
+  function rowExplanation(row, config, kind, label) {
+    var explanation = row.getAttribute('data-explanation');
+    if (explanation) {
+      return (kind === 'correct' ? 'Correct. ' : 'Not quite. ') + explanation + (kind === 'correct' ? '' : ' Change the selection and try again.');
+    }
+    return kind === 'correct' ? config.correctFeedback(label) : config.incorrectFeedback(label);
+  }
+
   function initHdMatch(config) {
     var root = document.getElementById(config.rootId);
     if (!root) return;
@@ -4958,6 +5449,7 @@
 
     function syncChosenDisplays() {
       chosenDisplays.forEach(function (display, index) {
+        if (!display) return;
         var value = selects[index].value;
         display.textContent = value ? itemById[value].text : '';
       });
@@ -5051,11 +5543,11 @@
         if (isCorrect) {
           correctCount++;
           row.classList.add('hd-bd-task-row-correct');
-          feedbacks[index].textContent = config.correctFeedback(label(index));
+          feedbacks[index].textContent = rowExplanation(row, config, 'correct', label(index));
           feedbacks[index].classList.add('is-correct');
         } else {
           row.classList.add('hd-bd-task-row-incorrect');
-          feedbacks[index].textContent = config.incorrectFeedback(label(index));
+          feedbacks[index].textContent = rowExplanation(row, config, 'incorrect', label(index));
           feedbacks[index].classList.add('is-incorrect');
         }
       });
@@ -5080,6 +5572,192 @@
     var ids = config.items.map(function (item) { return item.id; });
     populate(shuffle(ids, [ids]));
     syncValues();
+  }
+
+  function initHdGroups(config) {
+    var root = document.getElementById(config.rootId);
+    if (!root) return;
+
+    var rows = Array.prototype.slice.call(root.querySelectorAll('[data-hd-group-row]'));
+    if (!rows.length) return;
+
+    var selects = rows.map(function (row) { return row.querySelector('.hd-bd-task-select'); });
+    var feedbacks = rows.map(function (row) { return row.querySelector('.hd-bd-task-feedback'); });
+    var checkButton = root.querySelector('[data-hd-check]');
+    var resetButton = root.querySelector('[data-hd-reset]');
+    var statusElement = root.querySelector('.hd-bd-task-status');
+    var currentOrders = {};
+    var lastValues = selects.map(function () { return ''; });
+
+    function groupOf(index) {
+      return rows[index].getAttribute('data-group');
+    }
+
+    function label(index) {
+      return rows[index].getAttribute('data-label') || ('item ' + (index + 1));
+    }
+
+    function allowsReuse(group) {
+      return !!(config.reuse && config.reuse.indexOf(group) !== -1);
+    }
+
+    function baseOrder(group) {
+      return Object.keys(config.items[group]);
+    }
+
+    function syncValues() {
+      lastValues = selects.map(function (select) { return select.value; });
+    }
+
+    function setStatus(message, tone) {
+      statusElement.textContent = message;
+      statusElement.className = 'hd-bd-task-status' + (message && tone ? ' is-' + tone : '');
+    }
+
+    function clearRowState() {
+      rows.forEach(function (row, index) {
+        row.classList.remove('hd-bd-task-row-correct', 'hd-bd-task-row-incorrect');
+        feedbacks[index].textContent = '';
+        feedbacks[index].className = 'hd-bd-task-feedback';
+      });
+    }
+
+    function populateGroup(group, order) {
+      currentOrders[group] = order.slice();
+      rows.forEach(function (row, index) {
+        if (groupOf(index) !== group) return;
+        var select = selects[index];
+        select.innerHTML = '';
+        var placeholder = document.createElement('option');
+        placeholder.value = '';
+        placeholder.textContent = config.placeholder;
+        select.appendChild(placeholder);
+        order.forEach(function (id) {
+          var option = document.createElement('option');
+          option.value = id;
+          option.textContent = config.items[group][id];
+          select.appendChild(option);
+        });
+        select.value = '';
+      });
+    }
+
+    function populateAll(orders) {
+      Object.keys(config.items).forEach(function (group) {
+        populateGroup(group, orders[group]);
+      });
+      syncValues();
+    }
+
+    function shuffledOrders(reset) {
+      var orders = {};
+      Object.keys(config.items).forEach(function (group) {
+        var base = baseOrder(group);
+        var avoid = [base];
+        if (reset) {
+          avoid = [currentOrders[group] || [], base];
+        }
+        orders[group] = shuffle(base, avoid);
+      });
+      return orders;
+    }
+
+    selects.forEach(function (select, index) {
+      select.addEventListener('change', function () {
+        var oldValue = lastValues[index];
+        var newValue = select.value;
+        var group = groupOf(index);
+        var swappedWith = -1;
+
+        if (newValue && !allowsReuse(group)) {
+          for (var j = 0; j < selects.length; j++) {
+            if (j !== index && groupOf(j) === group && selects[j].value === newValue) {
+              selects[j].value = oldValue;
+              swappedWith = j;
+              break;
+            }
+          }
+        }
+
+        syncValues();
+        clearRowState();
+
+        if (swappedWith !== -1) {
+          if (selects[swappedWith].value) {
+            setStatus('That option was already used for ' + label(swappedWith) + ', so the two selections have been swapped. Check the new matches before checking your answers.', 'info');
+          } else {
+            setStatus('That option was moved from ' + label(swappedWith) + ' to ' + label(index) + '. ' + label(swappedWith) + ' now needs a selection.', 'info');
+          }
+        } else if (!newValue) {
+          setStatus('Selection cleared for ' + label(index) + '.', 'info');
+        } else {
+          setStatus('', '');
+        }
+      });
+    });
+
+    checkButton.addEventListener('click', function () {
+      var missing = 0;
+      var used = {};
+      var duplicate = false;
+
+      selects.forEach(function (select, index) {
+        var value = select.value;
+        var group = groupOf(index);
+        var key = group + '::' + value;
+        if (!value) {
+          missing++;
+        } else if (!allowsReuse(group) && used[key]) {
+          duplicate = true;
+        } else {
+          used[key] = true;
+        }
+      });
+
+      if (duplicate) {
+        setStatus(config.duplicate || 'Each option can be used only once within its part. Change duplicate selections before checking.', 'error');
+        return;
+      }
+
+      if (missing) {
+        clearRowState();
+        setStatus(config.incomplete(missing, rows.length), 'error');
+        return;
+      }
+
+      var correctCount = 0;
+      rows.forEach(function (row, index) {
+        var isCorrect = selects[index].value === row.getAttribute('data-answer');
+        row.classList.remove('hd-bd-task-row-correct', 'hd-bd-task-row-incorrect');
+        feedbacks[index].classList.remove('is-correct', 'is-incorrect');
+        if (isCorrect) {
+          correctCount++;
+          row.classList.add('hd-bd-task-row-correct');
+          feedbacks[index].textContent = rowExplanation(row, config, 'correct', label(index));
+          feedbacks[index].classList.add('is-correct');
+        } else {
+          row.classList.add('hd-bd-task-row-incorrect');
+          feedbacks[index].textContent = rowExplanation(row, config, 'incorrect', label(index));
+          feedbacks[index].classList.add('is-incorrect');
+        }
+      });
+
+      if (correctCount === rows.length) {
+        setStatus(config.complete, 'success');
+      } else if (correctCount === 0) {
+        setStatus(config.none(rows.length), 'error');
+      } else {
+        setStatus(config.partial(correctCount, rows.length), 'info');
+      }
+    });
+
+    resetButton.addEventListener('click', function () {
+      clearRowState();
+      populateAll(shuffledOrders(true));
+      setStatus(config.reset, 'info');
+    });
+
+    populateAll(shuffledOrders(false));
   }
 
   function initHdSequence(config) {
@@ -5197,23 +5875,23 @@
 
   initHdMatch({
     rootId: 'hd-giedd-match',
-    placeholder: 'Choose a developmental trajectory\u2026',
+    placeholder: 'Choose a reported pattern\u2026',
     items: [
-      { id: 'traj-white', text: 'Approximately linear increase across the age range, with a smaller net increase in females than in males.' },
-      { id: 'traj-frontal', text: 'Increases during pre-adolescence, then declines; peaks around age 11\u201312, slightly earlier in females.' },
-      { id: 'traj-parietal', text: 'Rises and declines with steeper slopes than frontal grey matter; peaks earlier, around age 10\u201312.' },
-      { id: 'traj-temporal', text: 'Reaches a later maximum and then shows a slight decline; peaks around age 16\u201317.' },
-      { id: 'traj-occipital', text: 'Approximately linear increase across the age range; continues through age 20 with no significant decline or plateau.' }
+      { id: 'traj-white', text: 'Increases roughly steadily across the age range.' },
+      { id: 'traj-frontal', text: 'Rises during childhood, peaks around age 11\u201312, then declines.' },
+      { id: 'traj-parietal', text: 'Rises and falls a little earlier and more sharply than frontal grey matter, peaking around age 10\u201312.' },
+      { id: 'traj-temporal', text: 'Rises to a later peak around age 16\u201317, then shows a slight decline.' },
+      { id: 'traj-occipital', text: 'Increases roughly steadily through age 20, with no clear decline or plateau.' }
     ],
     incomplete: function (missing) {
-      return 'Match all five tissues and regions before checking. ' + missing + (missing === 1 ? ' row still needs' : ' rows still need') + ' a trajectory.';
+      return 'Match all five regions or tissues before checking. ' + missing + (missing === 1 ? ' row still needs' : ' rows still need') + ' a reported pattern.';
     },
-    correctFeedback: function (label) { return 'Correct. This is the trajectory reported for ' + label + '.'; },
-    incorrectFeedback: function (label) { return 'Not quite. Review the trajectory reported for ' + label + ' and choose again.'; },
-    complete: 'All five matches are correct. The table now pairs each region or tissue with its reported pattern; the approximate peak ages remain in the table above.',
+    correctFeedback: function (label) { return 'Correct. This is the approximate pattern reported for ' + label + '.'; },
+    incorrectFeedback: function (label) { return 'Not quite. Review the approximate pattern reported for ' + label + ' and choose again.'; },
+    complete: 'All five matches are correct. Each region or tissue is now paired with its approximate developmental pattern; the more precise model estimates are in the supplementary note above.',
     none: function (total) { return 'None of the ' + total + ' matches is correct yet. Review the patterns in the table, change the selections and check again.'; },
     partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' correct. Review the red rows, change those matches and check again.'; },
-    reset: 'Activity reset. All selections are cleared and the trajectories have been reshuffled.'
+    reset: 'Activity reset. All selections are cleared and the patterns have been reshuffled.'
   });
 
   initHdMatch({
@@ -5234,6 +5912,96 @@
     none: function (total) { return 'None of the ' + total + ' positions is correct yet. Re-read the two regional timelines, change the placements and check again.'; },
     partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' positions correct. Review the red positions, change those placements and check again.'; },
     reset: 'Activity reset. All placements are cleared and the findings have been reshuffled.'
+  });
+
+  initHdMatch({
+    rootId: 'hd-neuron-labels',
+    placeholder: 'Choose a neuron structure\u2026',
+    items: [
+      { id: 'dendrites', text: 'Dendrites' },
+      { id: 'cell-body', text: 'Cell body' },
+      { id: 'axon', text: 'Axon' },
+      { id: 'axon-terminals', text: 'Axon terminals' },
+      { id: 'synapse', text: 'Synapse' }
+    ],
+    incomplete: function (missing) {
+      return 'Label all five positions before checking. ' + missing + (missing === 1 ? ' position still needs' : ' positions still need') + ' a structure.';
+    },
+    correctFeedback: function (label) { return 'Correct for ' + label + '.'; },
+    incorrectFeedback: function (label) { return 'Not quite for ' + label + '. Re-read the neuron diagram above and choose again.'; },
+    complete: 'All five labels are correct. Dendrites receive signals, the cell body integrates them, the axon carries the signal to the axon terminals, and the terminals pass it across a synapse to the next neuron.',
+    none: function (total) { return 'None of the ' + total + ' labels is correct yet. Review the diagram and descriptions, change the selections and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' labels correct. Review the red rows, change those selections and check again.'; },
+    reset: 'Activity reset. All labels are cleared and the structures have been reshuffled.'
+  });
+
+  initHdMatch({
+    rootId: 'hd-regions-locate',
+    placeholder: 'Choose a brain structure\u2026',
+    items: [
+      { id: 'pfc', text: 'Prefrontal cortex' },
+      { id: 'hippocampus', text: 'Hippocampus' },
+      { id: 'amygdala', text: 'Amygdala' }
+    ],
+    incomplete: function (missing) {
+      return 'Identify all three positions before checking. ' + missing + (missing === 1 ? ' position still needs' : ' positions still need') + ' a structure.';
+    },
+    correctFeedback: function (label) { return 'Correct for ' + label + '.'; },
+    incorrectFeedback: function (label) { return 'Not quite for ' + label + '. Review the diagram above and choose again.'; },
+    complete: 'All three structures are in the right positions. The prefrontal cortex is on the outer front of the frontal lobe; the amygdala and hippocampus are deep inside the medial temporal lobe, with the amygdala in front of the hippocampus.',
+    none: function (total) { return 'None of the ' + total + ' positions is correct yet. Review the labelled diagram and descriptions, change the selections and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' positions correct. Review the red rows, change those selections and check again.'; },
+    reset: 'Activity reset. All selections are cleared and the structures have been reshuffled.'
+  });
+
+  initHdGroups({
+    rootId: 'hd-bd-anatomy',
+    placeholder: 'Choose\u2026',
+    reuse: ['tissue'],
+    items: {
+      lobes: {
+        frontal: 'Frontal lobe',
+        parietal: 'Parietal lobe',
+        temporal: 'Temporal lobe',
+        occipital: 'Occipital lobe'
+      },
+      functions: {
+        'frontal-fn': 'Movement, planning, decision-making and speech production',
+        'parietal-fn': 'Touch, temperature, body position, spatial attention and sensory integration',
+        'temporal-fn': 'Hearing, language comprehension and memory functions',
+        'occipital-fn': 'Visual processing: shape, colour, motion and location'
+      },
+      tissue: {
+        grey: 'Grey matter',
+        white: 'White matter'
+      }
+    },
+    incomplete: function (missing) {
+      return 'Complete all twelve selections before checking. ' + missing + (missing === 1 ? ' item still needs' : ' items still need') + ' a choice.';
+    },
+    complete: 'All twelve selections are correct. You have linked each lobe to its position and principal functions and distinguished grey from white matter.',
+    none: function (total) { return 'None of the ' + total + ' selections is correct yet. Read the feedback in each row, revise and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' selections correct. Review the red rows and their feedback, change those selections and check again.'; },
+    reset: 'Activity reset. All selections are cleared and the options have been reshuffled.'
+  });
+
+  initHdGroups({
+    rootId: 'hd-experience-match',
+    placeholder: 'Choose a route\u2026',
+    reuse: ['route'],
+    items: {
+      route: {
+        expectant: 'Experience-expectant',
+        dependent: 'Experience-dependent'
+      }
+    },
+    incomplete: function (missing) {
+      return 'Classify all four situations before checking. ' + missing + (missing === 1 ? ' situation still needs' : ' situations still need') + ' a route.';
+    },
+    complete: 'All four situations are classified correctly. Typical inputs such as patterned light and spoken language are examples of experience-expectant plasticity; individual experiences such as piano practice or learning the particular layout of a city are experience-dependent.',
+    none: function (total) { return 'None of the ' + total + ' situations is classified correctly yet. Re-read the two definitions, use the feedback and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' situations correct. Review the red rows and their feedback, change those choices and check again.'; },
+    reset: 'Activity reset. All choices are cleared and the options have been reshuffled.'
   });
 
   initHdSequence({
