@@ -369,6 +369,39 @@
       .hd-bd-figure.hd-bd-figure-compact svg { min-width: 460px; }
     }
 </style>
+<style>
+    /* ===== Critical and Sensitive Periods (slides 11-15): local additions ===== */
+    #hd-csp-classify .hd-bd-task-table tbody th,
+    #hd-csp-apply .hd-bd-task-table tbody th,
+    #hd-csp-judge .hd-bd-task-table tbody th { width: 62%; }
+    #hd-csp-classify .hd-bd-task-table tbody td,
+    #hd-csp-apply .hd-bd-task-table tbody td,
+    #hd-csp-judge .hd-bd-task-table tbody td { width: 38%; }
+    #hd-csp-evidence-compare .hd-bd-task-table { min-width: 0; }
+    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(1) { width: 24%; }
+    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(2) { width: 37%; }
+    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(3) { width: 39%; }
+    #hd-csp-evidence-compare .hd-bd-task-table tbody th:nth-child(1) { width: 24%; }
+    #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(2) { width: 37%; }
+    #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(3) { width: 39%; }
+    #hd-csp-evidence-compare .hd-bd-task-select { min-width: 0; }
+    .hd-bd-app button.reveal-question { width: 100%; border: 0; background: transparent; padding: 0; margin: 0; font-family: inherit; line-height: 1.5; text-align: left; color: var(--text); cursor: pointer; }
+    .hd-bd-app button.reveal-question:focus-visible { outline: 3px solid rgba(37,99,235,.35); outline-offset: 3px; border-radius: 4px; }
+    @media (max-width: 780px) {
+      #hd-csp-classify .hd-bd-task-table tbody th, #hd-csp-classify .hd-bd-task-table tbody td,
+      #hd-csp-apply .hd-bd-task-table tbody th, #hd-csp-apply .hd-bd-task-table tbody td,
+      #hd-csp-judge .hd-bd-task-table tbody th, #hd-csp-judge .hd-bd-task-table tbody td,
+      #hd-csp-evidence-compare .hd-bd-task-table tbody th:nth-child(1),
+      #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(2),
+      #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(3) { width: auto; }
+      #hd-csp-evidence-compare .hd-bd-task-table { min-width: 0; }
+      #hd-csp-classify .hd-bd-task-table tbody td::before { content: "Type of period best supported"; }
+      #hd-csp-apply .hd-bd-task-table tbody td::before { content: "Best-supported conclusion"; }
+      #hd-csp-judge .hd-bd-task-table tbody td::before { content: "Evaluation of the claim"; }
+      #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(2)::before { content: "Evaluation statement"; }
+      #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(3)::before { content: "Type of point"; }
+    }
+    </style>
 </head>
 <body>
 
@@ -1864,39 +1897,606 @@
 </div>
 <div class="slide" data-slide="11" id="slide-11">
 <h2>Critical and Sensitive Periods</h2>
-<p class="slide-intro">Why timing of experience matters for development.</p>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-bottom:1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.5rem;color:var(--text);">The Core Idea</h3><p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .5rem;">The timing of experience can matter for development.</p><p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .5rem;">A <strong>critical period</strong> is a limited developmental window in which particular experience is necessary for typical development. If the required experience is absent, later recovery may be severely limited.</p><p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .5rem;">A <strong>sensitive period</strong> is a time when the developing system is especially responsive to particular experiences, although development may still occur outside that period.</p><p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0;">For complex human development, evidence often supports sensitive periods more strongly than completely fixed critical periods.</p></div>
-<div class="collapsible"><button class="collapsible-trigger">A Simple Example</button><div class="collapsible-body"><p>Consider language development.</p><p>Young children are highly responsive to the language they hear around them. Early exposure provides repeated opportunities for developing neural systems to become organised around speech sounds, vocabulary and grammar.</p><p>Learning can still occur later, so language development is not best understood as simply switching &lsquo;off&rsquo; after one birthday.</p><p>However, some aspects of language are generally acquired more easily during earlier development.</p><p>This illustrates the idea of a sensitive period: timing matters without making later change impossible.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Critical or Sensitive?</button><div class="collapsible-body"><p>The distinction depends on how strongly development depends on timing.</p><p>A strict critical-period explanation predicts that without the necessary experience during a particular window, normal development cannot later occur.</p><p>A sensitive-period explanation predicts something less absolute: experience has especially strong effects during a particular developmental period, but later experience can still produce development or recovery.</p><p>When evaluating human development, psychologists therefore ask not simply whether early experience matters, but how much later change remains possible.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">The Bucharest Early Intervention Project</button><div class="collapsible-body"><p>The Bucharest Early Intervention Project studied children who had experienced severe early psychosocial deprivation in Romanian institutions.</p><p>Some children moved into specially created high-quality foster care, while a comparison group continued to receive institutional care. Children&rsquo;s developmental outcomes in areas such as cognitive ability, language and social and emotional behaviour were compared over time.</p><p>On average, children placed into foster care at younger ages showed stronger recovery.</p><p>Substantial recovery was possible: children placed later could still improve.</p><p>Not every developmental outcome followed the same timetable, because the effects of timing differed across different areas of development.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">What Does BEIP Tell Us?</button><div class="collapsible-body"><p>BEIP shows why human development is better understood in terms of developmental risk and opportunity than rigid destiny.</p><p>Children exposed to severe early deprivation were at increased risk of developmental difficulties, while children placed into supportive foster care showed evidence of recovery.</p><p>Earlier intervention was often associated with better outcomes, supporting the importance of developmental timing.</p><p>But recovery was possible, and different abilities showed different patterns. This is more consistent with sensitive developmental periods and continuing plasticity than with the idea that one missed early window permanently determines the whole child.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Why We Must Be Careful</button><div class="collapsible-body"><p>BEIP provides unusually important evidence about early experience, but human development is complex.</p><p>Children differed in their experiences before, during and after institutional care, and different developmental outcomes were measured in different ways.</p><p>Researchers should therefore avoid turning a group-level finding into a prediction about every individual child.</p><p>The evidence supports the importance of early experience and intervention without showing that early adversity permanently determines later development.</p></div></div>
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>Critical and sensitive periods describe developmental timing.</li><li>Critical periods involve relatively restricted windows in particular systems.</li><li>Sensitive periods involve heightened responsiveness rather than an absolute deadline.</li><li>Neural plasticity changes across development.</li><li>Early experience can have lasting effects without development being completely predetermined.</li><li>Human evidence must be evaluated carefully because deprivation cases often contain multiple confounding variables.</li><li>Timing effects are probabilistic and outcome-specific, not &ldquo;before age X = normal, after age X = permanently damaged.&rdquo;</li></ol></div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;"><h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check &mdash; critical vs sensitive</h4><p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Apply the distinction.</p><div class="act-container" id="hd-ev-windows">
-</div></div>
+<p class="slide-intro">Why the timing of experience matters for development, and what the evidence can show.</p>
+
+<p class="hd-bd-lead">Think about a young child learning the sounds of the language spoken at home. During the first year or so, the baby is already tuning in to the speech sounds used around them, and with everyday conversation their pronunciation usually becomes accurate without formal lessons. Now imagine an adult who moves to that country and learns the same language. Adults can learn new words, grammar and pronunciation, and many become highly fluent speakers. Yet adults who begin learning after childhood often keep an audible accent. This does not mean that adults cannot learn languages. It suggests that the developing brain is especially responsive to some kinds of experience at certain times, while still being able to change later in life.</p>
+
+<p class="hd-bd-lead">That capacity for the nervous system to change its organisation or functioning in response to experience is <strong>neuroplasticity</strong>, which we examined on the earlier Neuroplasticity and Development page. Plasticity continues across the lifespan, but its scope and strength vary between neural systems and with timing. Two ideas describe this timing. A <strong>critical period</strong> is a restricted developmental window during which particular experience is necessary for typical development; if that experience is missing, later development of the function is severely limited or does not occur. A <strong>sensitive period</strong> is a time of heightened responsiveness to particular experience. Experience has an especially strong effect during this period, but development, or partial recovery, may still occur later, although the outcome may differ.</p>
+
+<h3 class="hd-bd-sub">Visualising the difference</h3>
+<p class="hd-bd-lead">The graph below turns these two ideas into a simple picture. It compares how responsive a developing system is to relevant experience at different points in development.</p>
+
+<div class="hd-bd-figure">
+<svg viewBox="0 0 760 390" role="img" aria-labelledby="hd-csp-graph-title hd-csp-graph-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title id="hd-csp-graph-title">Conceptual graph comparing a critical period and a sensitive period</title>
+  <desc id="hd-csp-graph-desc">A conceptual graph with developmental time on the horizontal axis and responsiveness to relevant experience on the vertical axis. A solid red curve shows a critical period: responsiveness rises steeply, stays high for a relatively restricted window, then falls sharply to the baseline. A dashed blue curve shows a sensitive period: responsiveness rises early and then declines gradually over a long period. A label states that the graph is a conceptual illustration, not actual research data.</desc>
+  <rect x="1" y="1" width="758" height="388" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="64" y="32" font-size="15" font-weight="700" fill="#0f172a">Responsiveness to experience across development</text>
+  <text x="732" y="32" font-size="11.5" font-weight="700" fill="#b45309" text-anchor="end">Conceptual illustration &mdash; not actual research data</text>
+  <defs>
+    <marker id="hd-csp-axis-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <line x1="88" y1="326" x2="730" y2="326" stroke="#475569" stroke-width="1.6" marker-end="url(#hd-csp-axis-arrow)"/>
+  <line x1="88" y1="326" x2="88" y2="52" stroke="#475569" stroke-width="1.6" marker-end="url(#hd-csp-axis-arrow)"/>
+  <text x="26" y="196" font-size="13.5" font-weight="600" fill="#334155" text-anchor="middle" transform="rotate(-90 26 196)">Responsiveness to relevant experience</text>
+  <text x="405" y="372" font-size="13.5" font-weight="600" fill="#334155" text-anchor="middle">Developmental time (age)</text>
+  <text x="100" y="344" font-size="11" fill="#64748b">earlier</text>
+  <text x="722" y="344" font-size="11" fill="#64748b" text-anchor="end">later</text>
+  <path d="M 100 320 C 135 318, 158 262, 182 190 C 198 142, 220 114, 248 112 C 296 109, 342 140, 404 178 C 470 218, 548 254, 624 272 C 662 281, 692 287, 714 290" fill="none" stroke="#2563eb" stroke-width="3.2" stroke-dasharray="9 6" stroke-linecap="round"/>
+  <path d="M 100 320 L 148 320 C 166 320, 176 94, 196 94 L 268 94 C 288 94, 300 320, 322 320 L 714 320" fill="none" stroke="#dc2626" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="232" y="58" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="middle">Critical period</text>
+  <text x="232" y="75" font-size="11.5" fill="#475569" text-anchor="middle">relatively restricted window</text>
+  <text x="575" y="146" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">Sensitive period</text>
+  <text x="575" y="162" font-size="11.5" fill="#475569" text-anchor="middle">heightened responsiveness, then gradual decline</text>
+</svg>
+<p class="hd-bd-figcaption">Figure: a conceptual comparison of critical and sensitive periods. The horizontal axis represents developmental time and the vertical axis represents responsiveness to relevant experience. The solid red curve shows a critical period with a relatively restricted window; the dashed blue curve shows a sensitive period with heightened responsiveness that declines gradually. The curves are schematic illustrations, not plotted research data, and no specific ability or age is represented.</p>
 </div>
-<div class="slide activity-slide" data-slide="12" id="slide-12"><h2>Critical or Sensitive Period?</h2>
-<p class="slide-intro">Classify each developmental window as critical, sensitive, or neither.</p>
-<div class="act-container" id="hd-critical-sensitive-classify"></div>
+
+<p class="hd-bd-lead">Read the graph from left to right. The horizontal axis represents developmental time, from earlier to later in development, and the vertical axis represents how strongly relevant experience affects the developing system. The solid red curve shows a critical period: responsiveness rises steeply, stays high for a relatively narrow window and then drops sharply, so once the window has passed the experience no longer produces typical development. The dashed blue curve shows a sensitive period: responsiveness is heightened early and then declines gradually, so later experience still has some effect. The curves are conceptual illustrations, not measurements of any real ability or age. Different systems follow different timetables and may have earlier, later, narrower or broader windows than these. The key contrast is how much development remains possible after the period of greatest responsiveness.</p>
+
+<p class="hd-bd-lead">In general, evidence for relatively strict critical periods is strongest for some basic sensory and motor systems studied in animals. For complex human abilities such as language, memory and social understanding, the evidence more often points to sensitive periods and continuing plasticity, although the strength of timing effects differs between abilities.</p>
+
+<div class="hd-bd-task" id="hd-csp-classify">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-csp-classify-title">Critical, Sensitive or Insufficient Evidence?</h4>
+    <p class="hd-bd-task-help" id="hd-csp-classify-help">Decide which conclusion each case best supports. Base your choice on what the case shows about development after the period of interest, or on what the evidence was able to test. The same option can be chosen more than once. Check your answers, read the feedback, revise any errors and check again.</p>
+  </div>
+  <div class="hd-bd-task-wrap" role="region" aria-label="Classification of developmental timing cases" aria-describedby="hd-csp-classify-help" tabindex="0">
+    <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-csp-classify-help">
+      <thead><tr><th scope="col">Case</th><th scope="col">Type of period best supported</th></tr></thead>
+      <tbody>
+        <tr data-hd-group-row data-group="period" data-label="songbird song learning" data-answer="critical" data-explanation="Typical song depends on hearing and practising song within a restricted early window, and later exposure does not produce it. That fits a critical period.">
+          <th scope="row">Young male songbirds develop the typical adult song only if they hear and practise song during a short early period. Birds first exposed to adult song after that period do not develop the typical song.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-classify-select-0" aria-label="Type of period best supported for songbird song learning" aria-describedby="hd-csp-classify-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-csp-classify-feedback-0"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="period" data-label="second-language pronunciation" data-answer="sensitive" data-explanation="Earlier experience is associated with more accurate pronunciation, but later starters still develop fluency and improve. That is heightened responsiveness early with development remaining possible, which fits a sensitive period.">
+          <th scope="row">Children who begin learning a second language at age 3 usually pronounce its sounds more accurately at age 12 than children who begin at age 9, although the later starters still become fluent and improve with practice.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-classify-select-1" aria-label="Type of period best supported for second-language pronunciation" aria-describedby="hd-csp-classify-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-csp-classify-feedback-1"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="period" data-label="practice and grey matter report" data-answer="insufficient" data-explanation="The study compares adults who differ in how long and how much they have practised, and it measured the brain at one point in time. It did not compare children who started at different ages or test whether later practice can change the brain, so it does not establish a deadline at age 7.">
+          <th scope="row">A newspaper reports that adults who have practised a skill for more years have more grey matter in relevant motor areas of the brain. It concludes that everyone must learn the skill before age 7 or the brain cannot develop the necessary circuits.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-classify-select-2" aria-label="Type of period best supported for the practice and grey matter report" aria-describedby="hd-csp-classify-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-csp-classify-feedback-2"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="period" data-label="gosling following response" data-answer="critical" data-explanation="The following response is tied to a very brief early window. If the opportunity is missed, the response does not appear later, which fits a critical period.">
+          <th scope="row">Newly hatched goslings follow the first moving object they see during roughly their first day of life. If they do not see a suitable moving object during that time, they do not later show the following response to it.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-classify-select-3" aria-label="Type of period best supported for the gosling following response" aria-describedby="hd-csp-classify-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-csp-classify-feedback-3"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="period" data-label="cochlear implant timing" data-answer="sensitive" data-explanation="Earlier access to sound is associated with faster spoken-language development, but later-implanted children can still make substantial progress. That fits a sensitive period rather than a strict critical period.">
+          <th scope="row">Children born deaf who receive a cochlear implant before age 3 often develop spoken language faster than children implanted around age 7, although many later-implanted children still make substantial progress.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-classify-select-4" aria-label="Type of period best supported for cochlear implant timing" aria-describedby="hd-csp-classify-feedback-4"></select><p class="hd-bd-task-feedback" id="hd-csp-classify-feedback-4"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="period" data-label="reading survey claim" data-answer="insufficient" data-explanation="A survey showing that early readers tend to read well later is correlational. It does not test whether children who start later can still become fluent, and other differences such as teaching and home support may explain the link.">
+          <th scope="row">A parenting blog says that children must learn to read by age 7 or they will never become fluent readers. It cites a survey in which children who read early also tended to read well later.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-classify-select-5" aria-label="Type of period best supported for the reading survey claim" aria-describedby="hd-csp-classify-feedback-5"></select><p class="hd-bd-task-feedback" id="hd-csp-classify-feedback-5"></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-csp-classify-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-csp-classify-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-csp-classify-status" role="status" aria-live="polite"></p>
 </div>
+
+<h3 class="hd-bd-sub">The Bucharest Early Intervention Project: Nelson et al. (2007)</h3>
+<p class="hd-bd-lead">So far we have discussed the timing of experience in general terms. How can researchers study it in human children? They cannot deliberately deprive children of care, and they cannot randomly assign children to be moved into families at different ages. The Bucharest Early Intervention Project (BEIP) took advantage of a difficult real-world situation in Romania to study children who had already experienced severe early deprivation.</p>
+
+<p class="hd-bd-lead">The study took place in Bucharest in the early 2000s. At that time, many young children who had been abandoned were living in large residential institutions. <strong>Institutional care</strong> here means group care in which children live with many other children and are looked after by staff working in shifts rather than by one or two consistent caregivers. Children may receive food and shelter, but individual attention and conversation are often limited. <strong>Psychosocial deprivation</strong> means the absence or severe reduction of the social and psychological experiences that typically support development, such as responsive caregiving, conversation, play, affection and ordinary interaction. It is not the same as physical deprivation: a child can be fed and housed yet still lack the social and language experiences a developing brain uses.</p>
+
+<p class="hd-bd-lead"><strong>Responsive caregiving</strong> describes care in which an adult notices a child&rsquo;s signals, such as crying, babbling, looking or reaching, and responds promptly and appropriately. These back-and-forth exchanges help infants learn that communication works, build secure relationships, and provide the language and sensory experiences that support cognitive development. <strong>Foster care</strong> is care for a child in a family home with foster parents rather than in an institution. Why might the age of moving to a family matter? Synaptogenesis and synaptic pruning are especially active early in life, and experience helps determine which connections are strengthened and retained. If early care lacks responsive interaction, development may be affected. Moving a child into a family might supply some of the missing experience, and earlier placement might allow more recovery if the brain is especially responsive at younger ages. BEIP was designed to test whether this kind of change improved development and whether the age of placement was related to how much improvement occurred.</p>
+
+<div class="hd-bd-snapshot">
+<div><span>Participants</span><p>136 children aged 6&ndash;31 months living in all six institutions for young children in Bucharest; children with identifiable genetic or neurological conditions or signs of fetal alcohol exposure were excluded.</p></div>
+<div><span>Random assignment</span><p>After assessment, each child was randomly assigned to continued institutional care (care as usual) or to the new foster-care programme.</p></div>
+<div><span>Foster-care group</span><p>68 children placed in special foster care created, supported, financed and managed by the BEIP clinical team; they were aged 6&ndash;30 months at placement.</p></div>
+<div><span>Comparison groups</span><p>Children who remained in institutional care, plus 72 children from the local community who had never lived in an institution.</p></div>
+</div>
+
+<p class="hd-bd-lead">The researchers aimed to find out whether moving young children from institutional care into foster families would improve their cognitive development, and whether children placed at younger ages showed greater improvement. After excluding children with identifiable genetic or neurological syndromes or signs of fetal alcohol exposure, they recruited 136 children aged 6 to 31 months from all six institutions for young children in Bucharest. The children received a comprehensive assessment and were then randomly assigned to care as usual (remaining in their institution) or to placement in a foster family. Sixty-eight children were assigned to the foster-care group. The foster-care programme was created, supported, financed and managed by the BEIP clinical team, because foster care had only recently become legal in Romania and was not widely available when the study began. A comparison group of 72 children who had never lived in an institution was recruited from the local community.</p>
+
+<p class="hd-bd-lead">The children&rsquo;s cognitive development was assessed at 30, 42 and 54 months of age using standardised tests: the Bayley Scales of Infant Development at 30 and 42 months and the WPPSI-R intelligence test at 54 months. Standardised tests compare a child&rsquo;s performance with what is typical for children of the same age. The formal trial ran until the children were 54 months old; at that point the foster-care network was transferred to local authorities. This page focuses only on the cognitive findings reported by Nelson et al. (2007). Other BEIP publications have examined different outcomes with different measures, and their findings should not be treated as part of this study.</p>
+
+<p class="hd-bd-lead">The children who remained in institutional care scored markedly lower on the cognitive tests than both the children placed in foster care and the children who had never been institutionalised. Children in the foster-care group had better cognitive outcomes than those who remained in institutions, and the improvement at 42 and 54 months was most marked among the children placed in foster care at the youngest ages. When the researchers analysed age at placement within the foster-care group, children placed at or before 24 months had higher IQ scores at 54 months than children placed after 24 months.</p>
+
+<div class="hd-bd-table-wrap">
+<table class="hd-bd-table">
+<thead><tr><th scope="col">Comparison</th><th scope="col">How the groups were formed</th><th scope="col">What it can support</th></tr></thead>
+<tbody>
+<tr><td><strong>Foster care versus continued institutional care</strong></td><td>Children were randomly assigned to one condition or the other.</td><td>Because random assignment makes the groups similar before care began, a difference between them supports a causal conclusion about the effect of the foster-care intervention compared with continued institutional care.</td></tr>
+<tr><td><strong>Earlier versus later placement within the foster-care group</strong></td><td>Age at placement was not randomly assigned; it varied with when children entered the study and were placed.</td><td>An association between younger placement and better outcomes can suggest a sensitive period, but other factors linked to age at placement may also matter. It cannot prove that a specific age is a deadline.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 class="hd-bd-sub">Interpreting the findings</h3>
+<p class="hd-bd-lead">Taken together, the findings show that the type of care mattered. Children who stayed in institutional care did less well than children who were moved to foster families, which is strong evidence that the intervention improved cognitive development during the study. The age-at-placement pattern is also important, but it needs more caution. The finding that younger placement was associated with greater gains suggests a sensitive period for cognitive development, because earlier experience of responsive family care was linked to better outcomes. It does not establish a strict critical period. Placement age was not randomly assigned, so children placed earlier and later may have differed in other ways, such as how long they had been in an institution or the reasons for their placement. Group averages also cannot tell us what will happen to any particular child.</p>
+
+<h3 class="hd-bd-sub">Strengths, limitations and ethics</h3>
+<p class="hd-bd-lead">The researchers did not create the children&rsquo;s deprivation. They studied children who were already living in institutions, and the foster-care intervention was designed to improve their care. The study still raised serious ethical issues, because children were randomly assigned to remain in institutional care. The research team had to weigh the value of learning which form of care was better against the welfare of the children, and the foster-care network was transferred to local authorities when the trial ended. The study has considerable strengths. Random assignment to foster care or care as usual makes the comparison unusually strong, and standardised cognitive tests at several ages allow comparison both between groups and with typical development. The never-institutionalised group provides a useful reference for development without early institutional care.</p>
+
+<p class="hd-bd-lead">However, the sample came from a particular group of institutions in Bucharest, so the findings may not generalise to every form of deprivation or every country. This report followed children only to 54 months, and cognitive tests capture some aspects of intellectual functioning rather than all of a child&rsquo;s abilities. The age-of-placement result is correlational, and the study did not directly compare children randomly assigned to earlier or later placement. It therefore supports early family placement and suggests a sensitive period without proving a precise deadline or permanent limit.</p>
+
+<div class="hd-bd-task hd-bd-sequence" id="hd-beip-sequence">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-beip-sequence-title">Reconstruct the BEIP Procedure</h4>
+    <p class="hd-bd-task-help" id="hd-beip-sequence-help">Put the main steps of Nelson et al. (2007) in the order the researchers carried them out. Use the Move up and Move down buttons to reorder the steps, then check your sequence. You can adjust the order and check again.</p>
+  </div>
+  <ol class="hd-bd-seq-list" aria-label="Steps of Nelson et al. (2007) in your current order">
+    <li class="hd-bd-seq-item" data-hd-step data-step="care" data-order="3">
+      <span class="hd-bd-seq-num" aria-hidden="true">1</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Provide the foster-care programme for the intervention group while the other children remain in institutional care.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Provide the foster-care programme for the intervention group while the other children remain in institutional care."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Provide the foster-care programme for the intervention group while the other children remain in institutional care."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="assess" data-order="4">
+      <span class="hd-bd-seq-num" aria-hidden="true">2</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Assess the children&rsquo;s cognitive development at 30, 42 and 54 months using standardised tests.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Assess the children&rsquo;s cognitive development at 30, 42 and 54 months using standardised tests."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Assess the children&rsquo;s cognitive development at 30, 42 and 54 months using standardised tests."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="recruit" data-order="1">
+      <span class="hd-bd-seq-num" aria-hidden="true">3</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Recruit and assess children aged 6&ndash;31 months from all six institutions for young children in Bucharest.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Recruit and assess children aged 6 to 31 months from all six institutions for young children in Bucharest."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Recruit and assess children aged 6 to 31 months from all six institutions for young children in Bucharest."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="compare" data-order="5">
+      <span class="hd-bd-seq-num" aria-hidden="true">4</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Compare cognitive outcomes across the foster-care, care-as-usual and never-institutionalised groups, and analyse age at placement.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Compare cognitive outcomes across the foster-care, care-as-usual and never-institutionalised groups, and analyse age at placement."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Compare cognitive outcomes across the foster-care, care-as-usual and never-institutionalised groups, and analyse age at placement."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="assign" data-order="2">
+      <span class="hd-bd-seq-num" aria-hidden="true">5</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Randomly assign each child to continued institutional care or to placement in a foster family.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Randomly assign each child to continued institutional care or to placement in a foster family."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Randomly assign each child to continued institutional care or to placement in a foster family."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+  </ol>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-beip-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-beip-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-beip-status" role="status" aria-live="polite"></p>
+</div>
+
+<div class="hd-bd-app">
+<h4>Apply Your Understanding</h4>
+<p>A newspaper reports the BEIP under the headline: &ldquo;Children must be moved into a family before their second birthday or their intelligence will be permanently held back.&rdquo; Using Nelson et al. (2007), evaluate this conclusion. In your answer, distinguish what the randomised comparison shows from what the age-at-placement analysis suggests.</p>
+<div class="reveal"><button type="button" class="reveal-question" aria-expanded="false">Plan your answer, then reveal the model answer</button><div class="reveal-answer"><div><p>The headline overstates the findings. Because children were randomly assigned to foster care or continued institutional care, the study can support a causal conclusion about the intervention: children placed in foster care had better cognitive outcomes than those who remained in institutions. The age-at-placement finding is weaker evidence about timing. Children placed at or before 24 months had higher IQ scores at 54 months than children placed later, which suggests a sensitive period in cognitive development. However, age at placement was not randomly assigned, so other differences between the groups may contribute to the association. The study also did not show that later-placed children gained nothing: children placed in foster care had better outcomes than those who remained in institutions, with improvement most marked in the youngest. The age of 24 months is a pattern in group averages from this sample, not a universal deadline that predicts an individual child&rsquo;s intelligence. The evidence supports moving children into responsive family care earlier rather than later, but it does not justify a deterministic prediction about any child after age two.</p></div></div></div>
+</div>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>A critical period is a restricted developmental window in which particular experience is necessary for typical development. A sensitive period is a time of heightened responsiveness in which development or partial recovery may still occur later.</li>
+<li>The conceptual graph shows a critical period as a narrow, steep-sided window and a sensitive period as early heightened responsiveness followed by gradual decline. It is not plotted research data, and different systems have different timetables.</li>
+<li>A critical or sensitive period is supported when the pattern of later development shows whether the function can still develop; correlational claims about deadlines do not establish either.</li>
+<li>In Nelson et al. (2007), 136 children from Bucharest institutions were randomly assigned to foster care or care as usual. Foster care was followed by better cognitive outcomes, and improvement was most marked for children placed at younger ages.</li>
+<li>Random assignment was to the type of care, not to age at placement. The age-at-placement result suggests a sensitive period but does not prove a precise deadline or predict an individual child&rsquo;s outcome.</li>
+</ol>
+</div>
+</div>
+
+<div class="slide activity-slide" data-slide="12" id="slide-12">
+<h2>Critical or Sensitive Period?</h2>
+<p class="slide-intro">Use the evidence in each case to decide whether it supports a critical period, a sensitive period, or neither conclusion.</p>
+
+<p class="hd-bd-lead">The introductory activity asked you to recognise the basic distinction. These cases are more demanding: the developmental pattern is less obvious, and some statements include conclusions that go beyond what the evidence can show. For each case, ask two questions. First, what happened when the relevant experience was delayed or provided later? Second, did the study actually test timing, or did it only compare people who happened to differ in age or experience? A confident claim in a news report or blog is not evidence by itself.</p>
+
+<div class="hd-bd-task" id="hd-csp-apply">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-csp-apply-title">What Does the Evidence Best Support?</h4>
+    <p class="hd-bd-task-help" id="hd-csp-apply-help">Choose the conclusion that is best supported for each case. The same option can be selected more than once. Check your answers, read the explanation in each row, revise any errors and check again. Reset reshuffles the options and clears the feedback.</p>
+  </div>
+  <div class="hd-bd-task-wrap" role="region" aria-label="Evaluation of developmental timing scenarios" aria-describedby="hd-csp-apply-help" tabindex="0">
+    <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-csp-apply-help">
+      <thead><tr><th scope="col">Case</th><th scope="col">Best-supported conclusion</th></tr></thead>
+      <tbody>
+        <tr data-hd-group-row data-group="conclusion" data-label="kittens reared with vertical stripes" data-answer="critical" data-explanation="Typical detection of horizontal lines depended on varied visual experience during a brief early period, and later exposure to a normal visual environment did not restore it. That pattern fits a critical period.">
+          <th scope="row">In a controlled experiment, kittens reared in an environment containing only vertical stripes during a brief early period later had difficulty detecting horizontal lines, even after being moved to a normal visual environment.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-apply-select-0" aria-label="Best-supported conclusion for kittens reared with vertical stripes" aria-describedby="hd-csp-apply-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-csp-apply-feedback-0"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="conclusion" data-label="adopted children learning a new language" data-answer="sensitive" data-explanation="Earlier exposure was associated with more native-like pronunciation, but every group became fluent and later starters still improved. Development remained possible after the early years, which fits a sensitive period rather than a strict cut-off.">
+          <th scope="row">Children adopted into a new language community before age 5 usually develop native-like pronunciation in the new language; those adopted between 5 and 10 often have a mild accent; those adopted after 10 tend to have a stronger accent. However, all three groups become fluent and continue to improve with use.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-apply-select-1" aria-label="Best-supported conclusion for adopted children learning a new language" aria-describedby="hd-csp-apply-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-csp-apply-feedback-1"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="conclusion" data-label="brain imaging and second-language age" data-answer="insufficient" data-explanation="The study measured brain structure at one time in people who started learning at different ages. It did not test whether later learning can change the region, and other differences between the groups may explain the association. It cannot establish that the region cannot change after age 6.">
+          <th scope="row">A brain-imaging study finds that people who began learning a second language before age 6 have denser grey matter in a language-related region than people who began later. The authors conclude that this region cannot change after age 6.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-apply-select-2" aria-label="Best-supported conclusion for brain imaging and second-language age" aria-describedby="hd-csp-apply-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-csp-apply-feedback-2"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="conclusion" data-label="absolute pitch training" data-answer="sensitive" data-explanation="Early musical training was linked to a much higher chance of acquiring absolute pitch, but a small number of later starters acquired it with extensive practice. That shows a strong early advantage without an absolute cut-off, which fits a sensitive period.">
+          <th scope="row">Children who begin intensive musical training before age 6 are far more likely to develop absolute pitch. A small number of people who begin training later still acquire it after extensive practice.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-apply-select-3" aria-label="Best-supported conclusion for absolute pitch training" aria-describedby="hd-csp-apply-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-csp-apply-feedback-3"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="conclusion" data-label="brief eye closure in young and adult mice" data-answer="critical" data-explanation="A brief period of visual deprivation early in life produced lasting changes in visual cortex responses, whereas the same procedure in adult mice had little lasting effect. The comparison across ages supports a critical period for that response.">
+          <th scope="row">In a controlled experiment with mice, briefly covering one eye during a specific early period caused lasting changes in how visual cortex neurons responded to that eye. The same brief procedure in adult mice produced little lasting change.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-apply-select-4" aria-label="Best-supported conclusion for brief eye closure in young and adult mice" aria-describedby="hd-csp-apply-feedback-4"></select><p class="hd-bd-task-feedback" id="hd-csp-apply-feedback-4"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="conclusion" data-label="reading at home and vocabulary" data-answer="insufficient" data-explanation="The study shows an association between being read to early and later vocabulary size, but it did not test whether children who start later can improve their vocabulary. Other differences such as teaching, health or home resources could also explain the link.">
+          <th scope="row">A study finds that children who are read to every day from infancy have larger vocabularies at age 6 than children who are not. A commentator concludes that children cannot improve their vocabulary after age 6.</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-apply-select-5" aria-label="Best-supported conclusion for reading at home and vocabulary" aria-describedby="hd-csp-apply-feedback-5"></select><p class="hd-bd-task-feedback" id="hd-csp-apply-feedback-5"></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-csp-apply-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-csp-apply-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-csp-apply-status" role="status" aria-live="polite"></p>
+</div>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>Evidence for a critical period requires a pattern in which development is severely limited or does not occur when the relevant experience is missed and is not restored by later experience.</li>
+<li>Evidence for a sensitive period shows a strong advantage of early experience while later experience still permits development or improvement.</li>
+<li>Claims that a skill &ldquo;cannot&rdquo; develop after a certain age need evidence from later experience or a design that tests timing. A correlation with age, a single measurement or a confident commentator does not establish either period.</li>
+</ol>
+</div>
+</div>
+
 <div class="slide" data-slide="13" id="slide-13">
 <h2>Evidence for Critical/Sensitive Periods</h2>
-<p class="slide-intro">Two very different kinds of evidence &mdash; an experiment and a case study.</p>
-<div class="collapsible"><button class="collapsible-trigger">Evidence from Early Visual Development</button><div class="collapsible-body"><p>Hubel and Wiesel experimentally manipulated early visual experience in kittens: one eye was deprived of patterned visual input during an early developmental window.</p><p>Later visual development was affected. The kittens showed poor vision through the deprived eye even though the eye itself was healthy, because the visual cortex had not developed normal wiring for that eye.</p><p>The timing of visual input therefore mattered for this system.</p><p>This provides strong evidence that early experience can be crucial for the development of some sensory systems. However, findings from non-human visual development should not automatically be generalised to complex human abilities such as personality, intelligence or social development.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Why Genie Cannot Prove a Critical Period</button><div class="collapsible-body"><p>Genie was discovered at age 13 after severe isolation and abuse during which she received virtually no language exposure. Researchers later observed rapid vocabulary growth, but her grammar never became fluent.</p><p>Genie&rsquo;s severe early deprivation and later difficulties are consistent with the possibility that early experience is important for language and social development.</p><p>However, the case cannot isolate lack of language exposure from severe abuse, malnutrition, social deprivation and other developmental influences.</p><p>A single extreme case therefore cannot prove that a fixed critical period caused her later difficulties.</p></div></div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;"><h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check &mdash; timing evidence</h4><p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Weigh experiments against case studies.</p><div class="act-container" id="hd-ev-periods">
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">How Do the Three Ideas Fit Together?</button><div class="collapsible-body"><p>Brain maturation, neuroplasticity and developmental timing describe different but connected parts of development.</p><p><strong>Maturation</strong> changes the biological systems available for development.</p><p><strong>Neuroplasticity</strong> allows experience to contribute to changes in those systems.</p><p><strong>Sensitive periods</strong> help explain why some experiences may have stronger developmental effects at particular times.</p><p>Human development therefore cannot be explained as either &lsquo;biology&rsquo; or &lsquo;environment.&rsquo; Biological development changes what the brain is ready to do, while experience helps shape how developing systems are organised and used.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">A Real-Life Example</button><div class="collapsible-body"><p>Imagine two children begin learning a second language.</p><p>One begins during early childhood and receives frequent exposure through school, friends and everyday conversation. The other begins much later and receives only a few lessons each week.</p><p>Their eventual differences cannot automatically be attributed to age alone.</p><p>Brain maturation and developmental timing may influence how readily some aspects of language are learned, while the amount and quality of experience also matter. Continued neuroplasticity means later learning remains possible.</p><p>A strong developmental explanation therefore considers both timing and experience rather than assuming that one factor determines the outcome.</p></div></div>
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;"><h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3><ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;"><li>Controlled experiments can provide stronger causal evidence, but animal research requires cautious generalisation.</li><li>Human deprivation cases can be highly informative yet heavily confounded.</li><li>Evidence for one developmental system does not automatically prove identical timing mechanisms in another.</li><li>Distinguish evidence CONSISTENT WITH a critical/sensitive period from evidence that strongly establishes a causal timing effect.</li><li>Converging evidence across methods beats either type alone &mdash; calibrate certainty to method.</li></ol></div>
+<p class="slide-intro">How psychologists investigate whether developmental timing matters, and what a controlled animal experiment and a detailed human case study can show.</p>
+
+<p class="hd-bd-lead">Can researchers show that the timing of experience matters? Ideally they would randomly assign children to receive the same experience earlier or later and compare the results. That would be unethical: researchers cannot deliberately deprive children of care, language or visual input, or delay it to suit an experiment. Psychologists therefore use different methods, and each produces a different kind of evidence.</p>
+
+<p class="hd-bd-lead">On the earlier Critical and Sensitive Periods page, the Bucharest Early Intervention Project (BEIP) compared children who were randomly assigned to foster care or continued institutional care. That design provided strong evidence about the type of care, but age at placement was not randomly assigned, so the study could not by itself establish that timing caused the difference in outcomes. To investigate timing more directly, researchers have used controlled experiments with animals, in which they can manipulate experience precisely, and detailed case studies of people who experienced severe deprivation, in which they can follow development over time. Neither method is a perfect substitute for an ethical human experiment. A controlled animal experiment can support causal claims about the species studied, but its findings may not transfer directly to complex human abilities. A case study can document development in rich detail, but it cannot control the many factors that shape one person&rsquo;s life.</p>
+
+<p class="hd-bd-lead">We will examine two very different sources of evidence: the controlled animal experiment of Hubel and Wiesel (1970) on visual development in kittens, and the case study of Genie (Curtiss et al., 1974), whose language development was documented after severe early deprivation. Comparing them shows how design shapes what researchers can conclude.</p>
+
+<h3 class="hd-bd-sub">Controlled animal experiment: Hubel and Wiesel (1970)</h3>
+<p class="hd-bd-lead">Before considering the experiment, we need to understand what the developing visual system uses experience for. The eyes detect light, but useful vision depends on <strong>patterned visual input</strong>: differences in brightness, edges, lines of different orientations and movement. A blank field of light or darkness contains very little pattern to distinguish. In typical development, both eyes receive patterned input and send signals to the brain.</p>
+
+<p class="hd-bd-lead">Those signals reach the <strong>visual cortex</strong>, which is located in the <strong>occipital lobe</strong> at the back of the brain. This builds on the brain anatomy we examined earlier: the occipital lobe is specialised for processing visual information such as shape, colour, motion and location. Neurons in the visual cortex respond to features of what the eyes see, and connections from the two eyes normally work together. During development, the brain forms many synaptic connections through <strong>synaptogenesis</strong>. Experience then helps determine which connections are strengthened and retained and which are weakened or eliminated through <strong>synaptic pruning</strong>. This is the neuroplasticity we discussed earlier in this unit, now applied to the visual system.</p>
+
+<p class="hd-bd-lead">Why would restricting visual experience affect neural connections? If one eye receives little patterned input while the other receives normal input, the connections serving the two eyes are exposed to very different levels of activity. The active eye&rsquo;s connections may be strengthened while the deprived eye&rsquo;s connections are weakened or lose influence. Hubel and Wiesel wanted to find out whether closing one eye would change how visual cortex neurons responded to that eye, and whether the animal&rsquo;s age and the length of closure mattered.</p>
+
+<div class="hd-bd-figure">
+<svg viewBox="0 0 760 345" role="img" aria-labelledby="hd-hw-diagram-title hd-hw-diagram-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <title id="hd-hw-diagram-title">Simple schematic of visual information travelling from the eyes to the visual cortex</title>
+  <desc id="hd-hw-diagram-desc">A top-down schematic of a head with the nose at the top and the visual cortex in the occipital lobe at the back of the brain, at the bottom of the diagram. Light and pattern enter the left and right eyes at the front. Signals travel along the optic nerves, meet at the optic chiasm, and continue to the visual cortex on both sides. A note states that the schematic is simplified and not to scale.</desc>
+  <rect x="1" y="1" width="758" height="343" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="64" y="30" font-size="15" font-weight="700" fill="#0f172a">From the eyes to the visual cortex (top view of the head)</text>
+  <text x="732" y="30" font-size="11.5" font-weight="700" fill="#b45309" text-anchor="end">Simplified schematic &mdash; not to scale</text>
+  <defs>
+    <marker id="hd-hw-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <ellipse cx="380" cy="176" rx="170" ry="125" fill="#fff7ed" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M 365 55 L 380 36 L 395 55" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+  <text x="402" y="43" font-size="10.5" font-weight="600" fill="#64748b">front of head (nose)</text>
+  <path d="M 330 222 Q 380 264 430 222" fill="none" stroke="#bfdbfe" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 305 236 Q 340 268 372 266" fill="none" stroke="#1d4ed8" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 455 236 Q 420 268 388 266" fill="none" stroke="#1d4ed8" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="380" cy="162" r="6" fill="#2563eb"/>
+  <path d="M 300 119 Q 338 148 377 160" fill="none" stroke="#2563eb" stroke-width="2.8" marker-end="url(#hd-hw-arrow)"/>
+  <path d="M 460 119 Q 422 148 383 160" fill="none" stroke="#2563eb" stroke-width="2.8" marker-end="url(#hd-hw-arrow)"/>
+  <path d="M 374 168 Q 350 200 326 240" fill="none" stroke="#2563eb" stroke-width="2.8" marker-end="url(#hd-hw-arrow)"/>
+  <path d="M 386 168 Q 410 200 434 240" fill="none" stroke="#2563eb" stroke-width="2.8" marker-end="url(#hd-hw-arrow)"/>
+  <circle cx="300" cy="100" r="19" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <circle cx="300" cy="100" r="8" fill="#1e293b"/>
+  <circle cx="460" cy="100" r="19" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <circle cx="460" cy="100" r="8" fill="#1e293b"/>
+  <text x="300" y="72" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Left eye</text>
+  <text x="460" y="72" font-size="12.5" font-weight="700" fill="#334155" text-anchor="middle">Right eye</text>
+  <text x="310" y="162" font-size="11" fill="#1d4ed8" text-anchor="end">Optic nerves</text>
+  <rect x="342" y="169" width="76" height="17" rx="3" fill="#fff7ed"/>
+  <text x="380" y="182" font-size="10.5" fill="#475569" text-anchor="middle">optic chiasm</text>
+  <text x="380" y="293" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">Visual cortex (occipital lobe, back of brain)</text>
+  <text x="612" y="142" font-size="11.5" font-weight="600" fill="#1d4ed8">Signals from both eyes</text>
+  <text x="612" y="159" font-size="11.5" font-weight="600" fill="#1d4ed8">reach the visual cortex</text>
+  <text x="612" y="176" font-size="11.5" font-weight="600" fill="#1d4ed8">at the back of the brain</text>
+</svg>
+<p class="hd-bd-figcaption">Simplified top view: light and pattern enter the eyes at the front of the head. Signals travel along the optic nerves, meet at the optic chiasm and reach the visual cortex in the occipital lobe at the back of the brain. Each eye sends signals that reach visual cortex on both sides; the diagram simplifies the pathways and is not drawn to scale.</p>
 </div>
-<div class="slide activity-slide" data-slide="14" id="slide-14"><h2>Critical Periods: What Does the Evidence Show?</h2>
-<p class="slide-intro">Decide what conclusions can be drawn from critical/sensitive period evidence.</p>
-<div class="act-container" id="hd-critical-period-evidence-conclude"></div>
+
+<p class="hd-bd-lead">Hubel and Wiesel used <strong>single-neuron recordings</strong> to study the visual cortex of kittens after periods of <strong>monocular deprivation</strong>, meaning that visual input to one eye was restricted. The procedure and the measurements matter for interpreting the findings.</p>
+
+<div class="hd-bd-snapshot">
+<div><span>Animals</span><p>Kittens. The right eye was closed by suturing the eyelids for different periods at different ages. Adult cats were also studied.</p></div>
+<div><span>Design</span><p>A controlled experiment in which the researchers chose the age at closure and how long the eye stayed closed, then compared responses.</p></div>
+<div><span>Procedure</span><p>The eyelids were sutured, kept closed for the chosen period, and later reopened. Recordings were made from the visual cortex, and some cats were followed for long periods to examine recovery.</p></div>
+<div><span>Measures</span><p>Electrical responses of single visual cortex neurons to visual stimuli shown to each eye. The researchers compared how strongly each eye drove the neurons. The paper also notes behavioural observations.</p></div>
 </div>
+
+<div class="hd-bd-note">
+<p><strong>Two terms for reading the findings.</strong> A neuron&rsquo;s <strong>responsiveness</strong> is how strongly it sends electrical signals when a particular visual stimulus is presented. Some visual cortex neurons respond to both eyes; others respond more strongly to one eye than the other. <strong>Ocular dominance</strong> describes this tendency for one eye to drive a neuron more strongly than the other. When an eye is closed early in development, researchers can ask whether fewer visual cortex neurons can be driven by that eye and whether the open eye becomes more dominant.</p>
+</div>
+
+<p class="hd-bd-lead">The recordings showed that visual experience during early development mattered a great deal for the responses of visual cortex neurons. The table summarises the principal findings reported by Hubel and Wiesel (1970).</p>
+
+<div class="hd-bd-table-wrap">
+<table class="hd-bd-table">
+<thead><tr><th scope="col">Age or period of closure</th><th scope="col">What the recordings showed</th></tr></thead>
+<tbody>
+<tr><td><strong>Closing one eye during the first few months</strong></td><td>The number of cells in the visual cortex that could be influenced by the previously closed eye fell sharply.</td></tr>
+<tr><td><strong>When susceptibility occurred</strong></td><td>Susceptibility began suddenly near the start of the fourth week after birth, remained high until between the sixth and eighth weeks, and then declined, disappearing finally around the end of the third month.</td></tr>
+<tr><td><strong>Brief closure during the fourth and fifth weeks</strong></td><td>As little as 3&ndash;4 days of closure led to a sharp decline in the number of cells driven by both eyes, together with an overall decline in the relative influence of the previously closed eye. A 6-day closure reduced the number of cells driven by the closed eye to a fraction of normal. This was similar to 3 months of deprivation from birth, in which the proportion of cells the eye could influence fell from about 85% to about 7%.</td></tr>
+<tr><td><strong>Closure in an adult cat</strong></td><td>Monocular closure for more than a year produced no detectable effects in the recordings.</td></tr>
+<tr><td><strong>Reopening the eye after long deprivation</strong></td><td>After 3 months of closure, opening the eye for up to 5 years produced only very limited recovery in cortical physiology, even though behaviourally there was some return of vision in the deprived eye. After a 5-week closure, recovery was definitely enhanced but still far from complete.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="hd-bd-lead">These findings show that early patterned visual experience helps shape the typical organisation of the cat visual cortex. The period of high susceptibility was relatively brief and began very early in the kitten&rsquo;s life. A brief closure during that period could produce a large change in how visual cortex neurons responded, whereas the same kind of closure in an adult cat produced no detectable effect in the recordings. The experiment also examined recovery after the eye was reopened. The limited recovery in cortical physiology after long deprivation shows that opening the eye did not simply return the cortex to its typical state.</p>
+
+<p class="hd-bd-lead">It is important to separate what was directly measured from what was not. The main findings concerned the electrical responses of visual cortex neurons. They were not a direct measurement of how well the cats could see in everyday life. The report itself notes that there was some behavioural return of vision after long deprivation, so reduced responsiveness in visual cortex neurons should not be described as complete blindness. Nor does this experiment show that brief visual restriction in a human infant causes permanent blindness. It did manipulate the age and duration of closure and follow recovery, so it provides direct evidence for a period of heightened susceptibility in the cat visual cortex. It does not, by itself, establish critical-period boundaries for complex human abilities such as language, memory or social understanding.</p>
+
+<p class="hd-bd-lead">The experiment has clear methodological strengths. The researchers controlled when and for how long one eye was closed, which is not possible in human studies for ethical reasons. They measured responses directly from single neurons rather than relying only on behaviour, and they compared different ages, durations and recovery periods. These features support causal conclusions about the role of early visual experience in the cat visual cortex. There are also important limitations. The study used cats and examined a basic sensory system; human language, memory and social development involve different systems and much more complex learning. Artificial eye closure is not the same as ordinary variations in visual experience, and recordings of neuronal responsiveness do not tell us what the cats consciously experienced. The study also raises serious animal-welfare concerns. Suturing an eyelid is an invasive procedure and temporarily deprives a young animal of vision. Contemporary animal research would require ethical approval, a strong justification that the likely benefits outweigh the harm, and safeguards for the animals&rsquo; welfare. We should evaluate the study in its historical context without ignoring those concerns.</p>
+
+<div class="hd-bd-task hd-bd-sequence" id="hd-hw-sequence">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-hw-sequence-title">Reconstruct the Hubel and Wiesel Procedure</h4>
+    <p class="hd-bd-task-help" id="hd-hw-sequence-help">Put the main steps of the experiment in the order the researchers carried them out. Use the Move up and Move down buttons to reorder the steps, then check your sequence. You can adjust the order and check again.</p>
+  </div>
+  <ol class="hd-bd-seq-list" aria-label="Steps of Hubel and Wiesel (1970) in your current order">
+    <li class="hd-bd-seq-item" data-hd-step data-step="measure" data-order="4">
+      <span class="hd-bd-seq-num" aria-hidden="true">1</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Present visual stimuli to each eye while recording the electrical responses of single neurons in the visual cortex.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Present visual stimuli to each eye while recording the electrical responses of single neurons in the visual cortex."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Present visual stimuli to each eye while recording the electrical responses of single neurons in the visual cortex."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="close" data-order="1">
+      <span class="hd-bd-seq-num" aria-hidden="true">2</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">At different ages, suture the eyelids of one eye (the right eye) in kittens to restrict visual input to that eye.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: At different ages, suture the eyelids of one eye, the right eye, in kittens to restrict visual input to that eye."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: At different ages, suture the eyelids of one eye, the right eye, in kittens to restrict visual input to that eye."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="compare" data-order="5">
+      <span class="hd-bd-seq-num" aria-hidden="true">3</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Compare how strongly visual cortex neurons responded to the previously closed eye across closure ages, durations and recovery periods.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Compare how strongly visual cortex neurons responded to the previously closed eye across closure ages, durations and recovery periods."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Compare how strongly visual cortex neurons responded to the previously closed eye across closure ages, durations and recovery periods."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="reopen" data-order="3">
+      <span class="hd-bd-seq-num" aria-hidden="true">4</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Reopen the eye after the chosen closure period and follow the animal&rsquo;s subsequent visual experience and recovery.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Reopen the eye after the chosen closure period and follow the animal's subsequent visual experience and recovery."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Reopen the eye after the chosen closure period and follow the animal's subsequent visual experience and recovery."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+    <li class="hd-bd-seq-item" data-hd-step data-step="keep" data-order="2">
+      <span class="hd-bd-seq-num" aria-hidden="true">5</span>
+      <div class="hd-bd-seq-main">
+        <p class="hd-bd-seq-text">Keep the eye closed for varying periods, from a few days to more than a year in adult cats.</p>
+        <p class="hd-bd-seq-feedback"></p>
+      </div>
+      <div class="hd-bd-seq-controls">
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-up" aria-label="Move step up: Keep the eye closed for varying periods, from a few days to more than a year in adult cats."><span aria-hidden="true">&uarr;</span> Up</button>
+        <button type="button" class="hd-bd-seq-btn hd-bd-seq-down" aria-label="Move step down: Keep the eye closed for varying periods, from a few days to more than a year in adult cats."><span aria-hidden="true">&darr;</span> Down</button>
+      </div>
+    </li>
+  </ol>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-hw-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-hw-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-hw-status" role="status" aria-live="polite"></p>
+</div>
+
+<div class="hd-bd-app">
+<h4>Apply Your Understanding</h4>
+<p>A newspaper headline states: &ldquo;Experiment proves that patching a baby&rsquo;s eye for a few days causes permanent blindness.&rdquo; Evaluate this claim using the design, findings and limitations of Hubel and Wiesel (1970).</p>
+<div class="reveal"><button type="button" class="reveal-question" aria-expanded="false">Plan your answer, then reveal the model answer</button><div class="reveal-answer"><div><p>The headline overstates and misapplies the study. Hubel and Wiesel (1970) conducted a controlled experiment on kittens, not human babies. They sutured the eyelids of one eye for varying periods at different ages and later recorded electrical responses from single neurons in the visual cortex. Even 3&ndash;4 days of closure during the period of high susceptibility in the fourth and fifth weeks sharply reduced the number of cells that could be driven from both eyes and the relative influence of the closed eye. This is strong evidence that early patterned visual experience shapes the cat visual cortex and that the timing of deprivation matters in that species. However, the study measured neural responsiveness, not human visual acuity or blindness. The report notes that after long deprivation there was some behavioural return of vision, so reduced cortical responses should not be equated with permanent blindness. The findings come from cats and a basic visual system, so they cannot be generalised directly to human infants or to complex human abilities. The procedure was also invasive and raises animal-welfare concerns, and brief clinical eye patching in children is not the same as suturing a kitten&rsquo;s eyelid during a sensitive developmental period. The evidence supports the importance of early visual input in cats, but it does not prove that patching a human baby&rsquo;s eye for a few days causes blindness for life.</p></div></div></div>
+</div>
+
+<h3 class="hd-bd-sub">Detailed human case study: Genie (Curtiss et al., 1974)</h3>
+<p class="hd-bd-lead">The second source of evidence is a detailed longitudinal case study of a child known in the research literature as Genie. Her case is important because it documents language development after severe early deprivation, but it must be described carefully. The details are included here only because they help us understand the psychological question, and the case raises serious ethical responsibilities for everyone involved in studying or discussing a child who experienced harm.</p>
+
+<p class="hd-bd-lead">Curtiss et al. (1974) report that Genie was born in April 1957. From about the age of 20 months she was confined to a small room and received minimal care. Her father punished her for making sounds, there was no television or radio in the home, and her contact with other people was extremely limited. The researchers note that they had little information about the nature and extent of the language she heard before or during her isolation. When she was first encountered at 13 years 7 months old, she was severely malnourished and had been admitted to a children&rsquo;s hospital. She did not speak, cry or produce vocal sounds, and at first it was almost impossible to determine how much spoken language she understood.</p>
+
+<div class="hd-bd-timeline">
+<div><h4>Early life and isolation</h4><p>From about 20 months, Genie was confined to a small room with minimal care and very limited human contact. She was punished for making sounds, and there was no television or radio. Little is known about the language she heard during this period (Curtiss et al., 1974).</p></div>
+<div><h4>Discovery at 13 years 7 months</h4><p>After being admitted to a children&rsquo;s hospital for malnutrition, she showed little evidence of having acquired language. She did not speak, and her comprehension of spoken language was initially very difficult to assess (Curtiss et al., 1974).</p></div>
+<div><h4>Later language-learning opportunities</h4><p>During her hospital stay her physical, cognitive and emotional development improved rapidly. In July 1971 she moved to a foster family, where she continued to develop. Researchers documented her language over time and used specific teaching for some features, such as plurals (Curtiss et al., 1974).</p></div>
+</div>
+
+<h3 class="hd-bd-sub">Vocabulary and grammar: a crucial distinction</h3>
+<p class="hd-bd-lead">To understand what Genie&rsquo;s development shows, we need to separate <strong>vocabulary</strong> from <strong>grammar</strong>. Vocabulary is the store of words and their meanings&mdash;for example, learning the words &ldquo;mother&rdquo;, &ldquo;no more&rdquo;, colours or numbers. Grammar is the system of rules for combining words and word parts into meaningful sentences&mdash;for example, word order, plurals such as &ldquo;dogs&rdquo;, negation such as &ldquo;no more father&rdquo;, or prepositions such as &ldquo;on the chair&rdquo;. A person can know many words while still finding it difficult to combine them into grammatical sentences.</p>
+
+<p class="hd-bd-lead">Curtiss et al. (1974) documented a striking pattern. About five months after Genie&rsquo;s admission to hospital, she began to use single words spontaneously. Her vocabulary grew rapidly and steadily: by the time she began combining two words, she had learned and was producing close to 200 words, compared with about 50 words in typically developing children at the same two-word stage. Her two-word combinations emerged around June 1971, and examples in the report include negative expressions such as &ldquo;No more father&rdquo;. However, her grammatical development was much slower than her vocabulary growth. The two-word stage normally lasts about two to six weeks, but it lasted more than five months for Genie. Her negative sentences remained at the earliest stage of development even after they had been present for more than a year and a half. She made no consistent responses showing comprehension of singular versus plural nouns until explicit teaching began; in July 1972 she began to show that she had acquired the plural, scoring 100% in eight tests after that teaching. Her first grammatical marker other than &ldquo;no more&rdquo;&mdash;the preposition &ldquo;on&rdquo;&mdash;emerged in November 1972. The report is a progress report: the authors state that no one could predict how far Genie would develop linguistically or cognitively.</p>
+
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card"><h4>What the case documents</h4><p>After almost 14 years without normal language experience, Genie learned a large vocabulary rapidly and acquired some grammatical constructions, including two-word combinations, negatives and a preposition. Her communication improved, and the researchers concluded that she was equipped to learn language and was still learning it. This is evidence that substantial language learning remained possible in adolescence.</p></div>
+<div class="hd-bd-card"><h4>What the case cannot establish</h4><p>Genie&rsquo;s history included malnutrition, physical punishment, restricted movement, severe social isolation and emotional harm. Researchers lacked detailed information about her earlier language input and could not fully assess her abilities before discovery. Any pre-existing differences cannot be ruled out. With no experimental control and only one participant, the case cannot isolate lack of early language as the cause of her slow grammar or prove a universal critical period.</p></div>
+</div>
+
+<p class="hd-bd-lead">The case also raises ethical responsibilities. Researchers did not create Genie&rsquo;s deprivation and could not ethically arrange such deprivation to test a theory. Studying a child who has been harmed requires protecting her welfare and dignity, obtaining appropriate consent and safeguarding, avoiding pressure to perform, and not allowing the goal of research to override her needs. A single case can provide rich descriptive evidence and suggest hypotheses, but it cannot by itself establish a fixed critical period. Genie&rsquo;s rapid vocabulary growth alongside much slower grammar is consistent with the idea that early experience may matter differently for different aspects of language, while also showing that important language learning can occur after early childhood.</p>
+
+<div class="hd-bd-app">
+<h4>Apply Your Understanding</h4>
+<p>To what extent does Genie&rsquo;s case support a critical-period explanation for language development? In your answer, refer to evidence from the case and to its limitations.</p>
+<button type="button" class="reveal-question" aria-expanded="false">Plan your answer, then reveal the model answer</button>
+<div class="reveal-answer"><div><p>Genie&rsquo;s case gives some support to the idea that early experience matters for language, but it does not prove a fixed critical period. In support, Curtiss et al. (1974) documented that Genie had almost no language when discovered at 13 years 7 months and that, after she received care and language-learning opportunities, her grammar developed much more slowly than her vocabulary. Her two-word stage lasted more than five months rather than a few weeks, her negative sentences remained at an early stage for more than a year and a half, and she showed no consistent comprehension of plurals until explicit teaching. This pattern is consistent with the proposal that early childhood is an especially important time for grammatical development. However, the case also shows that language learning was still possible: her vocabulary grew rapidly to close to 200 words, she produced two-word combinations and negatives, and she later began using a preposition. The researchers themselves described the paper as a progress report and said that no one could predict how far she would develop. The case cannot establish a critical period because there was no experimental control, many factors were confounded with language deprivation (including malnutrition, punishment, restricted movement and severe social isolation), little was known about her language input before discovery, and her abilities before discovery could not be fully assessed. A single case cannot generalise to all children. The most defensible conclusion is that Genie&rsquo;s case is consistent with a sensitive-period account, especially for grammar, and shows continued plasticity in adolescence, but it cannot isolate language deprivation as the cause or establish a precise deadline.</p></div></div>
+</div>
+
+<h3 class="hd-bd-sub">Comparing the evidence</h3>
+<p class="hd-bd-lead">BEIP, Hubel and Wiesel (1970) and the case study of Genie all inform questions about developmental timing, but their designs support different conclusions. The table below keeps the study and method visible and asks you to match each evaluation to the correct study and to identify whether it is a methodological strength or a limitation. Each option is used once. Check your answers, read the feedback, revise any errors and check again. Once all six are correct, the completed table remains on the page as a revision resource.</p>
+
+<div class="hd-bd-task" id="hd-csp-evidence-compare">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-csp-evidence-compare-title">Match Each Evaluation to the Study</h4>
+    <p class="hd-bd-task-help" id="hd-csp-evidence-compare-help">Choose the study and type of point that each statement describes. Each option can be used only once; selecting an option that is already in another row moves it, so check all rows before checking your answers. Explanatory feedback appears after you check, and you can change your selections, retry or reset.</p>
+  </div>
+  <div class="hd-bd-task-wrap" role="region" aria-label="Comparison of strengths and limitations of BEIP, Hubel and Wiesel, and Genie" aria-describedby="hd-csp-evidence-compare-help" tabindex="0">
+    <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-csp-evidence-compare-help">
+      <thead><tr><th scope="col">Study and method</th><th scope="col">Evaluation statement</th><th scope="col">Type of point</th></tr></thead>
+      <tbody>
+        <tr data-hd-group-row data-group="point" data-label="BEIP random assignment" data-answer="beip-strength" data-explanation="Random assignment to foster care or care as usual makes the groups comparable before the intervention, so a difference in cognitive outcomes supports a causal conclusion about the type of care.">
+          <th scope="row"><strong>BEIP (Nelson et al., 2007)</strong><br>Randomised controlled trial comparing foster care with continued institutional care</th>
+          <td>Children were randomly assigned to foster care or care as usual, allowing a causal conclusion about the effect of the intervention compared with continued institutional care.</td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-0" aria-label="Type of point for the BEIP random assignment statement" aria-describedby="hd-csp-evidence-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-0"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="point" data-label="BEIP age at placement" data-answer="beip-limitation" data-explanation="Age at placement was not randomly assigned, so the link between younger placement and better outcomes is correlational. Other differences between children placed earlier and later may contribute, and the result cannot establish a precise deadline.">
+          <th scope="row"><strong>BEIP (Nelson et al., 2007)</strong><br>Randomised trial of care type, with age at placement analysed within the foster-care group</th>
+          <td>Age at placement was not randomly assigned, so the association between younger placement and better cognitive outcomes cannot establish a precise timing deadline.</td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-1" aria-label="Type of point for the BEIP age at placement statement" aria-describedby="hd-csp-evidence-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-1"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="point" data-label="Hubel and Wiesel experimental control" data-answer="hw-strength" data-explanation="The researchers controlled the age and duration of eye closure and measured visual cortex neurons directly. That experimental control supports causal conclusions about visual experience in cats.">
+          <th scope="row"><strong>Hubel and Wiesel (1970)</strong><br>Controlled animal experiment with single-neuron recordings from cat visual cortex</th>
+          <td>The researchers controlled when and for how long one eye was closed and measured visual cortex neurons directly, allowing causal conclusions about visual experience in cats.</td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-2" aria-label="Type of point for the Hubel and Wiesel experimental control statement" aria-describedby="hd-csp-evidence-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-2"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="point" data-label="Hubel and Wiesel generalisation" data-answer="hw-limitation" data-explanation="The study concerned basic visual cortex responses in cats after closure of one eye. Those findings cannot be generalised directly to complex human psychological development, such as language or social understanding.">
+          <th scope="row"><strong>Hubel and Wiesel (1970)</strong><br>Single-neuron recordings in kittens and adult cats after closure of one eye</th>
+          <td>The findings concern basic visual cortex responses in cats after closure of one eye and cannot be generalised directly to complex human psychological development.</td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-3" aria-label="Type of point for the Hubel and Wiesel generalisation statement" aria-describedby="hd-csp-evidence-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-3"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="point" data-label="Genie detailed documentation" data-answer="genie-strength" data-explanation="The researchers documented Genie&rsquo;s language over time and reported rapid vocabulary growth and some grammatical development after severe early deprivation. That detailed description is a strength of the case study.">
+          <th scope="row"><strong>Genie (Curtiss et al., 1974)</strong><br>Longitudinal case study with detailed documentation of language development</th>
+          <td>Detailed longitudinal documentation showed substantial vocabulary learning and some grammatical development after severe early deprivation.</td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-4" aria-label="Type of point for the Genie detailed documentation statement" aria-describedby="hd-csp-evidence-feedback-4"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-4"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="point" data-label="Genie confounds" data-answer="genie-limitation" data-explanation="Genie&rsquo;s deprivation was accompanied by abuse, malnutrition, restricted movement and limited social contact, and her abilities before discovery were not fully known. Language deprivation therefore cannot be isolated as the cause of her later grammar difficulties.">
+          <th scope="row"><strong>Genie (Curtiss et al., 1974)</strong><br>Case study of one child after severe early deprivation and isolation</th>
+          <td>Deprivation was accompanied by abuse, malnutrition and limited social contact, and her abilities before discovery were uncertain, so language deprivation cannot be isolated as the cause.</td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-5" aria-label="Type of point for the Genie confounds statement" aria-describedby="hd-csp-evidence-feedback-5"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-5"></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-csp-evidence-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-csp-evidence-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-csp-evidence-status" role="status" aria-live="polite"></p>
+</div>
+
+<h3 class="hd-bd-sub">Bringing the ideas together</h3>
+<p class="hd-bd-lead">Maturation, neuroplasticity and developmental timing are not separate processes that compete with one another. Biological maturation provides a genetically guided timetable that makes certain kinds of learning possible at particular stages. Synaptogenesis produces an abundance of connections, and experience helps refine them through strengthening and synaptic pruning. Plasticity allows the brain to change with experience throughout life, but its strength and scope vary across systems and with timing. Early experience can therefore have lasting effects without development being mechanically fixed. BEIP shows that changing young children&rsquo;s care can improve cognitive outcomes while also suggesting that earlier placement may be beneficial; Hubel and Wiesel show that early visual experience shapes the cat visual cortex within a period of high susceptibility; and Genie&rsquo;s case shows that some language learning remained possible in adolescence while grammar lagged behind vocabulary. Each piece of evidence adds something different, and none by itself proves a fixed timetable for all human development.</p>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>Psychologists study developmental timing with human intervention studies, controlled animal experiments and detailed case studies. Each method provides different evidence and has different limits.</li>
+<li>Hubel and Wiesel (1970) found that closing one eye in kittens sharply reduced visual cortex responses to that eye, with high susceptibility early in development and no detectable effect after more than a year of closure in adult cats. They recorded neural responses, not full human vision or behaviour.</li>
+<li>The experiment supports causal claims about early visual experience in the cat visual cortex, but it cannot be generalised directly to complex human abilities; it also raises serious animal-welfare concerns.</li>
+<li>Genie (Curtiss et al., 1974) learned vocabulary rapidly after age 13 and acquired some grammar, but grammatical development was much slower. Her case shows continued plasticity and some support for early experience mattering, yet confounds and the single-case design prevent it from proving a fixed critical period.</li>
+<li>BEIP, Hubel and Wiesel and Genie differ in what their designs can establish: random assignment supports causal conclusions about foster care, controlled animal work supports causal claims about cat visual cortex, and a case study gives rich detail without experimental control. Maturation, plasticity and timing interact.</li>
+</ol>
+</div>
+</div>
+
+<div class="slide activity-slide" data-slide="14" id="slide-14">
+<h2>Critical Periods: What Does the Evidence Show?</h2>
+<p class="slide-intro">Evaluate claims about BEIP, Hubel and Wiesel, and Genie by deciding what each piece of evidence can and cannot support.</p>
+
+<p class="hd-bd-lead">This activity focuses on interpreting evidence and evaluating conclusions rather than classifying periods. Each statement below refers to the Bucharest Early Intervention Project (Nelson et al., 2007), Hubel and Wiesel&rsquo;s (1970) experiment with kittens, or the case study of Genie (Curtiss et al., 1974). Read each statement as a whole. Some combine an accurate finding with a conclusion that goes beyond it. For those, choose &ldquo;Contains a valid point but overstates it.&rdquo; Choose &ldquo;Accurate summary of the research&rdquo; when the statement matches what the study showed. Choose &ldquo;Inaccurate or unsupported by the research&rdquo; when the statement misrepresents the study or draws a conclusion the evidence does not justify.</p>
+
+<div class="hd-bd-task" id="hd-csp-judge">
+  <div class="hd-bd-task-head">
+    <span class="hd-bd-task-label">Interactive activity</span>
+    <h4 class="hd-bd-task-title" id="hd-csp-judge-title">Evaluate the Claims</h4>
+    <p class="hd-bd-task-help" id="hd-csp-judge-help">Choose the best evaluation of each claim. The same evaluation can be selected more than once. Check your answers, read the feedback in each row, revise any errors and check again. Reset clears your selections and reshuffles the options.</p>
+  </div>
+  <div class="hd-bd-task-wrap" role="region" aria-label="Evaluation of claims about BEIP, Hubel and Wiesel, and Genie" aria-describedby="hd-csp-judge-help" tabindex="0">
+    <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-csp-judge-help">
+      <thead><tr><th scope="col">Claim about the research</th><th scope="col">Evaluation of the claim</th></tr></thead>
+      <tbody>
+        <tr data-hd-group-row data-group="judgement" data-label="BEIP randomised comparison claim" data-answer="supported" data-explanation="Children were randomly assigned to foster care or care as usual, making the groups comparable before the intervention. The foster-care group had better cognitive outcomes, so the statement accurately describes the causal conclusion supported by the randomised comparison.">
+          <th scope="row">&ldquo;In the BEIP, children who were randomly assigned to foster care had better cognitive outcomes than children who remained in institutional care.&rdquo;</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-judge-select-0" aria-label="Evaluation of the BEIP randomised comparison claim" aria-describedby="hd-csp-judge-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-csp-judge-feedback-0"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="judgement" data-label="Hubel and Wiesel human blindness claim" data-answer="unsupported" data-explanation="The experiment recorded visual cortex neurons in cats, not vision or blindness in human babies. The report also notes some behavioural return of vision after long deprivation. The findings cannot be applied directly to human infants in this way.">
+          <th scope="row">&ldquo;Hubel and Wiesel&rsquo;s recordings prove that a brief visual problem in a human baby will cause permanent blindness in that eye.&rdquo;</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-judge-select-1" aria-label="Evaluation of the Hubel and Wiesel human blindness claim" aria-describedby="hd-csp-judge-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-csp-judge-feedback-1"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="judgement" data-label="Genie all aspects of language claim" data-answer="partial" data-explanation="The first part is supported: Genie&rsquo;s vocabulary grew rapidly and approached 200 words before two-word combinations appeared. But her grammar developed much more slowly than her vocabulary, so the case does not show that all aspects of language are equally easy to learn after early childhood.">
+          <th scope="row">&ldquo;Genie&rsquo;s vocabulary grew rapidly after age 13, which shows that all aspects of language remain equally easy to learn after early childhood.&rdquo;</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-judge-select-2" aria-label="Evaluation of the Genie all aspects of language claim" aria-describedby="hd-csp-judge-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-csp-judge-feedback-2"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="judgement" data-label="Hubel and Wiesel brief closure finding" data-answer="supported" data-explanation="The recordings showed a sharp decline in the number of visual cortex cells that could be driven from both eyes and in the relative influence of the closed eye after as little as 3&ndash;4 days of closure during the fourth and fifth weeks. This accurately describes a direct finding of the study.">
+          <th scope="row">&ldquo;Hubel and Wiesel&rsquo;s recordings showed that closing one eye for a few days early in a kitten&rsquo;s development could sharply reduce visual cortex responses to that eye.&rdquo;</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-judge-select-3" aria-label="Evaluation of the Hubel and Wiesel brief closure finding" aria-describedby="hd-csp-judge-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-csp-judge-feedback-3"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="judgement" data-label="BEIP 24-month deadline claim" data-answer="partial" data-explanation="The age-at-placement finding is real: children placed at or before 24 months had higher IQ scores at 54 months than those placed later, which is consistent with a sensitive period. But age at placement was not randomly assigned, and group averages do not justify a firm deadline for every child; some later-placed children still improved.">
+          <th scope="row">&ldquo;The BEIP found that children placed at or before 24 months had higher IQ scores at 54 months than those placed later, so 24 months should be treated as a firm deadline for every child.&rdquo;</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-judge-select-4" aria-label="Evaluation of the BEIP 24-month deadline claim" aria-describedby="hd-csp-judge-feedback-4"></select><p class="hd-bd-task-feedback" id="hd-csp-judge-feedback-4"></p></td>
+        </tr>
+        <tr data-hd-group-row data-group="judgement" data-label="Genie no grammar claim" data-answer="unsupported" data-explanation="This misstates the findings. Genie did acquire some grammar, including two-word combinations, negative sentences and a preposition, although much more slowly than vocabulary. Her single, confounded case could not prove that grammar cannot be learned after early childhood.">
+          <th scope="row">&ldquo;Genie&rsquo;s case proves that grammar cannot be learned after early childhood, because she learned no grammar at all after age 13.&rdquo;</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-judge-select-5" aria-label="Evaluation of the Genie no grammar claim" aria-describedby="hd-csp-judge-feedback-5"></select><p class="hd-bd-task-feedback" id="hd-csp-judge-feedback-5"></p></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hd-bd-task-actions">
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-check" id="hd-csp-judge-check" data-hd-check>Check Answers</button>
+    <button type="button" class="hd-bd-task-btn hd-bd-task-btn-reset" id="hd-csp-judge-reset" data-hd-reset>Reset &amp; Reshuffle</button>
+  </div>
+  <p class="hd-bd-task-status" id="hd-csp-judge-status" role="status" aria-live="polite"></p>
+</div>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>An accurate statement should match both the findings and the design of the study. Random assignment in BEIP supports a causal claim about the type of care, whereas its age-at-placement association is correlational.</li>
+<li>Hubel and Wiesel&rsquo;s direct recordings in cats support causal claims about early visual experience in that species, but they do not measure human vision or establish critical periods for complex human abilities.</li>
+<li>A strong evaluation separates what a study found from what it cannot prove. Genie&rsquo;s case documents later vocabulary learning and some grammar, but confounds and her unknown earlier abilities prevent it from isolating language deprivation as the cause.</li>
+</ol>
+</div>
+</div>
+
 <div class="slide" data-slide="15" id="slide-15">
 <h2>Scenario Application &mdash; Brain Development</h2>
-<div class="slide-intro">Bring together maturation, neuroplasticity and sensitive periods. Explain three developmental patterns and evaluate a deterministic claim.</div>
+<p class="slide-intro">Bring together brain maturation, synaptogenesis and synaptic pruning, neuroplasticity, and critical and sensitive periods. Explain three developmental patterns and evaluate a deterministic claim.</p>
+
 <div style="background:var(--primary-light);border-left:3px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:.85rem 1rem;margin:.75rem 0;">
 <p style="font-size:.88rem;font-weight:600;color:var(--primary);margin-bottom:.25rem;">SCENARIO</p>
 <p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;">A research team follows a group of children from infancy into adolescence.</p>
@@ -1907,58 +2507,86 @@
 <p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;font-style:italic;">&ldquo;Childhood brain development is simple. The brain develops according to a fixed biological timetable. If the correct ability does not develop at the right age, it is permanently lost. Teenagers also take risks because their prefrontal cortex is not fully developed.&rdquo;</p>
 </div>
 <p style="font-size:.95rem;font-weight:600;margin:1rem 0 .5rem;color:var(--text);">Using your knowledge of brain development, explain the developmental processes illustrated by Ethan, Ava and Noah and evaluate the journalist&rsquo;s conclusion.</p>
-<div class="collapsible"><button class="collapsible-trigger">1. What Is the Prompt Asking?</button><div class="collapsible-body">
-<p>This prompt makes TWO demands.</p>
-<p><strong>A. Explain the developmental processes</strong> shown by Ethan, Ava and Noah.</p>
-<p><strong>B. Evaluate the journalist&rsquo;s deterministic conclusions</strong> about timetables, lost abilities and adolescent risk-taking.</p>
-<p>Do not dump every fact you know about brain development. Select the psychology that best explains <em>this</em> scenario.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">2. Find the Best Connections</button><div class="collapsible-body">
-<p>Consolidate the strongest scenario links:</p>
-<p>ETHAN:<br>early atypical visual input<br>&rarr; experience-expectant development</p>
-<p>substantial improvement after treatment<br>&rarr; sensitive-period reasoning</p>
-<p>remaining difficulty<br>&rarr; timing still matters</p>
-<p>AVA:<br>years of violin practice<br>&rarr; experience-dependent plasticity</p>
-<p>brain-imaging differences<br>&rarr; possible experience-related plasticity, but cautious causality</p>
-<p>NOAH:<br>adolescence<br>&rarr; prolonged maturation of executive-control systems</p>
-<p>good classroom control + more impulsive peer behaviour<br>&rarr; context matters</p>
-<p>Do NOT turn this into a huge list.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">3. Explain the Connections</button><div class="collapsible-body">
-<p>Identifying psychology is not enough. Explain <em>how or why</em> it applies.</p>
-<p>TOO SIMPLE:<br>&ldquo;Ava shows neuroplasticity.&rdquo;</p>
-<p>BETTER:<br>&ldquo;Ava&rsquo;s years of repeated musical training provide specialised experience, so the later neural differences are consistent with experience-dependent neuroplasticity.&rdquo;</p>
-<p>TOO SIMPLE:<br>&ldquo;Noah&rsquo;s prefrontal cortex is immature.&rdquo;</p>
-<p>BETTER:<br>&ldquo;Executive-control systems continue developing through adolescence, but Noah&rsquo;s ability to regulate himself in the classroom shows that his behaviour cannot be explained by maturation alone; peer and reward context also matter.&rdquo;</p>
-<p>Teach:</p>
-<p>DETAIL<br>&rarr;<br>PSYCHOLOGY<br>&rarr;<br>HOW / WHY</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">4. Avoid Overclaiming</button><div class="collapsible-body">
-<p>Keep these key distinctions concise:</p>
-<p>SENSITIVE PERIOD<br>&ne;<br>NOW OR NEVER</p>
-<p>BRAIN DIFFERENCE<br>&ne;<br>PROOF OF CAUSE</p>
-<p>DEVELOPING PREFRONTAL SYSTEMS<br>&ne;<br>COMPLETE EXPLANATION OF ADOLESCENT RISK-TAKING</p>
-<p>PLASTICITY<br>&ne;<br>UNLIMITED RECOVERY</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">5. Put Maturation and Experience Together</button><div class="collapsible-body">
-<p>Make the central conclusion:</p>
-<p>BIOLOGICAL MATURATION<br>+<br>EXPERIENCE<br>+<br>PLASTICITY<br>+<br>TIMING<br>+<br>SOCIAL CONTEXT<br>&rarr;<br>DEVELOPMENTAL OUTCOME</p>
-<p>This directly challenges the journalist&rsquo;s fixed biological timetable. Maturation matters and timing matters, but neither means development is mechanically predetermined.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">6. Build Your Answer</button><div class="collapsible-body">
-<p>Before writing:</p>
-<p>&square; identifies both demands of the prompt</p>
-<p>&square; selects the strongest evidence for Ethan, Ava and Noah</p>
-<p>&square; explains sensitive-period reasoning carefully</p>
-<p>&square; applies neuroplasticity to Ava</p>
-<p>&square; applies adolescent maturation to Noah without reductionism</p>
-<p>&square; distinguishes evidence from proof of causation</p>
-<p>&square; integrates maturation and experience</p>
-<p>&square; evaluates the journalist&rsquo;s deterministic claims</p>
-<p>&square; reaches a qualified conclusion</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div>The three children illustrate how brain development reflects interaction between biological maturation and experience. Ethan&rsquo;s visual development shows why developmental timing matters. Early visual input is an example of experience-expectant input because typical development expects certain basic environmental stimulation. His substantial improvement after the cataract was removed also shows why developmental windows should not automatically be described as absolute critical periods. A sensitive period means that experience has an especially strong effect during a particular developmental window, but later change may still be possible. Ava&rsquo;s musical training illustrates experience-dependent plasticity because years of violin practice provide specialised experience that is not universal. Her neural differences are consistent with neuroplasticity, although imaging differences alone would not prove that musical training caused every observed difference. Noah&rsquo;s behaviour can partly be understood in relation to prolonged development of executive-control networks during adolescence. However, his ability to make careful decisions in the classroom shows that adolescent risk-taking cannot simply be attributed to an &ldquo;immature prefrontal cortex.&rdquo; Peer presence, reward sensitivity, emotional arousal and social context may interact with developing neural systems. The journalist&rsquo;s explanation is therefore too deterministic. Brain maturation is biologically constrained, but experience, plasticity, developmental timing and social context all help shape developmental outcomes.</div></div></div>
+
+<h3 class="hd-bd-sub">What the prompt is asking</h3>
+<p class="hd-bd-lead">This prompt makes two demands. First, explain the developmental processes illustrated by Ethan, Ava and Noah. Second, evaluate the journalist&rsquo;s conclusions about a fixed timetable, permanently lost abilities and adolescent risk-taking. A strong answer selects the psychology that best explains this scenario rather than listing every fact about brain development. For each child, identify the relevant process, explain how or why it applies to the details in the scenario, and keep the conclusion within what the evidence can support.</p>
+
+<h3 class="hd-bd-sub">Connecting each child to the processes</h3>
+<div class="hd-bd-cards hd-bd-cards-3">
+<div class="hd-bd-card">
+<h4>Ethan: early visual input and a sensitive period</h4>
+<p>Ethan&rsquo;s cataract blocked patterned light to one eye from birth. The developing visual system is prepared to use patterned input to refine connections in the visual cortex. Early in development there is rapid <strong>synaptogenesis</strong>, forming many connections, and experience helps strengthen some connections while <strong>synaptic pruning</strong> reduces or eliminates others.</p>
+<p>With reduced patterned input from one eye, the connections serving that eye may not become as strong or well organised. Removing the cataract at 8 months was followed by substantial improvement, showing that the visual system could still change after the early months. This fits a <strong>sensitive period</strong> rather than an absolute critical period. The weaker visual processing that remained shows that timing still mattered and that later experience did not fully restore every function.</p>
 </div>
+<div class="hd-bd-card">
+<h4>Ava: specialised experience and experience-dependent plasticity</h4>
+<p>Ava began learning the violin at age 7 and practised regularly for years. Her training provides a specialised, individual experience, so the later differences in auditory and motor systems are consistent with <strong>experience-dependent neuroplasticity</strong>. Repeated practice can strengthen and reorganise the connections used for auditory discrimination, timing and finger movement, and synaptic strengthening and pruning continue to refine cortical circuits beyond early childhood.</p>
+<p>The imaging differences show an association between musical training and brain differences, but they do not prove that violin practice caused every difference. Pre-existing individual differences, other activities, maturation and other factors could also contribute. A controlled training study would provide stronger evidence about causation.</p>
+</div>
+<div class="hd-bd-card">
+<h4>Noah: ongoing maturation and social context</h4>
+<p>Noah is 15, and his behaviour differs between contexts. Executive-control systems, including the prefrontal cortex and its connections, continue maturing through adolescence. Synaptic pruning and myelination refine these circuits, but development is prolonged and varies between individuals. This ongoing maturation can contribute to more impulsive behaviour when emotions and rewards are high, especially with friends.</p>
+<p>However, Noah can plan carefully and control his behaviour very well during quiet classroom tasks. He is not simply unable to regulate himself. Peer presence, reward sensitivity, emotional arousal, sleep and prior experience all interact with developing brain systems. &ldquo;The prefrontal cortex is not fully developed&rdquo; is therefore a partial explanation, not the complete cause of adolescent risk-taking.</p>
+</div>
+</div>
+
+<h3 class="hd-bd-sub">Connecting the scenario to the research evidence</h3>
+<div class="hd-bd-cards hd-bd-cards-3">
+<div class="hd-bd-card">
+<h4>Hubel and Wiesel (1970)</h4>
+<p>The experiment showed that closing one eye in kittens, even for 3&ndash;4 days during the fourth and fifth weeks, sharply reduced the number of visual cortex cells that could be driven from both eyes and the relative influence of the closed eye. After more than a year of closure in adult cats, there were no detectable effects in the recordings.</p>
+<p>This supports the claim that early visual experience shapes the developing visual cortex and fits Ethan&rsquo;s pattern. It does not directly prove the cause of Ethan&rsquo;s weaker visual processing: the study used cats, measured neural responses and used a more severe procedure than a cataract. It also showed that recovery after long deprivation was limited, so plasticity is not unlimited.</p>
+</div>
+<div class="hd-bd-card">
+<h4>BEIP (Nelson et al., 2007)</h4>
+<p>Children randomly assigned to foster care had better cognitive outcomes than children who continued in institutional care. Among children placed in foster care, younger age at placement was associated with better cognitive outcomes. This is consistent with a sensitive period in which early caregiving experience has a strong influence.</p>
+<p>The randomised comparison supports the benefit of the foster-care intervention. The age-at-placement finding is correlational, so it cannot establish a precise deadline. The study concerned cognitive development in children from Romanian institutions, not visual development or musical training, but it supports the general principle that early experience and later care can both matter.</p>
+</div>
+<div class="hd-bd-card">
+<h4>Genie (Curtiss et al., 1974)</h4>
+<p>After being discovered at 13 years 7 months, Genie learned vocabulary rapidly and acquired some grammar, but grammatical development was much slower than vocabulary growth. Her case shows that significant language learning remained possible in adolescence, which argues against a simple &ldquo;now or never&rdquo; view.</p>
+<p>It also suggests that early experience may matter differently for vocabulary and grammar. However, malnutrition, punishment, restricted movement, severe social isolation and uncertainty about her earlier abilities mean the case cannot isolate language deprivation as the cause or prove a universal critical period.</p>
+</div>
+</div>
+
+<h3 class="hd-bd-sub">Evaluating the journalist&rsquo;s claim</h3>
+<div class="hd-bd-cards hd-bd-cards-2">
+<div class="hd-bd-card">
+<h4>Where the journalist has a point</h4>
+<p>Biological maturation genuinely constrains development, sensitive periods mean that early experience can have lasting effects, and the prefrontal cortex and its connections really do continue maturing into adolescence. Ethan&rsquo;s remaining visual difficulties, the limited cortical recovery after long deprivation in Hubel and Wiesel&rsquo;s study, and the importance of early care in BEIP all show that timing and experience matter.</p>
+</div>
+<div class="hd-bd-card">
+<h4>Why the conclusion goes too far</h4>
+<p>Development is not a fixed timetable in which an ability is either produced on time or lost forever. Ethan improved substantially after treatment at 8 months, Genie learned vocabulary after age 13, and BEIP found that the type of care children received affected their cognitive outcomes, while age at placement was only associated with differences. Brain differences do not prove a single cause, and an immature prefrontal cortex does not fully explain Noah&rsquo;s behaviour. Plasticity continues, though it is not unlimited.</p>
+</div>
+</div>
+
+<h3 class="hd-bd-sub">Putting it together</h3>
+<p class="hd-bd-lead">The central conclusion is that biological maturation, experience, neuroplasticity, developmental timing and social context interact. Maturation provides a biological timetable and makes certain kinds of experience especially influential at certain times. Synaptogenesis creates many connections, and synaptic pruning, together with strengthening of active connections, refines neural circuits in response to experience. Neuroplasticity continues across development, but its scope varies between systems and is not unlimited. This directly challenges the journalist&rsquo;s deterministic claim: maturation matters and timing matters, but neither means that development is mechanically predetermined or that a missed ability is permanently lost.</p>
+
+<div class="hd-bd-app">
+<h4>Model Answer</h4>
+<p>Plan an answer that connects each child to the processes, uses research evidence cautiously and evaluates both parts of the journalist&rsquo;s claim. Then reveal the model answer to compare your reasoning.</p>
+<div class="reveal"><button type="button" class="reveal-question" aria-expanded="false">Reveal the model answer</button><div class="reveal-answer"><div>
+<p>Brain development is shaped by the interaction of biological maturation and experience, rather than by a fixed timetable that either produces an ability on schedule or loses it forever. Ethan&rsquo;s cataract restricted patterned visual input to one eye from birth, at a time when the visual cortex is forming and refining connections through synaptogenesis. Experience helps strengthen some connections and synaptic pruning reduces or eliminates others; when one eye sends less patterned input, the connections serving it may not develop typically. After the cataract was removed at 8 months, Ethan&rsquo;s vision improved substantially, but some aspects of visual processing remained weaker. This pattern fits a sensitive period: early experience had a strong effect, yet the system could still change later. It is consistent with Hubel and Wiesel&rsquo;s (1970) finding that brief early eye closure in kittens sharply reduced how strongly visual cortex cells responded to the closed eye, although that animal experiment measured neural responses and cannot directly prove the cause of Ethan&rsquo;s outcomes or be generalised straight to human vision.</p>
+<p>Ava&rsquo;s case illustrates experience-dependent neuroplasticity. Learning the violin provides specialised experience that most brains do not encounter, and years of practice can strengthen and reorganise auditory and motor circuits through repeated activity, synaptic strengthening and pruning. The adolescent differences in her brain are therefore consistent with experience-related plasticity, and they show that experience continues to shape the brain well beyond early childhood. However, imaging differences alone do not prove that violin practice caused every difference: pre-existing differences between adolescents, other activities and normal maturation could also contribute. This is a reason to say that the findings are &ldquo;consistent with&rdquo; experience-related plasticity rather than claiming that the imaging proves causation.</p>
+<p>Noah&rsquo;s behaviour shows that maturation and context work together. Executive-control systems involving the prefrontal cortex continue developing through adolescence, and ongoing synaptic pruning and myelination refine their connections. This prolonged development may contribute to more impulsive behaviour when rewards, emotions and peers are salient. Yet Noah can plan and control his behaviour well in quiet classroom tasks, so his teenage risk-taking cannot be explained simply by an &ldquo;immature prefrontal cortex&rdquo;. Peer presence, reward sensitivity, emotional arousal and individual differences all shape whether a developing control system is expressed in a particular situation. Maturation is a constraint and an opportunity, not a complete explanation.</p>
+<p>Research evidence supports the importance of timing without proving a fixed timetable. BEIP (Nelson et al., 2007) found that children randomly assigned to foster care had better cognitive outcomes than children who remained in institutional care, and younger age at placement was associated with better cognitive outcomes; this fits a sensitive period for early caregiving but does not establish a firm deadline because age at placement was not random. Genie (Curtiss et al., 1974) learned vocabulary rapidly after age 13 but developed grammar more slowly, showing that meaningful learning can occur later while early experience may still matter. Hubel and Wiesel (1970) demonstrate a period of high susceptibility in the cat visual cortex and limited recovery after long deprivation, but their findings concern cats and neural responses. Taken together, these studies show that maturation sets biological constraints, synaptogenesis and synaptic pruning provide mechanisms for change, neuroplasticity allows experience to shape the brain throughout life, and developmental timing affects how strongly particular experiences influence outcomes. The journalist is therefore partly right that maturation matters and that early experience can have lasting effects, but wrong to claim that development is mechanically fixed or that a missed ability is permanently lost. Ethan&rsquo;s improvement, Genie&rsquo;s later vocabulary learning and the possibility of experience-related change in Ava all show why that claim is too deterministic.</p>
+</div></div></div>
+</div>
+
+<div class="hd-bd-summary">
+<h3>What Should I Remember?</h3>
+<ol>
+<li>Ethan&rsquo;s cataract restricted early patterned visual input, affecting experience-expectant development and the strengthening and pruning of visual connections. His substantial improvement after treatment at 8 months fits a sensitive period, while remaining difficulties show that timing still mattered.</li>
+<li>Ava&rsquo;s years of violin practice illustrate experience-dependent neuroplasticity: specialised training is associated with differences in auditory and motor systems, but imaging differences alone do not prove that training caused every difference.</li>
+<li>Noah&rsquo;s behaviour reflects prolonged maturation of prefrontal and executive-control systems interacting with peer, reward and emotional context. His careful classroom control shows that an &ldquo;immature prefrontal cortex&rdquo; is not a complete explanation of adolescent risk-taking.</li>
+<li>Hubel and Wiesel (1970) support early visual experience shaping the cat visual cortex; BEIP (Nelson et al., 2007) supports the benefit of foster care and links younger placement to better cognitive outcomes without proving a strict deadline; Genie (Curtiss et al., 1974) shows later vocabulary learning and slower grammar amid many confounds.</li>
+<li>Maturation, synaptogenesis, synaptic pruning, neuroplasticity and developmental timing interact with experience and social context. Development is biologically constrained but not a fixed timetable, and plasticity is real but not unlimited.</li>
+</ol>
+</div>
+</div>
+
 <div class="slide" data-slide="16" id="slide-16">
 <h2>Childhood Environment &amp; Brain Development</h2>
 <p class="slide-intro">How early environments &mdash; especially severe deprivation &mdash; can influence development.</p>
@@ -4547,42 +5175,7 @@
       ]
     });
 
-  initActivity('hd-critical-sensitive-classify', {
-      type: 'classification',
-      title: 'Critical or Sensitive Period?',
-      subtitle: 'Classify each developmental window as critical, sensitive, or neither.',
-      hints: ['Critical periods are all-or-nothing windows; sensitive periods ease early learning but allow later learning.','Some traits simply develop gradually, with no special window at all.'],
-      bins: [ { label: 'Critical Period' }, { label: 'Sensitive Period' }, { label: 'Neither' } ],
-      items: [
-        { id: 'p1', text: 'If a child does not learn language before puberty, they will never fully acquire it', bin: 0 },
-        { id: 'p2', text: 'Children learn a second language more easily before age 10, but can still learn later', bin: 1 },
-        { id: 'p3', text: "A child's height continues to increase throughout childhood", bin: 2 },
-        { id: 'p4', text: 'Birdsong must be learned during a specific window or it will never be properly learned', bin: 0 },
-        { id: 'p5', text: 'Exposure to music in the first year improves later musical ability, but adults can also learn', bin: 1 },
-        { id: 'p6', text: 'Teeth develop according to a genetic timetable regardless of environment', bin: 2 }
-      ]
-    });
 
-  initActivity('hd-critical-period-evidence-conclude', {
-      type: 'conclude',
-      title: 'Critical Periods: What Does the Evidence Show?',
-      subtitle: 'Decide what conclusions can be drawn from critical/sensitive period evidence.',
-      hints: ['Case studies of deprivation act like rare natural experiments.','Sensitive periods make learning easier early - not impossible later.'],
-      questions: [
-        { label: 'Genie was isolated until age 13 and never fully acquired language. What does this suggest about critical periods?',
-          options: ['There may be a critical period for language acquisition','Language develops equally well at any age'],
-          correct: 0,
-          feedback: 'Her severe, lasting language deficits despite later teaching and care suggest an early window for language acquisition - although single-case evidence means other factors cannot be fully excluded.' },
-        { label: 'Children adopted into a new country before age 5 often become fluent in the new language. What does this suggest?',
-          options: ['Late learners outperform early learners','Early exposure during a sensitive period facilitates language learning'],
-          correct: 1,
-          feedback: 'Easy fluency after early immersion fits a sensitive period during which the brain is especially receptive to language input - late learning remains possible but harder.' },
-        { label: 'A deaf child who receives a cochlear implant at age 2 has better language outcomes than one implanted at age 8. What does this suggest?',
-          options: ['Sensory development has a sensitive period','Auditory development does not depend on when input begins'],
-          correct: 0,
-          feedback: 'Earlier implantation yields markedly better outcomes, indicating auditory pathways depend on receiving input during an early sensitive window.' }
-      ]
-    });
 
   initActivity('hd-stage-vs-continuous-classify', {
       type: 'classification',
@@ -4769,16 +5362,6 @@
 
 
 
-  initActivity('hd-ev-periods', {
-    type: 'conclude',
-    title: 'Evidence Check: Timing Windows',
-    subtitle: 'Experiment meets case study.',
-    hints: ['Base answers on the study just taught.','Watch for causality and generalisability traps.','One number beats three adjectives.'],
-    questions: [
-      { label: 'Deprived-eye kittens were behaviourally blind DESPITE a healthy eye. Why is that detail decisive?', options: ['It shows cats see poorly anyway','The deficit localised to undeveloped cortex &mdash; implicating missing input during wiring, not eye damage','Kittens sleep too much'], correct: 1, feedback: 'Healthy retina + broken cortex isolates developmental timing as the cause.' },
-      { label: 'Why does Genie suggest &mdash; but not prove &mdash; a human language window?', options: ['Single confounded case: deprivation, abuse and malnutrition co-occurred, so no factor can be isolated','Grammar is untestable','She refused to speak'], correct: 1, feedback: 'Case studies illustrate possibilities; only controlled designs assign causes.' }
-    ]
-  });
 
   initActivity('hd-regions-classify', {
       type: 'classification',
@@ -4797,22 +5380,6 @@
     });
 
 
-  initActivity('hd-ev-windows', {
-    type: 'conclude',
-    title: 'Evidence Check: Timing Windows',
-    subtitle: 'Critical or sensitive? Decide.',
-    hints: ['Now-or-never = critical.','Optimal-but-possible-later = sensitive.','Match evidence strength to claim strength.'],
-    questions: [
-      { label: 'Hubel & Wiesel kittens never developed cortical wiring for the closed eye. Classification?',
-        options: ['Sensitive period for vision','Critical period &mdash; the window closed permanently for that circuitry','No window involved'],
-        correct: 1,
-        feedback: 'Permanent loss despite later restoration of input = critical-period behaviour in visual cortex.' },
-      { label: 'Late learners master vocabulary but rarely native accents. Classification?',
-        options: ['Critical period for all language','Sensitive period: learning remains possible but optimal timing has passed','Accent proves impossibility'],
-        correct: 1,
-        feedback: 'Degraded optimum with retained possibility defines a sensitive period &mdash; exactly Lenneberg&rsquo;s framing.' }
-    ]
-  });
 
   initActivity('hd-env-conclude', {
       type: 'conclude',
@@ -6010,6 +6577,115 @@
     none: 'None of the steps is in the right position yet. Start by asking what the researchers had to do before any rat could be assigned to a housing condition.',
     partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' steps in the right position. Green rows are correct; reorder the others and check again.'; },
     reset: 'Activity reset. The steps have been reshuffled and the feedback is cleared.'
+  });
+
+  initHdGroups({
+    rootId: 'hd-csp-classify',
+    placeholder: 'Choose\u2026',
+    reuse: ['period'],
+    items: {
+      period: {
+        critical: 'Critical period',
+        sensitive: 'Sensitive period',
+        insufficient: 'Insufficient evidence for either'
+      }
+    },
+    incomplete: function (missing) {
+      return 'Classify all six cases before checking. ' + missing + (missing === 1 ? ' case still needs' : ' cases still need') + ' a choice.';
+    },
+    complete: 'All six cases are classified correctly. Missed experience that prevents typical development supports a critical period; early advantage with later improvement supports a sensitive period; and correlational or one-time comparisons do not establish either.',
+    none: function (total) { return 'None of the ' + total + ' cases is classified correctly yet. Read the feedback in each row, revise and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' cases correct. Review the red rows and their feedback, change those selections and check again.'; },
+    reset: 'Activity reset. All selections are cleared and the options have been reshuffled.'
+  });
+
+  initHdSequence({
+    rootId: 'hd-beip-sequence',
+    complete: 'All five steps are in the correct order. The children were recruited and assessed, randomly assigned to foster care or care as usual, the foster-care programme was provided while the other group remained in institutions, cognitive development was assessed at 30, 42 and 54 months, and outcomes were compared across groups and by age at placement.',
+    none: 'None of the steps is in the right position yet. Start by asking what the researchers had to do before any child could be assigned to a foster family.',
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' steps in the right position. Green rows are correct; reorder the others and check again.'; },
+    reset: 'Activity reset. The steps have been reshuffled and the feedback is cleared.'
+  });
+
+  initHdGroups({
+    rootId: 'hd-csp-apply',
+    placeholder: 'Choose\u2026',
+    reuse: ['conclusion'],
+    items: {
+      conclusion: {
+        critical: 'Critical period',
+        sensitive: 'Sensitive period',
+        insufficient: 'Insufficient evidence for either'
+      }
+    },
+    incomplete: function (missing) {
+      return 'Decide all six cases before checking. ' + missing + (missing === 1 ? ' case still needs' : ' cases still need') + ' a conclusion.';
+    },
+    complete: 'All six cases are classified correctly. A critical period is supported when missed early experience prevents typical development; a sensitive period is supported when early experience gives a strong advantage but later development remains possible; and the remaining claims go beyond what the evidence tested.',
+    none: function (total) { return 'None of the ' + total + ' cases is classified correctly yet. Read the feedback in each row, revise and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' cases correct. Review the red rows and their feedback, change those selections and check again.'; },
+    reset: 'Activity reset. All selections are cleared and the options have been reshuffled.'
+  });
+
+  initHdSequence({
+    rootId: 'hd-hw-sequence',
+    complete: 'All five steps are in the correct order. The researchers sutured the right eyelid at different ages, kept it closed for varying periods, reopened it and followed recovery, recorded visual cortex responses to stimuli presented to each eye, and compared responses across ages, durations and recovery periods.',
+    none: 'None of the steps is in the right position yet. Start with what the researchers did to restrict visual input to one eye.',
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' steps in the right position. Green rows are correct; reorder the others and check again.'; },
+    reset: 'Activity reset. The steps have been reshuffled and the feedback is cleared.'
+  });
+
+  initHdGroups({
+    rootId: 'hd-csp-evidence-compare',
+    placeholder: 'Choose study and type\u2026',
+    items: {
+      point: {
+        'beip-strength': 'BEIP \u2014 strength',
+        'beip-limitation': 'BEIP \u2014 limitation',
+        'hw-strength': 'Hubel and Wiesel \u2014 strength',
+        'hw-limitation': 'Hubel and Wiesel \u2014 limitation',
+        'genie-strength': 'Genie \u2014 strength',
+        'genie-limitation': 'Genie \u2014 limitation'
+      }
+    },
+    duplicate: 'Each option can be used only once. Choose an option that is not already selected in another row, or move it from that row, before checking.',
+    incomplete: function (missing) {
+      return 'Complete all six evaluations before checking. ' + missing + (missing === 1 ? ' row still needs' : ' rows still need') + ' a selection.';
+    },
+    complete: 'All six evaluations are matched correctly. BEIP has the strength of random assignment to care type but the limitation that age at placement was not randomly assigned; Hubel and Wiesel had experimental control over visual experience in cats but limited generalisability to complex human development; and Genie provides detailed longitudinal documentation of later language development but has multiple confounds that prevent isolating language deprivation as the cause.',
+    none: function (total) { return 'None of the ' + total + ' evaluations is correct yet. Re-read the study and method in each row, use the feedback and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' evaluations correct. Review the red rows and their feedback, change those selections and check again.'; },
+    reset: 'Activity reset. All selections are cleared and the options have been reshuffled.'
+  });
+
+  initHdGroups({
+    rootId: 'hd-csp-judge',
+    placeholder: 'Choose an evaluation\u2026',
+    reuse: ['judgement'],
+    items: {
+      judgement: {
+        supported: 'Accurate summary of the research',
+        partial: 'Contains a valid point but overstates it',
+        unsupported: 'Inaccurate or unsupported by the research'
+      }
+    },
+    incomplete: function (missing) {
+      return 'Evaluate all six claims before checking. ' + missing + (missing === 1 ? ' claim still needs' : ' claims still need') + ' an evaluation.';
+    },
+    complete: 'All six claims are evaluated correctly. Random assignment in BEIP supports a causal claim about care type, while its age-at-placement finding does not establish a firm deadline. Hubel and Wiesel recorded cat visual cortex responses, not human blindness. Genie learned vocabulary rapidly and some grammar slowly, so her case neither shows that all language is equally easy later nor proves that grammar cannot be learned after childhood.',
+    none: function (total) { return 'None of the ' + total + ' claims is evaluated correctly yet. Read the feedback in each row, revise and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' claims evaluated correctly. Review the red rows and their feedback, change those selections and check again.'; },
+    reset: 'Activity reset. All selections are cleared and the options have been reshuffled.'
+  });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    Array.prototype.slice.call(document.querySelectorAll('#slide-11 .reveal-question, #slide-13 .reveal-question, #slide-15 .reveal-question')).forEach(function (label) {
+      function syncExpanded() {
+        label.setAttribute('aria-expanded', label.parentElement.classList.contains('open') ? 'true' : 'false');
+      }
+      syncExpanded();
+      label.addEventListener('click', syncExpanded);
+    });
   });
 })();
 </script>
