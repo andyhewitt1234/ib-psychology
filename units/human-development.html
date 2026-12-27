@@ -378,13 +378,15 @@
     #hd-csp-apply .hd-bd-task-table tbody td,
     #hd-csp-judge .hd-bd-task-table tbody td { width: 38%; }
     #hd-csp-evidence-compare .hd-bd-task-table { min-width: 0; }
-    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(1) { width: 22%; }
-    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(2) { width: 34%; }
-    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(3) { width: 44%; }
-    #hd-csp-evidence-compare .hd-bd-task-table tbody th:nth-child(1) { width: 22%; }
-    #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(2) { width: 34%; }
-    #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(3) { width: 44%; }
+    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(1) { width: 30%; }
+    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(2) { width: 35%; }
+    #hd-csp-evidence-compare .hd-bd-task-table thead th:nth-child(3) { width: 35%; }
+    #hd-csp-evidence-compare .hd-bd-task-table tbody th:nth-child(1) { width: 30%; }
+    #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(2) { width: 35%; }
+    #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(3) { width: 35%; }
     #hd-csp-evidence-compare .hd-bd-task-select { min-width: 0; }
+    #hd-csp-evidence-compare td.hd-compare-cell-correct { background: #f0fdf4; }
+    #hd-csp-evidence-compare td.hd-compare-cell-incorrect { background: #fef2f2; }
     .hd-bd-case-tag { display: block; width: fit-content; max-width: 100%; font-size: .68rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 999px; padding: .08rem .5rem; margin-bottom: .32rem; line-height: 1.45; }
     .hd-bd-app button.reveal-question { width: 100%; border: 0; background: transparent; padding: 0; margin: 0; font-family: inherit; line-height: 1.5; text-align: left; color: var(--text); cursor: pointer; }
     .hd-bd-app button.reveal-question:focus-visible { outline: 3px solid rgba(37,99,235,.35); outline-offset: 3px; border-radius: 4px; }
@@ -399,8 +401,8 @@
       #hd-csp-classify .hd-bd-task-table tbody td::before { content: "Type of period best supported"; }
       #hd-csp-apply .hd-bd-task-table tbody td::before { content: "Best-supported conclusion"; }
       #hd-csp-judge .hd-bd-task-table tbody td::before { content: "Evaluation of the claim"; }
-      #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(2)::before { content: "Design feature or finding"; }
-      #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(3)::before { content: "Best methodological evaluation"; }
+      #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(2)::before { content: "Strength"; }
+      #hd-csp-evidence-compare .hd-bd-task-table tbody td:nth-child(3)::before { content: "Limitation"; }
     }
     </style>
 </head>
@@ -1953,8 +1955,8 @@
           <th scope="row"><span class="hd-bd-case-tag">Research finding</span>In controlled studies of some songbird species, young males housed without adult song during a short early period later produced abnormal song even after they were exposed to adult song. Birds that heard adult song during that period usually developed the typical song.</th>
           <td><select class="hd-bd-task-select" id="hd-csp-classify-select-0" aria-label="Type of period best supported for songbird song learning" aria-describedby="hd-csp-classify-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-csp-classify-feedback-0"></p></td>
         </tr>
-        <tr data-hd-group-row data-group="period" data-label="hypothetical second-language pronunciation study" data-answer="sensitive" data-explanation="This hypothetical comparison holds the amount of practice and the duration of exposure constant, so the early advantage is not simply due to more exposure. Earlier starters did better on pronunciation, yet later starters still became fluent and improved, which fits a sensitive period rather than a strict critical period.">
-          <th scope="row"><span class="hd-bd-case-tag">Hypothetical scenario</span>Two groups receive the same total number of hours and the same quality of new-language listening and speaking practice. One group starts at age 3 and the other at age 9. After completing the same number of practice hours, the younger starters usually pronounce sounds more accurately, but the older starters still become fluent and continue to improve with further practice.</th>
+        <tr data-hd-group-row data-group="period" data-label="hypothetical second-language pronunciation study" data-answer="sensitive" data-explanation="The hypothetical design keeps total practice hours, teaching quality and overall duration of instruction the same while varying starting age. Earlier starters had an advantage in pronunciation, yet older starters still became fluent and improved with practice. That pattern is consistent with a sensitive period rather than a strict critical period.">
+          <th scope="row"><span class="hd-bd-case-tag">Hypothetical scenario</span>In a hypothetical controlled study, two groups receive the same total practice hours, the same quality of instruction and the same overall duration of instruction. One group begins at age 3 and the other at age 9. The younger starters usually pronounce the new language&rsquo;s sounds more accurately, but the older starters still become fluent and continue to improve with further practice.</th>
           <td><select class="hd-bd-task-select" id="hd-csp-classify-select-1" aria-label="Type of period best supported for the hypothetical second-language pronunciation study" aria-describedby="hd-csp-classify-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-csp-classify-feedback-1"></p></td>
         </tr>
         <tr data-hd-group-row data-group="period" data-label="practice and grey matter report" data-answer="insufficient" data-explanation="The study compares adults who differ in how long and how much they have practised, and it measured the brain at one point in time. It did not compare children who started at different ages or test whether later practice can change the brain, so it does not establish a deadline at age 7.">
@@ -2339,74 +2341,59 @@
 <h3 class="hd-bd-sub">Detailed human case study: Genie (Curtiss et al., 1974)</h3>
 <p class="hd-bd-lead">The second source of evidence is a detailed longitudinal case study of a child known in the research literature as Genie. Her case documents language development after severe early deprivation, but it must be described carefully. Discussing a real child who experienced harm carries serious ethical responsibilities.</p>
 
-<p class="hd-bd-lead">Curtiss et al. (1974) report that Genie was born in 1957. From about 20 months of age she was confined to a small room and received minimal care. Her father punished her for making sounds, there was no television or radio in the home, and her contact with other people was extremely limited. The researchers had little information about the language she heard before or during her isolation. When she was first encountered at age 13, she was severely malnourished and had been admitted to a children&rsquo;s hospital. She did not speak, cry or produce vocal sounds, and at first it was almost impossible to determine how much spoken language she understood.</p>
+<p class="hd-bd-lead">Curtiss et al. (1974) report that Genie was confined to a small room from about 20 months of age and received minimal care. Her father punished her for making sounds, and her contact with other people was extremely limited. Little is known about the language she heard before or during her isolation. When she was first encountered at age 13, she was severely malnourished and had almost no spoken language; her understanding of speech was initially very difficult to assess.</p>
 
 <div class="hd-bd-timeline">
-<div><h4>Early life and isolation</h4><p>From about 20 months, Genie was confined to a small room with minimal care and very limited human contact. She was punished for making sounds, and there was no television or radio. Little is known about the language she heard during this period (Curtiss et al., 1974).</p></div>
-<div><h4>Discovery at age 13</h4><p>After being admitted to a children&rsquo;s hospital for malnutrition, she showed little evidence of having acquired language. She did not speak, and her comprehension of spoken language was initially very difficult to assess (Curtiss et al., 1974).</p></div>
-<div><h4>Later language-learning opportunities</h4><p>During her hospital stay her physical, cognitive and emotional development improved rapidly. She later moved to a foster family, where she continued to develop. Researchers documented her language over time and used specific teaching for some features, such as plurals (Curtiss et al., 1974).</p></div>
+<div><h4>Early life and isolation</h4><p>From about 20 months, Genie was confined to a small room with minimal care, very limited human contact and punishment for making sounds. Little is known about the language she heard (Curtiss et al., 1974).</p></div>
+<div><h4>Discovery at age 13</h4><p>After being admitted to hospital for malnutrition, she showed little evidence of having acquired language. She did not speak, and her comprehension was initially very difficult to assess (Curtiss et al., 1974).</p></div>
+<div><h4>Later language-learning opportunities</h4><p>During her hospital stay her development improved rapidly. She later moved to a foster family, where researchers documented her language over time and she received explicit teaching for some features (Curtiss et al., 1974).</p></div>
 </div>
 
 <h3 class="hd-bd-sub">Vocabulary and grammar: a crucial distinction</h3>
 <p class="hd-bd-lead">To understand what Genie&rsquo;s development shows, we need to separate <strong>vocabulary</strong> from <strong>grammar</strong>. Vocabulary is the store of words and their meanings&mdash;for example, learning the words &ldquo;mother&rdquo;, &ldquo;no more&rdquo;, colours or numbers. Grammar is the system of rules for combining words and word parts into meaningful sentences&mdash;for example, word order, plurals such as &ldquo;dogs&rdquo;, negation such as &ldquo;no more father&rdquo;, or prepositions such as &ldquo;on the chair&rdquo;. A person can know many words while still finding it difficult to combine them into grammatical sentences.</p>
 
-<p class="hd-bd-lead">Curtiss et al. (1974) documented a striking pattern. After she began using single words, Genie&rsquo;s vocabulary grew rapidly: by the time she began combining two words, she had learned and was producing close to 200 words, compared with about 50 words in typically developing children at the same stage. Examples in the report include expressions such as &ldquo;No more father&rdquo;. However, her grammatical development was much slower than her vocabulary growth. The two-word stage normally lasts about two to six weeks, but it lasted more than five months for Genie. Her negative sentences remained at the earliest stage of development even after they had been present for more than a year and a half, and she showed no consistent understanding of singular versus plural nouns until explicit teaching began. She later acquired some grammatical markers, such as the preposition &ldquo;on&rdquo;. The report is a progress report: the authors state that Genie was equipped to learn language and was still learning it, and that no one could predict how far she would develop.</p>
+<p class="hd-bd-lead">Curtiss et al. (1974) documented a striking pattern. After she began using single words, Genie&rsquo;s vocabulary grew rapidly: by the time she began combining two words, she had learned and was producing close to 200 words, compared with about 50 words in typically developing children at the same stage. However, her grammatical development was considerably slower than her vocabulary growth. She did acquire some grammar, including two-word combinations, but it developed much more slowly. The researchers described their paper as a progress report and noted that she was still learning language.</p>
 
 <div class="hd-bd-cards hd-bd-cards-2">
-<div class="hd-bd-card"><h4>What the case documents</h4><p>After more than 13 years without normal language experience, Genie learned a large vocabulary rapidly and acquired some grammar, including two-word combinations, negative sentences and a preposition. Her communication improved, and the researchers concluded that she was equipped to learn language and was still learning it. This is evidence that substantial language learning remained possible in adolescence.</p></div>
-<div class="hd-bd-card"><h4>What the case cannot establish</h4><p>Genie&rsquo;s history included malnutrition, physical punishment, restricted movement, severe social isolation and emotional harm. Researchers lacked detailed information about her earlier language input and could not fully assess her abilities before discovery, so pre-existing differences cannot be ruled out. With no experimental control and only one participant, the case cannot isolate lack of early language as the cause of her slow grammar or prove a universal critical period.</p></div>
+<div class="hd-bd-card"><h4>What the case documents</h4><p>After severe early deprivation, Genie learned a large vocabulary rapidly and acquired some grammar, including two-word combinations. Her communication improved, and the researchers concluded that she was still learning language. This is evidence that substantial language learning remained possible in adolescence.</p></div>
+<div class="hd-bd-card"><h4>What the case cannot establish</h4><p>Genie&rsquo;s history included malnutrition, physical punishment, restricted movement, severe social isolation and emotional harm. Researchers lacked detailed information about her earlier language input and could not fully assess her abilities before discovery. With no experimental control and only one participant, the case cannot isolate lack of early language as the cause of her slow grammar or prove a universal critical period.</p></div>
 </div>
 
-<p class="hd-bd-lead">The case also raises ethical responsibilities. Researchers did not create Genie&rsquo;s deprivation and could not ethically arrange such deprivation to test a theory. Studying a child who has been harmed requires protecting her welfare and dignity, obtaining appropriate consent and safeguarding, avoiding pressure to perform, and not allowing the goal of research to override her needs. A single case can provide rich descriptive evidence and suggest hypotheses, but it cannot by itself establish a fixed critical period. Genie&rsquo;s rapid vocabulary growth alongside much slower grammar gives some support to a sensitive-period account, especially for grammar, while showing that important language learning can occur after early childhood.</p>
+<p class="hd-bd-lead">The case also raises ethical responsibilities. Researchers did not create Genie&rsquo;s deprivation and could not ethically arrange such deprivation to test a theory. Studying a child who has been harmed requires protecting her welfare and dignity, obtaining appropriate consent and safeguarding, avoiding pressure to perform, and not allowing the goal of research to override her needs. A single case can provide rich descriptive evidence and suggest hypotheses, but it cannot by itself establish a fixed critical period. Genie&rsquo;s rapid vocabulary growth alongside much slower grammar is consistent with a sensitive period, especially for grammar, while showing that important language learning can occur after early childhood.</p>
 
 <div class="hd-bd-app">
 <h4>Apply Your Understanding</h4>
 <p>To what extent does Genie&rsquo;s case support a critical-period explanation for language development? In your answer, refer to evidence from the case and to its limitations.</p>
-<div class="reveal"><button type="button" class="reveal-question" aria-expanded="false">Plan your answer, then reveal the model answer</button><div class="reveal-answer"><div><p>Genie&rsquo;s case gives some support to the idea that early experience matters for language, but it does not prove a fixed critical period. In support, Curtiss et al. (1974) documented that Genie had shown little evidence of having acquired language when discovered at age 13 and that, after she received care and language-learning opportunities, her grammar developed much more slowly than her vocabulary. She learned close to 200 words before she began combining two words, compared with about 50 in typically developing children at that stage, but her two-word stage lasted more than five months rather than about two to six weeks. Her negative sentences, such as &ldquo;No more father&rdquo;, remained at an early stage for more than a year and a half, and she showed no consistent understanding of plurals until explicit teaching. This pattern is consistent with a sensitive period: early childhood may be an especially important time for grammatical development, while vocabulary learning and some grammar remained possible later. The case also shows continuing plasticity. Genie learned a large vocabulary, produced two-word combinations and negative sentences, and later used grammatical markers such as the preposition &ldquo;on&rdquo;. The researchers described the paper as a progress report and said that no one could predict how far she would develop. However, the case cannot establish a critical period. There was no experimental control, many factors were confounded with language deprivation&mdash;including malnutrition, punishment, restricted movement and severe social isolation&mdash;little was known about her language input before discovery, and her abilities before discovery could not be fully assessed. A single case cannot generalise to all children. The most defensible conclusion is that Genie&rsquo;s case supports a sensitive-period account more than a strict critical period, especially for grammar, and shows that language learning can continue in adolescence, but it cannot isolate language deprivation as the cause or establish a precise deadline.</p></div></div></div>
+<div class="reveal"><button type="button" class="reveal-question" aria-expanded="false">Plan your answer, then reveal the model answer</button><div class="reveal-answer"><div><p>Genie&rsquo;s case gives some support to a sensitive-period account of language development, but it does not establish a critical period. The strongest evidence is the contrast Curtiss et al. (1974) documented between vocabulary and grammar. After severe early deprivation, Genie learned a large vocabulary rapidly&mdash;close to 200 words before she began combining two words, compared with about 50 in typically developing children at that stage&mdash;yet her grammatical development was considerably slower, even though she acquired some grammar. This pattern is consistent with early childhood being an especially important time for grammar while later vocabulary learning and some grammatical learning remain possible. The case also shows continuing plasticity in adolescence. However, the conclusion must be qualified. Genie&rsquo;s deprivation was accompanied by malnutrition, punishment, restricted social contact and emotional harm; little was known about her earlier language input or abilities; and there was no experimental control. A single case therefore cannot isolate language deprivation as the cause or prove a fixed critical period. Overall, the evidence is consistent with a sensitive period, especially for grammar, but it does not establish a strict critical period for language.</p></div></div></div>
 </div>
 
 <h3 class="hd-bd-sub">Comparing the evidence</h3>
-<p class="hd-bd-lead">BEIP, Hubel and Wiesel (1970) and the case study of Genie all inform questions about developmental timing, but their designs support different conclusions. The table below keeps the study and method visible and asks you to match each design feature or finding with the methodological evaluation that best explains what it shows. Each evaluation can be used only once. Check your answers, read the feedback, revise any errors and check again. Once all six are correct, the completed table remains on the page as a revision resource.</p>
+<p class="hd-bd-lead">BEIP, Hubel and Wiesel (1970) and the case study of Genie all inform questions about developmental timing, but their designs have different methodological strengths and limitations. The table below keeps each study and research method visible and asks you to match each study with one strength and one limitation. The three strengths are shuffled in one column and the three limitations in another; each option can be used only once in its own column. Check your answers, read the feedback, revise any errors and check again. Once all six matches are correct, the completed table remains on the page as a revision resource.</p>
 
 <div class="hd-bd-task" id="hd-csp-evidence-compare">
   <div class="hd-bd-task-head">
     <span class="hd-bd-task-label">Interactive activity</span>
-    <h4 class="hd-bd-task-title" id="hd-csp-evidence-compare-title">Match Each Evaluation to the Study</h4>
-    <p class="hd-bd-task-help" id="hd-csp-evidence-compare-help">Read the study and method and the design feature or finding in each row, then choose the methodological evaluation that best matches that row. Each evaluation can be used only once: choosing one already used in another row moves it, so check all rows before checking your answers. Check your answers, read the feedback, revise any errors and check again; Reset &amp; Reshuffle reshuffles the evaluations and clears the feedback.</p>
+    <h4 class="hd-bd-task-title" id="hd-csp-evidence-compare-title">Match Each Study to Its Strength and Limitation</h4>
+    <p class="hd-bd-task-help" id="hd-csp-evidence-compare-help">For each study, choose one methodological strength and one methodological limitation. The three strengths are used once each, and the three limitations are used once each: choosing an option already used in the same column moves it, so check all rows before checking your answers. Check your answers, read the feedback, revise any errors and check again; Reset &amp; Reshuffle reshuffles both option sets and clears the feedback.</p>
   </div>
-  <div class="hd-bd-task-wrap" role="region" aria-label="Comparison of methodological evaluations for BEIP, Hubel and Wiesel, and Genie" aria-describedby="hd-csp-evidence-compare-help" tabindex="0">
+  <div class="hd-bd-task-wrap" role="region" aria-label="Methodological strengths and limitations of Nelson et al., Hubel and Wiesel, and Curtiss et al." aria-describedby="hd-csp-evidence-compare-help" tabindex="0">
     <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-csp-evidence-compare-help">
-      <thead><tr><th scope="col">Study and method</th><th scope="col">Design feature or finding</th><th scope="col">Best methodological evaluation</th></tr></thead>
+      <thead><tr><th scope="col">Study and method</th><th scope="col">Strength</th><th scope="col">Limitation</th></tr></thead>
       <tbody>
-        <tr data-hd-group-row data-group="evaluation" data-label="BEIP random assignment" data-answer="random-assignment" data-explanation="Random assignment to the new foster-care programme or to care as usual made the groups comparable before care began, so the difference in cognitive outcomes supports a causal conclusion about the intervention.">
-          <th scope="row"><strong>BEIP (Nelson et al., 2007)</strong><br>Randomised controlled trial comparing the new foster-care programme with care as usual</th>
-          <td>Children were randomly assigned to the foster-care programme or to care as usual, and the foster-care group had better cognitive outcomes.</td>
-          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-0" aria-label="Best methodological evaluation for the BEIP random assignment row" aria-describedby="hd-csp-evidence-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-0"></p></td>
+        <tr data-hd-compare-row data-study="beip">
+          <th scope="row"><strong>Nelson et al. (2007)</strong><br>Randomised controlled trial comparing the new foster-care programme with care as usual; age at placement also analysed within the foster-care group</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-0" data-group="strength" data-label="Nelson et al. (2007) strength" data-answer="beip-assignment" data-explanation="Random assignment to the new foster-care programme or care as usual made the groups comparable before care began, so the difference in cognitive outcomes supports a causal conclusion about the intervention." aria-label="Methodological strength of Nelson et al. (2007)" aria-describedby="hd-csp-evidence-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-0"></p></td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-1" data-group="limitation" data-label="Nelson et al. (2007) limitation" data-answer="beip-age" data-explanation="Age at placement within the foster-care group was not randomly assigned, so the association between younger placement and better cognitive outcomes cannot by itself establish that timing caused the difference." aria-label="Methodological limitation of Nelson et al. (2007)" aria-describedby="hd-csp-evidence-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-1"></p></td>
         </tr>
-        <tr data-hd-group-row data-group="evaluation" data-label="BEIP age at placement" data-answer="age-placement" data-explanation="Age at placement was not randomly assigned, so the association between younger placement and better outcomes within the foster-care group cannot establish a precise deadline; other differences between children placed earlier and later may contribute.">
-          <th scope="row"><strong>BEIP (Nelson et al., 2007)</strong><br>Randomised comparison of care type, with age at placement analysed within the foster-care group</th>
-          <td>Age at placement was not randomly assigned; children placed at or before 24 months had higher IQ scores at 54 months than children placed later.</td>
-          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-1" aria-label="Best methodological evaluation for the BEIP age at placement row" aria-describedby="hd-csp-evidence-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-1"></p></td>
+        <tr data-hd-compare-row data-study="hubel-wiesel">
+          <th scope="row"><strong>Hubel and Wiesel (1970)</strong><br>Controlled animal experiment using single-neuron recordings from the visual cortex of kittens and adult cats</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-2" data-group="strength" data-label="Hubel and Wiesel (1970) strength" data-answer="hw-experiment" data-explanation="The researchers controlled when and for how long one eye was closed and recorded visual cortex neurons directly, so the experiment supports causal conclusions about early visual experience in that species." aria-label="Methodological strength of Hubel and Wiesel (1970)" aria-describedby="hd-csp-evidence-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-2"></p></td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-3" data-group="limitation" data-label="Hubel and Wiesel (1970) limitation" data-answer="hw-generalisation" data-explanation="The experiment studied basic visual cortex responses in cats. Those findings cannot be generalised directly to complex human abilities such as language or social understanding." aria-label="Methodological limitation of Hubel and Wiesel (1970)" aria-describedby="hd-csp-evidence-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-3"></p></td>
         </tr>
-        <tr data-hd-group-row data-group="evaluation" data-label="Hubel and Wiesel experimental control" data-answer="experimental-control" data-explanation="The researchers chose the age and duration of eye closure and measured visual cortex neurons directly, so the experiment supports causal conclusions about early visual experience in the cat visual cortex.">
-          <th scope="row"><strong>Hubel and Wiesel (1970)</strong><br>Controlled animal experiment with single-neuron recordings from cat visual cortex</th>
-          <td>The researchers chose when one eye was sutured and how long it stayed closed, then compared cortical responses across ages, durations and recovery periods.</td>
-          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-2" aria-label="Best methodological evaluation for the Hubel and Wiesel experimental control row" aria-describedby="hd-csp-evidence-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-2"></p></td>
-        </tr>
-        <tr data-hd-group-row data-group="evaluation" data-label="Hubel and Wiesel generalisation" data-answer="generalisation" data-explanation="The experiment studied basic visual cortex responses in cats after closure of one eye. Those findings cannot be generalised directly to complex human abilities such as language or social understanding.">
-          <th scope="row"><strong>Hubel and Wiesel (1970)</strong><br>Single-neuron recordings in kittens and adult cats after closure of one eye</th>
-          <td>The participants were kittens and adult cats, and the main measure was the electrical responsiveness of visual cortex neurons to each eye.</td>
-          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-3" aria-label="Best methodological evaluation for the Hubel and Wiesel generalisation row" aria-describedby="hd-csp-evidence-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-3"></p></td>
-        </tr>
-        <tr data-hd-group-row data-group="evaluation" data-label="Genie longitudinal documentation" data-answer="longitudinal-documentation" data-explanation="Detailed documentation over time recorded Genie&rsquo;s later vocabulary learning and some grammatical development after severe early deprivation. That rich description is the main strength of a longitudinal case study.">
-          <th scope="row"><strong>Genie (Curtiss et al., 1974)</strong><br>Longitudinal case study of one child after severe early deprivation</th>
-          <td>Researchers documented her language over time and reported rapid vocabulary growth and some grammatical development after she was found at age 13.</td>
-          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-4" aria-label="Best methodological evaluation for the Genie longitudinal documentation row" aria-describedby="hd-csp-evidence-feedback-4"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-4"></p></td>
-        </tr>
-        <tr data-hd-group-row data-group="evaluation" data-label="Genie confounds" data-answer="confounds" data-explanation="Genie&rsquo;s deprivation was accompanied by abuse, malnutrition, restricted movement and limited social contact, and her abilities before discovery were not fully known. Language deprivation therefore cannot be isolated as the cause of her later grammar difficulties.">
-          <th scope="row"><strong>Genie (Curtiss et al., 1974)</strong><br>Single-case study without experimental control</th>
-          <td>Her early deprivation occurred alongside abuse, malnutrition and limited social contact, and little was known about her abilities before she was found.</td>
-          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-5" aria-label="Best methodological evaluation for the Genie confounds row" aria-describedby="hd-csp-evidence-feedback-5"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-5"></p></td>
+        <tr data-hd-compare-row data-study="genie">
+          <th scope="row"><strong>Curtiss et al. (1974)</strong><br>Longitudinal case study of one child after severe early deprivation</th>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-4" data-group="strength" data-label="Curtiss et al. (1974) strength" data-answer="genie-documentation" data-explanation="The longitudinal case study documented Genie&rsquo;s language over time, providing rich descriptive evidence of substantial vocabulary learning and some grammatical development after severe early deprivation." aria-label="Methodological strength of Curtiss et al. (1974)" aria-describedby="hd-csp-evidence-feedback-4"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-4"></p></td>
+          <td><select class="hd-bd-task-select" id="hd-csp-evidence-select-5" data-group="limitation" data-label="Curtiss et al. (1974) limitation" data-answer="genie-confounds" data-explanation="Genie&rsquo;s deprivation occurred alongside abuse, malnutrition and restricted social contact, and her abilities before discovery were not fully known. Language deprivation therefore cannot be isolated as the cause of her later difficulties." aria-label="Methodological limitation of Curtiss et al. (1974)" aria-describedby="hd-csp-evidence-feedback-5"></select><p class="hd-bd-task-feedback" id="hd-csp-evidence-feedback-5"></p></td>
         </tr>
       </tbody>
     </table>
@@ -6635,27 +6622,29 @@
     reset: 'Activity reset. The steps have been reshuffled and the feedback is cleared.'
   });
 
-  initHdGroups({
+  initHdCompare({
     rootId: 'hd-csp-evidence-compare',
-    placeholder: 'Choose an evaluation\u2026',
+    placeholder: 'Choose\u2026',
     items: {
-      evaluation: {
-        'random-assignment': 'Random assignment made groups comparable and supports a causal conclusion.',
-        'age-placement': 'Age at placement was not random, so it cannot establish a deadline.',
-        'experimental-control': 'Researchers controlled eye closure and recorded cat visual cortex neurons directly.',
-        'generalisation': 'Cat visual cortex recordings do not generalise directly to complex human development.',
-        'longitudinal-documentation': 'Longitudinal records documented later vocabulary learning and some grammar.',
-        'confounds': 'Abuse, malnutrition and unknown earlier abilities prevent isolating the cause.'
+      strength: {
+        'beip-assignment': 'The groups were comparable before the experience began, so a difference in outcomes can support a causal conclusion about its effect.',
+        'hw-experiment': 'The key experience was manipulated directly and its effect on nerve cells was measured, supporting causal conclusions about the species studied.',
+        'genie-documentation': 'Detailed records collected over time provide rich descriptive evidence of how development can change after early adversity.'
+      },
+      limitation: {
+        'beip-age': 'The timing comparison was not randomly assigned, so age differences cannot be isolated as the cause of the better outcomes.',
+        'hw-generalisation': 'The findings concern a basic sensory system in another species and cannot be generalised directly to complex human abilities.',
+        'genie-confounds': 'Other forms of harm occurred alongside deprivation, and earlier abilities were not fully known, so the cause of later difficulties cannot be isolated.'
       }
     },
-    duplicate: 'Each evaluation can be used only once. Choose one that is not already selected in another row, or move it from that row, before checking.',
+    duplicate: 'Each option can be used only once within its column. Choose one that is not already selected in another row of the same column, or move it from that row, before checking.',
     incomplete: function (missing) {
-      return 'Complete all six evaluations before checking. ' + missing + (missing === 1 ? ' row still needs' : ' rows still need') + ' a selection.';
+      return 'Complete all six matches before checking. ' + missing + (missing === 1 ? ' cell still needs' : ' cells still need') + ' a selection.';
     },
-    complete: 'All six evaluations are matched correctly. Random assignment in BEIP supports a causal conclusion about the foster-care programme compared with care as usual, while age at placement was not randomly assigned. Hubel and Wiesel controlled eye closure and recorded visual cortex neurons in cats, so their findings are causal for that species but cannot be generalised directly to complex human development. The Genie case study provides detailed longitudinal documentation of later language learning, but abuse, malnutrition, limited social contact and unknown earlier abilities prevent isolating language deprivation as the cause.',
-    none: function (total) { return 'None of the ' + total + ' evaluations is correct yet. Re-read the study and method in each row, use the feedback and check again.'; },
-    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' evaluations correct. Review the red rows and their feedback, change those selections and check again.'; },
-    reset: 'Activity reset. All selections are cleared and the evaluations have been reshuffled.'
+    complete: 'All six matches are correct. Random assignment to the foster-care programme or care as usual supports a causal conclusion about the intervention, while age at placement was not randomly assigned and cannot establish a deadline. Hubel and Wiesel controlled eye closure and recorded visual cortex neurons in cats, supporting causal conclusions about that species but not complex human development. The Genie case study provides rich longitudinal documentation of later language learning, but other harm and unknown earlier abilities prevent isolating language deprivation as the cause.',
+    none: function (total) { return 'None of the ' + total + ' matches is correct yet. Re-read the study and method in each row, use the feedback and check again.'; },
+    partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' matches correct. Review the red cells and their feedback, change those selections and check again.'; },
+    reset: 'Activity reset. All selections are cleared and both option sets have been reshuffled.'
   });
 
   initHdGroups({
@@ -6677,6 +6666,202 @@
     partial: function (correct, total) { return 'You have ' + correct + ' of ' + total + ' claims evaluated correctly. Review the red rows and their feedback, change those selections and check again.'; },
     reset: 'Activity reset. All selections are cleared and the options have been reshuffled.'
   });
+
+  function initHdCompare(config) {
+    var root = document.getElementById(config.rootId);
+    if (!root) return;
+
+    var rows = Array.prototype.slice.call(root.querySelectorAll('[data-hd-compare-row]'));
+    var selects = Array.prototype.slice.call(root.querySelectorAll('.hd-bd-task-select'));
+    if (!rows.length || !selects.length) return;
+
+    var feedbacks = selects.map(function (select) {
+      return select.parentElement.querySelector('.hd-bd-task-feedback');
+    });
+    var checkButton = root.querySelector('[data-hd-check]');
+    var resetButton = root.querySelector('[data-hd-reset]');
+    var statusElement = root.querySelector('.hd-bd-task-status');
+    var currentOrders = {};
+    var lastValues = selects.map(function () { return ''; });
+
+    function groupOf(index) {
+      return selects[index].getAttribute('data-group');
+    }
+
+    function label(index) {
+      return selects[index].getAttribute('data-label') || ('item ' + (index + 1));
+    }
+
+    function baseOrder(group) {
+      return Object.keys(config.items[group]);
+    }
+
+    function syncValues() {
+      lastValues = selects.map(function (select) { return select.value; });
+    }
+
+    function setStatus(message, tone) {
+      statusElement.textContent = message;
+      statusElement.className = 'hd-bd-task-status' + (message && tone ? ' is-' + tone : '');
+    }
+
+    function clearState() {
+      rows.forEach(function (row) {
+        row.classList.remove('hd-bd-task-row-correct', 'hd-bd-task-row-incorrect');
+      });
+      selects.forEach(function (select, index) {
+        var cell = select.closest('td');
+        if (cell) cell.classList.remove('hd-compare-cell-correct', 'hd-compare-cell-incorrect');
+        feedbacks[index].textContent = '';
+        feedbacks[index].className = 'hd-bd-task-feedback';
+      });
+    }
+
+    function populateGroup(group, order) {
+      currentOrders[group] = order.slice();
+      selects.forEach(function (select, index) {
+        if (groupOf(index) !== group) return;
+        select.innerHTML = '';
+        var placeholder = document.createElement('option');
+        placeholder.value = '';
+        placeholder.textContent = config.placeholder;
+        select.appendChild(placeholder);
+        order.forEach(function (id) {
+          var option = document.createElement('option');
+          option.value = id;
+          option.textContent = config.items[group][id];
+          select.appendChild(option);
+        });
+        select.value = '';
+      });
+    }
+
+    function populateAll(orders) {
+      Object.keys(config.items).forEach(function (group) {
+        populateGroup(group, orders[group]);
+      });
+      syncValues();
+    }
+
+    function shuffledOrders(reset) {
+      var orders = {};
+      Object.keys(config.items).forEach(function (group) {
+        var base = baseOrder(group);
+        var avoid = [base];
+        if (reset) {
+          avoid = [currentOrders[group] || [], base];
+        }
+        orders[group] = shuffle(base, avoid);
+      });
+      return orders;
+    }
+
+    selects.forEach(function (select, index) {
+      select.addEventListener('change', function () {
+        var oldValue = lastValues[index];
+        var newValue = select.value;
+        var group = groupOf(index);
+        var swappedWith = -1;
+
+        if (newValue) {
+          for (var j = 0; j < selects.length; j++) {
+            if (j !== index && groupOf(j) === group && selects[j].value === newValue) {
+              selects[j].value = oldValue;
+              swappedWith = j;
+              break;
+            }
+          }
+        }
+
+        syncValues();
+        clearState();
+
+        if (swappedWith !== -1) {
+          if (selects[swappedWith].value) {
+            setStatus('That option was already used for ' + label(swappedWith) + ', so the two selections have been swapped. Check the new matches before checking your answers.', 'info');
+          } else {
+            setStatus('That option was moved from ' + label(swappedWith) + ' to ' + label(index) + '. ' + label(swappedWith) + ' now needs a selection.', 'info');
+          }
+        } else if (!newValue) {
+          setStatus('Selection cleared for ' + label(index) + '.', 'info');
+        } else {
+          setStatus('', '');
+        }
+      });
+    });
+
+    checkButton.addEventListener('click', function () {
+      var missing = 0;
+      var used = {};
+      var duplicate = false;
+
+      selects.forEach(function (select, index) {
+        var value = select.value;
+        var group = groupOf(index);
+        var key = group + '::' + value;
+        if (!value) {
+          missing++;
+        } else if (used[key]) {
+          duplicate = true;
+        } else {
+          used[key] = true;
+        }
+      });
+
+      if (duplicate) {
+        setStatus(config.duplicate, 'error');
+        return;
+      }
+
+      if (missing) {
+        clearState();
+        setStatus(config.incomplete(missing, selects.length), 'error');
+        return;
+      }
+
+      clearState();
+      var correctCount = 0;
+      selects.forEach(function (select, index) {
+        var isCorrect = select.value === select.getAttribute('data-answer');
+        var explanation = select.getAttribute('data-explanation');
+        var cell = select.closest('td');
+        if (isCorrect) {
+          correctCount++;
+          if (cell) cell.classList.add('hd-compare-cell-correct');
+          feedbacks[index].textContent = 'Correct. ' + explanation;
+          feedbacks[index].classList.add('is-correct');
+        } else {
+          if (cell) cell.classList.add('hd-compare-cell-incorrect');
+          feedbacks[index].textContent = 'Not quite. ' + explanation + ' Change the selection and try again.';
+          feedbacks[index].classList.add('is-incorrect');
+        }
+      });
+
+      rows.forEach(function (row) {
+        var rowSelects = Array.prototype.slice.call(row.querySelectorAll('.hd-bd-task-select'));
+        var allCorrect = rowSelects.every(function (select) {
+          return select.value === select.getAttribute('data-answer');
+        });
+        row.classList.add(allCorrect ? 'hd-bd-task-row-correct' : 'hd-bd-task-row-incorrect');
+      });
+
+      if (correctCount === selects.length) {
+        setStatus(config.complete, 'success');
+      } else if (correctCount === 0) {
+        setStatus(config.none(selects.length), 'error');
+      } else {
+        setStatus(config.partial(correctCount, selects.length), 'info');
+      }
+    });
+
+    resetButton.addEventListener('click', function () {
+      clearState();
+      populateAll(shuffledOrders(true));
+      setStatus(config.reset, 'info');
+    });
+
+    populateAll(shuffledOrders(false));
+  }
 
   document.addEventListener('DOMContentLoaded', function () {
     Array.prototype.slice.call(document.querySelectorAll('#slide-11 .reveal-question, #slide-13 .reveal-question, #slide-15 .reveal-question')).forEach(function (label) {
