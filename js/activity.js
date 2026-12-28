@@ -178,31 +178,27 @@ function shuffleArrayLocal(arr) {
 
 // ===== CLASSIFICATION =====
 function renderClassificationBody(actId, cfg) {
-  var html = '<div class="act-classify-instruction">Select an item below, then click a category bin to place it.</div>';
-  var items = shuffleArrayLocal(cfg.items);
+  var html = '<div class="act-classify-instruction">Select an item, then activate a category to place it. Keyboard: use Tab, then Enter or Space.</div>';
+  var items = shuffleArrayLocal(cfg.items.slice());
   html += '<div class="act-classify-items" id="' + actId + '-pool">';
   for (var i = 0; i < items.length; i++) {
-    html += '<div class="act-classify-item" data-act="' + actId + '" data-item="' + items[i].id + '" onclick="clsSelect(this)">' + items[i].text + '</div>';
+    html += '<div class="act-classify-item" role="button" tabindex="0" aria-pressed="false" data-act="' + actId + '" data-item="' + items[i].id + '" onclick="clsSelect(this)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();clsSelect(this)}">' + items[i].text + '</div>';
   }
-  html += '</div>';
-  html += '<div class="act-classify-bins">';
+  html += '</div><div class="act-classify-bins">';
   for (var b = 0; b < cfg.bins.length; b++) {
-    html += '<div class="act-classify-bin" data-act="' + actId + '" data-bin="' + b + '" onclick="clsBinClick(this)">';
-    html += '<div class="act-classify-bin-header">' + cfg.bins[b].label + '</div>';
-    html += '<div class="act-classify-bin-items" id="' + actId + '-bin-' + b + '"></div>';
-    html += '</div>';
+    html += '<div class="act-classify-bin" role="group" tabindex="0" aria-label="Place selected item in ' + cfg.bins[b].label + '" data-act="' + actId + '" data-bin="' + b + '" onclick="clsBinClick(this)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();clsBinClick(this)}">';
+    html += '<div class="act-classify-bin-header">' + cfg.bins[b].label + '</div><div class="act-classify-bin-items" id="' + actId + '-bin-' + b + '"></div></div>';
   }
-  html += '</div>';
-  return html;
+  return html + '</div>';
 }
 
 var _clsSel = {};
 function clsSelect(el) {
   if (el.classList.contains('placed') || el.classList.contains('locked')) return;
   var actId = el.getAttribute('data-act');
-  var pool = el.parentElement.querySelectorAll('.act-classify-item.selected');
-  pool.forEach(function(p) { p.classList.remove('selected'); });
+  el.parentElement.querySelectorAll('.act-classify-item.selected').forEach(function(p) { p.classList.remove('selected'); p.setAttribute('aria-pressed','false'); });
   el.classList.add('selected');
+  el.setAttribute('aria-pressed','true');
   _clsSel[actId] = el.getAttribute('data-item');
 }
 
@@ -222,10 +218,11 @@ function clsBinClick(el) {
   chip.setAttribute('data-item', itemId);
   chip.setAttribute('data-bin', binIdx);
   chip.textContent = itemEl.textContent;
-  chip.onclick = function() { clsRemove(this); };
+  chip.setAttribute('role','button'); chip.setAttribute('tabindex','0'); chip.setAttribute('aria-label','Remove: ' + itemEl.textContent); chip.onclick = function() { clsRemove(this); }; chip.onkeydown = function(e) { if(e.key==='Enter'||e.key===' '){e.preventDefault();clsRemove(this);} };
   binItems.appendChild(chip);
   itemEl.classList.add('placed');
   itemEl.classList.remove('selected');
+  itemEl.setAttribute('aria-pressed','false');
   _clsSel[actId] = null;
   playRevealSound();
   clsUpdateCheckBtn(actId);
@@ -238,7 +235,7 @@ function clsRemove(el) {
   var itemId = el.getAttribute('data-item');
   el.remove();
   var poolItem = document.querySelector('[data-act="' + actId + '"].act-classify-item[data-item="' + itemId + '"].placed');
-  if (poolItem) poolItem.classList.remove('placed');
+  if (poolItem) { poolItem.classList.remove('placed'); poolItem.focus(); }
   clsUpdateCheckBtn(actId);
 }
 
@@ -546,38 +543,27 @@ function checkClassification(actId, cfg) {
   bins.forEach(function(bin) {
     var binIdx = parseInt(bin.getAttribute('data-bin'));
     bin.classList.add('locked');
+    bin.setAttribute('aria-disabled','true');
     bin.querySelectorAll('.act-classify-item').forEach(function(chip) {
       var itemId = chip.getAttribute('data-item');
       var expected = cfg.items.find(function(it) { return it.id === itemId; });
-      if (expected && expected.bin === binIdx) {
-        chip.classList.add('correct');
-        correct++;
-      } else {
-        chip.classList.add('incorrect');
-      }
+      if (expected && expected.bin === binIdx) { chip.classList.add('correct'); correct++; }
+      else { chip.classList.add('incorrect'); }
       chip.classList.add('locked');
     });
   });
-  document.querySelectorAll('.act-classify-item[data-act="' + actId + '"]:not(.placed)').forEach(function(item) {
-    item.classList.add('locked');
-  });
-  var msg = correct === total
-    ? 'Perfect! All items placed correctly.'
-    : correct >= total * 0.7
-      ? 'Good effort! ' + correct + ' of ' + total + ' correct. Items highlighted in red are in the wrong bin.'
-      : 'You got ' + correct + ' of ' + total + '. Items highlighted in red are misplaced. Click Try Again to redo.';
+  document.querySelectorAll('.act-classify-item[data-act="' + actId + '"]:not(.placed)').forEach(function(item) { item.classList.add('locked'); item.setAttribute('aria-disabled','true'); });
+  var hasExplanations = cfg.items.some(function(it) { return it.explain; });
+  var msg = correct === total ? 'Perfect! All items placed correctly.' : hasExplanations ? 'You got ' + correct + ' of ' + total + '. Review the category explanations, then choose Try Again to retry.' : correct >= total * 0.7 ? 'Good effort! ' + correct + ' of ' + total + ' correct. Items highlighted in red are in the wrong bin.' : 'You got ' + correct + ' of ' + total + '. Items highlighted in red are misplaced. Click Try Again to redo.';
   showFeedback(actId, correct === total, msg);
   if (cfg.items.some(function(it) { return it.explain; })) {
     var fbEl = document.getElementById(actId + '-feedback');
-    if (fbEl) {
-      cfg.items.forEach(function(it) {
-        if (!it.explain) return;
-        var d = document.createElement('div');
-        d.className = 'act-scenario-q-explain';
-        d.innerHTML = '<strong>' + it.id.toUpperCase() + '.</strong> ' + it.explain;
-        fbEl.appendChild(d);
-      });
-    }
+    if (fbEl) cfg.items.forEach(function(it) {
+      if (!it.explain) return;
+      var d = document.createElement('div'); d.className = 'act-scenario-q-explain';
+      d.innerHTML = '<strong>' + it.id.toUpperCase() + ' — ' + cfg.bins[it.bin].label + '.</strong> ' + it.explain;
+      fbEl.appendChild(d);
+    });
   }
   var checkBtn = document.getElementById(actId + '-check');
   if (checkBtn) checkBtn.disabled = true;
