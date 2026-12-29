@@ -471,6 +471,24 @@
 @media (max-width: 560px) {
   .hd-tom-seq.is-four { grid-template-columns: 1fr; }
 }
+
+/* ===== Slide 41 Section D: developmental and sociocultural influences ===== */
+.hd-tom-d-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "language conversations" "social conversations" "culture culture"; gap: .65rem; margin: .7rem 0 .85rem; }
+.hd-tom-d-section { background: #fff; border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: .72rem .82rem .78rem; }
+.hd-tom-d-section[data-area="language"] { grid-area: language; }
+.hd-tom-d-section[data-area="conversations"] { grid-area: conversations; }
+.hd-tom-d-section[data-area="social"] { grid-area: social; }
+.hd-tom-d-section[data-area="culture"] { grid-area: culture; }
+.hd-tom-d-section h4 { margin: 0 0 .32rem; font-size: .92rem; line-height: 1.35; color: var(--text); }
+.hd-tom-d-section p { margin: 0 0 .5rem; font-size: .86rem; line-height: 1.55; color: var(--text-secondary); }
+.hd-tom-d-section .hd-tom-d-example { margin: 0; padding: .45rem .62rem; background: var(--bg-secondary); border-left: 3px solid #94a3b8; border-radius: 0 6px 6px 0; font-size: .84rem; line-height: 1.5; }
+.hd-tom-d-section .hd-tom-d-example strong { color: var(--text); }
+.hd-tom-d-fig { margin: .5rem 0 .55rem; padding: .4rem; background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 8px; }
+.hd-tom-d-fig svg { display: block; width: 100%; height: auto; }
+.hd-tom-d-fig figcaption { margin: .35rem .15rem 0; font-size: .79rem; line-height: 1.45; color: var(--text-secondary); }
+@media (max-width: 760px) {
+  .hd-tom-d-grid { grid-template-columns: 1fr; grid-template-areas: "language" "conversations" "social" "culture"; }
+}
 </style>
 </head>
 <body>
@@ -4554,8 +4572,8 @@
 <text x="266" y="40" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700" fill="#334155">Maya is outside</text>
 </svg><figcaption class="hd-tom-cap"><b>2.</b> While Maya is outside, her brother moves the phone to the sofa.</figcaption></figure>
 <figure class="hd-tom-panel"><svg viewBox="0 0 340 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hd-tom-maya-p3-title hd-tom-maya-p3-desc">
-<title id="hd-tom-maya-p3-title">Panel 3: Maya returns and looks towards the table, while her brother knows the phone is on the sofa</title>
-<desc id="hd-tom-maya-p3-desc">Maya has returned and faces the empty kitchen table. A thought bubble above Maya shows the phone on the table and is labelled Maya believes. The phone is actually lying on the sofa cushion. Her brother stands beside the sofa; a thought bubble above him shows the phone on the sofa and is labelled Brother knows.</desc>
+<title id="hd-tom-maya-p3-title">Panel 3: Maya returns, while her brother knows the phone is on the sofa and expects Maya to look on the kitchen table</title>
+<desc id="hd-tom-maya-p3-desc">Maya has returned and faces the empty kitchen table. A thought bubble above Maya shows her phone on the table and is labelled Maya believes. The phone is actually lying on the sofa cushion. Her brother stands beside the sofa. A thought bubble above him is labelled Brother knows, shows the phone on the sofa, and says that he expects Maya to look on the table.</desc>
 <rect width="340" height="260" rx="14" fill="#fbf8f1"/>
 <rect y="204" width="340" height="56" fill="#eadfce"/>
 <rect y="201" width="340" height="4" fill="#d8c7b0"/>
@@ -4634,16 +4652,18 @@
 </g>
 <g>
 <rect x="186" y="6" width="144" height="74" rx="16" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
-<text x="258" y="25" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700" fill="#7c2d12">Brother knows</text>
-<rect x="216" y="36" width="84" height="22" rx="7" fill="#3f7d7a"/>
-<rect x="210" y="45" width="10" height="20" rx="4" fill="#2f6663"/>
-<rect x="296" y="45" width="10" height="20" rx="4" fill="#2f6663"/>
-<rect x="222" y="52" width="72" height="10" rx="4" fill="#5b9b97"/>
-<g transform="translate(258 47) rotate(6) scale(0.85)"><rect x="-8" y="-13.5" width="16" height="27" rx="3.4" fill="#1f2937" stroke="#0f172a" stroke-width="1.4"/><rect x="-6" y="-10.5" width="12" height="19" rx="1.8" fill="#93c5fd"/><circle cx="0" cy="10.5" r="1.2" fill="#e2e8f0"/></g>
+<text x="258" y="21" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#7c2d12">Brother knows</text>
+<rect x="230" y="27" width="56" height="16" rx="5" fill="#3f7d7a"/>
+<rect x="226" y="33" width="8" height="14" rx="3" fill="#2f6663"/>
+<rect x="282" y="33" width="8" height="14" rx="3" fill="#2f6663"/>
+<rect x="234" y="39" width="48" height="7" rx="3" fill="#5b9b97"/>
+<g transform="translate(258 35) rotate(6) scale(0.62)"><rect x="-8" y="-13.5" width="16" height="27" rx="3.4" fill="#1f2937" stroke="#0f172a" stroke-width="1.4"/><rect x="-6" y="-10.5" width="12" height="19" rx="1.8" fill="#93c5fd"/><circle cx="0" cy="10.5" r="1.2" fill="#e2e8f0"/></g>
+<text x="258" y="58" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#7c2d12">expects Maya to look</text>
+<text x="258" y="71" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="10.8" font-weight="700" fill="#7c2d12">on the table</text>
 </g>
-</svg><figcaption class="hd-tom-cap"><b>3.</b> Maya returns and looks towards the table. Her brother knows the phone is on the sofa, so he expects her to look there.</figcaption></figure>
+</svg><figcaption class="hd-tom-cap"><b>3.</b> Maya returns and looks towards the kitchen table. Her brother knows the phone is on the sofa, but he expects Maya to look on the kitchen table because she did not see him move it.</figcaption></figure>
 </div>
-<p class="hd-tom-fig-note">Maya acts on what she believes; her brother acts on what he knows. The same phone is in one place, but the two characters think about it differently.</p>
+<p class="hd-tom-fig-note">Maya acts on what she believes; her brother acts on what he knows about the phone and about Maya&rsquo;s belief. Although Maya&rsquo;s brother knows that the phone is on the sofa, he expects Maya to look on the kitchen table because she did not see him move it.</p>
 </figure>
 <p>Beliefs, knowledge, desires, intentions and emotions often occur together, but they are not the same. The Maya example contains several at once, so it helps to separate what each term adds.</p>
 <div class="hd-tom-states">
@@ -4661,7 +4681,7 @@
 <ul class="hd-tom-why">
 <li><strong>Communication.</strong> You explain a new game differently to someone who has never played it than to someone who already knows the rules, because you consider what the listener already knows.</li>
 <li><strong>Cooperation.</strong> Sharing jobs, keeping a surprise or building something together requires anticipating what each person will do and what each person knows.</li>
-<li><strong>Misunderstandings.</strong> Maya&rsquo;s brother expects her to look on the sofa and is puzzled when she searches the table. Each character acts on a different belief, and recognising that difference is the first step to resolving the confusion.</li>
+<li><strong>Misunderstandings.</strong> Although Maya&rsquo;s brother knows that the phone is on the sofa, he expects Maya to look on the kitchen table because she did not see him move it. When she searches the table, he understands why: she is acting on her false belief, while he is acting on his knowledge.</li>
 <li><strong>Understanding behaviour.</strong> Once you know that Maya did not see the move, her search of the table makes sense. The same action can have different explanations depending on what the person believes.</li>
 </ul>
 <div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;">
@@ -4677,41 +4697,41 @@
 
 <div class="slide activity-slide" data-slide="38" id="slide-38">
 <h2>Practice: Identifying Mental States</h2>
-<p class="slide-intro">Use the definitions from the previous slide to work out which mental state best explains each part of a short bus journey.</p>
-<p>Each scenario tells you what Juno or the people around her do or say. Read the whole scenario, then choose the label that best fits the mental state it illustrates. The scenarios are designed to be answered from the information given, so look for the evidence that supports the best fit.</p>
-<p class="hd-tom-note"><strong>Remember:</strong> a false belief is a type of belief, not a separate kind of mental state. Choose <em>False belief</em> only when the scenario shows that what Juno thinks is true is actually wrong.</p>
+<p class="slide-intro">Use the definitions from the previous slide to work out which mental state best explains each short everyday scenario.</p>
+<p>Each scenario is separate and describes what one person does or says. Read it on its own, then choose the label that best fits the mental state it illustrates. The scenarios are designed to be answered from the information given, so look for the evidence that supports the best fit.</p>
+<p class="hd-tom-note"><strong>Remember:</strong> a false belief is a type of belief, not a separate kind of mental state. Choose <em>False belief</em> only when the scenario shows that what the person thinks is true is actually wrong.</p>
 <div class="hd-bd-task" id="hd-tom-mental-match">
 <div class="hd-bd-task-head">
 <span class="hd-bd-task-label">Activity &middot; Six Mental States</span>
-<h4 class="hd-bd-task-title" id="hd-tom-mental-match-title">Bus Journey: Which Mental State Best Fits?</h4>
-<p class="hd-bd-task-help" id="hd-tom-mental-match-help">Each row describes part of one bus journey. Choose the label that best fits what the scenario shows. Each label is used once, and if you choose one already in use, the two rows swap. Select <strong>Check Answers</strong>, read the feedback in each row, change any match and check again, or reset to clear and reshuffle the labels.</p>
+<h4 class="hd-bd-task-title" id="hd-tom-mental-match-title">Everyday Scenarios: Which Mental State Best Fits?</h4>
+<p class="hd-bd-task-help" id="hd-tom-mental-match-help">Each row is a separate short scenario; the people and situations are not connected. Choose the label that best fits what the scenario shows. Each label is used once, and if you choose one already in use, the two rows swap. Select <strong>Check Answers</strong>, read the feedback in each row, change any match and check again, or reset to clear and reshuffle the labels.</p>
 </div>
-<div class="hd-bd-task-wrap" role="region" aria-label="Matching activity: identifying mental states in a bus journey" aria-describedby="hd-tom-mental-match-help" tabindex="0">
+<div class="hd-bd-task-wrap" role="region" aria-label="Matching activity: identifying mental states in six everyday scenarios" aria-describedby="hd-tom-mental-match-help" tabindex="0">
 <table class="hd-bd-table hd-bd-task-table" aria-describedby="hd-tom-mental-match-help">
 <thead><tr><th scope="col">Scenario</th><th scope="col">Best fit</th></tr></thead>
 <tbody>
-<tr data-hd-row data-label="Scenario 1" data-answer="know" data-explanation="Juno has seen the departure time for herself, so she has learned it. Knowledge is information someone has gained by seeing, reading or being told.">
-<th scope="row"><span class="hd-bd-case-tag">Scenario 1</span>At the bus stop, Juno reads the new timetable and sees that the last bus leaves at 11:10.</th>
+<tr data-hd-row data-label="Scenario 1" data-answer="know" data-explanation="Priya has seen the departure time for herself, so she has learned it. Knowledge is information someone has gained by seeing, reading or being told.">
+<th scope="row"><span class="hd-bd-case-tag">Scenario 1</span>At the bus stop, Priya reads the new timetable and sees that the last bus leaves at 11:10.</th>
 <td><select class="hd-bd-task-select" id="hd-tom-mental-match-select-0" aria-label="Mental state for Scenario 1: reading the new timetable" aria-describedby="hd-tom-mental-match-feedback-0"></select><p class="hd-bd-task-feedback" id="hd-tom-mental-match-feedback-0"></p></td>
 </tr>
-<tr data-hd-row data-label="Scenario 2" data-answer="false" data-explanation="This is a belief because Juno is acting on what she thinks is true, and it is false because the last bus actually left at 11:10. A false belief is still a belief: it guides her waiting just as an accurate belief would.">
-<th scope="row"><span class="hd-bd-case-tag">Scenario 2</span>It is 11:45. Juno is still waiting at the stop with last year&rsquo;s timetable, which says the last bus leaves at 11:55. She has not read the new timetable, which says the last bus left at 11:10.</th>
+<tr data-hd-row data-label="Scenario 2" data-answer="false" data-explanation="Jon is acting on the departure time in last year&rsquo;s timetable, so this is a belief. It is false because the last bus actually left at 11:10. A false belief is still a belief: it guides his waiting just as an accurate belief would.">
+<th scope="row"><span class="hd-bd-case-tag">Scenario 2</span>It is 11:45. Jon is still waiting at the stop with last year&rsquo;s timetable, which says the last bus leaves at 11:55. He has not seen the new timetable, which says the last bus left at 11:10.</th>
 <td><select class="hd-bd-task-select" id="hd-tom-mental-match-select-1" aria-label="Mental state for Scenario 2: waiting with last year's timetable" aria-describedby="hd-tom-mental-match-feedback-1"></select><p class="hd-bd-task-feedback" id="hd-tom-mental-match-feedback-1"></p></td>
 </tr>
-<tr data-hd-row data-label="Scenario 3" data-answer="bel" data-explanation="The scenario does not say whether the Friday bus is crowded, and Juno has not seen it for herself. Her expectation is a belief based on what her colleague said; it may turn out to be right or wrong.">
-<th scope="row"><span class="hd-bd-case-tag">Scenario 3</span>Juno has never taken the Friday bus. Her colleague says it is usually crowded, so Juno leaves home early, expecting to have to stand.</th>
-<td><select class="hd-bd-task-select" id="hd-tom-mental-match-select-2" aria-label="Mental state for Scenario 3: expecting a crowded Friday bus" aria-describedby="hd-tom-mental-match-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-tom-mental-match-feedback-2"></p></td>
+<tr data-hd-row data-label="Scenario 3" data-answer="bel" data-explanation="The scenario does not say whether the canteen is busy at lunchtime, and Mei has not seen it for herself. Her expectation is a belief based on what her friend said; it may turn out to be right or wrong.">
+<th scope="row"><span class="hd-bd-case-tag">Scenario 3</span>Mei has never eaten in the new canteen. Her friend says the queues are usually long at lunchtime, so Mei brings a packed lunch, expecting to avoid waiting.</th>
+<td><select class="hd-bd-task-select" id="hd-tom-mental-match-select-2" aria-label="Mental state for Scenario 3: expecting a long canteen queue" aria-describedby="hd-tom-mental-match-feedback-2"></select><p class="hd-bd-task-feedback" id="hd-tom-mental-match-feedback-2"></p></td>
 </tr>
-<tr data-hd-row data-label="Scenario 4" data-answer="des" data-explanation="Letting the bus go shows what Juno wants: a window seat matters more to her than staying dry. A desire is a want or preference that motivates behaviour.">
-<th scope="row"><span class="hd-bd-case-tag">Scenario 4</span>Juno lets the first bus go past and waits in the rain because it has no window seats left. She would much rather sit by a window, even if she gets wet.</th>
-<td><select class="hd-bd-task-select" id="hd-tom-mental-match-select-3" aria-label="Mental state for Scenario 4: waiting for a window seat" aria-describedby="hd-tom-mental-match-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-tom-mental-match-feedback-3"></p></td>
+<tr data-hd-row data-label="Scenario 4" data-answer="des" data-explanation="Sam&rsquo;s choice shows what he wants: a window seat matters more to him than being served quickly. A desire is a want or preference that motivates behaviour.">
+<th scope="row"><span class="hd-bd-case-tag">Scenario 4</span>At the caf&eacute;, Sam joins the longer queue so that he can sit by the window. He would much rather have a window seat than be served quickly.</th>
+<td><select class="hd-bd-task-select" id="hd-tom-mental-match-select-3" aria-label="Mental state for Scenario 4: queuing for a window seat" aria-describedby="hd-tom-mental-match-feedback-3"></select><p class="hd-bd-task-feedback" id="hd-tom-mental-match-feedback-3"></p></td>
 </tr>
-<tr data-hd-row data-label="Scenario 5" data-answer="int" data-explanation="Juno has formed a plan for her own action: she intends to get off early, walk home and stop for flowers. An intention is a plan someone has made about what they will do.">
-<th scope="row"><span class="hd-bd-case-tag">Scenario 5</span>Juno has decided to get off one stop early and walk the last ten minutes home so that she can buy flowers on the way.</th>
+<tr data-hd-row data-label="Scenario 5" data-answer="int" data-explanation="Aisha has formed a plan for her own action: she intends to get off early, walk home and stop for flowers. An intention is a plan someone has made about what they will do.">
+<th scope="row"><span class="hd-bd-case-tag">Scenario 5</span>Aisha has decided to get off one stop early and walk the last ten minutes home so that she can buy flowers on the way.</th>
 <td><select class="hd-bd-task-select" id="hd-tom-mental-match-select-4" aria-label="Mental state for Scenario 5: deciding to walk from an earlier stop" aria-describedby="hd-tom-mental-match-feedback-4"></select><p class="hd-bd-task-feedback" id="hd-tom-mental-match-feedback-4"></p></td>
 </tr>
-<tr data-hd-row data-label="Scenario 6" data-answer="emo" data-explanation="Her relaxed shoulders, long breath and smile are signs of relief. An emotion is how someone feels, such as relief, anxiety or anger.">
-<th scope="row"><span class="hd-bd-case-tag">Scenario 6</span>When the bus finally pulls in, Juno&rsquo;s shoulders drop, she lets out a long breath and she smiles.</th>
+<tr data-hd-row data-label="Scenario 6" data-answer="emo" data-explanation="Tom&rsquo;s relaxed shoulders, long breath and smile are signs of relief. An emotion is how someone feels, such as relief, anxiety or anger.">
+<th scope="row"><span class="hd-bd-case-tag">Scenario 6</span>When the bus finally pulls in, Tom&rsquo;s shoulders drop, he lets out a long breath and he smiles.</th>
 <td><select class="hd-bd-task-select" id="hd-tom-mental-match-select-5" aria-label="Mental state for Scenario 6: relaxing when the bus arrives" aria-describedby="hd-tom-mental-match-feedback-5"></select><p class="hd-bd-task-feedback" id="hd-tom-mental-match-feedback-5"></p></td>
 </tr>
 </tbody>
@@ -5434,14 +5454,81 @@
 </div>
 
 <h3 class="hd-tom-h3">D. Developmental and Sociocultural Influences on Theory of Mind</h3>
-<p>False-belief performance is not only a matter of getting older. Children&rsquo;s opportunities to learn about minds, the language they bring to the task and the way they are tested all influence what they show. Four influences are particularly useful for evaluation: language, conversations about thoughts and feelings, social experiences, and cultural expectations. For each, the key question is whether a difference reflects a genuine change in understanding or a difference in what the task allows a child to demonstrate.</p>
-<div class="hd-tom-influences">
-<article class="hd-tom-card"><h4>Language</h4><p>False-belief questions are full of mental-state words: think, know, remember, look for, first. Understanding them takes vocabulary, grammar and working memory. Children with stronger language skills tend to score higher on false-belief tasks, and a child tested in a second language may understand the story and still miss the exact question. For example, a child who is still learning the test language might point to where the object is because &ldquo;Where will she look?&rdquo; was not fully understood. This is a task-demand explanation, not evidence that the child cannot think about other minds.</p></article>
-<article class="hd-tom-card"><h4>Conversations about thoughts and feelings</h4><p>Children who often hear adults and older children explain behaviour in terms of mental states (&ldquo;She&rsquo;s upset because she thinks her drawing was ruined&rdquo;) hear many examples of how beliefs, desires and emotions connect to actions. Research has linked richer mental-state talk in families with earlier false-belief success, but the link is not a simple cause-and-effect one: families who talk this way also tend to differ in language exposure, education and other experiences. For example, a parent who routinely asks &ldquo;What do you think he wants?&rdquo; gives a child practice in taking another perspective.</p></article>
-<article class="hd-tom-card"><h4>Social experiences</h4><p>Play with siblings, cousins and friends gives children repeated reasons to track who knows what: keeping a birthday surprise, sharing a hiding place, or realising that a younger child will believe a pretend story. Children with more experience of pretend play and negotiation may have a head start on false-belief items, partly because they have practised similar situations. This does not mean that only children or children with fewer playmates lack theory of mind; the effects are tendencies rather than certainties and depend on the quality of the interactions.</p></article>
-<article class="hd-tom-card"><h4>Cultural expectations</h4><p>Cultures differ in how often people talk about mental states, how much children are expected to discuss feelings and thoughts, and how comfortable they are answering questions from unfamiliar adults. In some communities children learn to observe and participate rather than to explain their reasoning aloud. A child who is quiet in a testing session may understand the situation but show it differently. Differences between cultural groups on a task therefore cannot be read as evidence that one culture has a more advanced theory of mind. Cross-cultural evidence is mixed and task-dependent, and researchers must adapt tasks to local language and practices before comparing.</p></article>
+<p>False-belief performance is not only a matter of getting older. Language, conversations, social experience and cultural expectations can all shape what children understand and what they show in a task. For each influence, ask whether a difference reflects a genuine change in understanding or a difference in what the task allows the child to demonstrate.</p>
+<div class="hd-tom-d-grid">
+<section class="hd-tom-d-section" data-area="language">
+<h4>Language development</h4>
+<p>False-belief questions depend on words such as <em>think</em>, <em>know</em>, <em>remember</em> and <em>first</em>. Children with stronger language skills tend to score higher on these tasks, and a child tested in a second language may follow the story yet miss the exact question.</p>
+<p class="hd-tom-d-example"><strong>Example.</strong> A bilingual child understands the hiding game but does not yet know the word &ldquo;remember&rdquo;, so she misreads &ldquo;Where was the ball in the beginning?&rdquo; Her difficulty lies in the wording of the task, not necessarily in understanding minds.</p>
+</section>
+<section class="hd-tom-d-section" data-area="conversations">
+<h4>Conversations about thoughts and feelings</h4>
+<p>Children who often hear adults explain behaviour in terms of what someone thinks, wants or feels get repeated practice linking actions to mental states. This mental-state talk has been linked to earlier false-belief success, although families who talk this way may also differ in language exposure and other experiences.</p>
+<figure class="hd-tom-d-fig">
+<svg viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hd-tom-talk-title hd-tom-talk-desc">
+<title id="hd-tom-talk-title">A parent and child discuss why a story character feels disappointed</title>
+<desc id="hd-tom-talk-desc">In a room with a window, a parent and a child stand together holding an open storybook. The parent is talking about the story and a speech bubble reads: She's disappointed because she thought her friend would come. The child listens while looking at the book, which shows a small sad character on one page.</desc>
+<rect width="360" height="230" rx="14" fill="#fbf8f1"/>
+<rect y="190" width="360" height="40" fill="#eadfce"/>
+<rect y="187" width="360" height="4" fill="#d8c7b0"/>
+<rect x="16" y="16" width="46" height="46" rx="4" fill="#dbeafe" stroke="#b0835a" stroke-width="2.6"/>
+<line x1="39" y1="16" x2="39" y2="62" stroke="#b0835a" stroke-width="2"/>
+<line x1="16" y1="39" x2="62" y2="39" stroke="#b0835a" stroke-width="2"/>
+<circle cx="29" cy="29" r="5" fill="#fde68a"/>
+<ellipse cx="172" cy="199" rx="150" ry="16" fill="#e7d7bd" opacity=".7"/>
+<path d="M 190 58 L 86 86 L 196 76 Z" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="66" y1="158" x2="66" y2="185" stroke="#334155" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="63" cy="187" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="82" y1="158" x2="82" y2="185" stroke="#334155" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="85" cy="187" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="57" y="110" width="34" height="50" rx="10" fill="#0f8b8d" stroke="#1e293b" stroke-opacity=".18" stroke-width="1.4"/>
+<rect x="69.5" y="105" width="9" height="9" rx="3" fill="#b97850"/>
+<circle cx="58.5" cy="120" r="5.8" fill="#0f8b8d"/>
+<circle cx="89.5" cy="120" r="5.8" fill="#0f8b8d"/>
+<circle cx="74" cy="94" r="16.7" fill="#2b2118"/>
+<circle cx="74" cy="77.5" r="7.2" fill="#2b2118"/>
+<path d="M 68 77.5 Q 74 72.5 80 77.5" fill="none" stroke="#fbbf24" stroke-width="2.3" stroke-linecap="round"/>
+<circle cx="74" cy="98" r="14.5" fill="#b97850"/>
+<path d="M 59.5 93 Q 60.5 80.5 74 80.5 Q 87.5 80.5 88.5 93 Q 82.5 88 74 88 Q 65.5 88 59.5 93 Z" fill="#2b2118"/>
+
+<circle cx="69" cy="97" r="1.7" fill="#1f2937"/>
+<circle cx="79" cy="97" r="1.7" fill="#1f2937"/>
+<path d="M 70 102.5 Q 74 105.6 78 102.5" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 59 124 Q 54 144 58 162" fill="none" stroke="#b97850" stroke-width="7.2" stroke-linecap="round"/><path d="M 89 124 Q 102 140 112 148" fill="none" stroke="#b97850" stroke-width="7.2" stroke-linecap="round"/>
+<line x1="170" y1="158" x2="170" y2="186" stroke="#31537a" stroke-width="6.4" stroke-linecap="round"/>
+<ellipse cx="167.5" cy="187.5" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<line x1="182" y1="158" x2="182" y2="186" stroke="#31537a" stroke-width="6.4" stroke-linecap="round"/>
+<ellipse cx="184.5" cy="187.5" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<rect x="163" y="134" width="26" height="26" rx="8" fill="#f59e0b" stroke="#1e293b" stroke-opacity=".2" stroke-width="1.2"/>
+<circle cx="165" cy="140" r="4.6" fill="#f59e0b"/>
+<circle cx="187" cy="140" r="4.6" fill="#f59e0b"/>
+<rect x="172.8" y="131" width="6.4" height="7" rx="2.4" fill="#e8b58e"/>
+<circle cx="176" cy="122.5" r="12.8" fill="#6b4a2f"/>
+<circle cx="176" cy="125.5" r="11" fill="#f5c9a8"/>
+<path d="M 165 122 Q 167 111 176 111 Q 186 111 187 122 Q 180 116 171 117 Q 167 118 165 122 Z" fill="#6b4a2f"/>
+<circle cx="170" cy="125" r="1.4" fill="#1f2937"/><circle cx="174.5" cy="125" r="1.4" fill="#1f2937"/>
+<path d="M 169.1 129.6 Q 172.5 132.2 175.9 129.6" fill="none" stroke="#7f1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<g transform="rotate(-7 126 148)"><path d="M 98 146 Q 112 139 126 145 L 126 167 Q 112 161 98 168 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round"/><path d="M 154 146 Q 140 139 126 145 L 126 167 Q 140 161 154 168 Z" fill="#fffdf5" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round"/><line x1="126" y1="145" x2="126" y2="167" stroke="#94a3b8" stroke-width="1.4"/><path d="M 104 151 H 118 M 104 156 H 116" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round"/><circle cx="139" cy="151" r="4.4" fill="#fde68a" stroke="#b45309" stroke-width="1.2"/><path d="M 136.5 154.5 Q 139 151.6 141.5 154.5" fill="none" stroke="#92400e" stroke-width="1.3" stroke-linecap="round"/><circle cx="137.4" cy="150" r="0.8" fill="#334155"/><circle cx="140.6" cy="150" r="0.8" fill="#334155"/></g>
+<path d="M 164 139 Q 152 145 141 148" fill="none" stroke="#f5c9a8" stroke-width="5.6" stroke-linecap="round"/>
+<rect x="186" y="10" width="168" height="82" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="270" y="31" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">She’s disappointed</text><text x="270" y="47" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">because she thought</text><text x="270" y="63" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">her friend would come.</text>
+</svg>
+<figcaption>A parent links a story character&rsquo;s disappointment to what the character thought. Hearing mental-state explanations gives the child a model for reasoning about other minds.</figcaption>
+</figure>
+<p class="hd-tom-d-example"><strong>Example.</strong> A parent and child read a story and discuss why a character feels disappointed: &ldquo;She&rsquo;s upset because she thought her friend would come.&rdquo; The conversation connects an emotion to a belief and gives the child practice in taking another perspective.</p>
+</section>
+<section class="hd-tom-d-section" data-area="social">
+<h4>Social experiences</h4>
+<p>Play with siblings, cousins and friends gives children many reasons to track who knows what. Keeping a surprise or sharing a hiding place may make false-belief situations more familiar, but the effects are tendencies rather than certainties and depend on the quality of the interaction.</p>
+<p class="hd-tom-d-example"><strong>Example.</strong> A child hides a birthday present from a younger sibling and checks that the sibling did not see where it was put, reasoning that the sibling will look in the usual place.</p>
+</section>
+<section class="hd-tom-d-section" data-area="culture">
+<h4>Cultural expectations</h4>
+<p>Cultures differ in how often people talk about mental states and how much children are expected to explain their reasoning to adults. A child who is used to watching quietly may understand a testing situation but show it differently, so a lower score cannot be read as evidence that one culture has a more advanced theory of mind.</p>
+<p class="hd-tom-d-example"><strong>Example.</strong> In a community where children are expected to listen rather than explain their thinking aloud, a child may give a brief answer to a researcher even though she followed the story. Cross-cultural evidence is mixed and depends on the task.</p>
+</section>
 </div>
-<p><strong>Separating genuine development from task demands.</strong> How can researchers distinguish genuine developmental change from these alternative explanations? A genuine developmental difference should appear across a range of tasks, not just one story, and should be found when language demands and task familiarity are matched. Age-related improvements are well supported on average, but the exact age at which a child passes varies with the task. Task familiarity can raise scores: a child who has often heard questions about what characters think may understand the format more quickly. Language demands, memory load and testing conditions can lower scores. Group comparisons add another complication: when groups differ in age, language or developmental profile, a lower score may reflect those differences rather than a difference in the underlying concept. Studies that follow the same children over time, tasks with reduced language demands, and comparisons across several measures are therefore more informative than a single group average.</p>
+<p><strong>Separating genuine development from task demands.</strong> A genuine developmental difference should appear across a range of tasks, not just one story, and should remain when language demands and task familiarity are matched. Task familiarity can raise scores, while language demands, memory load and testing conditions can lower them. When groups differ in age, language or developmental profile, a lower score may reflect those differences rather than the underlying concept. Studies that follow the same children over time and compare several measures are therefore more informative than a single group average.</p>
 <div class="hd-tom-takeaway">
 <h4>Putting the methods together</h4>
 <p>No single method is the gold standard. Spoken false-belief tasks show what a child can do when asked to predict a character&rsquo;s action in a structured story, but they depend on language, memory and task familiarity and give only a correct or incorrect answer. Anticipatory looking reduces spoken-language demands, yet it depends on a brief eye movement, is open to rule-based explanations and did not replicate reliably in a larger two-lab study. A defensible conclusion uses several complementary methods, considers their different weaknesses and states its confidence conditionally. Agreement across methods with different limitations gives stronger evidence than any one task; disagreement is informative because it points to what each method is actually measuring.</p>
