@@ -490,6 +490,25 @@
   .hd-tom-d-grid { grid-template-columns: 1fr; grid-template-areas: "language" "conversations" "social" "culture"; }
 }
 </style>
+<style id="hd-soc34-styles">
+/* ===== Slide 34: illustrated sociocultural factors ===== */
+.hd-soc-sections { display: flex; flex-direction: column; gap: 1rem; margin: .8rem 0 1.2rem; }
+.hd-soc-item { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); gap: 1.05rem; align-items: center; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: .85rem; }
+.hd-soc-item.is-reversed .hd-soc-figure { order: 2; }
+.hd-soc-item.is-reversed .hd-soc-text { order: 1; }
+.hd-soc-figure { margin: 0; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; background: #fff; }
+.hd-soc-figure svg { display: block; width: 100%; height: auto; }
+.hd-soc-figure figcaption { padding: .45rem .6rem .5rem; background: var(--bg-secondary); border-top: 1px solid var(--border); font-size: .78rem; line-height: 1.42; color: var(--text-secondary); }
+.hd-soc-text h3 { margin: 0 0 .35rem; font-size: 1.08rem; line-height: 1.3; font-weight: 700; color: var(--text); }
+.hd-soc-text p { margin: 0 0 .5rem; font-size: .89rem; line-height: 1.6; color: var(--text-secondary); }
+.hd-soc-text p:last-child { margin-bottom: 0; }
+.hd-soc-text .hd-soc-example { margin: .2rem 0 .55rem; padding: .5rem .65rem; background: var(--bg-secondary); border-left: 3px solid #94a3b8; border-radius: 0 6px 6px 0; }
+.hd-soc-text .hd-soc-example strong { color: var(--text); }
+@media (max-width: 720px) {
+  .hd-soc-item { grid-template-columns: 1fr; gap: .7rem; padding: .7rem; }
+  .hd-soc-item.is-reversed .hd-soc-figure, .hd-soc-item.is-reversed .hd-soc-text { order: initial; }
+}
+</style>
 </head>
 <body>
 
@@ -4443,12 +4462,452 @@
 <h3 class="hd-bd-sub">What should I remember?</h3><ol><li>Piaget emphasised how children build and revise their understanding.</li><li>Vygotsky emphasised social participation, language and cultural tools.</li><li>Both theories view children as active learners.</li><li>Use evidence only for the conclusion its methods support.</li><li>Success with help, success without help and lasting learning are different outcomes.</li></ol></div>
 <div class="slide activity-slide" data-slide="33" id="slide-33"><h2>Piaget vs Vygotsky &mdash; Comparison Activity</h2><p class="slide-intro">Decide whether each situation best illustrates Piaget, Vygotsky, or an idea they share.</p><div class="act-container" id="hd-piaget-vygotsky"></div></div>
 <div class="slide" data-slide="34" id="slide-34"><h2>Sociocultural Factors in Development</h2><p class="slide-intro">Relationships, language, shared expectations, peers and learning opportunities can shape what children practise and how they understand the world.</p>
-<div class="hd-bd-cards hd-soc-cards">
-<div class="hd-bd-card"><h4>Caregiving and relationships</h4><p>Relationships with caregivers can influence children's emotional, social and cognitive development. Through everyday interactions, caregivers can help children learn how to manage difficult emotions, solve problems and respond to unfamiliar situations.</p><p>For example, when a young child becomes frustrated because a toy will not work, a caregiver might help the child calm down and consider another way to use it. This process, in which another person helps the child manage their emotions, is known as <strong>co-regulation</strong>. With repeated support and practice, the child may gradually learn to manage similar feelings independently.</p></div>
-<div class="hd-bd-card"><h4>Language and communication</h4><p>Language gives children a way to understand information, organise their thoughts and communicate with others. Through conversations and guidance, children can learn strategies that they may eventually use independently.</p><p>For example, a parent might help a child pack their schoolbag by explaining that they should first check tomorrow's timetable, then pack the necessary books and finally check their pencil case. Over time, the child may begin repeating these instructions to themselves and eventually complete the task without being reminded. This is consistent with Vygotsky's explanation that language can guide thinking: children first hear spoken strategies from others and may later use language to direct their own actions.</p></div>
-<div class="hd-bd-card"><h4>Social norms and expectations</h4><p><strong>Social norms</strong> are shared expectations about how people should behave. Children encounter these expectations through interactions with family members, teachers, friends and other members of their community. Through observation, guidance and practice, they learn which behaviours are considered appropriate in different social situations.</p><p>For example, a child may notice that family members usually wait until someone has finished speaking before replying. Through observing others and receiving reminders, the child gradually learns when to speak and when to listen. Social expectations can differ between families, communities and cultures, and difference does not mean that one set of expectations is necessarily superior to another.</p></div>
-<div class="hd-bd-card"><h4>Peers</h4><p><strong>Peers</strong> are people of a similar age or social position. Interactions with peers can give children opportunities to develop communication, cooperation, problem-solving and social understanding. Children can encounter different perspectives, exchange ideas and receive feedback from one another.</p><p>For example, two children building a bridge from wooden blocks might suggest different ways to make it stronger. One widens the base while the other adds a supporting block. By testing and discussing their ideas, both children have an opportunity to learn strategies they might not have considered independently. Peer interactions are not always positive, however: they can also involve conflict, exclusion or pressure, so their developmental value depends on what happens in the interaction.</p></div>
-<div class="hd-bd-card"><h4>Learning opportunities</h4><p>Children's development can also be influenced by the learning opportunities available in their environment. Access to educational resources, guidance and opportunities to practise particular skills can shape what children learn and how those skills develop.</p><p>For example, a child who regularly has opportunities to measure ingredients while cooking with a family member may become more familiar with quantities, measurement and basic mathematical relationships. Another child may develop similar skills through different everyday activities. Differences in learning opportunities do not necessarily indicate differences in underlying ability: children may have different chances to practise a skill because of their family routines, resources or schooling.</p></div>
+<div class="hd-soc-sections">
+<article class="hd-soc-item">
+<figure class="hd-soc-figure">
+<svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hd-soc-care-title hd-soc-care-desc">
+<title id="hd-soc-care-title">A caregiver helps a frustrated child with a shape sorter</title>
+<desc id="hd-soc-care-desc">In a playroom, a young child stands at a low table holding a blue square block above the round hole of a wooden shape sorter, with lowered brows and a frown. A caregiver stands close behind the child, resting one hand gently on the child's shoulder and pointing with the other hand to the square hole in the shape sorter. A speech bubble from the caregiver says: Let's try the square hole.</desc>
+<rect width="360" height="250" rx="14" fill="#fbf8f1"/>
+<rect y="196" width="360" height="54" fill="#eadfce"/>
+<rect y="193" width="360" height="4" fill="#d8c7b0"/>
+<rect x="16" y="16" width="44" height="44" rx="4" fill="#dbeafe" stroke="#b0835a" stroke-width="2.6"/>
+<line x1="38" y1="16" x2="38" y2="60" stroke="#b0835a" stroke-width="2"/>
+<line x1="16" y1="38" x2="60" y2="38" stroke="#b0835a" stroke-width="2"/>
+<circle cx="28" cy="28" r="4.5" fill="#fde68a"/>
+<ellipse cx="180" cy="212" rx="148" ry="15" fill="#e7d7bd" opacity=".7"/>
+<polygon points="246 58 210 86 262 60" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="182" y1="160" x2="182" y2="191" stroke="#334155" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="179" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="198" y1="160" x2="198" y2="191" stroke="#334155" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="201" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="173" y="112" width="34" height="50" rx="10" fill="#0f8b8d" stroke="#1e293b" stroke-opacity=".18" stroke-width="1.4"/>
+<rect x="185.5" y="107" width="9" height="9" rx="3" fill="#b97850"/>
+<circle cx="174.5" cy="122" r="5.8" fill="#0f8b8d"/>
+<circle cx="205.5" cy="122" r="5.8" fill="#0f8b8d"/>
+<circle cx="190" cy="96" r="16.7" fill="#2b2118"/>
+<circle cx="190" cy="79.5" r="7.2" fill="#2b2118"/>
+<path d="M 184 79.5 Q 190 74.5 196 79.5" fill="none" stroke="#fbbf24" stroke-width="2.3" stroke-linecap="round"/>
+<circle cx="190" cy="100" r="14.5" fill="#b97850"/>
+<path d="M 175.5 95 Q 176.5 82.5 190 82.5 Q 203.5 82.5 204.5 95 Q 198.5 90 190 90 Q 181.5 90 175.5 95 Z" fill="#2b2118"/>
+
+<circle cx="182" cy="99" r="1.7" fill="#1f2937"/>
+<circle cx="188" cy="99" r="1.7" fill="#1f2937"/>
+<path d="M 182 104.5 Q 186 107.6 190 104.5" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="126" y1="157.5" x2="126" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="123.6" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<line x1="138" y1="157.5" x2="138" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="140.4" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<rect x="119" y="132.5" width="26" height="27" rx="8" fill="#2563eb" stroke="#1e293b" stroke-opacity=".2" stroke-width="1.2"/>
+<rect x="128.8" y="129" width="6.4" height="7.5" rx="2.4" fill="#f1c9a8"/>
+<circle cx="121" cy="138.5" r="4.8" fill="#2563eb"/>
+<circle cx="143" cy="138.5" r="4.8" fill="#2563eb"/>
+<circle cx="132" cy="120" r="13.1" fill="#6b4a2f"/>
+<circle cx="132" cy="123.5" r="11.5" fill="#f1c9a8"/>
+<path d="M 120.5 120.5 Q 122.5 108.5 132 108.5 Q 141.5 108.5 143.5 120.5 Q 136.5 115 128.5 115.2 Q 124 115.8 120.5 120.5 Z" fill="#6b4a2f"/>
+<circle cx="127.8" cy="123.2" r="1.4" fill="#1f2937"/><circle cx="136.2" cy="123.2" r="1.4" fill="#1f2937"/>
+<path d="M 124.89999999999999 119.60000000000001 L 129.9 121.0 M 134.1 121.0 L 139.1 119.60000000000001" fill="none" stroke="#4a2f1c" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 128.8 129.2 Q 132 126.4 135.2 129.2" fill="none" stroke="#7f1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 176 116 Q 162 112 149 128" fill="none" stroke="#b97850" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="148" cy="128" r="5.2" fill="#b97850" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<rect x="196" y="164" width="140" height="9" rx="4" fill="#c98a4b" stroke="#9a6538" stroke-width="2"/>
+<rect x="202" y="172" width="128" height="24" fill="#b57c46" stroke="#9a6538" stroke-width="1.6"/>
+<rect x="208" y="138" width="58" height="26" rx="4" fill="#e0b06a" stroke="#9a6538" stroke-width="1.8"/>
+<rect x="204" y="126" width="66" height="16" rx="4" fill="#f0c27a" stroke="#9a6538" stroke-width="1.8"/>
+<circle cx="220" cy="134" r="4.6" fill="#7c4a21"/>
+<rect x="233.5" y="129.5" width="9" height="9" rx="1.4" fill="#7c4a21"/>
+<path d="M 256 129 L 251 138.5 L 261 138.5 Z" fill="#7c4a21"/>
+<path d="M 144 136 Q 176 124 204 128" fill="none" stroke="#f1c9a8" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="207" cy="128" r="4.6" fill="#f1c9a8" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<rect x="212" y="121" width="11" height="11" rx="2" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.3" transform="rotate(-8 217.5 126.5)"/>
+<path d="M 204 115 Q 220 114 230 125" fill="none" stroke="#b97850" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="233" cy="128" r="4.8" fill="#b97850" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 236 129 L 239 133" stroke="#8a5a3a" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="240" y="14" width="112" height="46" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="296.0" y="33.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">Let&rsquo;s try the</text>
+<text x="296.0" y="49.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">square hole.</text>
+</svg>
+<figcaption>A caregiver steadies a frustrated child, names a way forward and points to the square hole, showing co-regulation in action.</figcaption>
+</figure>
+<div class="hd-soc-text">
+<h3>Caregiving and relationships</h3>
+<p>Relationships with caregivers can influence children&rsquo;s emotional, social and cognitive development. Through everyday interactions, caregivers can help children learn to manage difficult emotions, solve problems and respond to unfamiliar situations.</p>
+<p class="hd-soc-example"><strong>Example.</strong> When a young child becomes frustrated because a toy will not work, a caregiver might help the child calm down and consider another way to use it. This process, in which another person helps the child manage their emotions, is known as <strong>co-regulation</strong>.</p>
+<p>With repeated support and practice, the child may gradually learn to manage similar feelings independently.</p>
+</div>
+</article>
+<article class="hd-soc-item is-reversed">
+<figure class="hd-soc-figure">
+<svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hd-soc-lang-title hd-soc-lang-desc">
+<title id="hd-soc-lang-title">A parent guides a child through packing a schoolbag</title>
+<desc id="hd-soc-lang-desc">In a room with a wall timetable, a parent points towards the timetable and explains three steps in a speech bubble: Timetable, then books, then the pencil case. A child stands at a desk placing a blue book into an open backpack, with a pencil case beside it. A thought bubble above the child repeats the same three steps as small pictures, showing the child using the plan independently.</desc>
+<rect width="360" height="250" rx="14" fill="#fbf8f1"/>
+<rect y="196" width="360" height="54" fill="#eadfce"/>
+<rect y="193" width="360" height="4" fill="#d8c7b0"/>
+<rect x="16" y="16" width="44" height="44" rx="4" fill="#dbeafe" stroke="#b0835a" stroke-width="2.6"/>
+<line x1="38" y1="16" x2="38" y2="60" stroke="#b0835a" stroke-width="2"/>
+<line x1="16" y1="38" x2="60" y2="38" stroke="#b0835a" stroke-width="2"/>
+<circle cx="28" cy="28" r="4.5" fill="#fde68a"/>
+<ellipse cx="180" cy="212" rx="148" ry="15" fill="#e7d7bd" opacity=".7"/>
+<rect x="18" y="18" width="58" height="56" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+<rect x="18" y="18" width="58" height="14" rx="4" fill="#2563eb"/>
+<text x="47" y="28.5" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#ffffff">Tuesday</text>
+<line x1="36" y1="32" x2="36" y2="74" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="54" y1="32" x2="54" y2="74" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="18" y1="46" x2="76" y2="46" stroke="#cbd5e1" stroke-width="1.2"/>
+<line x1="18" y1="60" x2="76" y2="60" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="38" y="48" width="16" height="11" rx="1.5" fill="#fde68a"/>
+<polygon points="132 58 86 86 146 64" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="64" y1="170" x2="64" y2="191" stroke="#475569" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="61" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="80" y1="170" x2="80" y2="191" stroke="#475569" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="83" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="55" y="122" width="34" height="50" rx="10" fill="#4b6fa8" stroke="#1e293b" stroke-opacity=".18" stroke-width="1.4"/>
+<rect x="67.5" y="117" width="9" height="9" rx="3" fill="#e6b08a"/>
+<circle cx="56.5" cy="132" r="5.8" fill="#4b6fa8"/>
+<circle cx="87.5" cy="132" r="5.8" fill="#4b6fa8"/>
+<circle cx="72" cy="105" r="16.3" fill="#4a2f1c"/>
+<path d="M 58.5 102 Q 54.5 107 58.5 112 Z" fill="#4a2f1c"/>
+<path d="M 85.5 102 Q 89.5 107 85.5 112 Z" fill="#4a2f1c"/>
+<circle cx="72" cy="110" r="14.5" fill="#e6b08a"/>
+<path d="M 57.5 106 Q 59.5 92.5 72 92.5 Q 84.5 92.5 86.5 106 Q 77 99 69 100 Q 63 101 57.5 106 Z" fill="#4a2f1c"/>
+
+<circle cx="64" cy="109" r="1.7" fill="#1f2937"/>
+<circle cx="70" cy="109" r="1.7" fill="#1f2937"/>
+<path d="M 64 114.5 Q 68 117.6 72 114.5" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 86 131 Q 96 100 84 78" fill="none" stroke="#e6b08a" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="84" cy="77" r="4.8" fill="#e6b08a" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 58 130 Q 52 148 55 164" fill="none" stroke="#e6b08a" stroke-width="7.2" stroke-linecap="round"/>
+<line x1="238" y1="165.5" x2="238" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="235.6" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<line x1="250" y1="165.5" x2="250" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="252.4" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<rect x="231" y="140.5" width="26" height="27" rx="8" fill="#f59e0b" stroke="#1e293b" stroke-opacity=".2" stroke-width="1.2"/>
+<rect x="240.8" y="137" width="6.4" height="7.5" rx="2.4" fill="#b97850"/>
+<circle cx="233" cy="146.5" r="4.8" fill="#f59e0b"/>
+<circle cx="255" cy="146.5" r="4.8" fill="#f59e0b"/>
+<circle cx="244" cy="128.5" r="13.3" fill="#2b2118"/>
+<ellipse cx="260.1" cy="132" rx="5.6" ry="8.6" fill="#2b2118" transform="rotate(12 260.1 132)"/>
+<circle cx="258.1" cy="125.2" r="2.7" fill="#facc15"/>
+<circle cx="244" cy="131.5" r="11.5" fill="#b97850"/>
+<path d="M 232.5 128.5 Q 234.5 116.5 244 116.5 Q 253.5 116.5 255.5 128.5 Q 248.5 123 240.5 123.2 Q 236 123.8 232.5 128.5 Z" fill="#2b2118"/>
+<circle cx="237.8" cy="131.2" r="1.4" fill="#1f2937"/><circle cx="242.6" cy="131.2" r="1.4" fill="#1f2937"/>
+<path d="M 237.0 135.6 Q 240.4 138.4 243.8 135.6" fill="none" stroke="#7f1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="196" y="164" width="150" height="9" rx="4" fill="#c98a4b" stroke="#9a6538" stroke-width="2"/>
+<rect x="202" y="172" width="144" height="24" fill="#b57c46" stroke="#9a6538" stroke-width="1.6"/>
+<rect x="286" y="124" width="50" height="40" rx="7" fill="#0f766e" stroke="#134e4a" stroke-width="1.8"/>
+<rect x="292" y="140" width="38" height="19" rx="5" fill="#14918a" stroke="#134e4a" stroke-width="1.3"/>
+<path d="M 288 130 Q 280 136 283 152" fill="none" stroke="#134e4a" stroke-width="4.4" stroke-linecap="round"/>
+<path d="M 334 130 Q 341 136 338 150" fill="none" stroke="#134e4a" stroke-width="4.4" stroke-linecap="round"/>
+<rect x="212" y="150" width="40" height="14" rx="5" fill="#ef4444" stroke="#991b1b" stroke-width="1.4"/>
+<line x1="217" y1="157" x2="247" y2="157" stroke="#fecaca" stroke-width="1.4" stroke-dasharray="3 2"/>
+<path d="M 256 147 Q 274 139 290 130" fill="none" stroke="#b97850" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="291" cy="129" r="4.6" fill="#b97850" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<rect x="291" y="107" width="22" height="28" rx="2.5" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.4" transform="rotate(14 302 121)"/>
+<path d="M 232 148 Q 220 150 208 154" fill="none" stroke="#b97850" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="207" cy="154" r="4.6" fill="#b97850" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<rect x="120" y="12" width="158" height="50" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="199.0" y="33.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">Timetable, then books,</text>
+<text x="199.0" y="49.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">then the pencil case.</text>
+<polygon points="262 72 270 110 287 74" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="240" y="72" width="108" height="40" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="249" y="82" width="18" height="20" rx="2" fill="#ffffff" stroke="#64748b" stroke-width="1.3"/>
+<line x1="258" y1="82" x2="258" y2="102" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="249" y1="89" x2="267" y2="89" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="249" y1="95" x2="267" y2="95" stroke="#cbd5e1" stroke-width="1"/>
+<path d="M 273 92 H 284 M 281 88 L 285 92 L 281 96" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="292" y="82" width="16" height="20" rx="2" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.2"/>
+<line x1="298" y1="82" x2="298" y2="102" stroke="#bfdbfe" stroke-width="1"/>
+<path d="M 312 92 H 318 M 316 88 L 320 92 L 316 96" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" transform="translate(0 -0.5)"/>
+<rect x="324" y="86" width="18" height="12" rx="4" fill="#ef4444" stroke="#991b1b" stroke-width="1.2"/>
+<line x1="327" y1="92" x2="339" y2="92" stroke="#fecaca" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+</svg>
+<figcaption>A parent points to the timetable and gives a spoken three-step plan; the child&rsquo;s thought bubble shows the same steps being repeated while packing the bag.</figcaption>
+</figure>
+<div class="hd-soc-text">
+<h3>Language and communication</h3>
+<p>Language gives children a way to understand information, organise their thoughts and communicate with others. Through conversations and guidance, children can learn strategies that they may eventually use independently.</p>
+<p class="hd-soc-example"><strong>Example.</strong> A parent might help a child pack their schoolbag by explaining a sequence: first check tomorrow&rsquo;s timetable, then pack the necessary books, and finally check the pencil case.</p>
+<p>Over time, the child may begin repeating these instructions to themselves and eventually complete the task without being reminded. This is consistent with Vygotsky&rsquo;s explanation that language can guide thinking: children first hear spoken strategies from others and may later use language to direct their own actions.</p>
+</div>
+</article>
+<article class="hd-soc-item">
+<figure class="hd-soc-figure">
+<svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hd-soc-norm-title hd-soc-norm-desc">
+<title id="hd-soc-norm-title">A family conversation: a child waits for a turn to speak</title>
+<desc id="hd-soc-norm-desc">A family sits around a dining table. The mother is speaking, shown with a speech bubble asking And then what happened? The father listens with his hands on the table. Between them, the child looks towards the mother with a calm, closed mouth and raises one hand, waiting for a turn to speak before replying.</desc>
+<rect width="360" height="250" rx="14" fill="#fbf8f1"/>
+<rect y="196" width="360" height="54" fill="#eadfce"/>
+<rect y="193" width="360" height="4" fill="#d8c7b0"/>
+<rect x="16" y="16" width="44" height="44" rx="4" fill="#dbeafe" stroke="#b0835a" stroke-width="2.6"/>
+<line x1="38" y1="16" x2="38" y2="60" stroke="#b0835a" stroke-width="2"/>
+<line x1="16" y1="38" x2="60" y2="38" stroke="#b0835a" stroke-width="2"/>
+<circle cx="28" cy="28" r="4.5" fill="#fde68a"/>
+<ellipse cx="180" cy="212" rx="148" ry="15" fill="#e7d7bd" opacity=".7"/>
+<polygon points="64 58 84 86 96 62" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="84" y1="164" x2="84" y2="191" stroke="#475569" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="81" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="100" y1="164" x2="100" y2="191" stroke="#475569" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="103" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="75" y="116" width="34" height="50" rx="10" fill="#8b5cf6" stroke="#1e293b" stroke-opacity=".18" stroke-width="1.4"/>
+<rect x="87.5" y="111" width="9" height="9" rx="3" fill="#e6b08a"/>
+<circle cx="76.5" cy="126" r="5.8" fill="#8b5cf6"/>
+<circle cx="107.5" cy="126" r="5.8" fill="#8b5cf6"/>
+<circle cx="92" cy="100" r="16.7" fill="#7c4a2d"/>
+<circle cx="92" cy="83.5" r="7.2" fill="#7c4a2d"/>
+<path d="M 86 83.5 Q 92 78.5 98 83.5" fill="none" stroke="#fbbf24" stroke-width="2.3" stroke-linecap="round"/>
+<circle cx="92" cy="104" r="14.5" fill="#e6b08a"/>
+<path d="M 77.5 99 Q 78.5 86.5 92 86.5 Q 105.5 86.5 106.5 99 Q 100.5 94 92 94 Q 83.5 94 77.5 99 Z" fill="#7c4a2d"/>
+
+<circle cx="94" cy="103" r="1.7" fill="#1f2937"/>
+<circle cx="100" cy="103" r="1.7" fill="#1f2937"/>
+<path d="M 92 108.5 Q 96 111.6 100 108.5" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="268" y1="162" x2="268" y2="191" stroke="#334155" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="265" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="284" y1="162" x2="284" y2="191" stroke="#334155" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="287" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="259" y="114" width="34" height="50" rx="10" fill="#4b6fa8" stroke="#1e293b" stroke-opacity=".18" stroke-width="1.4"/>
+<rect x="271.5" y="109" width="9" height="9" rx="3" fill="#b97850"/>
+<circle cx="260.5" cy="124" r="5.8" fill="#4b6fa8"/>
+<circle cx="291.5" cy="124" r="5.8" fill="#4b6fa8"/>
+<circle cx="276" cy="97" r="16.3" fill="#1f2937"/>
+<path d="M 262.5 94 Q 258.5 99 262.5 104 Z" fill="#1f2937"/>
+<path d="M 289.5 94 Q 293.5 99 289.5 104 Z" fill="#1f2937"/>
+<circle cx="276" cy="102" r="14.5" fill="#b97850"/>
+<path d="M 261.5 98 Q 263.5 84.5 276 84.5 Q 288.5 84.5 290.5 98 Q 281 91 273 92 Q 267 93 261.5 98 Z" fill="#1f2937"/>
+
+<circle cx="268" cy="101" r="1.7" fill="#1f2937"/>
+<circle cx="274" cy="101" r="1.7" fill="#1f2937"/>
+<path d="M 268 106.5 Q 272 109.6 276 106.5" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="174" y1="163.5" x2="174" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="171.6" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<line x1="186" y1="163.5" x2="186" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="188.4" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<rect x="167" y="138.5" width="26" height="27" rx="8" fill="#f59e0b" stroke="#1e293b" stroke-opacity=".2" stroke-width="1.2"/>
+<rect x="176.8" y="135" width="6.4" height="7.5" rx="2.4" fill="#f1c9a8"/>
+<circle cx="169" cy="144.5" r="4.8" fill="#f59e0b"/>
+<circle cx="191" cy="144.5" r="4.8" fill="#f59e0b"/>
+<circle cx="180" cy="126.5" r="13.3" fill="#b45309"/>
+<ellipse cx="196.1" cy="130" rx="5.6" ry="8.6" fill="#b45309" transform="rotate(12 196.1 130)"/>
+<circle cx="194.1" cy="123.2" r="2.7" fill="#facc15"/>
+<circle cx="180" cy="129.5" r="11.5" fill="#f1c9a8"/>
+<path d="M 168.5 126.5 Q 170.5 114.5 180 114.5 Q 189.5 114.5 191.5 126.5 Q 184.5 121 176.5 121.2 Q 172 121.8 168.5 126.5 Z" fill="#b45309"/>
+<circle cx="173.8" cy="129.2" r="1.4" fill="#1f2937"/><circle cx="178.6" cy="129.2" r="1.4" fill="#1f2937"/>
+<path d="M 173.6 134.3 H 179.20000000000002" fill="none" stroke="#7f1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 80 130 Q 84 146 96 158" fill="none" stroke="#e6b08a" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="97" cy="157" r="4.8" fill="#e6b08a" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 104 130 Q 110 146 122 158" fill="none" stroke="#e6b08a" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="123" cy="157" r="4.8" fill="#e6b08a" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 264 128 Q 260 144 252 158" fill="none" stroke="#b97850" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="251" cy="157" r="4.8" fill="#b97850" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 288 128 Q 292 144 296 158" fill="none" stroke="#b97850" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="297" cy="157" r="4.8" fill="#b97850" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<rect x="28" y="160" width="304" height="9" rx="4" fill="#c98a4b" stroke="#9a6538" stroke-width="2"/>
+<rect x="34" y="168" width="292" height="28" fill="#b57c46" stroke="#9a6538" stroke-width="1.6"/>
+<ellipse cx="180" cy="157" rx="38" ry="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+<ellipse cx="180" cy="155" rx="27" ry="5" fill="#dbeafe" stroke="#94a3b8" stroke-width="1"/>
+<rect x="74" y="148" width="16" height="15" rx="3" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M 90 152 q 6 1 0 7" fill="none" stroke="#64748b" stroke-width="1.6"/>
+<rect x="296" y="148" width="16" height="15" rx="3" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M 296 152 q -6 1 0 7" fill="none" stroke="#64748b" stroke-width="1.6"/>
+<rect x="114" y="148" width="16" height="15" rx="3" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M 130 152 q 6 1 0 7" fill="none" stroke="#64748b" stroke-width="1.6"/>
+<path d="M 170 146 Q 190 140 204 124" fill="none" stroke="#f1c9a8" stroke-width="5.4" stroke-linecap="round"/>
+<circle cx="205" cy="119" r="4.8" fill="#f1c9a8" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 168 146 Q 152 148 138 154" fill="none" stroke="#f1c9a8" stroke-width="5.4" stroke-linecap="round"/>
+<circle cx="137" cy="154" r="4.6" fill="#f1c9a8" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<rect x="14" y="12" width="126" height="50" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="77.0" y="33.4" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#4c1d95">And then what</text>
+<text x="77.0" y="49.4" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#4c1d95">happened?</text>
+</svg>
+<figcaption>A family talks together at the table: the mother speaks, the father listens, and the child waits with a raised hand before taking a turn.</figcaption>
+</figure>
+<div class="hd-soc-text">
+<h3>Social norms and expectations</h3>
+<p><strong>Social norms</strong> are shared expectations about how people should behave. Children encounter these expectations through interactions with family members, teachers, friends and other members of their community. Through observation, guidance and practice, they learn which behaviours are considered appropriate in different social situations.</p>
+<p class="hd-soc-example"><strong>Example.</strong> A child may notice that family members usually wait until someone has finished speaking before replying. Through observing others and receiving reminders, the child gradually learns when to speak and when to listen.</p>
+<p>Social expectations can differ between families, communities and cultures, and difference does not mean that one set of expectations is necessarily superior to another.</p>
+</div>
+</article>
+<article class="hd-soc-item is-reversed">
+<figure class="hd-soc-figure">
+<svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hd-soc-peer-title hd-soc-peer-desc">
+<title id="hd-soc-peer-title">Two children test different ways to strengthen a block bridge</title>
+<desc id="hd-soc-peer-desc">On a playroom floor, two children stand on either side of a bridge built from wooden blocks. The bridge has two block towers and a long wooden plank across the top. The child on the left points to extra blocks placed beside the left tower to widen its base, and a speech bubble reads Let's make the base wider. The child on the right places a red block under the middle of the plank as a supporting pillar, and a speech bubble reads Add a support in the middle?</desc>
+<rect width="360" height="250" rx="14" fill="#fbf8f1"/>
+<rect y="196" width="360" height="54" fill="#eadfce"/>
+<rect y="193" width="360" height="4" fill="#d8c7b0"/>
+<rect x="16" y="16" width="44" height="44" rx="4" fill="#dbeafe" stroke="#b0835a" stroke-width="2.6"/>
+<line x1="38" y1="16" x2="38" y2="60" stroke="#b0835a" stroke-width="2"/>
+<line x1="16" y1="38" x2="60" y2="38" stroke="#b0835a" stroke-width="2"/>
+<circle cx="28" cy="28" r="4.5" fill="#fde68a"/>
+<ellipse cx="180" cy="212" rx="148" ry="15" fill="#e7d7bd" opacity=".7"/>
+<polygon points="60 58 82 94 98 62" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="262 58 268 96 282 62" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="82" y1="153.5" x2="82" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="79.6" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<line x1="94" y1="153.5" x2="94" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="96.4" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<rect x="75" y="128.5" width="26" height="27" rx="8" fill="#f59e0b" stroke="#1e293b" stroke-opacity=".2" stroke-width="1.2"/>
+<rect x="84.8" y="125" width="6.4" height="7.5" rx="2.4" fill="#9a623f"/>
+<circle cx="77" cy="134.5" r="4.8" fill="#f59e0b"/>
+<circle cx="99" cy="134.5" r="4.8" fill="#f59e0b"/>
+<circle cx="88" cy="116.5" r="13.3" fill="#1f2937"/>
+<ellipse cx="104.1" cy="120" rx="5.6" ry="8.6" fill="#1f2937" transform="rotate(12 104.1 120)"/>
+<circle cx="102.1" cy="113.2" r="2.7" fill="#facc15"/>
+<circle cx="88" cy="119.5" r="11.5" fill="#9a623f"/>
+<path d="M 76.5 116.5 Q 78.5 104.5 88 104.5 Q 97.5 104.5 99.5 116.5 Q 92.5 111 84.5 111.2 Q 80 111.8 76.5 116.5 Z" fill="#1f2937"/>
+<circle cx="89.4" cy="119.2" r="1.4" fill="#1f2937"/><circle cx="94.2" cy="119.2" r="1.4" fill="#1f2937"/>
+<path d="M 88.19999999999999 123.6 Q 91.6 126.4 95.0 123.6" fill="none" stroke="#7f1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="270" y1="153.5" x2="270" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="267.6" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<line x1="282" y1="153.5" x2="282" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="284.4" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<rect x="263" y="128.5" width="26" height="27" rx="8" fill="#2563eb" stroke="#1e293b" stroke-opacity=".2" stroke-width="1.2"/>
+<rect x="272.8" y="125" width="6.4" height="7.5" rx="2.4" fill="#f1c9a8"/>
+<circle cx="265" cy="134.5" r="4.8" fill="#2563eb"/>
+<circle cx="287" cy="134.5" r="4.8" fill="#2563eb"/>
+<circle cx="276" cy="116" r="13.1" fill="#b45309"/>
+<circle cx="276" cy="119.5" r="11.5" fill="#f1c9a8"/>
+<path d="M 264.5 116.5 Q 266.5 104.5 276 104.5 Q 285.5 104.5 287.5 116.5 Q 280.5 111 272.5 111.2 Q 268 111.8 264.5 116.5 Z" fill="#b45309"/>
+<circle cx="269.8" cy="119.2" r="1.4" fill="#1f2937"/><circle cx="274.6" cy="119.2" r="1.4" fill="#1f2937"/>
+<path d="M 269.0 123.6 Q 272.4 126.4 275.79999999999995 123.6" fill="none" stroke="#7f1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="146" y="179" width="20" height="17" rx="3" fill="#e0b06a" stroke="#9a6538" stroke-width="1.5"/><line x1="150" y1="183" x2="161" y2="183" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/><rect x="146" y="162" width="20" height="17" rx="3" fill="#e0b06a" stroke="#9a6538" stroke-width="1.5"/><line x1="150" y1="166" x2="161" y2="166" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/><rect x="146" y="145" width="20" height="17" rx="3" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="206" y="179" width="20" height="17" rx="3" fill="#e0b06a" stroke="#9a6538" stroke-width="1.5"/><line x1="210" y1="183" x2="221" y2="183" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/><rect x="206" y="162" width="20" height="17" rx="3" fill="#e0b06a" stroke="#9a6538" stroke-width="1.5"/><line x1="210" y1="166" x2="221" y2="166" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/><rect x="206" y="145" width="20" height="17" rx="3" fill="#3b82f6" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="132" y="134" width="108" height="11" rx="3" fill="#d9a55b" stroke="#9a6538" stroke-width="1.8"/>
+<rect x="126" y="179" width="20" height="17" rx="3" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+<rect x="108" y="179" width="20" height="17" rx="3" fill="#10b981" stroke="#047857" stroke-width="1.5"/>
+<line x1="112" y1="183" x2="123" y2="183" stroke="#ffffff" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="174" y="179" width="20" height="17" rx="3" fill="#ef8f6a" stroke="#9a3f24" stroke-width="1.5"/>
+<rect x="174" y="162" width="20" height="17" rx="3" fill="#f4a98a" stroke="#9a3f24" stroke-width="1.5"/>
+<rect x="174" y="146" width="20" height="16" rx="3" fill="#ef8f6a" stroke="#9a3f24" stroke-width="1.5"/>
+<path d="M 100 134 Q 108 152 120 172" fill="none" stroke="#9a623f" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="122" cy="175" r="4.8" fill="#9a623f" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 264 134 Q 236 146 204 158" fill="none" stroke="#f1c9a8" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="197" cy="157" r="4.8" fill="#f1c9a8" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 76 136 Q 66 150 68 168" fill="none" stroke="#9a623f" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="68" cy="169" r="4.6" fill="#9a623f" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 288 136 Q 298 150 296 168" fill="none" stroke="#f1c9a8" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="296" cy="169" r="4.6" fill="#f1c9a8" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<rect x="6" y="12" width="122" height="50" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="67.0" y="33.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#92400e">Let&rsquo;s make the</text>
+<text x="67.0" y="49.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#92400e">base wider.</text>
+<rect x="222" y="12" width="132" height="50" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="288.0" y="33.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#1e40af">Add a support</text>
+<text x="288.0" y="49.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#1e40af">in the middle?</text>
+</svg>
+<figcaption>Two children test different suggestions for strengthening a block bridge: one widens the base, while the other adds a supporting block beneath the middle.</figcaption>
+</figure>
+<div class="hd-soc-text">
+<h3>Peers</h3>
+<p><strong>Peers</strong> are people of a similar age or social position. Interactions with peers can give children opportunities to develop communication, cooperation, problem-solving and social understanding. Children can encounter different perspectives, exchange ideas and receive feedback from one another.</p>
+<p class="hd-soc-example"><strong>Example.</strong> Two children building a bridge from wooden blocks might suggest different ways to make it stronger. One widens the base while the other adds a supporting block. By testing and discussing their ideas, both children have an opportunity to learn strategies they might not have considered independently.</p>
+<p>Peer interactions are not always positive, however: they can also involve conflict, exclusion or pressure, so their developmental value depends on what happens in the interaction.</p>
+</div>
+</article>
+<article class="hd-soc-item">
+<figure class="hd-soc-figure">
+<svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hd-soc-learn-title hd-soc-learn-desc">
+<title id="hd-soc-learn-title">A child measures liquid while cooking with a family member</title>
+<desc id="hd-soc-learn-desc">In a kitchen, a child and a family member stand behind a counter. The child holds a tilted clear measuring jug marked with red measurement lines and the label 200 ml, pouring a pale stream into a mixing bowl. The family member points to a recipe card that shows a jug icon and the amount 200 ml. A kitchen scale sits on the counter to the left and a set of measuring spoons to the right. A speech bubble from the family member asks: What does the jug say?</desc>
+<rect width="360" height="250" rx="14" fill="#fbf8f1"/>
+<rect y="196" width="360" height="54" fill="#eadfce"/>
+<rect y="193" width="360" height="4" fill="#d8c7b0"/>
+<rect x="16" y="16" width="44" height="44" rx="4" fill="#dbeafe" stroke="#b0835a" stroke-width="2.6"/>
+<line x1="38" y1="16" x2="38" y2="60" stroke="#b0835a" stroke-width="2"/>
+<line x1="16" y1="38" x2="60" y2="38" stroke="#b0835a" stroke-width="2"/>
+<circle cx="28" cy="28" r="4.5" fill="#fde68a"/>
+<rect x="22" y="16" width="44" height="44" rx="4" fill="#dbeafe" stroke="#b0835a" stroke-width="2.6"/>
+<line x1="44" y1="16" x2="44" y2="60" stroke="#b0835a" stroke-width="2"/>
+<line x1="22" y1="38" x2="66" y2="38" stroke="#b0835a" stroke-width="2"/>
+<polygon points="252 58 258 84 274 62" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="98" y1="153.5" x2="98" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="95.6" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<line x1="110" y1="153.5" x2="110" y2="191" stroke="#3b5b7a" stroke-width="6.6" stroke-linecap="round"/>
+<ellipse cx="112.4" cy="193" rx="6.8" ry="3.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+<rect x="91" y="128.5" width="26" height="27" rx="8" fill="#f59e0b" stroke="#1e293b" stroke-opacity=".2" stroke-width="1.2"/>
+<rect x="100.8" y="125" width="6.4" height="7.5" rx="2.4" fill="#b97850"/>
+<circle cx="93" cy="134.5" r="4.8" fill="#f59e0b"/>
+<circle cx="115" cy="134.5" r="4.8" fill="#f59e0b"/>
+<circle cx="104" cy="116.5" r="13.3" fill="#2b2118"/>
+<circle cx="104" cy="101.9" r="6.2" fill="#2b2118"/>
+<path d="M 99 101.9 Q 104 97.5 109 101.9" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="104" cy="119.5" r="11.5" fill="#b97850"/>
+<path d="M 92.5 116.5 Q 94.5 104.5 104 104.5 Q 113.5 104.5 115.5 116.5 Q 108.5 111 100.5 111.2 Q 96 111.8 92.5 116.5 Z" fill="#2b2118"/>
+<circle cx="105.4" cy="119.2" r="1.4" fill="#1f2937"/><circle cx="110.2" cy="119.2" r="1.4" fill="#1f2937"/>
+<path d="M 104.19999999999999 123.6 Q 107.6 126.4 111.0 123.6" fill="none" stroke="#7f1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="254" y1="156" x2="254" y2="191" stroke="#334155" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="251" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="270" y1="156" x2="270" y2="191" stroke="#334155" stroke-width="9.5" stroke-linecap="round"/>
+<ellipse cx="273" cy="193" rx="8.5" ry="4.6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="245" y="108" width="34" height="50" rx="10" fill="#0f8b8d" stroke="#1e293b" stroke-opacity=".18" stroke-width="1.4"/>
+<rect x="257.5" y="103" width="9" height="9" rx="3" fill="#e6b08a"/>
+<circle cx="246.5" cy="118" r="5.8" fill="#0f8b8d"/>
+<circle cx="277.5" cy="118" r="5.8" fill="#0f8b8d"/>
+<circle cx="262" cy="91" r="16.3" fill="#4a2f1c"/>
+<path d="M 248.5 88 Q 244.5 93 248.5 98 Z" fill="#4a2f1c"/>
+<path d="M 275.5 88 Q 279.5 93 275.5 98 Z" fill="#4a2f1c"/>
+<circle cx="262" cy="96" r="14.5" fill="#e6b08a"/>
+<path d="M 247.5 92 Q 249.5 78.5 262 78.5 Q 274.5 78.5 276.5 92 Q 267 85 259 86 Q 253 87 247.5 92 Z" fill="#4a2f1c"/>
+
+<circle cx="254" cy="95" r="1.7" fill="#1f2937"/>
+<circle cx="260" cy="95" r="1.7" fill="#1f2937"/>
+<path d="M 254 100.5 Q 258 103.6 262 100.5" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 94 132 Q 108 122 122 124" fill="none" stroke="#b97850" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="124" cy="125" r="4.6" fill="#b97850" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 250 112 Q 236 118 214 130" fill="none" stroke="#e6b08a" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="211" cy="131" r="4.8" fill="#e6b08a" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 274 112 Q 280 132 282 150" fill="none" stroke="#e6b08a" stroke-width="7.2" stroke-linecap="round"/>
+<circle cx="282" cy="151" r="4.8" fill="#e6b08a" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<rect x="20" y="158" width="320" height="10" rx="4" fill="#c98a4b" stroke="#9a6538" stroke-width="2"/>
+<rect x="24" y="168" width="312" height="28" fill="#b57c46" stroke="#9a6538" stroke-width="1.6"/>
+<rect x="34" y="138" width="50" height="20" rx="4" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6"/>
+<rect x="42" y="142" width="34" height="8" rx="2" fill="#334155"/>
+<text x="59" y="148.3" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="6.5" font-weight="700" fill="#93c5fd">0 g</text>
+<rect x="46" y="133" width="26" height="5" rx="2" fill="#94a3b8"/>
+<g transform="translate(134 126) rotate(-32)">
+<path d="M -20 -15 L 18 -15 L 18 16 Q 18 20 14 20 L -10 20 Q -14 20 -14 16 L -14 -7 Z" fill="#e0f2fe" stroke="#475569" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 18 -8 Q 30 -6 28 5 Q 27 12 18 12" fill="none" stroke="#475569" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M -14 -7 L -24 -10 L -14 -1 Z" fill="#e0f2fe" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="-8" y1="-4" x2="2" y2="-4" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="-8" y1="3" x2="6" y2="3" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="-8" y1="10" x2="2" y2="10" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="11" y1="-10" x2="11" y2="15" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="7" y1="-4" x2="15" y2="-4" stroke="#dc2626" stroke-width="1.4"/>
+<line x1="7" y1="3" x2="15" y2="3" stroke="#dc2626" stroke-width="1.4"/>
+<text x="-1" y="-7" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="6.4" font-weight="700" fill="#b91c1c">200 ml</text>
+</g>
+<path d="M 114 134 Q 134 127 150 119" fill="none" stroke="#b97850" stroke-width="5.6" stroke-linecap="round"/>
+<circle cx="155" cy="117" r="4.6" fill="#b97850" stroke="#8a5a3a" stroke-opacity=".35" stroke-width="1"/>
+<path d="M 152 134 Q 158 140 164 143" fill="none" stroke="#fde68a" stroke-width="4.6" stroke-linecap="round"/>
+<path d="M 150 152 Q 150 168 172 168 Q 194 168 194 152 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.8"/>
+<ellipse cx="172" cy="152" rx="22" ry="6" fill="#fde68a" stroke="#d97706" stroke-width="1.6"/>
+<ellipse cx="172" cy="152" rx="15" ry="3.6" fill="#fbbf24" opacity=".8"/>
+<rect x="222" y="106" width="44" height="52" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+<rect x="228" y="112" width="14" height="16" rx="2" fill="#e0f2fe" stroke="#475569" stroke-width="1.3"/>
+<line x1="238" y1="118" x2="242" y2="118" stroke="#475569" stroke-width="1.4"/>
+<line x1="238" y1="122" x2="242" y2="122" stroke="#475569" stroke-width="1.4"/>
+<text x="250" y="126" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="7" font-weight="700" fill="#0f4c5c">200</text>
+<text x="250" y="134" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="6.4" font-weight="700" fill="#0f4c5c">ml</text>
+<line x1="228" y1="138" x2="260" y2="138" stroke="#cbd5e1" stroke-width="1.4"/>
+<line x1="228" y1="145" x2="252" y2="145" stroke="#cbd5e1" stroke-width="1.4"/>
+<rect x="296" y="150" width="26" height="8" rx="4" fill="#ef4444" stroke="#991b1b" stroke-width="1.3" transform="rotate(-18 309 154)"/>
+<rect x="306" y="146" width="22" height="8" rx="4" fill="#10b981" stroke="#047857" stroke-width="1.3" transform="rotate(-8 317 150)"/>
+<rect x="300" y="141" width="24" height="8" rx="4" fill="#f59e0b" stroke="#b45309" stroke-width="1.3" transform="rotate(6 312 145)"/>
+<line x1="326" y1="146" x2="340" y2="140" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+<rect x="232" y="12" width="120" height="46" rx="14" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+<text x="292.0" y="31.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">What does the jug</text>
+<text x="292.0" y="47.2" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#0f4c5c">say?</text>
+</svg>
+<figcaption>A child pours from a measuring jug marked 200 ml while a family member points to the recipe, beside a kitchen scale and measuring spoons.</figcaption>
+</figure>
+<div class="hd-soc-text">
+<h3>Learning opportunities</h3>
+<p>Children&rsquo;s development can also be influenced by the learning opportunities available in their environment. Access to educational resources, guidance and opportunities to practise particular skills can shape what children learn and how those skills develop.</p>
+<p class="hd-soc-example"><strong>Example.</strong> A child who regularly has opportunities to measure ingredients while cooking with a family member may become more familiar with quantities, measurement and basic mathematical relationships. Another child may develop similar skills through different everyday activities.</p>
+<p>Differences in learning opportunities do not necessarily indicate differences in underlying ability: children may have different chances to practise a skill because of their family routines, resources or schooling.</p>
+</div>
+</article>
 </div>
 <h3 class="hd-bd-sub">Research: Rogoff and colleagues (1993)</h3><p class="hd-bd-lead">Rogoff and colleagues studied how caregivers and toddlers learned together through shared activities. They visited 14 families in each of four communities: a Mayan community in Guatemala, a middle-class urban community in the United States, a tribal village in India and a middle-class urban neighbourhood in Turkey. The toddlers were 12–24 months old, making 56 families in total.</p><p class="hd-bd-lead">During home visits, researchers interviewed caregivers about child-rearing. They videotaped caregivers helping toddlers explore unfamiliar objects and put on clothes at the researchers’ request. They also recorded toddlers exploring unfamiliar objects while adults were busy with other activities. The team described the interactions, coded what caregivers and toddlers did, and compared patterns across families and communities. For attention, they noted whether a person kept track of more than one ongoing event at once, switched attention back and forth, or seemed unaware of another event.</p><p class="hd-bd-lead">The researchers found shared ways caregivers and toddlers guided one another, as well as differences between the communities. They reported that toddlers’ attention to several events happening around them was more apparent in the Mayan and Indian communities, where young children were less separated from adults’ activities. This supports studying learning through watching and joining in as well as through direct teaching. It is a pattern in these communities, not a judgement about every child or anyone’s general ability.</p><p class="hd-bd-lead">The study gave a detailed comparison of a small number of families, but 14 families cannot represent every person in a community or country. Families were observed rather than assigned to different ways of raising children, so the study cannot show that culture alone caused the differences. Visits and requested tasks also showed only part of family life.</p><div class="reveal"><button class="reveal-question" type="button" aria-expanded="false" aria-controls="hd-slide-34-answer-1" style="width:100%;border:0;background:transparent;padding:0;margin:0;font:inherit;text-align:left;color:var(--text);cursor:pointer">Apply Your Understanding: Why would these observations not show that one community’s children are generally more capable?</button><div class="reveal-answer" id="hd-slide-34-answer-1"><div>The researchers observed how toddlers and caregivers shared activities and handled attention in particular settings; they did not measure general intelligence. The differences may reflect how children take part in community activities, but the observational design cannot isolate culture as the cause. The findings describe patterns in the families studied, not every child in those communities.</div></div></div>
 <h3 class="hd-bd-sub">Language access and deaf children</h3><p class="hd-bd-lead">Hypothetical example: one deaf child has early, consistent access to a language they can fully see and use, such as a natural sign language, and develops language skills similar to many children their age. Another has little early access to any language they can fully use and later has language delays. The example asks how access may contribute to development; deafness itself does not mean lower intellectual ability. Timing, access and individual experience all matter.</p><div class="reveal"><button class="reveal-question" type="button" aria-expanded="false" aria-controls="hd-slide-34-answer-2" style="width:100%;border:0;background:transparent;padding:0;margin:0;font:inherit;text-align:left;color:var(--text);cursor:pointer">What experience most directly differs between the two hypothetical children?</button><div class="reveal-answer" id="hd-slide-34-answer-2"><div>Access to a fully accessible language differs, not deafness itself. Early sign-language access can support language learning; limited access may restrict opportunities to communicate and learn. This is illustrative, not an empirical case report.</div></div></div>
