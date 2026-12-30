@@ -120,28 +120,16 @@
       display: table;
       margin-top: .5rem;
     }
-  /* ===== SLIDE 1 WHAT YOU WILL LEARN: scoped to #slide-1 ===== */
-#slide-1 .hw-s1-subtitle { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .8rem 1rem; margin: 0 0 1.4rem; font-size: .95rem; line-height: 1.65; color: var(--text); }
-#slide-1 .hw-s1-section { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; margin: 1.7rem 0 .7rem; color: var(--text); }
-#slide-1 .hw-s1-duo, #slide-1 .hw-s1-trio, #slide-1 .hw-s1-journey { display: grid; gap: 1rem; }
-#slide-1 .hw-s1-duo { grid-template-columns: 1fr 1fr; }
-#slide-1 .hw-s1-trio, #slide-1 .hw-s1-journey { grid-template-columns: repeat(3, 1fr); }
-#slide-1 .hw-s1-card { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.15rem; }
-#slide-1 .hw-s1-card h4 { font-size: .98rem; font-weight: 700; margin: 0 0 .45rem; color: var(--text); }
-#slide-1 .hw-s1-card p { font-size: .92rem; line-height: 1.6; color: var(--text); margin: 0 0 .5rem; }
-#slide-1 .hw-s1-card p:last-child { margin-bottom: 0; }
-#slide-1 .hw-s1-card ul { margin: .25rem 0 0 1.15rem; padding: 0; }
-#slide-1 .hw-s1-card li { font-size: .9rem; line-height: 1.55; color: var(--text); margin-bottom: .25rem; }
-#slide-1 .hw-s1-q { font-weight: 700; color: var(--primary); }
-#slide-1 .hw-s1-focus { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin: 0 0 1rem; font-size: .95rem; line-height: 1.65; color: var(--text); }
-#slide-1 .hw-s1-takeaway { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .7rem 1rem; margin: 1rem 0 0; font-size: .92rem; line-height: 1.6; color: var(--text); }
-#slide-1 .hw-s1-takeaway .hw-s1-takeaway-title { display: block; font-weight: 800; color: var(--primary); margin-bottom: .25rem; }
-#slide-1 .hw-s1-final { background: var(--primary-light); border: 1px solid var(--primary); border-radius: var(--radius); padding: 1.1rem 1.25rem; margin: 0 0 1rem; }
-#slide-1 .hw-s1-final-question { font-size: 1.1rem; font-weight: 800; color: var(--primary); margin: 0 0 .5rem; line-height: 1.4; }
-#slide-1 .hw-s1-final p:last-child { font-size: .95rem; line-height: 1.6; color: var(--text); margin: 0; }
-@media (max-width: 768px) {
-  #slide-1 .hw-s1-duo, #slide-1 .hw-s1-trio, #slide-1 .hw-s1-journey { grid-template-columns: 1fr; }
-}
+  /* ===== SLIDE 1 WELCOME: scoped to #slide-1 ===== */
+#slide-1 .hw-welcome { max-width: 72ch; }
+#slide-1 .hw-welcome p { font-size: .98rem; line-height: 1.7; color: var(--text); margin: 0 0 .9rem; }
+#slide-1 .hw-welcome p:last-child { margin-bottom: 0; }
+
+    /* ===== SLIDES 3 & 5: long scenario text in classification activities ===== */
+#slide-3 .act-classify-items .act-classify-item,
+#slide-5 .act-classify-items .act-classify-item { flex: 1 1 100%; display: flex; align-items: flex-start; line-height: 1.5; white-space: normal; }
+#slide-3 .act-classify-bin-items .act-classify-item,
+#slide-5 .act-classify-bin-items .act-classify-item { display: flex; align-items: flex-start; line-height: 1.5; white-space: normal; max-width: 100%; min-width: 0; text-align: left; }
 
     /* ===== SLIDE 19 PAPER 3 GRAPH PRACTICE: scoped to #slide-19 ===== */
     #slide-19 .p3g-eyebrow { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); margin: 1.9rem 0 .2rem; }
@@ -239,7 +227,7 @@
       <div class="slide-container" id="slide-container">
                 <div class="progress-rail" id="progress-rail">
         <div class="rail-line"></div>
-        <div class="rail-dot" data-slide="1"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">1. Health &amp; Well-being: What You Will Learn</span></div>
+        <div class="rail-dot" data-slide="1"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">1. Welcome to Health &amp; Well-being</span></div>
         <div class="rail-dot" data-slide="2"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">2. Understanding Major Depressive Disorder</span></div>
         <div class="rail-dot activity-dot" data-slide="3"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">3. MDD or Normal Sadness?</span></div>
         <div class="rail-dot" data-slide="4"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">4. Measuring &amp; Diagnosing Depression</span></div>
@@ -296,134 +284,88 @@
         <div class="rail-dot activity-dot" data-slide="54"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">54. HL Data Analysis &amp; Interpretation</span></div>
         </div>
 <div class="slide" data-slide="1" id="slide-1">
-<h2>Health &amp; Well-being: What You Will Learn</h2>
-<p class="hw-s1-subtitle">Two health problems will guide this unit: Major Depressive Disorder and problematic social-media use. We will investigate why they develop, how psychologists study them, and what can be done to help.</p>
-<h3 class="hw-s1-section">Two People. Two Health Problems. Many Questions.</h3>
-<div class="hw-s1-duo">
-<div class="hw-s1-card">
-<h4>Maya &mdash; Major Depressive Disorder</h4>
-<p>Maya has been diagnosed with Major Depressive Disorder (MDD). She has experienced persistent low mood, loss of interest in activities she previously enjoyed, difficulty sleeping and problems concentrating. But knowing that Maya has MDD does not explain why she developed it.</p>
-<p class="hw-s1-q">What could be contributing to Maya's depression?</p>
-</div>
-<div class="hw-s1-card">
-<h4>Leo &mdash; Problematic Social-Media Use</h4>
-<p>Leo spends increasing amounts of time checking social media, including when he intends to study or sleep. He often reaches for his phone when stressed and finds it difficult to reduce his use even when it interferes with other parts of his life. But describing Leo's behavior does not explain why it developed.</p>
-<p class="hw-s1-q">What could be contributing to Leo's behavior?</p>
-</div>
-</div>
-<h3 class="hw-s1-section">Our Two Focus Areas</h3>
-<div class="hw-s1-focus">
-<p>Throughout this unit, our selected <strong>mental health disorder</strong> is <strong>Major Depressive Disorder (MDD)</strong>. Our selected <strong>health problem</strong> is <strong>problematic social-media use</strong>. The IB guide uses social media addiction as one possible health problem. In this course, we will generally use the more cautious term <strong>problematic social-media use</strong> rather than assuming that every pattern of excessive use should automatically be classified as an addiction.</p>
-</div>
-<h3 class="hw-s1-section">Why Might Maya Develop MDD?</h3>
-<div class="hw-s1-trio">
-<div class="hw-s1-card">
-<h4>Biological</h4>
-<p>Some people may have greater biological vulnerability to depression. Psychologists can investigate factors such as genetic vulnerability, brain function and neurotransmission. But finding a biological process associated with depression does not automatically prove that it caused Maya's MDD.</p>
-</div>
-<div class="hw-s1-card">
-<h4>Cognitive</h4>
-<p>How Maya interprets experiences may also matter. For example, repeatedly interpreting setbacks as evidence that 'nothing will ever improve' could contribute to patterns of thinking associated with depression. Cognitive models such as Beck's attempt to explain this through schemas and automatic thoughts.</p>
-</div>
-<div class="hw-s1-card">
-<h4>Environmental</h4>
-<p>Experiences can also contribute to vulnerability. Persistent stress, major negative life events or difficult social circumstances may increase the risk of depression. However, experiencing adversity does not mean that a person will inevitably develop MDD.</p>
-</div>
-</div>
-<div class="hw-s1-takeaway">
-<span class="hw-s1-takeaway-title">The key idea</span>
-<p>Maya's depression does not need to have one single cause. Biological vulnerability, patterns of thinking and environmental experiences may interact.</p>
-</div>
-<h3 class="hw-s1-section">Why Might Leo's Social-Media Use Become Problematic?</h3>
-<div class="hw-s1-trio">
-<div class="hw-s1-card">
-<h4>Social Learning</h4>
-<p>Leo sees friends and influencers repeatedly checking, posting and receiving attention online. Observing other people being rewarded can make behaviors more likely to be copied, while likes, replies and other responses may reinforce Leo's own behavior. Social Learning Theory examines exactly this process: learning by observing rewarded behavior.</p>
-</div>
-<div class="hw-s1-card">
-<h4>Stress</h4>
-<p>Leo often checks social media when he feels stressed. If scrolling temporarily reduces unpleasant feelings, using social media may become a coping response that is repeated. This creates an important question: does stress contribute to problematic use, can problematic use contribute to stress, or can both occur?</p>
-</div>
-<div class="hw-s1-card">
-<h4>Social &amp; Environmental Context</h4>
-<p>Leo's behavior also occurs within a social environment. Peer expectations, constant access to technology and patterns of online interaction may influence when and how often he uses social media. The behavior therefore cannot be understood only by looking at Leo as an isolated individual.</p>
-</div>
-</div>
-<div class="hw-s1-takeaway">
-<span class="hw-s1-takeaway-title">The key idea</span>
-<p>Problematic social-media use can also have multiple influences. Social learning, stress and the wider social environment may interact.</p>
-</div>
-<div class="collapsible"><button class="collapsible-trigger">What Do Maya and Leo Have in Common?</button><div class="collapsible-body"><p>Their problems are different, but psychologists can ask similar questions.</p><p>For both Maya and Leo, we can ask:</p><ul><li>What exactly is the health problem?</li><li>How is it being measured?</li><li>What factors could contribute to it?</li><li>How might different factors interact?</li><li>Does the evidence show association or causation?</li><li>What could be changed to prevent or treat the problem?</li></ul><p>This is why Health &amp; Well-being is not simply a list of disorders, theories and treatments.</p><p>Psychologists are trying to explain health outcomes using evidence.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Why Study Prevalence?</button><div class="collapsible-body"><p>Psychologists are also interested in how common health problems are.</p><p>But prevalence becomes psychologically interesting when we ask <strong>why rates change or differ</strong>.</p><p>For example:</p><p>What might explain an increase in recorded problematic social-media use over time?</p><p>Why might recorded rates of depression differ between populations?</p><p>Possible explanations could involve genuine differences in risk or exposure, but psychologists must also consider measurement, diagnosis, access to healthcare, reporting and cultural context.</p><p>A prevalence difference is therefore something to explain &mdash; not an explanation by itself.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">From Explanation to Treatment</button><div class="collapsible-body"><p>If psychologists understand processes contributing to a health problem, they can ask whether changing those processes may help.</p><p>For MDD, we will examine both <strong>biological treatment</strong> and <strong>psychological treatment</strong>.</p><p>For problematic social-media use, we will examine strategies designed to reduce problematic behavior.</p><p>But an intervention sounding reasonable does not prove that it works.</p><p>We must ask:</p><ul><li>What is the intervention trying to change?</li><li>How should improvement be measured?</li><li>Compared with what?</li><li>How large and consistent is the improvement?</li><li>What other explanations could account for the result?</li></ul><p>This is why the unit examines both the <strong>explanation</strong> and the <strong>effectiveness</strong> of treatment and prevention.</p></div></div>
-<h3 class="hw-s1-section">Our Health &amp; Well-being Journey</h3>
-<div class="hw-s1-journey">
-<div class="hw-s1-card">
-<h4>1. Major Depressive Disorder</h4>
-<p>We will investigate:</p>
-<ul><li>measuring depression</li><li>biological explanations</li><li>cognitive models</li><li>environmental factors</li><li>cultural differences</li></ul>
-</div>
-<div class="hw-s1-card">
-<h4>2. Problematic Social-Media Use</h4>
-<p>We will investigate:</p>
-<ul><li>changes in prevalence</li><li>differences between populations</li><li>Social Learning Theory</li><li>stress and health</li></ul>
-</div>
-<div class="hw-s1-card">
-<h4>3. Prevention &amp; Treatment</h4>
-<p>We will investigate:</p>
-<ul><li>biological treatment for MDD</li><li>psychological treatment for MDD</li><li>prevention or treatment of problematic social-media use</li><li>how psychologists evaluate effectiveness</li></ul>
-</div>
-</div>
-<h3 class="hw-s1-section">The Question Behind the Whole Unit</h3>
-<div class="hw-s1-final">
-<p class="hw-s1-final-question">How can psychology explain, measure and improve health and well-being?</p>
-<p>Every theory, study and intervention in this unit helps us answer part of that question.</p>
+<h2>Welcome to Health &amp; Well-being</h2>
+<div class="hw-welcome">
+<p>Maya once looked forward to seeing her friends, but lately even the things she used to enjoy feel exhausting. Leo keeps checking his phone, even when he wants to sleep or study. Both are struggling, but why? Why can similar experiences affect people so differently, and how might the mind, body and social environment shape what happens?</p>
+<p>Health involves both physical and mental functioning, while well-being also includes how satisfying and manageable life feels to the person experiencing it. In this unit we investigate Major Depressive Disorder (MDD) and problematic social-media use &mdash; the behaviour the IB guide calls social media addiction &mdash; asking why these difficulties develop, why rates vary, how research separates evidence from assumption, and whether prevention or treatment helps.</p>
 </div>
 </div>
 
         
 <div class="slide" data-slide="2" id="slide-2">
+<style>
+#slide-2 .hw2-sub { font-size:1.02rem; font-weight:700; margin:1.35rem 0 .45rem; color:var(--text); }
+#slide-2 .hw2-list { margin:.35rem 0 .65rem 1.2rem; padding:0; }
+#slide-2 .hw2-list li { font-size:.92rem; line-height:1.6; color:var(--text); margin-bottom:.25rem; }
+#slide-2 .hw2-table-wrap { overflow-x:auto; margin:.6rem 0 .8rem; }
+#slide-2 .hw2-table { width:100%; border-collapse:collapse; font-size:.86rem; line-height:1.5; }
+#slide-2 .hw2-table th, #slide-2 .hw2-table td { border:1px solid var(--border); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+#slide-2 .hw2-table thead th { background:var(--bg-secondary); font-weight:700; color:var(--text); }
+#slide-2 .hw2-table tbody th { background:var(--bg); font-weight:600; width:18%; color:var(--text); }
+#slide-2 .hw2-caption { font-size:.86rem; line-height:1.55; color:var(--text-secondary); margin:.2rem 0 0; }
+#slide-2 .hw2-support { font-size:.88rem; line-height:1.6; color:var(--text-secondary); margin:.9rem 0 0; }
+#slide-2 .hw2-apply-title { font-size:.98rem; font-weight:700; margin:1.2rem 0 .2rem; color:var(--text); }
+#slide-2 .hw2-apply-note { font-size:.85rem; color:var(--text-secondary); margin:0 0 .35rem; }
+</style>
 <h2>Understanding Major Depressive Disorder</h2>
-<p class="slide-intro">What MDD is, why it matters, and why it is more than ordinary sadness.</p>
-<div class="collapsible"><button class="collapsible-trigger">What Is MDD?</button><div class="collapsible-body">
-<p><strong>Major Depressive Disorder (MDD)</strong> is a clinical condition characterised by persistent low mood and/or loss of interest or pleasure (<strong>anhedonia</strong>) that interferes with daily functioning.</p>
-<h3>Common symptoms can include:</h3>
-<ol>
-<li>Depressed mood</li>
-<li>Loss of interest or pleasure (<strong>anhedonia</strong>)</li>
-<li>Changes in sleep</li>
-<li>Changes in appetite or weight</li>
-<li>Fatigue or low energy</li>
-<li>Difficulty concentrating or making decisions</li>
-<li>Feelings of worthlessness or excessive guilt</li>
-<li>Unusually slowed or restless movement</li>
-<li>Recurrent thoughts about death or suicide</li>
-</ol>
-<p>A diagnosis requires <strong>five or more symptoms during the same two-week period</strong>, including either depressed mood or loss of interest/pleasure, and the symptoms must cause significant distress or difficulty in everyday functioning.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">More Than Sadness</button><div class="collapsible-body">
-<ul>
-<li><strong>Duration:</strong> MDD persists rather than being a brief emotional response.</li>
-<li><strong>Intensity:</strong> Symptoms can be severe.</li>
-<li><strong>Functional impact:</strong> Symptoms can interfere with school, work, relationships, self-care, and everyday life.</li>
-<li><strong>Symptom cluster:</strong> MDD involves multiple symptoms rather than sadness alone.</li>
+<p class="slide-intro">What MDD is, how clinicians describe a major depressive episode, and why diagnosis needs more than a list of symptoms.</p>
+
+<h3 class="hw2-sub">What MDD involves</h3>
+<p><strong>Major Depressive Disorder (MDD)</strong> is a clinical condition involving persistent low mood and/or loss of interest or pleasure (<strong>anhedonia</strong>), together with other symptoms, that causes significant distress or interferes with daily functioning. Anhedonia is more than ordinary low mood: things a person normally enjoys &mdash; such as seeing friends, playing a sport or listening to music &mdash; stop feeling rewarding, and some people describe it as emptiness or numbness. A person can feel low without anhedonia, or experience anhedonia without appearing sad.</p>
+<p>Clinicians consider a cluster of symptoms rather than any single one. Common symptom areas include:</p>
+<ul class="hw2-list">
+<li><strong>Depressed mood</strong> &mdash; feeling low, empty or hopeless for much of the day.</li>
+<li><strong>Loss of interest or pleasure (anhedonia)</strong> &mdash; enjoying almost nothing the way they used to.</li>
+<li><strong>Appetite or weight change</strong> &mdash; eating much less or more than usual.</li>
+<li><strong>Sleep change</strong> &mdash; sleeping much more or much less than usual.</li>
+<li><strong>Fatigue or low energy</strong> &mdash; feeling tired even with little activity.</li>
+<li><strong>Worthlessness or excessive guilt</strong> &mdash; feeling like a failure or blaming themselves excessively.</li>
+<li><strong>Concentration or decision-making difficulties</strong> &mdash; struggling to focus or choose.</li>
+<li><strong>Slowed or restless movement</strong> &mdash; noticeably slow or agitated in a way others can see.</li>
+<li><strong>Recurrent thoughts of death or suicide</strong> &mdash; thinking about death or harming themselves.</li>
 </ul>
-<p>Sadness is a normal human emotion, whereas MDD is a disorder involving a persistent and impairing pattern of symptoms.</p>
-<h3>Imagine “River”</h3>
-<p>River has not seemed like themselves for the past three weeks. They do not necessarily describe themselves as sad. Instead, they say they feel <strong>“numb”</strong> and that things they used to enjoy—playing basketball, gaming with friends and going out on weekends—do not feel enjoyable anymore. They have stopped joining their friends after school and spend much more time alone.</p>
-<p>River is also sleeping badly, feels tired almost every day, has difficulty concentrating in class, and has begun saying that they feel worthless and that they “can’t do anything right.” Their schoolwork is falling behind and they are struggling to manage their normal daily routine.</p>
-<p>River is showing several symptoms associated with MDD, including <strong>loss of interest or pleasure</strong>, sleep disturbance, fatigue, difficulty concentrating, feelings of worthlessness, and clear <strong>impairment</strong> in everyday functioning. The symptoms have also persisted for <strong>more than two weeks</strong> and are interfering with daily life.</p>
-<p>The important point: depression does not always look like obvious sadness. For some people, a major feature is <strong>anhedonia</strong>—a loss of interest or pleasure in things that previously mattered to them—which may be experienced as emptiness or emotional numbness.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Individual Differences</button><div class="collapsible-body">
-<p>People diagnosed with the same disorder may show very different symptom profiles. Recognizing symptoms helps us identify MDD, but psychologists also want to understand the mechanisms that may explain why depression develops and persists.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">Why is it important that depression is not just ordinary sadness?</div><div class="reveal-answer"><div>MDD involves a persistent cluster of symptoms that can significantly interfere with everyday functioning. Ordinary sadness is usually temporary and does not necessarily involve the same range, duration, or level of impairment.</div></div></div>
+<p>One symptom on its own does not establish MDD. For example, losing sleep during exam week or losing appetite during an illness can occur without depression.</p>
+
+<h3 class="hw2-sub">How a major depressive episode is described</h3>
+<p>Using <strong>DSM-5-TR</strong>, clinicians describe a major depressive episode as a pattern rather than a single symptom or score. In accessible terms, the pattern involves:</p>
+<ul class="hw2-list">
+<li>five or more of the symptoms listed above during the <strong>same two-week period</strong>;</li>
+<li>a <strong>change from previous functioning</strong>;</li>
+<li>at least one of the symptoms being <strong>depressed mood or loss of interest or pleasure</strong>;</li>
+<li>symptoms usually present on <strong>most days</strong> (this is not a rigid claim that every symptom must occur every single day);</li>
+<li><strong>significant distress or impairment</strong> in social, school or work life, or other important areas;</li>
+<li>the clinician considering other possible explanations, such as another medical condition, medication or substance use, and asking about <strong>previous manic or hypomanic episodes</strong>, which would point towards bipolar disorder rather than MDD.</li>
+</ul>
+<p>These criteria are used by clinicians as part of an assessment; they are not a self-diagnosis checklist. Diagnosis cannot be made simply by counting symptoms or checking how long they have lasted.</p>
+
+<h3 class="hw2-sub">River: not obviously sad, but struggling</h3>
+<p>River has not seemed like themselves for three weeks. They do not describe themselves as sad; instead they say they feel <strong>numb</strong>, and things they used to enjoy &mdash; playing basketball, gaming with friends and going out at weekends &mdash; no longer feel enjoyable. They have stopped joining friends after school and spend much more time alone. River is also sleeping badly, feels tired almost every day, struggles to concentrate in class and has begun saying they feel worthless. Schoolwork is falling behind and normal routines are hard to manage.</p>
+<p>River shows several features associated with MDD: anhedonia, sleep disturbance, fatigue, concentration difficulty, worthlessness, withdrawal and clear impairment lasting more than two weeks. Their lack of visible sadness does not rule out depression, because depressed mood can be experienced as emptiness or numbness and anhedonia can be a main feature. However, this description is not enough to diagnose River. A clinician would need to assess the full pattern, change from usual functioning, distress and impairment, other medical or substance explanations, and any history of manic or hypomanic episodes.</p>
+
+<h3 class="hw2-sub">Temporary sadness, grief and individual differences</h3>
+<p>Grief and temporary sadness can be intense and can interfere with daily life. They are not automatically mental disorders, but they are also not proof that someone cannot have depression: persistent or impairing difficulties still need assessment. People diagnosed with MDD can also show very different symptom profiles. One person may be mainly withdrawn and fatigued, another irritable and unable to sleep, another numb and unable to concentrate. Recognising the cluster matters; understanding the person's context and the processes that may explain why depression developed and persists matters just as much.</p>
+<div class="hw2-table-wrap">
+<table class="hw2-table">
+<thead><tr><th scope="col">Hypothetical illustration</th><th scope="col">Temporary emotional reaction</th><th scope="col">Persistent multi-symptom pattern</th></tr></thead>
+<tbody>
+<tr><th scope="row">Duration and course</th><td>Usually days; improves as the situation changes.</td><td>Most days for two weeks or more; may persist beyond a trigger or occur without a clear one.</td></tr>
+<tr><th scope="row">Range</th><td>A few reactions linked to an event, such as sadness or disappointment.</td><td>Several symptom areas together, such as low mood or anhedonia, sleep, energy and concentration changes.</td></tr>
+<tr><th scope="row">Daily life</th><td>Everyday functioning usually continues, even if it feels harder for a while.</td><td>Significant distress or difficulty with school, work, relationships or self-care.</td></tr>
+</tbody>
+</table>
+</div>
+<p class="hw2-caption">This comparison is a hypothetical teaching illustration, not a diagnostic tool. The two patterns can overlap, and a recent stressor does not rule out MDD; only a professional assessment can decide.</p>
+<p class="hw2-support">If you are concerned about your own or someone else's health, speak to a trusted adult, school counsellor or health professional. You do not need to share personal details in class.</p>
+
+<h3 class="hw2-apply-title">Apply Your Understanding</h3>
+<p class="hw2-apply-note">Think through each question before revealing the reasoning.</p>
+<div class="reveal"><div class="reveal-question">Why does River's lack of visible sadness not rule out depression?</div><div class="reveal-answer"><div>Depression does not always look like obvious sadness. A major depressive episode requires either depressed mood or loss of interest or pleasure, not necessarily both. River describes numbness and anhedonia &mdash; losing pleasure in activities that mattered &mdash; alongside sleep, energy, concentration and worthlessness difficulties. Low mood can also be experienced as emptiness rather than tearfulness, so the absence of visible sadness is not evidence against MDD.</div></div></div>
+<div class="reveal"><div class="reveal-question">What else would a clinician need to know before deciding whether River has MDD?</div><div class="reveal-answer"><div>A clinician would need to assess the full pattern of symptoms over the same two-week period, whether this represents a change from River's usual functioning, whether symptoms are present most days, and how much distress or impairment they cause. They would also consider other possible explanations such as a medical condition, medication or substance use, ask about any manic or hypomanic episodes, and explore River's history and circumstances. A brief description cannot establish a diagnosis.</div></div></div>
 </div>
 
 
 <div class="slide activity-slide" data-slide="3" id="slide-3"><h2>MDD or Normal Sadness?</h2>
-<p class="slide-intro">Sort each characteristic into the correct category.</p>
+<p class="slide-intro">Use the evidence in each hypothetical case to decide which judgement it supports. No diagnosis is required: explain what the case shows and what is missing.</p>
 <div class="act-container" id="hw-mdd-classify"></div>
 </div>
 
@@ -431,169 +373,157 @@
         
 <div class="slide" data-slide="4" id="slide-4">
 <style>
-#slide-4 .hw4-sub { font-size:1.02rem; font-weight:700; margin:1.35rem 0 .45rem; color:var(--text); }
-#slide-4 .hw4-h4 { font-size:.95rem; font-weight:700; margin:1.1rem 0 .35rem; color:var(--text); }
+#slide-4 .hw4-sub { font-size:1.02rem; font-weight:700; margin:1.45rem 0 .45rem; color:var(--text); }
+#slide-4 .hw4-h4 { font-size:.96rem; font-weight:700; margin:1.05rem 0 .35rem; color:var(--text); }
 #slide-4 .hw4-proc { display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem; margin:.65rem 0 .9rem; }
 #slide-4 .hw4-proc > div { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:.7rem .85rem; }
 #slide-4 .hw4-proc strong { display:block; font-size:.85rem; font-weight:700; color:var(--primary); margin-bottom:.25rem; }
 #slide-4 .hw4-proc p { font-size:.87rem; line-height:1.55; margin:0; color:var(--text-secondary); }
 #slide-4 .hw4-example { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:.85rem 1rem; margin:.7rem 0 0; }
 #slide-4 .hw4-example p { font-size:.9rem; line-height:1.6; margin:0; color:var(--text); }
+#slide-4 .hw4-note { background:var(--primary-light); border-left:3px solid var(--primary); border-radius:0 var(--radius) var(--radius) 0; padding:.7rem .95rem; margin:.7rem 0; }
+#slide-4 .hw4-note p { font-size:.9rem; line-height:1.6; margin:0; color:var(--text); }
 #slide-4 .hw4-table-wrap { overflow-x:auto; }
 #slide-4 .hw4-table { width:100%; border-collapse:collapse; margin:.75rem 0 0; font-size:.86rem; line-height:1.5; }
 #slide-4 .hw4-table th, #slide-4 .hw4-table td { border:1px solid var(--border); padding:.5rem .6rem; text-align:left; vertical-align:top; }
 #slide-4 .hw4-table thead th { background:var(--bg-secondary); font-weight:700; color:var(--text); }
 #slide-4 .hw4-table tbody th { background:var(--bg); font-weight:600; width:20%; color:var(--text); }
-#slide-4 .hw4-qbox { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:1.25rem 1.5rem; margin-bottom:1.5rem; }
-#slide-4 .hw4-qbox h3 { font-size:1.05rem; font-weight:700; margin:0 0 .6rem; color:var(--text); }
-#slide-4 .hw4-act { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:1.25rem 1.5rem; margin-bottom:1.5rem; }
-#slide-4 .hw4-act h3 { font-size:1.05rem; font-weight:700; margin:0 0 .5rem; color:var(--text); }
-#slide-4 .hw4-act p { font-size:.9rem; line-height:1.6; color:var(--text-secondary); margin:0; }
+#slide-4 .hw4-act { background:transparent; border:1px solid var(--border); border-radius:var(--radius); padding:1rem 1.15rem; margin:1rem 0; }
+#slide-4 .hw4-act h3 { font-size:1rem; font-weight:700; margin:0 0 .45rem; color:var(--text); }
+#slide-4 .hw4-act p { font-size:.9rem; line-height:1.6; color:var(--text); margin:0 0 .55rem; }
+#slide-4 .hw4-prof-wrap { overflow-x:auto; margin:.6rem 0 .7rem; }
+#slide-4 .hw4-prof { width:100%; border-collapse:collapse; font-size:.84rem; line-height:1.45; }
+#slide-4 .hw4-prof th, #slide-4 .hw4-prof td { border:1px solid var(--border); padding:.42rem .55rem; text-align:left; vertical-align:top; }
+#slide-4 .hw4-prof thead th { background:var(--bg-secondary); font-weight:700; color:var(--text); }
+#slide-4 .hw4-prof tbody th { background:var(--bg); font-weight:600; color:var(--text); }
+#slide-4 .hw4-format { display:grid; grid-template-columns:1fr 1fr; gap:.7rem; margin:.65rem 0 .7rem; }
+#slide-4 .hw4-format > div { background:var(--bg-secondary); border:1px solid var(--border); border-radius:var(--radius); padding:.75rem .9rem; }
+#slide-4 .hw4-format h4 { font-size:.88rem; font-weight:700; margin:0 0 .35rem; color:var(--primary); }
+#slide-4 .hw4-format p { font-size:.87rem; line-height:1.55; margin:0 0 .35rem; color:var(--text); }
+#slide-4 .hw4-format p:last-child { margin-bottom:0; }
+#slide-4 .hw4-caption { font-size:.82rem; line-height:1.5; color:var(--text-secondary); margin:.25rem 0 0; }
 @media (max-width:700px) {
   #slide-4 .hw4-proc { grid-template-columns:1fr; }
+  #slide-4 .hw4-format { grid-template-columns:1fr; }
   #slide-4 .hw4-table { font-size:.82rem; }
-  #slide-4 .hw4-qbox, #slide-4 .hw4-act { padding:1rem 1.05rem; }
+  #slide-4 .hw4-act { padding:.9rem 1rem; }
 }
 </style>
 <h2>Measuring &amp; Diagnosing Depression</h2>
-<p class="slide-intro">How psychologists turn experiences such as low mood and loss of interest into information they can record and compare, and why measuring symptoms is not the same as making a diagnosis.</p>
+<p class="slide-intro">How psychologists turn experiences such as low mood and loss of interest into information they can record and compare &mdash; and why measuring symptoms is not the same as making a diagnosis.</p>
 
 <h3 class="hw4-sub" style="margin-top:0;">Measuring depression indirectly</h3>
-<p>Imagine two people visiting a psychologist because they have been having trouble sleeping and concentrating, and they no longer enjoy activities they used to look forward to. Unlike height or body temperature, depression cannot be measured directly with a physical instrument. Instead, the psychologist asks about <strong>indicators</strong> of depression: how often symptoms occur, how severe they are, and how much they interfere with everyday life.</p>
-<p>This is what <strong>measurement</strong> means in psychology. Experiences such as low mood or loss of interest cannot be observed directly, so psychologists operationalize them by defining them in a way that can be observed and scored. Answers to questions about sleep, mood, concentration and interest become information that can be recorded, compared across people and tracked over time.</p>
+<p>Unlike height or body temperature, depression cannot be measured directly with a physical instrument. Psychologists therefore ask about <strong>indicators</strong>: how often symptoms occur, how severe they are and how much they interfere with everyday life. This is what <strong>measurement</strong> means in psychology. Experiences such as low mood or loss of interest cannot be observed directly, so psychologists operationalise them by defining them in a way that can be observed and scored. Answers to questions about sleep, mood, concentration and interest become information that can be recorded, compared across people and tracked over time.</p>
 
-<div class="collapsible"><button class="collapsible-trigger">How Is Depression Identified?</button><div class="collapsible-body">
-<p>Psychologists and clinicians use three related but different processes when they work with depression. Keeping them separate helps explain what a questionnaire score can and cannot tell us.</p>
+<h3 class="hw4-sub">Measuring, screening and diagnosing</h3>
+<p>Three related processes are easy to confuse. Keeping them separate helps explain what a questionnaire score can and cannot tell us.</p>
 <div class="hw4-proc">
 <div><strong>Measuring symptoms</strong><p>A questionnaire such as the PHQ-9 or BDI-II records how often or how severely a person reports specific symptoms over a set period. It produces a score, not a diagnosis.</p></div>
 <div><strong>Screening</strong><p>A short questionnaire is used to identify people whose scores suggest they may need further assessment. A positive screen is a signal to look more closely, not a conclusion.</p></div>
-<div><strong>Diagnosing MDD</strong><p>A clinician decides whether a person meets the standardized criteria for Major Depressive Disorder, using an interview, the pattern and duration of symptoms, everyday impairment and other clinical information.</p></div>
+<div><strong>Diagnosing MDD</strong><p>An experienced clinician decides whether a person meets the criteria for Major Depressive Disorder, using an interview, the pattern and duration of symptoms, impairment and other clinical information.</p></div>
 </div>
-<p>There is no single biological test that can diagnose MDD. A clinical interview is therefore central. The clinician talks with the person about which symptoms are present, how long they have lasted, how severe they are, how much they affect everyday life, whether there have been previous episodes, and what else might explain the symptoms, such as another medical condition, medication or substance use, or a recent loss. They also consider the person's history and circumstances, including recent stressors and available support.</p>
-<p>To make these judgments more consistent, clinicians use standardized diagnostic systems. The <strong>Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)</strong>, published by the American Psychiatric Association, and the <strong>International Classification of Diseases, 11th Revision (ICD-11)</strong>, published by the World Health Organization, provide standardized criteria describing the symptoms, duration and impairment required for a diagnosis such as MDD.</p>
+<p>There is no single biological test that can diagnose MDD. A clinical interview is therefore central. The clinician asks which symptoms are present, how long they have lasted, how severe they are, how much they affect daily life, whether there have been previous episodes, and what else might explain the symptoms &mdash; such as another medical condition, medication or substance use, or a recent loss or bereavement. The clinician also considers the person's history, recent stressors and available support.</p>
+<p>To make these judgements more consistent, clinicians use standardised diagnostic systems. The <strong>Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)</strong>, published by the American Psychiatric Association, and the <strong>International Classification of Diseases, 11th Revision (ICD-11)</strong>, published by the World Health Organization, are distinct systems. Both provide standardised criteria, but they are not identical, so their criteria and labels should not be assumed to match exactly. An experienced clinician interprets how a system's criteria apply to a particular person.</p>
 <div class="hw4-example">
-<p><strong>A high score is not a diagnosis.</strong> Suppose a student completes the PHQ-9 and scores 18, in the moderately severe range. That score tells the clinician that the student is reporting frequent depressive symptoms, so further assessment is warranted. However, the symptoms could also be linked to grief after a bereavement, a thyroid problem, a medication side effect or disrupted sleep during exam week. The clinician would explore these possibilities before deciding whether the student meets the criteria for MDD.</p>
+<p><strong>A high score is not a diagnosis.</strong> Suppose a student completes the PHQ-9 and scores 17, in the moderately severe screening range. That score tells the clinician that the student is reporting frequent depressive symptoms, so further assessment is warranted. But the symptoms could also be linked to grief after a bereavement, a thyroid problem, a medication side effect or disrupted sleep during exam week. The clinician would explore these possibilities before deciding whether the student meets the criteria for MDD.</p>
 </div>
-</div></div>
 
-<h3 class="hw4-sub">How Do Depression Questionnaires Work?</h3>
-<p>Self-report questionnaires ask people to answer the same set of questions in the same way. Two widely used examples are the PHQ-9 and the BDI-II. Both turn reported experiences into a numerical score, but they operationalize depressive symptoms differently.</p>
-
-<div class="collapsible"><button class="collapsible-trigger">Patient Health Questionnaire-9 (PHQ-9)</button><div class="collapsible-body">
-<p>The <strong>Patient Health Questionnaire-9 (PHQ-9)</strong> is a self-report measure of how often nine depressive symptoms have bothered a person during the previous two weeks. The nine items correspond to the nine symptom areas used to describe a major depressive episode: loss of interest or pleasure, feeling down or hopeless, sleep problems, fatigue, changes in appetite, feeling bad about oneself, difficulty concentrating, slowed or restless movement, and thoughts of death or of hurting oneself. That is why it has nine items: each one asks about a different symptom area.</p>
-<p>The two-week time frame is deliberate. It matches the two-week period used in the criteria for a major depressive episode, which asks whether several symptoms have been present during the same two weeks and represent a change from usual functioning. It also gives everyone the same window so that scores are comparable, and it captures recent symptoms rather than a single bad day.</p>
-<p>Each item is answered on the same four-point frequency scale: <strong>0</strong> = not at all, <strong>1</strong> = several days, <strong>2</strong> = more than half the days, and <strong>3</strong> = nearly every day. The nine responses are added together to give a total from 0 to 27, with higher totals indicating more frequent reported depressive symptoms. Common guides interpret scores as 0&ndash;4 minimal, 5&ndash;9 mild, 10&ndash;14 moderate, 15&ndash;19 moderately severe, and 20&ndash;27 severe.</p>
-<p>Because it is brief and scored in a standard way, the PHQ-9 can be used for <strong>screening</strong>, flagging people who may need a fuller assessment, and for <strong>monitoring</strong>, such as repeating the questionnaire during treatment to see whether reported symptoms are changing. A total score on its own does not establish a diagnosis of MDD.</p>
-</div></div>
+<h3 class="hw4-sub">The PHQ-9: frequency over two weeks</h3>
+<p>The <strong>Patient Health Questionnaire-9 (PHQ-9)</strong>, developed and validated by Kroenke, Spitzer and Williams (2001), is a self-report measure of how often nine depressive symptoms have bothered a person during the previous two weeks. The nine items correspond to the nine symptom areas used to describe a major depressive episode: loss of interest or pleasure, feeling down or hopeless, sleep problems, fatigue, appetite change, feeling bad about oneself, difficulty concentrating, slowed or restless movement, and thoughts of death or self-harm.</p>
+<p>The two-week time frame matches the period used in the criteria for a major depressive episode. It gives everyone the same window so scores are comparable, and it captures recent symptoms rather than a single bad day. Each item uses the same four-point frequency scale: <strong>0</strong> = not at all, <strong>1</strong> = several days, <strong>2</strong> = more than half the days, and <strong>3</strong> = nearly every day. The nine responses are added to give a total from 0 to 27, with higher totals indicating more frequent reported depressive symptoms. Commonly used screening bands are 0&ndash;4 minimal, 5&ndash;9 mild, 10&ndash;14 moderate, 15&ndash;19 moderately severe and 20&ndash;27 severe.</p>
+<p>Because it is brief and scored in a standard way, the PHQ-9 can be used for <strong>screening</strong>, flagging people who may need a fuller assessment, and for <strong>monitoring</strong>, such as repeating it during treatment to see whether reported symptoms are changing. Screening bands are guides, not diagnoses: a total score on its own does not establish MDD.</p>
 
 <div class="hw4-act">
-<h3>Explore the PHQ-9 as a Measurement Tool</h3>
-<p>The PHQ-9 is a real psychological questionnaire. Explore how its questions and response scale turn reported experiences into numerical data. The purpose is to understand psychological measurement, not to diagnose yourself or anyone else. You are not required to disclose your own experiences or score; you can use hypothetical responses if you prefer. If these questions raise personal concerns, speak with a trusted adult, school counsellor or health professional.</p>
-<div id="phq9-activity" style="margin-top:.75rem;"></div>
+<h3>Practise scoring the PHQ-9 with fictional profiles</h3>
+<p>These two profiles are invented for teaching. They are not real patients, and you should not enter your own symptoms; this page does not collect or send your answers. Use the nine symptom-domain ratings below to calculate each fictional PHQ-9 total, then answer the question.</p>
+<div class="hw4-prof-wrap">
+<table class="hw4-prof">
+<thead><tr><th scope="col">Symptom area</th><th scope="col">Fictional profile A: Alex</th><th scope="col">Fictional profile B: Jordan</th></tr></thead>
+<tbody>
+<tr><th scope="row">1. Little interest or pleasure</th><td>Nearly every day (3)</td><td>More than half the days (2)</td></tr>
+<tr><th scope="row">2. Feeling down, low or hopeless</th><td>Nearly every day (3)</td><td>More than half the days (2)</td></tr>
+<tr><th scope="row">3. Sleep problems</th><td>Nearly every day (3)</td><td>More than half the days (2)</td></tr>
+<tr><th scope="row">4. Tired or low energy</th><td>Nearly every day (3)</td><td>More than half the days (2)</td></tr>
+<tr><th scope="row">5. Appetite change</th><td>Nearly every day (3)</td><td>More than half the days (2)</td></tr>
+<tr><th scope="row">6. Feeling bad about yourself</th><td>Several days (1)</td><td>More than half the days (2)</td></tr>
+<tr><th scope="row">7. Difficulty concentrating</th><td>Several days (1)</td><td>More than half the days (2)</td></tr>
+<tr><th scope="row">8. Slow or restless movement</th><td>Not at all (0)</td><td>More than half the days (2)</td></tr>
+<tr><th scope="row">9. Thoughts of death or self-harm</th><td>Not at all (0)</td><td>Several days (1)</td></tr>
+</tbody>
+</table>
+</div>
+<p class="hw4-caption">Fictional ratings for a scoring exercise, not a self-assessment. The frequency scale is 0 = not at all, 1 = several days, 2 = more than half the days, 3 = nearly every day.</p>
+<div id="hw-phq-fictional"></div>
+</div>
+<div class="hw4-note">
+<p><strong>A real screening result needs professional interpretation.</strong> A questionnaire score is only one piece of information. An experienced clinician would consider how long the difficulties have lasted, their effect on daily life, other possible explanations, and responses to items about self-harm or suicide. That is why a PHQ-9 total is used to decide whether to look more closely, not to label someone on its own.</p>
 </div>
 
-<div class="collapsible"><button class="collapsible-trigger">Beck Depression Inventory-II (BDI-II)</button><div class="collapsible-body">
-<p>The <strong>Beck Depression Inventory-II (BDI-II)</strong> is a 21-item self-report measure of the severity of depressive symptoms. The items cover areas such as sadness, pessimism, loss of pleasure, guilt, self-criticism, suicidal thoughts, crying, agitation, loss of interest, indecisiveness, worthlessness, loss of energy, changes in sleep and appetite, irritability, concentration difficulty and tiredness.</p>
-<p>Its response format is different from the PHQ-9's. Instead of rating the frequency of each symptom on the same four-point scale, the BDI-II presents a group of statements for each item and asks the person to choose the one that best describes how they have been feeling during the past two weeks, including today. Most items have four statements arranged from less severe to more severe; the sleep and appetite items include extra statements to capture sleeping or eating more or less than usual. Each chosen statement has a severity value from 0 to 3, and the 21 values are added to produce a total from 0 to 63, with higher scores indicating greater reported symptom severity.</p>
-<p>Common score bands are 0&ndash;13 minimal, 14&ndash;19 mild, 20&ndash;28 moderate, and 29&ndash;63 severe. Like the PHQ-9, the BDI-II measures reported symptoms; it does not by itself diagnose MDD or identify the cause of a person's symptoms.</p>
-</div></div>
+<h3 class="hw4-sub">The BDI-II: graded severity statements</h3>
+<p>The <strong>Beck Depression Inventory-II (BDI-II)</strong> is a 21-item self-report measure of the severity of depressive symptoms. Its items cover a broad range of depressive experiences, including sadness, pessimism, guilt, self-criticism, loss of interest, indecisiveness, worthlessness, energy, sleep, appetite, irritability and concentration.</p>
+<p>Its response format differs from the PHQ-9's. Rather than rating frequency on the same scale for every item, the BDI-II presents statements describing increasing levels of symptom severity; most items have four statements, and the person chooses the one that best describes how they have been feeling during the past two weeks. Each chosen statement is scored from 0 to 3, and the 21 values are added to produce a total from 0 to 63, with higher scores indicating greater reported symptom severity. The BDI-II is a commercially published, copyrighted instrument; Pearson lists it at Qualification Level B, so appropriate qualification and licensing are required. This page teaches its format and limitations without reproducing its protected items.</p>
+<p>Commonly cited severity ranges are 0&ndash;13 minimal, 14&ndash;19 mild, 20&ndash;28 moderate and 29&ndash;63 severe. Like PHQ-9 bands, these are severity guides rather than diagnoses, and the BDI-II does not by itself diagnose MDD or identify the cause of someone's symptoms.</p>
 
-<div class="hw4-act">
-<h3>Explore the BDI-II as a Measurement Tool</h3>
-<p>The BDI-II uses a different approach from the PHQ-9. Instead of asking about frequency, most items present four statements representing increasing levels of symptom severity, and the sleep and appetite items offer additional options for sleeping or eating more or less than usual. Select the statement that best describes how you have been feeling during the <strong>last two weeks</strong>, including today. As with the PHQ-9, you are not required to disclose your own experiences or score; you can use hypothetical responses. If these questions raise personal concerns, speak with a trusted adult, school counsellor or health professional.</p>
-<div id="bdi2-activity" style="margin-top:.75rem;"></div>
+<h3 class="hw4-sub">Frequency and graded severity: an original teaching illustration</h3>
+<p>The difference between the two formats is easier to see with a non-clinical example. Imagine a fictional questionnaire about reading for pleasure. This is an <strong>original teaching illustration, not a clinical inventory and not a BDI-II item</strong>.</p>
+<div class="hw4-format">
+<div>
+<h4>Frequency format</h4>
+<p><strong>Question:</strong> Over the past two weeks, how often did you read for pleasure?</p>
+<p>0 = not at all &nbsp; 1 = several days &nbsp; 2 = more than half the days &nbsp; 3 = nearly every day</p>
 </div>
+<div>
+<h4>Graded-severity format</h4>
+<p><strong>Question:</strong> Which statement best describes your reading for pleasure over the past two weeks?</p>
+<p>A. I read as much as usual (0)<br>B. I read a little less than usual (1)<br>C. I read much less than usual (2)<br>D. I have stopped reading for pleasure (3)</p>
+</div>
+</div>
+<p class="hw4-caption">The frequency format counts how often something occurred. The graded-severity format asks the person to choose among statements describing different levels of severity. Both produce a number, but they operationalise the experience differently. The BDI-II uses graded-severity statements for its 21 items; the statements above are original teaching examples, not BDI-II items.</p>
 
-<div class="hw4-qbox">
-<h3>Comparing the PHQ-9 and BDI-II</h3>
-<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .5rem;">Both questionnaires measure reported depressive symptoms, but they operationalize those symptoms differently. The PHQ-9 asks everyone how often each of nine symptoms occurred, while the BDI-II asks people to choose among statements describing different levels of severity across 21 symptoms. Because they define and sample the construct in different ways, the same person may receive different scores on the two questionnaires. That does not make one automatically right or wrong; it shows that a score depends on how the measure was constructed.</p>
+<h3 class="hw4-sub">Comparing the PHQ-9 and BDI-II</h3>
+<p>Both questionnaires measure reported depressive symptoms, but they operationalise those symptoms differently. Because they have different ranges and sample the construct in different ways, a raw score on one scale cannot be directly compared with a raw score on the other. Even within the same scale, equal totals can come from different symptom profiles.</p>
 <div class="hw4-table-wrap">
 <table class="hw4-table">
 <thead><tr><th>Feature</th><th>PHQ-9</th><th>BDI-II</th></tr></thead>
 <tbody>
 <tr><th>Number of items</th><td>9 items, one for each of the nine symptom areas of a major depressive episode.</td><td>21 items, covering a broader range of depressive symptoms.</td></tr>
-<tr><th>Time period</th><td>The previous two weeks.</td><td>The past two weeks, including today.</td></tr>
-<tr><th>Response format</th><td>The same four-point frequency scale for every item (0 = not at all to 3 = nearly every day).</td><td>Choose one statement from a group representing increasing severity, mostly four statements scored 0&ndash;3; the sleep and appetite items include extra options for more or less than usual.</td></tr>
-<tr><th>Scoring</th><td>Sum of the nine item scores, giving 0&ndash;27. Common bands: 0&ndash;4 minimal, 5&ndash;9 mild, 10&ndash;14 moderate, 15&ndash;19 moderately severe, 20&ndash;27 severe.</td><td>Sum of the 21 item scores, giving 0&ndash;63. Common bands: 0&ndash;13 minimal, 14&ndash;19 mild, 20&ndash;28 moderate, 29&ndash;63 severe.</td></tr>
-<tr><th>Purpose</th><td>Brief screening and monitoring of symptom frequency over time.</td><td>Measuring the severity of depressive symptoms in clinical and research settings.</td></tr>
-<tr><th>Limitations</th><td>Self-report, so responses depend on memory, interpretation of the questions and willingness to report symptoms; the frequency format may not capture every aspect of severity; a score is not a diagnosis.</td><td>Self-report with the same general limitations; it is a commercially published, copyrighted instrument that requires appropriate qualification and licensing; sleep, appetite and energy items can also reflect medical or lifestyle factors; a score is not a diagnosis.</td></tr>
+<tr><th>Time period</th><td>The previous two weeks.</td><td>The past two weeks.</td></tr>
+<tr><th>Response format</th><td>The same four-point frequency scale for every item (0 = not at all to 3 = nearly every day).</td><td>Choose one statement from a group describing increasing severity, usually four statements scored 0&ndash;3.</td></tr>
+<tr><th>Scoring</th><td>Sum of the nine item scores, giving 0&ndash;27. Common screening bands: 0&ndash;4 minimal, 5&ndash;9 mild, 10&ndash;14 moderate, 15&ndash;19 moderately severe, 20&ndash;27 severe.</td><td>Sum of the 21 item scores, giving 0&ndash;63. Commonly cited severity ranges: 0&ndash;13 minimal, 14&ndash;19 mild, 20&ndash;28 moderate, 29&ndash;63 severe.</td></tr>
+<tr><th>Purpose</th><td>Brief screening and monitoring of symptom frequency over time.</td><td>Measuring the severity of reported depressive symptoms in clinical and research settings.</td></tr>
+<tr><th>Limitations</th><td>Self-report, so responses depend on memory, interpretation and willingness to report; frequency may not capture every aspect of severity; a score is not a diagnosis.</td><td>Self-report with similar limitations; commercially published and copyrighted, requiring appropriate qualification and licensing; a score is not a diagnosis.</td></tr>
 </tbody>
 </table>
 </div>
-<h3 style="margin-top:1.15rem;">Think Critically About Measurement</h3>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">What did the PHQ-9 actually measure, and why is this an example of psychological measurement?</div><div class="reveal-answer"><div>It measured how often nine depressive symptoms were reported over the previous two weeks. This is psychological measurement because experiences that cannot be directly observed, such as low mood or loss of interest, have been operationalized as standardized answers that can be scored and compared.</div></div></div>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">What is one advantage of using the same questions and response scale for everyone, and one limitation of relying on self-report?</div><div class="reveal-answer"><div>Standardization means everyone answers the same items in the same way, which makes responses easier to compare and reduces variation caused by different questions. The limitation is that self-report depends on memory, interpretation of the questions, willingness to disclose symptoms and response bias.</div></div></div>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">The PHQ-9 and BDI-II both measure depressive symptoms but use different questions and response formats. Why might they produce different results for the same person?</div><div class="reveal-answer"><div>They operationalize depressive symptoms differently: the PHQ-9 focuses on how often nine symptoms occurred, while the BDI-II asks people to choose statements describing the severity of 21 symptoms. Because each questionnaire samples and scores the construct differently, the same person may receive different scores or be described differently. This raises questions about which measure is most valid for a particular purpose.</div></div></div>
-<div class="reveal"><div class="reveal-question">Does a high score on either questionnaire prove that someone has MDD? Explain.</div><div class="reveal-answer"><div><strong>No.</strong> A high score shows that the person reported many or severe depressive symptoms, and it may indicate that further assessment is needed. It does not establish a diagnosis, which requires a clinical assessment of standardized criteria, duration, impairment and other possible explanations.</div></div></div>
-</div>
 
-<div class="hw4-qbox">
-<h3>Same Score, Different People</h3>
-<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .6rem;">Two students both complete the PHQ-9 and both receive a total score of 17. That does not mean their experiences are the same. The total is produced by adding nine different items, each scored from 0 to 3, so there are many ways to reach 17.</p>
-<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .6rem;">For example, one student might report five symptoms nearly every day (5 &times; 3 = 15) and two further symptoms on several days (2 &times; 1 = 2), while another reports eight symptoms more than half the days (8 &times; 2 = 16) and one symptom on several days (1 &times; 1 = 1). Both totals are 17, but the first profile is concentrated in a smaller number of very frequent symptoms and the second is spread across many symptoms that occur moderately often. The two students might also have different explanations for their symptoms; one student's difficulties might reflect a major depressive episode, while another's might be linked to grief, a medical condition or severe sleep disruption. Their treatment needs could differ as well.</p>
-<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .6rem;">This is an example of why a measurement score is an indirect indicator rather than a full picture of a person. Individual differences matter: identical scores do not necessarily mean identical symptom profiles, causes or treatment needs. A clinician would need further assessment before deciding what a score means for a particular student.</p>
-<p style="font-size:.93rem;line-height:1.65;color:var(--text);margin:0 0 .75rem;"><strong>Commit to an answer before revealing the explanation.</strong></p>
-<div class="reveal"><div class="reveal-question">Two students both receive a score of 17 on the PHQ-9. Can we conclude that they have exactly the same psychological problem, causes and treatment needs?</div><div class="reveal-answer"><div><strong>No.</strong> The same total score can result from different combinations of reported symptoms. The PHQ-9 measures how often depressive symptoms are reported; it does not identify the cause of those symptoms or determine an individual treatment plan. A clinical diagnosis requires broader assessment and additional information.</div></div></div>
-</div>
+<h3 class="hw4-sub">Reliability: consistency of measurement</h3>
+<p><strong>Reliability</strong> refers to the consistency of a measurement or assessment. If we measure the same thing twice, or if two people assess the same person using the same procedure, we expect the results to be reasonably similar. Two forms are useful here: <strong>test&ndash;retest reliability</strong> asks whether the same person gets a similar result when assessed again; <strong>inter-rater reliability</strong> asks whether two assessors reach the same conclusion about the same person.</p>
+<p>Imagine two clinicians independently assess the same person using the same diagnostic criteria. If they reach different conclusions despite assessing broadly the same symptoms, this raises questions about the reliability of the diagnostic process. The problem is not necessarily that either clinician is careless; diagnostic categories, interviews and the way information is gathered can all leave room for different judgements.</p>
 
-<div class="collapsible"><button class="collapsible-trigger">Reliability</button><div class="collapsible-body">
-<p><strong>Reliability</strong> refers to the consistency of a measurement or assessment. If we measure the same thing twice, or if two people assess the same person using the same procedure, we expect the results to be reasonably similar.</p>
-<p>Imagine two clinicians independently assess the same person using the same diagnostic criteria. If they reach different conclusions despite assessing broadly the same symptoms, this raises questions about the reliability of the diagnostic process. The problem is not necessarily that either clinician is careless; diagnostic categories, interviews and the way information is gathered can all leave room for different judgments.</p>
+<h4 class="hw4-h4">Regier et al. (2013): test&ndash;retest reliability of selected diagnoses</h4>
+<p><strong>Aim.</strong> The DSM-5 Field Trials by Regier et al. (2013) investigated how consistently two clinicians could independently agree on the presence or absence of selected DSM-5 diagnoses when the same patient was interviewed on separate occasions, in clinical settings, using usual clinical interview methods.</p>
+<p><strong>Method.</strong> Eleven academic centres in the United States and Canada were selected, and each was assigned several target diagnoses frequently treated in that setting. Consecutive patients visiting a site were screened and stratified on the basis of their DSM-IV diagnoses or symptomatic presentations. Patients were randomly assigned to two clinicians for a diagnostic interview, and clinicians were blind to any previous diagnosis. The researchers used <strong>kappa</strong>, a statistical measure of agreement that takes expected chance agreement into account.</p>
+<p><strong>Findings for MDD.</strong> Across the adult field-trial sites, the pooled kappa for major depressive disorder was about <strong>0.28</strong>, which the researchers classified as questionable (their questionable range was 0.20&ndash;0.39); site estimates ranged from about 0.13 to 0.42. In practical terms, when two clinicians independently assessed the same patient using their usual clinical interview methods, they did not always agree about whether the patient had MDD: one might diagnose MDD while the other did not.</p>
+<p><strong>What the result means.</strong> A kappa of 0.28 indicates relatively low agreement beyond chance; it does not mean clinicians agreed only 28% of the time. Kappa compares the agreement observed with the agreement expected by chance. The study is about the consistency of diagnostic interviews, not about the reliability of self-report questionnaires such as the PHQ-9 or BDI-II. Questionnaire reliability would be assessed by examining whether the questionnaire produces consistent scores when the same person completes it again and whether its items measure a consistent construct.</p>
+<p><strong>Limits on generalisation.</strong> The field trials studied patients attending selected academic clinical centres, with clinicians using their usual interview methods. This makes the design realistic, but it also means the findings are tied to those particular settings, patients and procedures. The 0.28 figure should not be assumed to apply to every clinician, patient group or diagnostic system.</p>
+<div class="reveal" style="margin-top:.8rem;"><div class="reveal-question"><strong>Apply Your Understanding:</strong> A student argues that Regier et al. (2013) proves the PHQ-9 is unreliable because the kappa for MDD was only 0.28. Explain why this conclusion does not follow.</div><div class="reveal-answer"><div>The study examined whether two clinicians reached the same diagnosis when assessing the same patient with clinical interviews; it did not measure the consistency of PHQ-9 scores. A kappa of 0.28 describes low agreement beyond chance between diagnostic judgements, not 28% agreement, and it does not tell us how consistently the PHQ-9 or BDI-II measures symptoms. Evidence about questionnaire reliability would need to come from studies of the questionnaire itself.</div></div></div>
 
-<h4 class="hw4-h4">Regier et al. (2013)</h4>
-<p>The DSM-5 Field Trials by Regier et al. (2013) investigated how consistently clinicians would assign selected diagnoses when the same patient was assessed by two clinicians on separate occasions. Eleven academic centers in the United States and Canada took part. Consecutive patients at each center were screened and grouped according to their existing DSM-IV diagnoses or symptom presentations. Each patient was then randomly assigned to two clinicians who interviewed them independently, and the clinicians were blind to any previous diagnosis. The researchers used <strong>kappa</strong>, a statistical measure of agreement that takes expected chance agreement into account, to estimate diagnostic reliability.</p>
-
-<h4 class="hw4-h4">What did they find for MDD?</h4>
-<p>For major depressive disorder, kappa was about <strong>0.28</strong>, which the researchers classified as questionable (their questionable range was 0.20&ndash;0.39). In practical terms, when two clinicians independently assessed the same patient using their usual clinical interview methods, they did not always agree about whether the patient had MDD: one might diagnose MDD while the other did not.</p>
-
-<h4 class="hw4-h4">What do the findings suggest?</h4>
-<p>The result suggests that diagnosing MDD through standard clinical interviews is not always highly consistent, even when clinicians are using the same standardized diagnostic criteria. It does not mean that clinicians agreed only 28% of the time. Kappa compares the agreement observed with the agreement that would be expected by chance; a kappa of 0.28 indicates relatively low agreement beyond chance, not a raw agreement rate of 28%.</p>
-<p>It is also important to distinguish this kind of <strong>diagnostic test&ndash;retest reliability</strong>, which asks whether the same person receives the same diagnosis when assessed again, from the reliability of a self-report questionnaire such as the PHQ-9 or BDI-II. Regier et al. (2013) studied diagnostic interviews, not questionnaire scores, so its findings should not be taken as evidence that those questionnaires are unreliable. Questionnaire reliability would be assessed by examining whether the questionnaire produces consistent scores when the same person completes it again, and whether its items measure a consistent construct.</p>
-
-<h4 class="hw4-h4">One important limitation</h4>
-<p>The main limitation is that the field trials studied patients who were already seeking help at academic clinical centers, with clinicians using their usual interview methods. This makes the design realistic, but it also means that the findings are tied to those particular settings, patients and interview procedures. The 0.28 figure should therefore not be assumed to apply to every clinician, patient group or diagnostic system.</p>
-
-<div class="reveal" style="margin-top:1rem;"><div class="reveal-question"><strong>Apply Your Understanding:</strong> A student argues that Regier et al. (2013) proves the PHQ-9 is unreliable because the kappa for MDD was only 0.28. Explain why this conclusion does not follow.</div><div class="reveal-answer"><div>The study examined whether two clinicians reached the same diagnosis when assessing the same patient with clinical interviews; it did not measure the consistency of PHQ-9 scores. A kappa of 0.28 describes low agreement beyond chance between diagnostic judgments, not 28% agreement, and it does not tell us how consistently the PHQ-9 or BDI-II measures symptoms. Evidence about questionnaire reliability would need to come from studies of the questionnaire itself.</div></div></div>
-</div></div>
-
-<div class="collapsible"><button class="collapsible-trigger">Validity</button><div class="collapsible-body">
-<p>In everyday language, we might say a measurement is valid if it is accurate. That is a useful starting point, but in psychology validity is more precise: it concerns whether the evidence supports the interpretation being made from a measurement. A score can be reliable, and therefore consistent, while still not justifying the conclusion someone wants to draw from it.</p>
+<h3 class="hw4-sub">Validity: is the interpretation justified?</h3>
+<p>In everyday language, we might say a measurement is valid if it is accurate. In psychology, validity is more precise: it concerns whether the evidence supports the interpretation being made from a measurement. A score can be reliable, and therefore consistent, while still not justifying the conclusion someone wants to draw from it.</p>
 <p>Suppose a researcher designs a new questionnaire intended to measure depression, but most of its questions concern tiredness and difficulty sleeping. Someone who works night shifts might repeatedly receive a high score because their sleep schedule is disrupted, not because they are depressed. The questionnaire might produce very consistent results when the same person completes it again, so it would show reliability in that sense. Yet those consistent results would provide insufficient evidence for interpreting the score as a measure of depression. That is why reliability does not guarantee validity.</p>
-<p>This also illustrates an important distinction: a questionnaire can measure <strong>reported depressive symptoms</strong> without identifying the <strong>underlying cause</strong> of those symptoms. Sleep problems, low energy and changes in appetite can occur in depression, but they can also result from shift work, physical illness, medication or other circumstances. A questionnaire score is evidence about what a person reports; interpreting that evidence requires further information.</p>
-<div class="reveal" style="margin-top:1rem;"><div class="reveal-question"><strong>Apply Your Understanding:</strong> A clinic advertises a new &ldquo;stress test&rdquo; that mostly asks about headaches and stomach aches. Employees who complete it receive very similar scores each time they take it. A manager concludes that the test must be valid because the scores are consistent. Explain what is wrong with this conclusion.</div><div class="reveal-answer"><div>Consistent scores indicate reliability, not validity. If the questionnaire is intended to measure psychological stress but mostly asks about headaches and stomach aches, high scores could reflect other causes such as illness, tiredness or lack of sleep. The interpretation that the score measures stress is not justified simply because the scores are consistent. Evidence of validity would require showing that the scores relate to stress and are not mainly a measure of physical symptoms.</div></div></div>
-</div></div>
+<p>This also illustrates another distinction: a questionnaire can measure <strong>reported depressive symptoms</strong> without identifying the <strong>underlying cause</strong> of those symptoms. Sleep problems, low energy and appetite changes can occur in depression, but they can also result from shift work, physical illness, medication or other circumstances. A questionnaire score is evidence about what a person reports; interpreting that evidence requires further information.</p>
+<div class="reveal" style="margin-top:.8rem;"><div class="reveal-question"><strong>Apply Your Understanding:</strong> A clinic advertises a new &ldquo;stress test&rdquo; that mostly asks about headaches and stomach aches. Employees who complete it receive very similar scores each time they take it. A manager concludes that the test must be valid because the scores are consistent. Explain what is wrong with this conclusion.</div><div class="reveal-answer"><div>Consistent scores indicate reliability, not validity. If the questionnaire is intended to measure psychological stress but mostly asks about headaches and stomach aches, high scores could reflect other causes such as illness, tiredness or lack of sleep. The interpretation that the score measures stress is not justified simply because the scores are consistent. Evidence of validity would require showing that the scores relate to stress and are not mainly a measure of physical symptoms.</div></div></div>
 
-<div class="collapsible"><button class="collapsible-trigger">Bias in Diagnosis</button><div class="collapsible-body">
-<p>Standardized criteria and questionnaires reduce subjectivity, but they cannot automatically eliminate bias. Bias here means a systematic distortion that can influence how symptoms are reported, gathered and interpreted. It does not require a clinician to be deliberately unfair; it can happen through ordinary expectations and habits of attention.</p>
-<p><strong>Cultural factors.</strong> People differ in how they describe and express distress, and clinicians differ in what they expect distress to look like. Imagine one patient who mainly reports physical problems such as headaches, stomach aches and exhaustion, and another who openly says they have felt persistently low and hopeless. If the clinician expects depression to present as sadness, they might investigate the first patient's physical symptoms and overlook depression, while recognizing it more quickly in the second. Describing distress through bodily symptoms may be more common in some cultural contexts, but it is a possible tendency, not a rule about any cultural group; people from every background can describe depression in either way.</p>
-<p><strong>Gender expectations.</strong> Social expectations about how men and women should express emotions can influence whether people feel able to report symptoms. A young man who has learned that he should not show vulnerability might minimize sadness or describe only irritability and anger; a young woman might feel more able to say she is low, or her distress might be dismissed as overly emotional. These expectations can affect both what the person chooses to report and how the clinician responds. They are potential influences rather than fixed differences between men and women.</p>
-<p><strong>Clinician expectations.</strong> A clinician's initial assumptions can influence which symptoms they ask about and how they interpret ambiguous information. For example, if a clinician knows that a patient has recently broken up with a partner, they might assume the patient is simply grieving and not ask further about how long the low mood has lasted or whether it was present before the breakup. Alternatively, a clinician who has just seen several patients with depression might interpret ordinary tiredness in the next patient as further evidence of depression. Asking all patients the same structured questions, using standardized criteria and considering alternative explanations can reduce these biases, but they do not remove them completely, because symptoms still have to be reported and interpreted by people.</p>
-</div></div>
-
-<div class="hw4-qbox">
-<h3>Check Your Understanding</h3>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin:0 0 .75rem;">Try to answer each question in a sentence or two before revealing the model answer.</p>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">A student completes the PHQ-9 online, gets a score of 16, and tells a friend, &ldquo;This means I have MDD.&rdquo; Explain why this conclusion is not justified. Refer to what the questionnaire measured and what a diagnosis requires.</div><div class="reveal-answer"><div>The PHQ-9 measured how frequently the student reported nine depressive symptoms over the previous two weeks. A score of 16 indicates a moderately severe level of reported symptoms, which may be a reason to seek further assessment. It is not a diagnosis because MDD is diagnosed through a clinical assessment that checks standardized criteria, symptom duration and impairment, and considers other explanations such as medical conditions or recent loss. The questionnaire is a measurement tool and a possible screening step, not a substitute for that assessment.</div></div></div>
-<div class="reveal" style="margin-bottom:.75rem;"><div class="reveal-question">A clinic uses a short &ldquo;depression checklist&rdquo; that asks mostly about tiredness and difficulty sleeping. People who complete it tend to get very similar scores when they complete it again a week later, but people with sleep disorders often score highly. Explain which quality is supported and which is questionable.</div><div class="reveal-answer"><div>The consistent scores suggest reliability: the checklist is giving similar results on repeated occasions. Validity is questionable because the checklist may be measuring sleep-related problems rather than depression. If most questions concern tiredness and sleep, a person with a sleep disorder could score highly for reasons unrelated to depression, so the interpretation of the score as a measure of depression is not well supported. Reliability alone does not establish validity.</div></div></div>
-<div class="reveal"><div class="reveal-question">Two patients describe similar difficulties. One mainly mentions headaches and fatigue and says little about mood; the other describes feeling low and hopeless. Explain how cultural factors or clinician expectations might lead to different assessments, and how standardization can help without eliminating bias completely.</div><div class="reveal-answer"><div>A clinician might focus on physical causes for the first patient and miss possible depression, while recognizing depression more quickly in the second patient who describes low mood directly. This could happen if the clinician expects depression to look like sadness, or if the first patient expresses distress through physical symptoms. Standardized procedures such as asking every patient the same questions about mood, sleep, interest, concentration and functioning, and using the same diagnostic criteria, can make assessments more consistent. However, patients still report symptoms in their own way and clinicians still interpret them, so some bias may remain.</div></div></div>
-</div>
-
-<div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3>
-<ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;">
-<li>Depression is measured indirectly through indicators such as reported symptoms.</li>
-<li>Measures such as the PHQ-9 and BDI-II operationalize depressive symptoms by converting reported experiences into numerical data.</li>
-<li>Measuring symptoms is not the same thing as diagnosing MDD.</li>
-<li>Reliability concerns consistency.</li>
-<li>Validity concerns whether an interpretation is justified.</li>
-<li>Bias can influence symptom reporting and clinical assessment.</li>
-</ol>
-</div>
+<h3 class="hw4-sub">Bias in assessment</h3>
+<p>Standardised criteria and questionnaires reduce subjectivity, but they cannot automatically eliminate bias. Bias here means a systematic distortion that can influence how symptoms are reported, gathered and interpreted. It does not require a clinician to be deliberately unfair; it can happen through ordinary expectations and habits of attention.</p>
+<p><strong>Cultural factors.</strong> People differ in how they describe and express distress, and clinicians differ in what they expect distress to look like. Imagine one patient who mainly reports physical problems such as headaches, stomach aches and exhaustion, and another who openly says they have felt persistently low and hopeless. If the clinician expects depression to present as sadness, they might investigate the first patient's physical symptoms and overlook depression, while recognising it more quickly in the second. Describing distress through bodily symptoms may be more common in some cultural contexts, but it is a possible tendency, not a rule about any cultural group; people from every background can describe depression in either way.</p>
+<p><strong>Gender expectations and clinician expectations.</strong> Social expectations about how men and women should express emotions can influence whether people feel able to report symptoms. A young man who has learned that he should not show vulnerability might minimise sadness or describe only irritability and anger; a young woman might feel more able to say she is low, or her distress might be dismissed as overly emotional. These are potential influences rather than fixed differences. A clinician's initial assumptions can also shape which symptoms they ask about: knowing that a patient has recently broken up with a partner, for example, might lead a clinician to assume the patient is simply grieving and not ask how long the low mood has lasted. Asking all patients the same structured questions, using standardised criteria and considering alternative explanations can reduce these biases, but they do not remove them completely, because symptoms still have to be reported and interpreted by people.</p>
+<div class="reveal" style="margin-top:.8rem;"><div class="reveal-question"><strong>Apply Your Understanding:</strong> Two patients describe similar difficulties. One mainly mentions headaches and fatigue and says little about mood; the other describes feeling low and hopeless. Explain how cultural factors or clinician expectations might lead to different assessments, and how standardisation can help without eliminating bias completely.</div><div class="reveal-answer"><div>A clinician might focus on physical causes for the first patient and miss possible depression, while recognising depression more quickly in the second patient who describes low mood directly. This could happen if the clinician expects depression to look like sadness, or if the first patient expresses distress through physical symptoms. Standardised procedures such as asking every patient the same questions about mood, sleep, interest, concentration and functioning, and using the same diagnostic criteria, can make assessments more consistent. However, patients still report symptoms in their own way and clinicians still interpret them, so some bias may remain.</div></div></div>
 </div>
 
 
-<div class="slide activity-slide" data-slide="5" id="slide-5"><h2>Spot the Diagnostic Issues</h2>
-<p class="slide-intro">Identify problems in how depression is diagnosed.</p>
+<div class="slide activity-slide" data-slide="5" id="slide-5"><h2>Judging Diagnostic Evidence</h2>
+<p class="slide-intro">Use the evidence in each scenario to decide whether it supports consistent assessment, risks a misleading conclusion, or gives too little information to judge.</p>
 <div class="act-container" id="hw-diagnosis-spot"></div>
 </div>
 
@@ -5445,36 +5375,53 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
   initActivity('hw-mdd-classify', {
     type: 'classification',
     title: 'MDD or Normal Sadness?',
-    subtitle: 'Sort each characteristic into the correct category.',
-    hints: ['MDD symptoms persist for at least two weeks and impair daily functioning.','Normal sadness is typically temporary and does not prevent you from functioning.'],
+    subtitle: 'Use the evidence in each hypothetical case to decide which judgement it supports. No diagnosis is required: explain what the case shows and what is missing.',
+    hints: ['Look for the combination of duration, number of symptoms, change from usual functioning and effect on daily life.','A recent stressor can be relevant context, but it does not by itself rule out MDD.','If key details about symptoms, duration or functioning are missing, the evidence is not enough to judge.'],
     bins: [
-      { label: 'Major Depressive Disorder' },
-      { label: 'Normal Sadness' }
+      { label: 'Pattern that warrants clinical assessment for possible MDD' },
+      { label: 'Brief, context-linked sadness' },
+      { label: 'Not enough information to judge' }
     ],
     items: [
-      { id: 'm1', text: 'Low mood lasting several weeks that interferes with school work', bin: 0 },
-      { id: 'm2', text: 'Feeling sad for a few days after a disagreement with a friend', bin: 1 },
-      { id: 'm3', text: 'Loss of interest in activities once enjoyed, persisting for months', bin: 0 },
-      { id: 'm4', text: 'Feeling disappointed about a poor exam result', bin: 1 },
-      { id: 'm5', text: 'Significant weight change and sleep disturbances occurring together', bin: 0 },
-      { id: 'm6', text: 'Temporary low mood during a stressful week at school', bin: 1 },
-      { id: 'm7', text: 'Persistent feelings of worthlessness and excessive guilt', bin: 0 },
-      { id: 'm8', text: 'Feeling unmotivated on a rainy day', bin: 1 }
+      { id: 'c1', text: 'For four weeks, Aiko has felt low most days, lost interest in activities she used to enjoy and been sleeping badly. She is missing lessons and cannot keep up with coursework.', bin: 0, explain: 'The case describes several symptoms (low mood, loss of interest, sleep change) lasting four weeks, a change from usual functioning and clear disruption to schoolwork. That pattern warrants clinical assessment for possible MDD; it does not confirm a diagnosis.' },
+      { id: 'c2', text: 'After a disagreement with a close friend, Luca felt sad and tearful for an afternoon. He then met another friend for football and slept and ate as usual.', bin: 1, explain: 'The sadness is brief, clearly linked to an event and does not disrupt sleep, appetite or everyday activities. That fits brief, context-linked sadness rather than the persistent multi-symptom pattern clinicians assess for MDD.' },
+      { id: 'c3', text: 'Since starting a demanding new job three weeks ago, Priya has felt worthless and has stopped enjoying things she used to like. Her manager has noticed she is withdrawn.', bin: 0, explain: 'A recent stressor does not rule out MDD. Priya describes worthlessness, loss of interest and withdrawal lasting three weeks, which is a multi-symptom change that warrants clinical assessment. The stressor is relevant context, not a reason to dismiss the pattern.' },
+      { id: 'c4', text: 'A referral says only that a student “has been struggling lately”. It gives no symptoms, duration, change from usual functioning or effect on daily life.', bin: 2, explain: 'There is not enough information to judge. “Struggling” does not tell us which symptoms are present, how long they have lasted, whether there is a change from usual functioning or how daily life is affected. A single vague description cannot establish either MDD or ordinary sadness.' },
+      { id: 'c5', text: 'For the past month, Ben has felt hopeless, sleeps badly, has withdrawn from friends and says things he used to enjoy no longer matter. He is struggling to wash and attend school.', bin: 0, explain: 'Hopelessness, sleep problems, withdrawal, loss of pleasure and difficulty with self-care and school are several symptoms lasting a month with clear impairment. This pattern warrants clinical assessment for possible MDD, though only a clinician can diagnose it and consider other explanations.' },
+      { id: 'c6', text: 'Jo felt disappointed and tearful for an evening after failing a driving test. The next day she booked another test, felt normal again and continued sleeping, eating and seeing friends as usual.', bin: 1, explain: 'Disappointment is brief, closely linked to a specific event and resolves quickly without disrupting sleep, appetite or social contact. That is brief, context-linked sadness; an isolated reaction of this kind does not meet the pattern clinicians assess for MDD.' },
+      { id: 'c7', text: 'A teacher notes that Ravi seemed low and distracted in one lesson. No information is given about how long this has lasted, other symptoms or how he is functioning.', bin: 2, explain: 'A single lesson observation is an isolated sign without duration, a symptom cluster or information about change and functioning. That is not enough information to judge whether this is brief sadness or a pattern warranting clinical assessment.' }
     ]
   });
 
   initActivity('hw-diagnosis-spot', {
-    type: 'spot-confound',
-    title: 'Spot the Diagnostic Issues',
-    subtitle: 'Identify problems in how depression is diagnosed.',
-    hints: ['Think about whether the diagnosis is based on objective measures or subjective judgment.','Consider whether all groups are equally likely to receive an accurate diagnosis.'],
+    type: 'classification',
+    title: 'Judging Diagnostic Evidence',
+    subtitle: 'Use the evidence in each scenario to decide whether it supports consistent assessment, risks a misleading conclusion, or gives too little information to judge.',
+    hints: ['Ask what the scenario tells you about consistency, accuracy of interpretation and bias — and notice what details are missing.','Different presentations or diagnoses do not by themselves establish bias; look for evidence about how the assessment was carried out.'],
+    bins: [
+      { label: 'Supports consistent assessment' },
+      { label: 'Risk of misleading assessment' },
+      { label: 'Insufficient information' }
+    ],
     items: [
-      { id: 'd1', text: 'A clinician uses their own judgment rather than a standardized checklist to diagnose depression', isProblem: true, explain: 'This reduces reliability — different clinicians may reach different diagnoses for the same patient.' },
-      { id: 'd2', text: 'The Beck Depression Inventory is administered to all patients presenting with low mood', isProblem: false, explain: 'Using a standardized self-report scale increases consistency and reliability of measurement.' },
-      { id: 'd3', text: 'A Black patient presenting with anxiety symptoms is diagnosed with schizophrenia instead', isProblem: true, explain: 'This reflects racial bias in diagnosis — Eack et al. (2012) found Black Americans are disproportionately diagnosed with schizophrenia.' },
-      { id: 'd4', text: 'Two clinicians independently assess the same patient and reach the same diagnosis', isProblem: false, explain: 'This demonstrates inter-rater reliability, which is a strength of the diagnostic process.' },
-      { id: 'd5', text: 'A patient from a non-Western culture describes depression through physical symptoms like headaches', isProblem: true, explain: 'Western diagnostic criteria may miss depression expressed somatically — this is cultural bias (Parker et al., 2001).' }
+      { id: 'd1', text: 'Two clinicians independently interview the same patient using the same structured interview and reach the same diagnosis.', bin: 0, explain: 'This supports consistency (inter-rater reliability): two assessors using the same procedure reached the same conclusion. It does not by itself prove that the diagnosis is valid or correct; reliability and validity are different questions.' },
+      { id: 'd2', text: 'A clinician diagnoses MDD solely because a patient’s questionnaire score is above a cut-off, without an interview or checks for other explanations.', bin: 1, explain: 'This risks a misleading assessment. A questionnaire score measures reported symptoms and can support screening, but it is not a diagnosis. Using the score alone bypasses the clinical interview, duration, impairment and alternative explanations needed to judge whether MDD fits.' },
+      { id: 'd3', text: 'A clinician dismisses a patient’s reported low mood and fatigue because of assumptions about the patient’s background, and does not ask further questions.', bin: 1, explain: 'This risks bias: unsupported assumptions about the patient’s background are shaping how the clinician interprets and gathers evidence. Dismissing reported symptoms without exploring them can produce a misleading assessment. Standardised questions and considering alternative explanations help reduce such bias, but do not remove it completely.' },
+      { id: 'd4', text: 'A clinic gives every patient the same standard questionnaire before their interview, so scores can be compared across people.', bin: 0, explain: 'Standardisation supports consistency and comparability because everyone is asked the same questions in the same way. It may reduce variation between assessments, but it does not determine whether a particular score or diagnosis is correct; validity still needs evidence.' },
+      { id: 'd5', text: 'Two patients receive different diagnoses after assessment. We are not told what symptoms they reported, how the interviews were conducted or how the clinicians reasoned.', bin: 2, explain: 'Different presentations or diagnoses do not by themselves establish bias. Without information about the symptoms, the assessment process and the reasoning, we cannot tell whether the difference reflects real differences, inconsistency or bias. More evidence is needed.' },
+      { id: 'd6', text: 'A patient reports mainly physical symptoms; the clinician does not ask about mood, sleep or interest and concludes there is no depression.', bin: 1, explain: 'This risks a misleading assessment. Not exploring both physical and emotional symptoms can mean that depression expressed partly through bodily complaints is missed. The risk is not that physical symptoms themselves are a problem, but that the clinician stops investigating after them.' },
+      { id: 'd7', text: 'A clinician conducts a structured interview, but we are told nothing about whether the same procedure was used consistently, whether other explanations were checked or whether the diagnosis was correct.', bin: 2, explain: 'Too little information is given to judge consistency or validity. Using a structured interview can support standardisation, but we need evidence about how it was applied, agreement with other assessors or checks of validity before drawing a conclusion.' }
     ]
+  });
+
+  initActivity('hw-phq-fictional', {
+    type: 'short-response',
+    title: 'Calculate and interpret the fictional totals',
+    subtitle: 'Use the ratings in the table. This is a fictional scoring exercise, not a personal assessment.',
+    hints: ['Add the nine numerical scores for each profile separately.','Both totals are the same, but check which symptom areas are rated highest in each profile.','A screening band describes reported symptom frequency; it is not a diagnosis.'],
+    placeholder: 'Write your calculation and interpretation here...',
+    scaffolding: 'Give both totals, state the screening band, explain what the totals do and do not mean, and suggest why the profiles might need different follow-up.',
+    modelAnswer: '<strong>Alex:</strong> 3 + 3 + 3 + 3 + 3 + 1 + 1 + 0 + 0 = <strong>17</strong>.<br><strong>Jordan:</strong> 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 + 1 = <strong>17</strong>.<br>Both totals fall in the 15–19 moderately severe screening band, suggesting frequent reported symptoms that warrant professional assessment. The band is a screening guide, not a diagnosis. The totals also hide different patterns: Alex reports five symptoms nearly every day but no thoughts of death or self-harm, while Jordan reports symptoms across all nine areas at a moderate frequency. Identical totals do not mean identical experiences or needs. A real result requires professional interpretation because a clinician would consider duration, impairment, context, other explanations and the suicide-related item, and because the PHQ-9 measures reported symptom frequency rather than establishing MDD.'
   });
 
   initActivity('hw-bio-conclude', {
@@ -6211,194 +6158,6 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
     ]
   });
 })();
-</script>
-
-<script>
-// PHQ-9 Interactive Questionnaire
-  var phq9Container = document.getElementById('phq9-activity');
-  if (phq9Container) {
-    var phq9Items = [
-      'Little interest or pleasure in doing things',
-      'Feeling down, depressed, or hopeless',
-      'Trouble falling or staying asleep, or sleeping too much',
-      'Feeling tired or having little energy',
-      'Poor appetite or overeating',
-      'Feeling bad about yourself or that you are a failure',
-      'Trouble concentrating on things',
-      'Moving or speaking slowly, or being fidgety and restless',
-      'Thoughts that you would be better off dead, or of hurting yourself'
-    ];
-    var phq9Labels = ['Not at all', 'Several days', 'More than half the days', 'Nearly every day'];
-    var phq9Scores = [0, 1, 2, 3];
-    var phq9Responses = {};
-    
-    var html = '<div style="background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-bottom:1rem;">';
-    html += '<p style="font-size:.88rem;color:var(--text-muted);margin:0;">Over the <strong>last 2 weeks</strong>, how often have you been bothered by any of the following problems?</p>';
-    html += '</div>';
-    
-    phq9Items.forEach(function(item, idx) {
-      html += '<div style="margin-bottom:.85rem;">';
-      html += '<p style="font-size:.9rem;font-weight:600;color:var(--text);margin-bottom:.4rem;">' + (idx + 1) + '. ' + item + '</p>';
-      html += '<div style="display:flex;gap:.5rem;flex-wrap:wrap;">';
-      phq9Labels.forEach(function(label, lIdx) {
-        html += '<label style="display:flex;align-items:center;gap:.35rem;cursor:pointer;padding:.35rem .6rem;border:1px solid var(--border);border-radius:var(--radius);font-size:.82rem;color:var(--text-secondary);transition:all .15s;" class="phq9-option" data-item="' + idx + '" data-score="' + phq9Scores[lIdx] + '">';
-        html += '<input type="radio" name="phq9-' + idx + '" value="' + phq9Scores[lIdx] + '" style="display:none;">';
-        html += '<span style="width:14px;height:14px;border:2px solid var(--border);border-radius:50%;display:inline-block;transition:all .15s;"></span>';
-        html += label + ' &mdash; ' + phq9Scores[lIdx];
-        html += '</label>';
-      });
-      html += '</div></div>';
-    });
-    
-    html += '<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;">';
-    html += '<p style="font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:.35rem;">Your Total Score: <span id="phq9-total" style="color:var(--primary);">0</span> / 27</p>';
-    html += '<p style="font-size:.88rem;color:var(--text);margin:0 0 .5rem;">General interpretation: <strong id="phq9-interpretation">Minimal symptoms</strong></p>';
-    html += '<p style="font-size:.85rem;color:var(--text-muted);margin:0;"><strong>Reminder:</strong> This is how questionnaire responses can be converted into a numerical symptom score. The score represents reported symptom frequency; it does not by itself establish a clinical diagnosis.</p>';
-    html += '</div>';
-    html += '<div style="margin-top:.75rem;">';
-    html += '<p style="font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:.5rem;">What does the score mean?</p>';
-    html += '<div style="background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:.6rem;">';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.45rem .75rem;background:var(--bg-secondary);border-bottom:1px solid var(--border);font-size:.82rem;font-weight:700;color:var(--text);"><span>PHQ-9 score</span><span>General interpretation</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);border-bottom:1px solid var(--border);"><span><strong>0&ndash;4</strong></span><span>Minimal symptoms</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);border-bottom:1px solid var(--border);"><span><strong>5&ndash;9</strong></span><span>Mild symptoms</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);border-bottom:1px solid var(--border);"><span><strong>10&ndash;14</strong></span><span>Moderate symptoms</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);border-bottom:1px solid var(--border);"><span><strong>15&ndash;19</strong></span><span>Moderately severe symptoms</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);"><span><strong>20&ndash;27</strong></span><span>Severe symptoms</span></div>';
-    html += '</div>';
-    html += '<p style="font-size:.88rem;color:var(--text-secondary);line-height:1.6;margin:0;"><strong>The higher the score, the more frequent the reported depressive symptoms. However, a high score does not automatically mean that someone has MDD. The PHQ-9 is a measurement tool and does not provide a diagnosis by itself.</strong></p>';
-    html += '</div>';
-    
-    phq9Container.innerHTML = html;
-    
-    // Add click handlers
-    phq9Container.querySelectorAll('.phq9-option').forEach(function(opt) {
-      opt.addEventListener('click', function() {
-        var itemIdx = this.getAttribute('data-item');
-        var score = parseInt(this.getAttribute('data-score'));
-        phq9Responses[itemIdx] = score;
-        
-        // Update visual state for this item
-        var siblings = phq9Container.querySelectorAll('.phq9-option[data-item="' + itemIdx + '"]');
-        siblings.forEach(function(s) {
-          s.style.background = 'var(--bg)';
-          s.style.borderColor = 'var(--border)';
-          s.querySelector('span').style.background = 'transparent';
-          s.querySelector('span').style.borderColor = 'var(--border)';
-        });
-        this.style.background = 'var(--primary-light)';
-        this.style.borderColor = 'var(--primary)';
-        this.querySelector('span').style.background = 'var(--primary)';
-        this.querySelector('span').style.borderColor = 'var(--primary)';
-        
-        // Update total
-        var total = 0;
-        for (var key in phq9Responses) {
-          total += phq9Responses[key];
-        }
-        document.getElementById('phq9-total').textContent = total;
-        document.getElementById('phq9-interpretation').textContent = total <= 4 ? 'Minimal symptoms' : total <= 9 ? 'Mild symptoms' : total <= 14 ? 'Moderate symptoms' : total <= 19 ? 'Moderately severe symptoms' : 'Severe symptoms';
-      });
-    });
-  }
-</script>
-
-<script>
-// BDI-II Interactive Questionnaire
-  var bdi2Container = document.getElementById('bdi2-activity');
-  if (bdi2Container) {
-    var bdi2Items = [
-      { q: 'Sadness', options: ['I do not feel sad.', 'I feel sad much of the time.', 'I am sad all the time.', 'I am so sad or unhappy that I can\'t stand it.'] },
-      { q: 'Pessimism', options: ['I am not discouraged about my future.', 'I feel more discouraged about my future than I used to be.', 'I feel discouraged about my future.', 'I feel my future is hopeless and will only get worse.'] },
-      { q: 'Past Failure', options: ['I do not feel like a failure.', 'I have failed more than I should have.', 'As I look back on my life, all I can see is a lot of failures.', 'I feel I am a total failure as a person.'] },
-      { q: 'Loss of Pleasure', options: ['I get as much pleasure as I ever did from the things I enjoy.', 'I don\'t enjoy things as much as I used to.', 'I get very little pleasure from the things I used to enjoy.', 'I can\'t get any pleasure from the things I used to enjoy.'] },
-      { q: 'Guilty Feelings', options: ['I don\'t feel particularly guilty.', 'I feel guilty over many things I have done or should have done.', 'I feel quite guilty most of the time.', 'I feel guilty all of the time.'] },
-      { q: 'Punishment Feelings', options: ['I don\'t feel I am being punished.', 'I feel I may be punished.', 'I expect to be punished.', 'I feel I am being punished.'] },
-      { q: 'Self-Dislike', options: ['I feel the same about myself as ever.', 'I have lost confidence in myself.', 'I am disappointed in myself.', 'I dislike myself.'] },
-      { q: 'Self-Criticalness', options: ['I don\'t criticize or blame myself more than usual.', 'I am more critical of myself than I used to be.', 'I criticize myself for all of my faults.', 'I blame myself for everything bad that happens.'] },
-      { q: 'Suicidal Thoughts or Wishes', options: ['I don\'t have any thoughts of killing myself.', 'I have thoughts of killing myself, but I would not carry them out.', 'I would like to kill myself.', 'I would kill myself if I had the chance.'] },
-      { q: 'Crying', options: ['I don\'t cry any more than I used to.', 'I cry more than I used to.', 'I cry over every little thing.', 'I feel like crying, but I can\'t.'] },
-      { q: 'Agitation', options: ['I am no more restless or wound up than usual.', 'I feel more restless or wound up than usual.', 'I am so restless or agitated that it\'s hard to stay still.', 'I am so restless or agitated that I have to keep moving or doing something.'] },
-      { q: 'Loss of Interest', options: ['I have not lost interest in other people or activities.', 'I am less interested in other people or things than before.', 'I have lost most of my interest in other people or things.', 'It\'s hard to get interested in anything.'] },
-      { q: 'Indecisiveness', options: ['I make decisions about as well as ever.', 'I find it more difficult to make decisions than usual.', 'I have much greater difficulty in making decisions than I used to.', 'I have trouble making any decisions.'] },
-      { q: 'Worthlessness', options: ['I do not feel I am worthless.', 'I don\'t consider myself as worthwhile and useful as I used to.', 'I feel more worthless as compared to other people.', 'I feel utterly worthless.'] },
-      { q: 'Loss of Energy', options: ['I have as much energy as ever.', 'I have less energy than I used to have.', 'I don\'t have enough energy to do very much.', 'I don\'t have enough energy to do anything.'] },
-      { q: 'Changes in Sleeping Pattern', options: ['I have not experienced any change in my sleeping pattern.', 'I sleep somewhat more than usual.', 'I sleep somewhat less than usual.', 'I sleep a lot more than usual.', 'I sleep a lot less than usual.', 'I sleep most of the day.', 'I wake up 1-2 hours early and can\'t get back to sleep.'], scores: [0, 1, 1, 2, 2, 3, 3] },
-      { q: 'Irritability', options: ['I am no more irritable than usual.', 'I am more irritable than usual.', 'I am much more irritable than usual.', 'I am irritable all the time.'] },
-      { q: 'Changes in Appetite', options: ['I have not experienced any change in my appetite.', 'My appetite is somewhat less than usual.', 'My appetite is somewhat greater than usual.', 'My appetite is much less than usual.', 'My appetite is much greater than usual.', 'I have no appetite at all.', 'I crave food all the time.'], scores: [0, 1, 1, 2, 2, 3, 3] },
-      { q: 'Concentration Difficulty', options: ['I can concentrate as well as ever.', 'I find it more difficult to concentrate than usual.', 'I find it much more difficult to concentrate than usual.', 'I can\'t concentrate at all.'] },
-      { q: 'Tiredness or Fatigue', options: ['I am no more tired or fatigued than usual.', 'I get more tired or fatigued more easily than usual.', 'I am too tired or fatigued to do many of the things I used to do.', 'I am too tired or fatigued to do most of the things I used to do.'] },
-      { q: 'Loss of Interest in Sex', options: ['I have not noticed any recent change in my interest in sex.', 'I am less interested in sex than I used to be.', 'I am much less interested in sex now.', 'I have lost interest in sex completely.'] }
-    ];
-    var bdi2Responses = {};
-    
-    var html = '<div style="background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-bottom:1rem;">';
-    html += '<p style="font-size:.88rem;color:var(--text-muted);margin:0;">Each question below has four statements numbered 0-3. Select the statement that best describes how you have been feeling during the <strong>last two weeks, including today</strong>.</p>';
-    html += '</div>';
-    
-    bdi2Items.forEach(function(item, idx) {
-      html += '<div style="margin-bottom:1.1rem;">';
-      html += '<p style="font-size:.9rem;font-weight:600;color:var(--text);margin-bottom:.5rem;">' + (idx + 1) + '. ' + item.q + '</p>';
-      html += '<div style="display:grid;gap:.35rem;">';
-      item.options.forEach(function(opt, oIdx) {
-        var optionScore = item.scores ? item.scores[oIdx] : oIdx;
-        html += '<label style="display:flex;align-items:flex-start;gap:.5rem;cursor:pointer;padding:.5rem .75rem;border:1px solid var(--border);border-radius:var(--radius);font-size:.85rem;color:var(--text-secondary);transition:all .15s;line-height:1.45;" class="bdi2-option" data-item="' + idx + '" data-score="' + optionScore + '">';
-        html += '<input type="radio" name="bdi2-' + idx + '" value="' + oIdx + '" style="display:none;">';
-        html += '<span style="width:16px;height:16px;border:2px solid var(--border);border-radius:50%;display:inline-block;flex-shrink:0;margin-top:1px;transition:all .15s;"></span>';
-        html += '<span>' + opt + '</span>';
-        html += '</label>';
-      });
-      html += '</div></div>';
-    });
-    
-    html += '<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;">';
-    html += '<p style="font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:.35rem;">Your Total Score: <span id="bdi2-total" style="color:var(--primary);">0</span> / 63</p>';
-    html += '<p style="font-size:.88rem;color:var(--text);margin:0 0 .5rem;">General interpretation: <strong id="bdi2-interpretation">Minimal symptoms</strong></p>';
-    html += '<p style="font-size:.85rem;color:var(--text-muted);margin:0;"><strong>Reminder:</strong> The BDI-II converts selected statements into numerical scores. This demonstrates how different measures operationalize the same psychological construct. The score does not by itself establish a clinical diagnosis.</p>';
-    html += '</div>';
-    html += '<div style="margin-top:.75rem;">';
-    html += '<p style="font-size:.9rem;font-weight:700;color:var(--text);margin-bottom:.5rem;">What does the score mean?</p>';
-    html += '<div style="background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:.6rem;">';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.45rem .75rem;background:var(--bg-secondary);border-bottom:1px solid var(--border);font-size:.82rem;font-weight:700;color:var(--text);"><span>BDI-II score</span><span>General interpretation</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);border-bottom:1px solid var(--border);"><span><strong>0&ndash;13</strong></span><span>Minimal symptoms</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);border-bottom:1px solid var(--border);"><span><strong>14&ndash;19</strong></span><span>Mild symptoms</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);border-bottom:1px solid var(--border);"><span><strong>20&ndash;28</strong></span><span>Moderate symptoms</span></div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;padding:.4rem .75rem;font-size:.85rem;color:var(--text);"><span><strong>29&ndash;63</strong></span><span>Severe symptoms</span></div>';
-    html += '</div>';
-    html += '<p style="font-size:.88rem;color:var(--text-secondary);line-height:1.6;margin:0;"><strong>Higher scores indicate greater reported severity of depressive symptoms. However, the score alone does not mean that someone has MDD. The BDI-II measures depressive symptoms and does not provide a diagnosis by itself.</strong></p>';
-    html += '</div>';
-    
-    bdi2Container.innerHTML = html;
-    
-    // Add click handlers
-    bdi2Container.querySelectorAll('.bdi2-option').forEach(function(opt) {
-      opt.addEventListener('click', function() {
-        var itemIdx = this.getAttribute('data-item');
-        var score = parseInt(this.getAttribute('data-score'));
-        bdi2Responses[itemIdx] = score;
-        
-        // Update visual state for this item
-        var siblings = bdi2Container.querySelectorAll('.bdi2-option[data-item="' + itemIdx + '"]');
-        siblings.forEach(function(s) {
-          s.style.background = 'var(--bg)';
-          s.style.borderColor = 'var(--border)';
-          s.querySelector('span').style.background = 'transparent';
-          s.querySelector('span').style.borderColor = 'var(--border)';
-        });
-        this.style.background = 'var(--primary-light)';
-        this.style.borderColor = 'var(--primary)';
-        this.querySelector('span').style.background = 'var(--primary)';
-        this.querySelector('span').style.borderColor = 'var(--primary)';
-        
-        // Update total
-        var total = 0;
-        for (var key in bdi2Responses) {
-          total += bdi2Responses[key];
-        }
-        document.getElementById('bdi2-total').textContent = total;
-        document.getElementById('bdi2-interpretation').textContent = total <= 13 ? 'Minimal symptoms' : total <= 19 ? 'Mild symptoms' : total <= 28 ? 'Moderate symptoms' : 'Severe symptoms';
-      });
-    });
-  }
 </script>
 
 <script>
