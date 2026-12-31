@@ -207,6 +207,37 @@
     @media (max-width: 668px) {
       #slide-12 .hw-s12-swipe { display: block; font-size: .8rem; color: var(--text-secondary); text-align: center; margin: .35rem 0 0; }
     }
+
+    /* ===== HW-ONLY: progress rail, navigation buttons and reveal focus ===== */
+    #progress-rail.progress-rail {
+      left: 16px;
+      top: calc(50vh + (var(--nav-height) / 2));
+      width: 264px;
+      max-height: calc(100vh - var(--nav-height) - 20px);
+      overflow-y: auto;
+      overflow-x: hidden;
+      align-items: flex-start;
+      padding: 8px 4px;
+      pointer-events: none;
+      scrollbar-width: none;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+    #progress-rail.progress-rail::-webkit-scrollbar { display: none; }
+    #progress-rail .rail-line { left: 12px; }
+    #progress-rail .rail-dot { width: 18px; height: 12px; pointer-events: auto; }
+    #progress-rail .rail-dot.activity-dot { width: 18px; height: 10px; }
+    #progress-rail .rail-dot:focus-visible { outline: 2px solid var(--primary); outline-offset: 1px; border-radius: 50%; }
+    #progress-rail .rail-dot:focus .rail-label,
+    #progress-rail .rail-dot:focus-visible .rail-label { opacity: 1; }
+    #prev-btn.hidden, #next-btn.hidden { display: none; }
+    #slide-container .reveal-question[role="button"]:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+    @media (max-width: 768px) {
+      #progress-rail.progress-rail { display: none; }
+    }
 </style>
 
 </head>
@@ -643,7 +674,7 @@
 <p><strong>Serotonin</strong> (5-hydroxytryptamine, 5-HT) is a neurotransmitter investigated extensively in relation to depression. Serotonin signalling is involved in mood-related processing, sleep and appetite, all of which are commonly disrupted in depression. Its effects depend on receptor types, neural circuits and the conditions being studied; serotonin does not reliably produce one particular emotional response.</p>
 <p><strong>Dopamine</strong> is involved in reward processing, motivation and learning. Researchers investigate dopamine-related processes partly because reduced interest or pleasure is a major symptom of depression. <strong>Noradrenaline</strong> (norepinephrine) is involved in arousal, attention and responses to stress, and changes in these systems may be relevant to some symptoms. These functions are not exclusive to either neurotransmitter, and neither system provides a complete explanation of MDD by itself.</p>
 <p>Researchers proposed that reduced activity in monoamine neurotransmitter systems, particularly serotonin, might contribute to depressive symptoms. <strong>Monoamines</strong> are a group of neurotransmitters that includes serotonin, noradrenaline and dopamine. This idea became the <strong>monoamine hypothesis of depression</strong>.</p>
-<p>Two claims must be distinguished. The first &mdash; that monoamine signalling may contribute to depression &mdash; remains a serious scientific hypothesis. The second &mdash; that depression is simply caused by &lsquo;too little serotonin&rsquo; &mdash; is an oversimplification not supported by current evidence. Serotonin&rsquo;s effects vary across receptor types and circuits, neurotransmitter changes could be a consequence as well as a cause, and many people with depression do not show measurable serotonin abnormalities. Slide 10 examines the serotonin evidence in detail.</p>
+<p>Two claims must be distinguished. The first &mdash; that monoamine signalling may contribute to depression &mdash; remains a serious scientific hypothesis. The second &mdash; that depression is simply caused by &lsquo;too little serotonin&rsquo; &mdash; is an oversimplification not supported by current evidence. Serotonin&rsquo;s effects vary across receptor types and circuits, neurotransmitter changes could be a consequence as well as a cause, and many people with depression do not show measurable serotonin abnormalities.</p>
 
 <div class="reveal">
 <div class="reveal-question">If serotonin is involved in mood, sleep and appetite, why does that not establish that low serotonin causes depression?</div>
@@ -878,7 +909,7 @@
 <p>Protective factors reduce risk rather than guarantee protection. Someone can have strong support and still develop MDD, and low known vulnerability does not guarantee safety.</p>
 
 <h3 class="ds8-sec">What evidence would test the model?</h3>
-<p>Evidence for the model needs a measure of vulnerability, a measure of stress and a measure of depression outcomes, showing that their combination predicts outcomes better than either alone. On slide 6, McGuffin et al.&rsquo;s twin study provided evidence consistent with a genetic contribution to vulnerability, without genetic determinism. It did not measure stressful life events or test whether vulnerability and stress interact, so it is background to the model rather than a direct test of it.</p>
+<p>Evidence for the model needs a measure of vulnerability, a measure of stress and a measure of depression outcomes, showing that their combination predicts outcomes better than either alone. McGuffin et al.&rsquo;s twin study provided evidence consistent with a genetic contribution to vulnerability, without genetic determinism. It did not measure stressful life events or test whether vulnerability and stress interact, so it is background to the model rather than a direct test of it.</p>
 
 <div class="ds8-research">
 <h4>Caspi et al. (2003): a reported gene&ndash;environment interaction</h4>
@@ -1129,8 +1160,7 @@
 </div>
 </div>
 <div class="slide activity-slide" data-slide="11" id="slide-11"><h2>Neurotransmission Process</h2>
-<p class="slide-intro">Order the steps of how neurotransmission works.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin:0 0 .6rem;">Use the labelled diagram and description on slide 10. Start with the signal reaching the sending neuron&rsquo;s ending and finish with how the remaining transmitter is cleared. Select a step, then select a position; with a keyboard, Tab to a step and press Enter or Space, then Tab to a position and press Enter or Space.</p>
+<p class="slide-intro">Put the five steps of neurotransmission into a logical order.</p>
 <div class="act-container" id="hw-neuro-seq"></div>
 </div>
 <div class="slide" data-slide="12" id="slide-12">
@@ -1302,7 +1332,7 @@
 <div class="reveal"><div class="reveal-question">A student writes: &lsquo;Brown and Harris (1978) proved that severe life events cause depression, and that having three or more children under 14 causes it too.&rsquo; Evaluate this claim.</div><div class="reveal-answer"><div>The claim overstates the study in two ways. First, the design was observational and relied partly on retrospective accounts: severe events and difficulties were more common before onset, which supports an association and makes a contributing role plausible, but it cannot prove causation because recall bias, earlier adversity, early symptoms and other confounds remain possible. Second, the four factors were vulnerability factors, not causes: they increased the risk associated with a provoking agent, and having three or more young children did not make depression inevitable. The sample was 458 women in 1970s Camberwell, and the vulnerability findings came mainly from working-class women, so generalisation is limited.</div></div></div>
 
 <h3>Connecting biological, cognitive and environmental vulnerability</h3>
-<p>Environmental explanations are most useful alongside the biological and cognitive accounts in this unit. The <strong>Diathesis&ndash;Stress Model</strong> proposes that environmental stress interacts with an underlying vulnerability, or diathesis, to influence the probability of depression. A biological vulnerability, such as an inherited susceptibility suggested by family and twin studies, may be joined by a cognitive vulnerability, such as the negative schemas and pessimistic interpretations described by Beck (slide 12).</p>
+<p>Environmental explanations are most useful alongside the biological and cognitive accounts in this unit. The <strong>Diathesis&ndash;Stress Model</strong> proposes that environmental stress interacts with an underlying vulnerability, or diathesis, to influence the probability of depression. A biological vulnerability, such as an inherited susceptibility suggested by family and twin studies, may be joined by a cognitive vulnerability, such as the negative schemas and pessimistic interpretations described by Beck.</p>
 <p>Consider two people facing prolonged unemployment. One has a family history of depression and tends to interpret setbacks as evidence of personal failure; the other has neither and has strong support and savings. The same environmental experience may therefore have different psychological consequences. The model predicts differences in probability, not certainty: low known vulnerability does not guarantee protection, and high vulnerability does not make depression inevitable.</p>
 <p style="margin:.9rem 0 .3rem;"><strong>Apply your understanding.</strong> Try to answer before revealing the model answer.</p>
 <div class="reveal"><div class="reveal-question">Two women lose their jobs when a local factory closes. Over the next year both face reduced income. One has a partner she can talk to openly, a part-time job she has found and regular contact with friends. The other lost her mother when she was nine, looks after three children under 14, has no one she confides in and has not found work. Using Brown and Harris (1978) and the Diathesis&ndash;Stress Model, explain why their risk of depression might differ, and state what this reasoning cannot tell us.</div><div class="reveal-answer"><div>The factory closure is a sudden event, but the reduced income and continuing uncertainty are ongoing difficulties that could affect routine, financial strain, social contact and sense of control. In Brown and Harris&rsquo;s terms, these experiences could act as provoking agents if they were severe in the context of each woman&rsquo;s circumstances; the scenario does not establish that they would be rated as severe. The second woman has all four of the vulnerability factors: loss of her mother before age 11 (she was nine), lack of a close, confiding relationship, three or more children under 14 living at home (she looks after three), and no employment outside the home. These factors were found to increase risk when a provoking agent occurred. For the first woman, the scenario provides evidence of protective factors: a confiding partner and part-time work, plus regular contact with friends; her childhood loss and number of children are not stated, so the absence of the other vulnerability factors cannot be assumed. The Diathesis&ndash;Stress Model explains the difference as an interaction between stress, vulnerability and protective factors. This reasoning is probabilistic: it cannot say whether either woman will develop depression, it cannot diagnose anyone, and the vulnerability factors came from a 1970s London sample as associations rather than certain causes.</div></div></div>
@@ -1899,7 +1929,7 @@
 <div class="reveal model">
 <div class="reveal-question">When you have written your response, compare it with the model answer.</div>
 <div class="reveal-answer"><div>
-<p><strong>Explanation.</strong> Nina&rsquo;s difficulties are best understood as the possible product of interacting influences rather than one cause. Her father&rsquo;s recurrent depression suggests a possible vulnerability. It is consistent with a possible inherited vulnerability and may also reflect shared family context, but it does not prove a cause, show that Nina inherited specific genes, or show that genes caused her difficulties. During her first semester she faces several stressors &mdash; difficulty making friends, failing an important assessment and learning that her parents are separating. The Diathesis&ndash;Stress Model would predict that these stressors may have a greater effect if they interact with a pre-existing vulnerability, raising the probability of depression without making it certain. Beck&rsquo;s cognitive model can be applied to the two thoughts given: &ldquo;I always mess everything up&rdquo; expresses a negative view of the self, and &ldquo;Nothing is going to get better&rdquo; expresses a negative view of the future. The scenario does not describe an underlying schema, so one should not be assumed. Stopping running club and avoiding friends may reduce rewarding contact and positive activity, and could reduce positive experiences and help maintain her difficulties, although the scenario cannot show that withdrawal caused her difficulties. The doctor recorded symptoms consistent with MDD; this is a clinical assessment, and the scenario alone cannot establish either a diagnosis or a mechanism.</p>
+<p><strong>Explanation.</strong> Nina&rsquo;s difficulties are best understood as the possible product of interacting influences rather than one cause. Her father&rsquo;s recurrent depression suggests a possible vulnerability. It is consistent with a possible inherited vulnerability and may also reflect shared family context, but it does not prove a cause, show that Nina inherited specific genes, or show that genes caused her difficulties. During her first semester she faces several stressors &mdash; difficulty making friends, failing an important assessment and learning that her parents are separating. The Diathesis&ndash;Stress Model would predict that these stressors may have a greater effect if they interact with a pre-existing vulnerability, raising the probability of depression without making it certain. Beck&rsquo;s cognitive model can be applied to the two thoughts given: &ldquo;I always mess everything up&rdquo; expresses a negative view of the self, and &ldquo;Nothing is going to get better&rdquo; expresses a negative view of the future. The scenario does not describe an underlying schema, so one should not be assumed. Stopping running club and avoiding friends may reduce rewarding contact and positive activity, which could help maintain her difficulties, although the scenario cannot show that withdrawal caused her difficulties. The doctor recorded symptoms consistent with MDD; this is a clinical assessment, and the scenario alone cannot establish either a diagnosis or a mechanism.</p>
 <p><strong>Evaluation.</strong> The brother is right that family history is relevant, but his claim that this is obviously genetic is too strong. The scenario contains no genetic test or measure of vulnerability, so it cannot establish a genetic cause. Twin evidence such as McGuffin et al. (1996) is consistent with a genetic contribution to vulnerability because identical twins show higher concordance (more often both twins are affected) than fraternal (non-identical) twins, but concordance in identical twins was well below 100%; genes therefore do not determine depression, and other influences also matter. Family history may reflect both possible inherited risk and shared contextual factors. The stressors described &mdash; social difficulty, assessment failure and parental separation &mdash; may also contribute, and the negative thinking is consistent with Beck&rsquo;s model, although the scenario does not test how these factors interact. A balanced conclusion is that Nina&rsquo;s difficulties may reflect an interaction of possible biological vulnerability, cognitive processes and environmental stress; the brother&rsquo;s genetic explanation is incomplete rather than proven.</p>
 </div></div>
 </div>
@@ -3138,7 +3168,7 @@
 <h3 class="btx-sec">What counts as problematic social-media use?</h3>
 <p>Problematic social-media use (PSMU) is a pattern marked by <strong>repeated difficulty controlling use</strong> and <strong>meaningful interference with everyday life</strong> &mdash; for example with sleep, schoolwork, relationships or well-being. Time spent online is not enough on its own: someone can use social media for hours to keep in touch with friends without losing control or experiencing harm. PSMU describes a pattern of behaviour; it is not an automatic formal diagnosis.</p>
 <div class="btx-ex">
-<p class="btx-ex-tag">Fictional case &mdash; Leo (continued from slide 33)</p>
+<p class="btx-ex-tag">Fictional case &mdash; Leo</p>
 <p>Leo is 17, and this case is invented to illustrate the ideas on this page. Over the past few months he has found it increasingly difficult to stop checking his phone. He sometimes continues scrolling when he intended to study or sleep, and his schoolwork and sleep have begun to suffer. When he feels stressed about schoolwork, he scrolls and finds that his worry briefly feels less intense. He also notices that friends and influencers receive likes, comments and attention for their posts, and he enjoys getting likes and messages himself.</p>
 </div>
 <p>The case shows a problematic pattern &mdash; repeated difficulty stopping plus interference with schoolwork and sleep &mdash; but it does not state a diagnosis.</p>
@@ -3714,7 +3744,7 @@
 <div class="btx-note"><strong>Four IB concepts run through this page:</strong> <em>Measurement</em> (does the measure capture the intended experience comparably?), <em>Bias</em> (do imported categories, sampling or recording distort the picture?), <em>Causality</em> (does the evidence support a causal claim about culture?) and <em>Perspective</em> (how do beliefs shape interpretation and help-seeking?).</div>
 
 <h3>Rates: keep three counts apart</h3>
-<p>Slide 16 set out three different ways of counting depression. Keep them separate:</p>
+<p>Three different ways of counting depression are easy to confuse. Keep them separate:</p>
 <ul>
 <li><strong>Estimated diagnostic prevalence</strong> &mdash; the proportion of a population sample meeting diagnostic criteria in a stated period, estimated through structured diagnostic interviews. It does not require service contact.</li>
 <li><strong>Screening-positive proportion</strong> &mdash; the proportion of a sample scoring above a questionnaire cut-off. This is not a diagnosis: it can include false positives and miss false negatives.</li>
@@ -3745,7 +3775,7 @@
 <h3>Kleinman (1982): neurasthenia and depression in one clinic</h3>
 <div class="btx-research">
 <p><strong>Design.</strong> A historic combined clinical and anthropological study of neurasthenia, bodily distress and depression in a Chinese clinical setting. It studied 100 outpatients who had already been diagnosed with <strong>neurasthenia</strong> (&ldquo;nervous weakness&rdquo;) at Hunan Medical College, using clinical interviews and reassessing the patients against DSM-III criteria (the third edition of the US diagnostic manual of mental disorders).</p>
-<p><strong>Findings.</strong> Of the 100 patients, 87 met DSM-III criteria for major depressive disorder, and 44 had previously undiagnosed chronic pain. Among patients with major depressive disorder who were treated with antidepressants, researchers rated 70% as substantially improved and 87% as at least somewhat improved in symptoms. A separate patient-report measure found that fewer patients reported reduced help-seeking and fewer perceived less social impairment in everyday functioning.</p>
+<p><strong>Findings.</strong> Of the 100 patients, 87 met DSM-III criteria for major depressive disorder, and 44 had previously undiagnosed chronic pain. Among patients with major depressive disorder who were treated with antidepressants, researchers rated 70% as substantially improved and 87% as at least somewhat improved in symptoms. Patients also reported on help-seeking and everyday functioning, with fewer reporting reduced help-seeking and fewer perceiving less social impairment.</p>
 <p><strong>Interpretation and limits.</strong> The study shows that, in this selected clinic sample at that time, many patients diagnosed with neurasthenia also met criteria for depression, and many reported physical complaints. It gives no population prevalence estimate. Meeting DSM-III criteria is a criterion match, not gold-standard proof of the same underlying disorder. Symptom change and everyday functioning are also distinct: researcher-rated symptom improvement does not necessarily mean patients perceived the same change in daily life. The treatment findings were uncontrolled: improvement may reflect natural recovery, expectation or other factors, and it does not prove diagnosis or cause or identify one underlying illness. Kleinman used the term <strong>category fallacy</strong> for the error of assuming diagnostic categories developed in one setting mean the same thing in another; the 87 matches show that patients met those criteria, not that the categories captured identical experiences.</p>
 </div>
 <div class="reveal">
@@ -3757,7 +3787,7 @@
 <div class="btx-research">
 <p><strong>Design.</strong> The study examined whether depressed outpatients in two groups differed in what they presented with and reported. The groups &mdash; Malaysian Chinese and Australian Caucasian <strong>outpatients</strong>, matched for age and sex &mdash; were asked to name the main symptom they presented with when they first sought help. They also completed an inventory of physical and cognitive symptoms and ranked the three items that best captured their distress.</p>
 <p><strong>Findings.</strong> About 60% of the Malaysian Chinese group nominated a bodily complaint first, compared with about 13% of the Australian group. Physical symptoms were common in both groups. On the inventory, the Malaysian group scored somewhat higher on somatic items but much lower on cognitive items and had lower total scores. The study did not identify a culture-specific physical substitute for depressive cognitions, and the lower cognitive scores do not show that emotional symptoms were absent.</p>
-<p><strong>Interpretation and limits.</strong> Through a measurement lens, the inventory difference asks what the scores capture: lower total scores may reflect fewer affirmed items rather than less severe underlying symptoms. The findings describe presentation and symptom reporting in selected clinical samples. They do not show that depression was more common in either population, that clinicians actually under-detected cases, or that culture alone caused the difference; no biological measure was taken, and other circumstances may have differed. Under-detection is a plausible hypothesis, not a measured consequence. The separate review by Parker, Gladstone and Chee (2001), taught on slide 16, synthesises earlier literature rather than collecting new participants and is not part of this sample.</p>
+<p><strong>Interpretation and limits.</strong> Through a measurement lens, the inventory difference asks what the scores capture: lower total scores may reflect fewer affirmed items rather than less severe underlying symptoms. The findings describe presentation and symptom reporting in selected clinical samples. They do not show that depression was more common in either population, that clinicians actually under-detected cases, or that culture alone caused the difference; no biological measure was taken, and other circumstances may have differed. Under-detection is a plausible hypothesis, not a measured consequence. The separate review by Parker, Gladstone and Chee (2001) synthesises earlier literature rather than collecting new participants and is not part of this sample.</p>
 </div>
 <div class="reveal">
 <div class="reveal-question">What does the difference between 60% and 13% establish about presentation, and what does it not establish?</div>
@@ -3844,7 +3874,7 @@
 </ul>
 <p>The spectrum is not a guaranteed sequence of stages, and different reasons can coexist. Controlled and autonomous forms differ in <em>quality</em>, not simply strength. Extrinsic motivation is not always controlled or imposed from outside, and introjected guilt is a controlled form, not intrinsic motivation. External structure can sometimes be useful, and motivation can change over time; neither controlled nor autonomous motivation automatically produces compliance or maintenance.</p>
 <div class="btx-sec">4. Applying the Spectrum: Leo and Emma</div>
-<p>Earlier, Leo reduced late-night social-media use (slide 42). The case does not say why he did so. The following are <em>hypothetical</em> alternative reasons, not extra facts about Leo: he might have cut down because a parent imposed a rule (external regulation), because he would feel guilty breaking a promise (introjected regulation), or because he values better sleep and concentration (identified regulation). A different possibility is that reducing checking freed up time for a replacement activity he genuinely enjoys, such as playing a sport; that is intrinsic motivation for the replacement activity, but it is not automatically intrinsic motivation to reduce checking.</p>
+<p>Leo reduced late-night social-media use. The case does not say why he did so. The following are <em>hypothetical</em> alternative reasons, not extra facts about Leo: he might have cut down because a parent imposed a rule (external regulation), because he would feel guilty breaking a promise (introjected regulation), or because he values better sleep and concentration (identified regulation). A different possibility is that reducing checking freed up time for a replacement activity he genuinely enjoys, such as playing a sport; that is intrinsic motivation for the replacement activity, but it is not automatically intrinsic motivation to reduce checking.</p>
 <p><strong>Emma</strong> stays up late scrolling social media and says she wants to cut down only because her parents tell her to; she does not personally value reducing her use. On that stated reason, her motivation is external regulation. She also reports that scrolling is relaxing, but whether that relief reinforces or maintains her scrolling depends on whether it makes later checking more likely, which the scenario does not establish. This is not a judgement about how much motivation she has: the quality of the reason differs from its amount.</p>
 <p>If Emma wanted to change, a chosen outcome that genuinely mattered to her (identified regulation), feasible gradual steps and supportive relationships might help. These are possibilities, not predictions: she may not want to reduce her use, and pressure alone does not determine what she will do.</p>
 <div class="btx-sec">5. Behaviour-Change Strategies</div>
@@ -4113,7 +4143,7 @@
 <div>
 <p>Whether this programme works is likely to depend on how <strong>motivation</strong>, <strong>culture</strong> and <strong>technology</strong> interact, not on its online format alone. Aisha&rsquo;s participation is externally regulated: her parents insisted that she join, and her own words &mdash; &ldquo;I don&rsquo;t really see this as my choice&hellip; my parents will be angry if I stop&rdquo; &mdash; show that her stated reason for continuing is external pressure. In <strong>Self-Determination Theory</strong>, external regulation means acting because of pressure or reward rather than personal choice. This evidence does not prove that external pressure is her only reason for engaging, but it makes a sense of choice less likely. <strong>Autonomy</strong> (a sense of choice), <strong>competence</strong> (feeling effective) and <strong>relatedness</strong> (feeling connected and supported) may all be frustrated in her case, although the scenario does not show that all three needs are weak.</p>
 <p>Her remark &ldquo;I&rsquo;ve tried changing before. I know I&rsquo;ll fail again&rdquo; suggests low confidence rather than certainty that change is impossible; it may reduce her persistence, but it does not determine what she will do. <strong>Self-efficacy</strong> is a person&rsquo;s belief that they can carry out a specific behaviour in a particular situation, whereas perceived competence in Self-Determination Theory is a broader sense of being effective. Her comment is consistent with low confidence in both senses, but the concepts are not interchangeable, and neither predicts failure automatically. If she feels pressured and expects to fail, the weekly goals and app-based self-monitoring may be harder to engage with, because monitoring can feel like another test.</p>
-<p>Her friends&rsquo; late-night messages could act as cues that prompt checking, and their jokes may undermine relatedness by making her feel unsupported. Their behaviour might also model or reinforce the old habit, although that would need evidence that the consequences make the behaviour more likely in future. Support may work better with collaboratively agreed, achievable weekly goals, optional reminders or peer support, and attention to her privacy and access needs.</p>
+<p>Her friends&rsquo; late-night messages could act as cues that prompt checking, and their jokes may undermine relatedness by making her feel unsupported. The messages alone do not show peer modelling or reinforcement: observational learning would require evidence that she observes and imitates others&rsquo; checking, and reinforcement would require evidence that a consequence of checking makes future checking more likely. Support may work better with collaboratively agreed, achievable weekly goals, optional reminders or peer support, and attention to her privacy and access needs.</p>
 <p>Technology cuts both ways. Online delivery may widen access &mdash; video counselling and app-based tracking could reach young people who would not attend in person &mdash; but it does not guarantee universal reach, self-directed engagement or success. It also depends on reliable internet and a private space, willingness to disclose through a screen, and access to suitable equipment. These conditions may differ between participants.</p>
 <p>Kenji&rsquo;s tiredness, headaches and sleep difficulties, and his discomfort discussing emotional problems directly, do not establish a cultural explanation, a diagnosis or deliberate avoidance; he may simply prefer a different way of talking about distress, and possible physical causes and his other symptoms should be explored. The counsellor&rsquo;s assumption that Kenji is avoiding the real issue because he does not talk about sadness could reflect cultural bias &mdash; judging him by one expected way of expressing distress &mdash; but it does not prove that the counsellor is biased. An <strong>imposed etic</strong> is specifically the application of one culture&rsquo;s framework as if it were universal, not any assumption. For Kenji, a private setting, a choice in how he communicates, and culturally sensitive questioning may affect how useful remote counselling is, alongside respect for his language and communication preferences, confidentiality, and age-appropriate consent and assent.</p>
 <p>The director&rsquo;s claim that the programme &ldquo;should work equally well for young people everywhere&rdquo; is unsupported: the scenario provides no outcome data, so the claim is neither confirmed nor contradicted by results. The online format does not by itself remove distance or guarantee effectiveness. Comparing the programme fairly would require appropriate comparison conditions and valid, culturally comparable measures of the intended outcomes: difficulty controlling use and daily interference, as well as well-being and functioning. It would also need engagement and dropout (attrition) data, attention to access and privacy, follow-up, and a large enough sample. To claim that the programme works &ldquo;equally well across groups&rdquo;, researchers would need a prespecified meaningful difference or equivalence margin &mdash; a range of differences judged small enough to count as equivalent &mdash; and enough precision to test it; a non-significant difference would not prove equivalence.</p>
@@ -4469,43 +4499,285 @@
 
 <script src="../js/script.js"></script>
 <script>
-(function(){
-  var slides = document.querySelectorAll('.slide');
-  if (slides.length === 0) return;
-  var current = 0;
-  var total = slides.length;
-  function showSlide(n) {
-    slides[current].classList.remove('active');
-    current = n;
-    slides[current].classList.add('active');
+/* HW-only slide controller. Replaces the shared initSlideNav() for this page only
+   (script.js calls initSlideNav once on DOMContentLoaded) so there is one set of
+   navigation listeners, one current-slide state, and safe hash/deep-link handling. */
+(function () {
+  var hwNavReady = false;
+  var slideIndexByNum = {};
+
+  function shouldIgnoreNavKey(target) {
+    if (!target || target.nodeType !== 1) return false;
+    if (target.isContentEditable) return true;
+    if (target.closest) {
+      if (target.closest('input, textarea, select, option, button, a[href], summary, [contenteditable]:not([contenteditable="false"]), [role="button"], [role="group"], [role="checkbox"], [role="radio"], [role="combobox"], [role="listbox"], [role="option"], [role="tab"], [role="textbox"], [role="slider"], [role="spinbutton"], [role="switch"], [role="menu"], [role="menuitem"], [role="menuitemcheckbox"], [role="menuitemradio"], [role="grid"], [role="gridcell"], [role="tree"], [role="treeitem"], [role="dialog"], [role="alertdialog"], [role="progressbar"], [role="scrollbar"]')) return true;
+      if (target.closest('.reveal, .reveal-question, .reveal-answer, .act-container, .collapsible, .hlrc-twrap, .p3g-svgwrap, .bex-tablewrap, .hw54-twrap, .hw-s12-imgwrap, .hw-s12-svgwrap, .hw30-table, table')) return true;
+    }
+    var node = target;
+    while (node && node !== document.body && node !== document.documentElement) {
+      if (node.nodeType === 1 && node.scrollWidth > node.clientWidth + 1) {
+        var ox = '';
+        try { ox = window.getComputedStyle(node).overflowX; } catch (err) {}
+        if (ox === 'auto' || ox === 'scroll') return true;
+      }
+      node = node.parentElement;
+    }
+    return false;
+  }
+
+  function initHWSlideNav() {
+    if (hwNavReady) return;
+    hwNavReady = true;
+
+    var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+    if (!slides.length) return;
+    var total = slides.length;
+    var current = 0;
     var counter = document.getElementById('slide-counter');
-    if (counter) counter.textContent = (current + 1) + ' / ' + total;
     var prevBtn = document.getElementById('prev-btn');
     var nextBtn = document.getElementById('next-btn');
-    if (prevBtn) prevBtn.classList.toggle('hidden', current === 0);
-    if (nextBtn) nextBtn.classList.toggle('hidden', current === total - 1);
-    var dots = document.querySelectorAll('.rail-dot');
-    dots.forEach(function(dot, i) { dot.classList.toggle('active', i === current); });
+    var rail = document.getElementById('progress-rail');
+    var dots = rail ? Array.prototype.slice.call(rail.querySelectorAll('.rail-dot')) : [];
+
+    slides.forEach(function (s, i) {
+      var n = s.getAttribute('data-slide');
+      if (n) slideIndexByNum[n] = i;
+    });
+
+    function dotIndex(dot, i) {
+      var n = dot.getAttribute('data-slide');
+      if (n && Object.prototype.hasOwnProperty.call(slideIndexByNum, n)) return slideIndexByNum[n];
+      return i;
+    }
+
+    function resolveHash(hash) {
+      var result = { index: -1, target: null };
+      if (!hash || hash.charAt(0) !== '#' || hash.length < 2) return result;
+      var id = hash.slice(1);
+      try { id = decodeURIComponent(id); } catch (err) {}
+      var el = document.getElementById(id);
+      if (!el) return result;
+      var slide = (el.classList && el.classList.contains('slide')) ? el : (el.closest ? el.closest('.slide') : null);
+      if (!slide) return result;
+      var idx = slides.indexOf(slide);
+      if (idx >= 0) {
+        result.index = idx;
+        if (el !== slide) result.target = el;
+      }
+      return result;
+    }
+
+    function scrollAnchorIntoView(el) {
+      if (!el || !el.scrollIntoView) return;
+      window.setTimeout(function () {
+        try { el.scrollIntoView({ block: 'start' }); } catch (err) { el.scrollIntoView(); }
+      }, 0);
+    }
+
+    function scrollRailToActive() {
+      if (!rail || !dots[current]) return;
+      var dotEl = dots[current];
+      var top = dotEl.offsetTop;
+      var bottom = top + dotEl.offsetHeight;
+      var viewTop = rail.scrollTop;
+      var viewBottom = viewTop + rail.clientHeight;
+      if (top < viewTop || bottom > viewBottom) {
+        rail.scrollTop = Math.max(0, top - (rail.clientHeight - dotEl.offsetHeight) / 2);
+      }
+    }
+
+    function updateHash(n) {
+      var target = '#slide-' + (n + 1);
+      if (window.location.hash === target) return;
+      try {
+        window.history.pushState(null, '', target);
+      } catch (err) {
+        window.location.hash = target;
+      }
+    }
+
+    function showSlide(n) {
+      if (typeof n !== 'number' || n < 0 || n >= total) return;
+      slides.forEach(function (s) { s.classList.remove('active'); });
+      slides[n].classList.add('active');
+      current = n;
+      if (counter) counter.textContent = (current + 1) + ' / ' + total;
+      if (prevBtn) prevBtn.classList.toggle('hidden', current === 0);
+      if (nextBtn) nextBtn.classList.toggle('hidden', current === total - 1);
+      dots.forEach(function (dot, i) {
+        var active = dotIndex(dot, i) === current;
+        dot.classList.toggle('active', active);
+        if (active) dot.setAttribute('aria-current', 'true');
+        else dot.removeAttribute('aria-current');
+      });
+      scrollRailToActive();
+      var container = document.querySelector('.slide-container');
+      if (container) container.scrollTop = 0;
+    }
+
+    function goTo(n, push) {
+      if (typeof n !== 'number' || n < 0 || n >= total) return;
+      showSlide(n);
+      if (push) updateHash(n);
+    }
+
+    function applyHash(hash, isInitial) {
+      var resolved = resolveHash(hash);
+      if (resolved.index >= 0) {
+        showSlide(resolved.index);
+        if (resolved.target) scrollAnchorIntoView(resolved.target);
+      } else if (isInitial) {
+        showSlide(0);
+      }
+    }
+
+    dots.forEach(function (dot, i) {
+      var labelEl = dot.querySelector('.rail-label');
+      var label = labelEl ? labelEl.textContent.replace(/\s+/g, ' ').trim() : ('Slide ' + (i + 1));
+      if (!dot.hasAttribute('role')) dot.setAttribute('role', 'button');
+      if (!dot.hasAttribute('tabindex')) dot.setAttribute('tabindex', '0');
+      if (!dot.hasAttribute('title')) dot.setAttribute('title', label);
+      if (!dot.hasAttribute('aria-label')) dot.setAttribute('aria-label', label + (dot.classList.contains('activity-dot') ? ' (activity)' : ''));
+      dot.addEventListener('click', function () { goTo(dotIndex(dot, i), true); });
+      dot.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+          e.preventDefault();
+          goTo(dotIndex(dot, i), true);
+        }
+      });
+    });
+
+    if (rail) {
+      rail.addEventListener('wheel', function (e) {
+        if (!e.target.closest || !e.target.closest('.rail-dot')) return;
+        if (rail.scrollHeight <= rail.clientHeight + 1) return;
+        var delta = e.deltaY;
+        if (!delta) return;
+        var maxScroll = rail.scrollHeight - rail.clientHeight;
+        var canMove = (delta > 0 && rail.scrollTop < maxScroll) || (delta < 0 && rail.scrollTop > 0);
+        if (!canMove) return;
+        e.preventDefault();
+        rail.scrollTop = Math.max(0, Math.min(maxScroll, rail.scrollTop + delta));
+      }, { passive: false });
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', function () { if (current > 0) goTo(current - 1, true); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { if (current < total - 1) goTo(current + 1, true); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.defaultPrevented) return;
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      var key = e.key;
+      if (key !== 'ArrowRight' && key !== 'ArrowLeft' && key !== 'ArrowUp' && key !== 'ArrowDown') return;
+      if (shouldIgnoreNavKey(e.target)) return;
+      if (key === 'ArrowRight' || key === 'ArrowDown') {
+        if (current < total - 1) { e.preventDefault(); goTo(current + 1, true); }
+      } else {
+        if (current > 0) { e.preventDefault(); goTo(current - 1, true); }
+      }
+    });
+
+    window.addEventListener('hashchange', function () { applyHash(window.location.hash, false); });
+    window.addEventListener('popstate', function () { applyHash(window.location.hash, false); });
+
+    var initialHash = window.location.hash;
+    var initialResolved = resolveHash(initialHash);
+    if (initialResolved.index >= 0) {
+      showSlide(initialResolved.index);
+      if (initialResolved.target) scrollAnchorIntoView(initialResolved.target);
+    } else {
+      showSlide(0);
+      if (initialHash !== '#slide-1') {
+        try { window.history.replaceState(null, '', '#slide-1'); } catch (err) {}
+      }
+    }
   }
-  if (document.getElementById('prev-btn')) {
-    document.getElementById('prev-btn').addEventListener('click', function() { if (current > 0) showSlide(current - 1); });
+
+  function enhanceHWReveals() {
+    var skipSlideIds = { 'slide-19': true, 'slide-21': true, 'slide-30': true, 'slide-54': true };
+    var questions = document.querySelectorAll('#slide-container .reveal-question');
+    Array.prototype.forEach.call(questions, function (q) {
+      var reveal = q.parentElement;
+      if (!reveal || !reveal.classList || !reveal.classList.contains('reveal')) return;
+      if (!reveal.querySelector('.reveal-answer')) return;
+      if (reveal.querySelector('.reveal-btn')) return;
+      var slide = q.closest ? q.closest('.slide') : null;
+      if (slide && skipSlideIds[slide.id]) return;
+      if (q.tagName === 'BUTTON' || q.tagName === 'A') return;
+      if (q.hasAttribute('role') || q.getAttribute('tabindex') === '0' || q.hasAttribute('aria-expanded')) return;
+      if (q.querySelector('button, a[href], input, textarea, select')) return;
+      q.setAttribute('role', 'button');
+      q.setAttribute('tabindex', '0');
+      function syncRevealState() {
+        q.setAttribute('aria-expanded', reveal.classList.contains('open') ? 'true' : 'false');
+      }
+      syncRevealState();
+      q.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+          if (e.repeat) return;
+          e.preventDefault();
+          q.click();
+        }
+      });
+      q.addEventListener('click', syncRevealState);
+      if (typeof MutationObserver !== 'undefined') {
+        new MutationObserver(syncRevealState).observe(reveal, { attributes: true, attributeFilter: ['class'] });
+      }
+    });
   }
-  if (document.getElementById('next-btn')) {
-    document.getElementById('next-btn').addEventListener('click', function() { if (current < total - 1) showSlide(current + 1); });
+
+  function enhanceHWClassification() {
+    function activeSelection(actId) {
+      var selectedId = window._clsSel && window._clsSel[actId];
+      if (!selectedId) return false;
+      var pool = document.getElementById(actId + '-pool');
+      if (!pool) return false;
+      return !!pool.querySelector('.act-classify-item[data-item="' + selectedId + '"]:not(.placed):not(.locked)');
+    }
+    function chipInfo(e) {
+      if (!e.target || !e.target.closest) return null;
+      var chip = e.target.closest('.act-classify-bin .act-classify-item');
+      if (!chip) return null;
+      var bin = chip.closest('.act-classify-bin');
+      if (!bin || !bin.closest('.act-classify-bins')) return null;
+      return { chip: chip, bin: bin, actId: bin.getAttribute('data-act') };
+    }
+    document.addEventListener('click', function (e) {
+      var info = chipInfo(e);
+      if (!info || !info.actId) return;
+      if (!activeSelection(info.actId)) return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof window.clsBinClick === 'function') window.clsBinClick(info.bin);
+    }, true);
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
+      if (e.defaultPrevented) return;
+      var info = chipInfo(e);
+      if (!info || !info.actId) return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (activeSelection(info.actId)) {
+        if (typeof window.clsBinClick === 'function') window.clsBinClick(info.bin);
+      } else if (typeof window.clsRemove === 'function') {
+        window.clsRemove(info.chip);
+      }
+    }, true);
   }
-  document.querySelectorAll('.rail-dot').forEach(function(dot, i) {
-    dot.addEventListener('click', function() { showSlide(i); });
-  });
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { if (current < total - 1) showSlide(current + 1); }
-    if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { if (current > 0) showSlide(current - 1); }
-  });
-  var hash = window.location.hash;
-  if (hash && hash.indexOf('#slide-') === 0) {
-    var slideNum = parseInt(hash.replace('#slide-', ''), 10) - 1;
-    if (slideNum >= 0 && slideNum < total) { showSlide(slideNum); } else { showSlide(0); }
+
+  function enhanceHWInteractions() {
+    enhanceHWReveals();
+    enhanceHWClassification();
+  }
+
+  // Override the shared controller for this page only (no shared file edits).
+  window.initSlideNav = initHWSlideNav;
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHWSlideNav);
+    document.addEventListener('DOMContentLoaded', enhanceHWInteractions);
   } else {
-    showSlide(0);
+    initHWSlideNav();
+    enhanceHWInteractions();
   }
 })();
 </script>
@@ -4577,12 +4849,12 @@
       { label: 'Not measured or answered by the study' }
     ],
     items: [
-      { id: 'g1', text: 'Depression is polygenic: many genes may each make a small contribution to vulnerability.', bin: 0, explain: 'Supported by the study: this is the polygenic model described on slide 6. It means researchers do not expect one gene to explain whether someone develops MDD, and it does not show that genes determine outcomes.' },
+      { id: 'g1', text: 'Higher concordance in identical than non-identical twins is consistent with a genetic contribution to MDD vulnerability.', bin: 0, explain: 'Supported by the study: MZ concordance was higher than DZ concordance, which is consistent with a genetic contribution to vulnerability. Twin concordance does not measure specific genes or how many genes are involved, and concordance below 100% shows that genes do not determine outcomes.' },
       { id: 'g2', text: 'Incomplete concordance in identical twins proves that a particular environmental factor caused the remaining cases.', bin: 1, explain: 'Overstates a reported finding: incomplete MZ concordance shows that genetic similarity does not guarantee depression, but it does not identify or prove any particular environmental cause. It could reflect other biological, psychological or environmental influences not measured in the study.' },
       { id: 'n1', text: 'Brain differences associated with depression may be causes, consequences or correlates of the disorder.', bin: 0, explain: 'Supported by the study: cross-sectional findings such as Siegle et al. cannot establish direction, so treating observed differences as associations that may be causes, consequences or correlates is a cautious reading of the evidence.' },
       { id: 'n2', text: 'Finding a group difference in amygdala activity shows that the amygdala causes depression.', bin: 1, explain: 'Overstates a reported finding: a group difference in activity is an association in a sample. It does not show that amygdala activity caused the depression, and individual patterns varied.' },
-      { id: 't1', text: 'The description of Noah shows that his actual serotonin concentration was measured and found to be low.', bin: 2, explain: 'Not measured or answered by the study: the Noah case on slide 6 reports only that his mother and grandfather have both experienced MDD. It gives no biological measurement, including no serotonin measurement, so this claim is not measured or answered by the evidence.' },
-      { id: 't2', text: 'The description of Emma shows that a particular neurotransmitter abnormality explains her symptoms.', bin: 2, explain: 'Not measured or answered by the study: the Emma case on slide 6 reports her age, her mother&rsquo;s recurrent depression, two months of low mood, difficulty concentrating and loss of interest, a recent relationship breakup and negative interpretations of setbacks. It reports no biological measurement, so it cannot show that a particular neurotransmitter abnormality explains her symptoms.' }
+      { id: 't1', text: 'Fictional case: Noah&rsquo;s mother and grandfather have both experienced MDD. This shows that his actual serotonin concentration was measured and found to be low.', bin: 2, explain: 'Not measured or answered by the study: the fictional case reports only that Noah&rsquo;s mother and grandfather have both experienced MDD. It gives no biological measurement, including no serotonin measurement, so this claim is not measured or answered by the evidence.' },
+      { id: 't2', text: 'Fictional case: Emma is 18, her mother has experienced recurrent depression, and for two months she has had persistent low mood, difficulty concentrating and loss of interest; she recently had a relationship breakup and interprets setbacks as evidence that she is a failure. This shows that a particular neurotransmitter abnormality explains her symptoms.', bin: 2, explain: 'Not measured or answered by the study: the fictional case reports no biological measurement, including no measurement of neurotransmitters, so it cannot show that a particular neurotransmitter abnormality explains her symptoms.' }
     ]
   });
 
@@ -4880,7 +5152,6 @@
   initActivity('hw-neuro-seq', {
     type: 'sequencing',
     title: 'Neurotransmission Process',
-    subtitle: 'Order the steps of how neurotransmission works.',
     hints: ['The sequence begins with a signal reaching the sending neuron&rsquo;s ending.', 'The synaptic cleft is the tiny gap; receptors are binding sites on the receiving neuron.', 'The receiving neuron&rsquo;s activity may change before the remaining transmitter is cleared. Clearing can be by reuptake, breakdown or diffusion.'],
     items: [
       { id: 'n1', text: 'A signal travels along the sending neuron to its ending', order: 0 },
@@ -4916,7 +5187,7 @@
     title: 'Analyse a Short Scenario',
     subtitle: 'Identify the underlying belief, the immediate thought and the behaviour that may maintain it.',
     scenario: 'Rowan gets 48% in a biology test after studying for weeks. Within minutes he thinks, &lsquo;I&rsquo;m just not a science person.&rsquo; He has believed this about himself since Year 8, when a teacher told him science was not for him. He puts his revision notes away, tells a friend he is &lsquo;rubbish at this&rsquo; and skips the next revision class. When the next test goes badly, he says, &lsquo;I knew I couldn&rsquo;t do this.&rsquo;',
-    hints: ['Distinguish a long-standing belief about himself from the thought that arrives in the moment.', 'Ask what Rowan does after the test and how that changes his chances of a different result next time.', 'Link the behaviour to the feedback cycle on slide 12.'],
+    hints: ['Distinguish a long-standing belief about himself from the thought that arrives in the moment.', 'Ask what Rowan does after the test and how that changes his chances of a different result next time.', 'Consider how withdrawal could reduce opportunities to test the belief and to practise the skill, so the belief is less likely to be challenged.'],
     placeholder: 'Write your analysis here...',
     scaffolding: 'Use three labelled parts: (1) the underlying schema and how the scenario shows it is long-standing rather than a single thought; (2) the immediate automatic thought and what it makes of the grade; (3) the behaviour and how it could maintain the belief.',
     rubric: ['Identifies the underlying schema as a long-standing belief about not being a science person, supported by the earlier experience with the teacher.', 'Distinguishes the immediate automatic thought from the schema and explains how it interprets the grade.', 'Identifies the withdrawal behaviours and explains the maintenance cycle through fewer opportunities to improve and test the belief.', 'Keeps claims probabilistic and does not diagnose Rowan.'],
@@ -5461,6 +5732,11 @@
     function enhanceNeuroSeq() {
       var c = document.getElementById('hw-neuro-seq');
       if (!c) return;
+      var instruction = c.querySelector('.act-seq-instruction');
+      var instructionText = 'Select a step, then select a numbered position to place it there. With a keyboard, Tab to a step and press Enter or Space, then Tab to a position and press Enter or Space.';
+      if (instruction && instruction.textContent !== instructionText) {
+        instruction.textContent = instructionText;
+      }
       c.querySelectorAll('.act-seq-item').forEach(function(el) {
         if (!el.hasAttribute('tabindex')) {
           el.setAttribute('tabindex', '0');
