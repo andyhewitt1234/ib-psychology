@@ -1,0 +1,2975 @@
+{
+  "review": "PR #26 non-release visual evidence for PR #25 (Health & Well-being)",
+  "repository": "andyhewitt1234/ib-psychology",
+  "source": {
+    "commit": "cf8ca0b5fa7fbf47d6df1bd6ff3089e4e39d8672",
+    "commit_subject": "Apply OC review instruction for PR #25 (round 2)",
+    "file": "units/health-wellbeing.html",
+    "blob_sha1": "c77db24c7b725bb983958d98e74a255713ef1390",
+    "slide_count": 54
+  },
+  "captured_at_utc": "2026-12-31T13:45:03+00:00",
+  "method": "Rendered the actual local file units/health-wellbeing.html (git commit cf8ca0b5fa7fbf47d6df1bd6ff3089e4e39d8672, blob c77db24c7b725bb983958d98e74a255713ef1390) with existing local Python Playwright Chromium. Initial viewport screenshots: page at scrollY=0, slide reached via the page own Next/Previous slide controls, counter/active slide/heading/images verified, no reveals/collapsibles opened. Desktop 1280x800; mobile 390x844; deviceScaleFactor=1. Contact sheets composited with Pillow: slides in order, 6 per sheet, 3 columns x 2 rows; external number/title labels and header added outside the screenshots; desktop initial screenshots scaled from 1280x800 to 640x400 tiles (Lanczos), mobile tiles at native 390x844; JPEG compressed to keep each file under 850 KB. Full-content screenshots: Chromium full-page screenshot at the same viewports, cropped to the active slide element at its rendered width (780 px desktop, 358 px mobile), then split into vertical JPEG segments with 80 px overlap; original rendering unmodified except cropping/segmentation and JPEG encoding. Horizontal-scroll detail segments: overflow-x auto/scroll wrappers on the slide were captured at scrollLeft=0 and scrollLeft=max from full-page screenshots. Slide 21 model-answer reveal was opened by clicking its real reveal control for the full-content capture only; slide 30 stress parts were captured expanded (their initial default); all other targeted slides were captured in their initial state. No site source files, configuration, exports or PR #25 branches were modified; only files under review-evidence/hw-pr25-cf8ca0b/ were created.",
+  "limitations": [
+    "Image dimensions were determined by the actual rendered page at the specified viewports; slide element width was 780 px desktop and 358 px mobile.",
+    "Full-content images are cropped/segmented vertically (80 px overlap between parts) solely to keep each JPG under 850 KB; the page is unchanged. Use part order and y ranges for a continuous scroll.",
+    "On mobile, horizontal overflow wrappers (SVG diagrams/tables/images) show only the left/start view inside the full-content images; both start and end scroll positions are saved separately under scroll-details/mobile/. Desktop at 1280 px had no horizontally overflowing wrappers on these slides.",
+    "Contact sheets contain all 54 initial viewports; individual initial screenshots are not saved separately in the evidence folder.",
+    "Fixed site navigation is present only in the contact-sheet initial-viewport screenshots (as rendered at scrollY=0); full-content crops begin below the fixed nav. No browser chrome, address bar, profile or personal files are included.",
+    "Google Fonts (Inter) status recorded in font_status; if the remote font could not load in this offline/headless run, the site fallback font is what was rendered.",
+    "Full-content states: slide 21 reveal open; slide 30 stress sections expanded (initial default); slides 18, 19, 20, 45, 51, 53, 54 and illustration slides captured in initial state with answer reveals closed, so collapsed answers are not exposed.",
+    "Screenshots are of the public student-facing page content only. No academic source PDFs, credentials or private files were accessed."
+  ],
+  "contact_sheets": [
+    {
+      "file": "contact-sheets/desktop/slides-01-06.jpg",
+      "bytes": 312318,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "1-6",
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-01-06.jpg"
+    },
+    {
+      "file": "contact-sheets/desktop/slides-07-12.jpg",
+      "bytes": 277380,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "7-12",
+      "slides": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-07-12.jpg"
+    },
+    {
+      "file": "contact-sheets/desktop/slides-13-18.jpg",
+      "bytes": 312097,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "13-18",
+      "slides": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-13-18.jpg"
+    },
+    {
+      "file": "contact-sheets/desktop/slides-19-24.jpg",
+      "bytes": 304000,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "19-24",
+      "slides": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-19-24.jpg"
+    },
+    {
+      "file": "contact-sheets/desktop/slides-25-30.jpg",
+      "bytes": 314476,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "25-30",
+      "slides": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-25-30.jpg"
+    },
+    {
+      "file": "contact-sheets/desktop/slides-31-36.jpg",
+      "bytes": 306730,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "31-36",
+      "slides": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-31-36.jpg"
+    },
+    {
+      "file": "contact-sheets/desktop/slides-37-42.jpg",
+      "bytes": 316738,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "37-42",
+      "slides": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-37-42.jpg"
+    },
+    {
+      "file": "contact-sheets/desktop/slides-43-48.jpg",
+      "bytes": 309952,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "43-48",
+      "slides": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-43-48.jpg"
+    },
+    {
+      "file": "contact-sheets/desktop/slides-49-54.jpg",
+      "bytes": 306407,
+      "quality": 86,
+      "dimensions": [
+        2004,
+        996
+      ],
+      "slide_range": "49-54",
+      "slides": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "tile_size": [
+        640,
+        400
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Desktop 1280x800",
+      "viewport_name": "desktop",
+      "path": "contact-sheets/desktop/slides-49-54.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-01-06.jpg",
+      "bytes": 509581,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "1-6",
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-01-06.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-07-12.jpg",
+      "bytes": 454930,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "7-12",
+      "slides": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-07-12.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-13-18.jpg",
+      "bytes": 479152,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "13-18",
+      "slides": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-13-18.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-19-24.jpg",
+      "bytes": 501326,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "19-24",
+      "slides": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-19-24.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-25-30.jpg",
+      "bytes": 503590,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "25-30",
+      "slides": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-25-30.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-31-36.jpg",
+      "bytes": 501903,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "31-36",
+      "slides": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-31-36.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-37-42.jpg",
+      "bytes": 507916,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "37-42",
+      "slides": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-37-42.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-43-48.jpg",
+      "bytes": 491192,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "43-48",
+      "slides": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-43-48.jpg"
+    },
+    {
+      "file": "contact-sheets/mobile/slides-49-54.jpg",
+      "bytes": 485081,
+      "quality": 86,
+      "dimensions": [
+        1254,
+        1900
+      ],
+      "slide_range": "49-54",
+      "slides": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "tile_size": [
+        390,
+        844
+      ],
+      "layout": "3 columns x 2 rows",
+      "viewport": "Mobile 390x844",
+      "viewport_name": "mobile",
+      "path": "contact-sheets/mobile/slides-49-54.jpg"
+    }
+  ],
+  "full_content": [
+    {
+      "file": "slide-06-part01of03.jpg",
+      "bytes": 541022,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 3,
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        7117
+      ],
+      "path": "full-content/desktop/slide-06-part01of03.jpg"
+    },
+    {
+      "file": "slide-06-part02of03.jpg",
+      "bytes": 541137,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 6320,
+      "part": 2,
+      "parts": 3,
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        7117
+      ],
+      "path": "full-content/desktop/slide-06-part02of03.jpg"
+    },
+    {
+      "file": "slide-06-part03of03.jpg",
+      "bytes": 165354,
+      "quality": 85,
+      "dimensions": [
+        780,
+        877
+      ],
+      "y_start_px": 6240,
+      "y_end_px": 7117,
+      "part": 3,
+      "parts": 3,
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        7117
+      ],
+      "path": "full-content/desktop/slide-06-part03of03.jpg"
+    },
+    {
+      "file": "slide-08-part01of02.jpg",
+      "bytes": 544230,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 2,
+      "slide": 8,
+      "title": "8. Diathesis–Stress Model",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        6087
+      ],
+      "path": "full-content/desktop/slide-08-part01of02.jpg"
+    },
+    {
+      "file": "slide-08-part02of02.jpg",
+      "bytes": 601095,
+      "quality": 85,
+      "dimensions": [
+        780,
+        2967
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 6087,
+      "part": 2,
+      "parts": 2,
+      "slide": 8,
+      "title": "8. Diathesis–Stress Model",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        6087
+      ],
+      "path": "full-content/desktop/slide-08-part02of02.jpg"
+    },
+    {
+      "file": "slide-10-part01of02.jpg",
+      "bytes": 555207,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 2,
+      "slide": 10,
+      "title": "10. Neurotransmission & the Serotonin Debate",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        3994
+      ],
+      "path": "full-content/desktop/slide-10-part01of02.jpg"
+    },
+    {
+      "file": "slide-10-part02of02.jpg",
+      "bytes": 110884,
+      "quality": 85,
+      "dimensions": [
+        780,
+        874
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 3994,
+      "part": 2,
+      "parts": 2,
+      "slide": 10,
+      "title": "10. Neurotransmission & the Serotonin Debate",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        3994
+      ],
+      "path": "full-content/desktop/slide-10-part02of02.jpg"
+    },
+    {
+      "file": "slide-12-part01of02.jpg",
+      "bytes": 555146,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 2,
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        4562
+      ],
+      "path": "full-content/desktop/slide-12-part01of02.jpg"
+    },
+    {
+      "file": "slide-12-part02of02.jpg",
+      "bytes": 309993,
+      "quality": 85,
+      "dimensions": [
+        780,
+        1442
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 4562,
+      "part": 2,
+      "parts": 2,
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        4562
+      ],
+      "path": "full-content/desktop/slide-12-part02of02.jpg"
+    },
+    {
+      "file": "slide-14-part01of02.jpg",
+      "bytes": 686999,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 2,
+      "slide": 14,
+      "title": "14. Environmental Factors & Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        4936
+      ],
+      "path": "full-content/desktop/slide-14-part01of02.jpg"
+    },
+    {
+      "file": "slide-14-part02of02.jpg",
+      "bytes": 266075,
+      "quality": 85,
+      "dimensions": [
+        780,
+        1816
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 4936,
+      "part": 2,
+      "parts": 2,
+      "slide": 14,
+      "title": "14. Environmental Factors & Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        4936
+      ],
+      "path": "full-content/desktop/slide-14-part02of02.jpg"
+    },
+    {
+      "file": "slide-18.jpg",
+      "bytes": 140049,
+      "quality": 85,
+      "dimensions": [
+        780,
+        1028
+      ],
+      "y_start_px": 0,
+      "y_end_px": 1028,
+      "part": 1,
+      "parts": 1,
+      "slide": 18,
+      "title": "18. Apply the Diathesis-Stress Model",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        1028
+      ],
+      "path": "full-content/desktop/slide-18.jpg"
+    },
+    {
+      "file": "slide-19-part01of04.jpg",
+      "bytes": 514316,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 4,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        9849
+      ],
+      "path": "full-content/desktop/slide-19-part01of04.jpg"
+    },
+    {
+      "file": "slide-19-part02of04.jpg",
+      "bytes": 375024,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 6320,
+      "part": 2,
+      "parts": 4,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        9849
+      ],
+      "path": "full-content/desktop/slide-19-part02of04.jpg"
+    },
+    {
+      "file": "slide-19-part03of04.jpg",
+      "bytes": 467785,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 6240,
+      "y_end_px": 9440,
+      "part": 3,
+      "parts": 4,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        9849
+      ],
+      "path": "full-content/desktop/slide-19-part03of04.jpg"
+    },
+    {
+      "file": "slide-19-part04of04.jpg",
+      "bytes": 98679,
+      "quality": 85,
+      "dimensions": [
+        780,
+        489
+      ],
+      "y_start_px": 9360,
+      "y_end_px": 9849,
+      "part": 4,
+      "parts": 4,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        9849
+      ],
+      "path": "full-content/desktop/slide-19-part04of04.jpg"
+    },
+    {
+      "file": "slide-20.jpg",
+      "bytes": 210720,
+      "quality": 85,
+      "dimensions": [
+        780,
+        1450
+      ],
+      "y_start_px": 0,
+      "y_end_px": 1450,
+      "part": 1,
+      "parts": 1,
+      "slide": 20,
+      "title": "20. Spot the Methodological Issues",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "classification activity initial state (no items placed or answers exposed)",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        1450
+      ],
+      "path": "full-content/desktop/slide-20.jpg"
+    },
+    {
+      "file": "slide-21.jpg",
+      "bytes": 299208,
+      "quality": 85,
+      "dimensions": [
+        780,
+        1375
+      ],
+      "y_start_px": 0,
+      "y_end_px": 1375,
+      "part": 1,
+      "parts": 1,
+      "slide": 21,
+      "title": "21. Scenario Application — Major Depressive Disorder",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "model-answer reveal opened for capture (closed again afterwards)",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        1375
+      ],
+      "path": "full-content/desktop/slide-21.jpg"
+    },
+    {
+      "file": "slide-24-part01of02.jpg",
+      "bytes": 584856,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 2,
+      "slide": 24,
+      "title": "24. Prevalence: Why Does It Differ?",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        5310
+      ],
+      "path": "full-content/desktop/slide-24-part01of02.jpg"
+    },
+    {
+      "file": "slide-24-part02of02.jpg",
+      "bytes": 384898,
+      "quality": 85,
+      "dimensions": [
+        780,
+        2190
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 5310,
+      "part": 2,
+      "parts": 2,
+      "slide": 24,
+      "title": "24. Prevalence: Why Does It Differ?",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        5310
+      ],
+      "path": "full-content/desktop/slide-24-part02of02.jpg"
+    },
+    {
+      "file": "slide-30-part01of03.jpg",
+      "bytes": 597461,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 3,
+      "slide": 30,
+      "title": "30. Stress & Health",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "all three stress Part sections expanded (initial default); answer reveals left closed",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        7245
+      ],
+      "path": "full-content/desktop/slide-30-part01of03.jpg"
+    },
+    {
+      "file": "slide-30-part02of03.jpg",
+      "bytes": 538770,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 6320,
+      "part": 2,
+      "parts": 3,
+      "slide": 30,
+      "title": "30. Stress & Health",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "all three stress Part sections expanded (initial default); answer reveals left closed",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        7245
+      ],
+      "path": "full-content/desktop/slide-30-part02of03.jpg"
+    },
+    {
+      "file": "slide-30-part03of03.jpg",
+      "bytes": 199442,
+      "quality": 85,
+      "dimensions": [
+        780,
+        1005
+      ],
+      "y_start_px": 6240,
+      "y_end_px": 7245,
+      "part": 3,
+      "parts": 3,
+      "slide": 30,
+      "title": "30. Stress & Health",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "all three stress Part sections expanded (initial default); answer reveals left closed",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        7245
+      ],
+      "path": "full-content/desktop/slide-30-part03of03.jpg"
+    },
+    {
+      "file": "slide-35-part01of02.jpg",
+      "bytes": 684178,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 2,
+      "slide": 35,
+      "title": "35. Biological Treatment of Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        5533
+      ],
+      "path": "full-content/desktop/slide-35-part01of02.jpg"
+    },
+    {
+      "file": "slide-35-part02of02.jpg",
+      "bytes": 376106,
+      "quality": 85,
+      "dimensions": [
+        780,
+        2413
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 5533,
+      "part": 2,
+      "parts": 2,
+      "slide": 35,
+      "title": "35. Biological Treatment of Depression",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        5533
+      ],
+      "path": "full-content/desktop/slide-35-part02of02.jpg"
+    },
+    {
+      "file": "slide-45-part01of02.jpg",
+      "bytes": 666176,
+      "quality": 85,
+      "dimensions": [
+        780,
+        3200
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3200,
+      "part": 1,
+      "parts": 2,
+      "slide": 45,
+      "title": "45. HL Extension: Culture & Health",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        4529
+      ],
+      "path": "full-content/desktop/slide-45-part01of02.jpg"
+    },
+    {
+      "file": "slide-45-part02of02.jpg",
+      "bytes": 239671,
+      "quality": 85,
+      "dimensions": [
+        780,
+        1409
+      ],
+      "y_start_px": 3120,
+      "y_end_px": 4529,
+      "part": 2,
+      "parts": 2,
+      "slide": 45,
+      "title": "45. HL Extension: Culture & Health",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        4529
+      ],
+      "path": "full-content/desktop/slide-45-part02of02.jpg"
+    },
+    {
+      "file": "slide-51.jpg",
+      "bytes": 236474,
+      "quality": 85,
+      "dimensions": [
+        780,
+        1595
+      ],
+      "y_start_px": 0,
+      "y_end_px": 1595,
+      "part": 1,
+      "parts": 1,
+      "slide": 51,
+      "title": "51. Scenario Application — HL Health & Well-being",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        1595
+      ],
+      "path": "full-content/desktop/slide-51.jpg"
+    },
+    {
+      "file": "slide-53.jpg",
+      "bytes": 67241,
+      "quality": 85,
+      "dimensions": [
+        780,
+        663
+      ],
+      "y_start_px": 0,
+      "y_end_px": 663,
+      "part": 1,
+      "parts": 1,
+      "slide": 53,
+      "title": "53. Health and Well-being Synthesis",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        663
+      ],
+      "path": "full-content/desktop/slide-53.jpg"
+    },
+    {
+      "file": "slide-54.jpg",
+      "bytes": 450127,
+      "quality": 85,
+      "dimensions": [
+        780,
+        2795
+      ],
+      "y_start_px": 0,
+      "y_end_px": 2795,
+      "part": 1,
+      "parts": 1,
+      "slide": 54,
+      "title": "54. HL Data Analysis & Interpretation",
+      "viewport": "desktop",
+      "viewport_size": [
+        1280,
+        800
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        250,
+        166,
+        780,
+        2795
+      ],
+      "path": "full-content/desktop/slide-54.jpg"
+    },
+    {
+      "file": "slide-06-part01of04.jpg",
+      "bytes": 344941,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 4,
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        12372
+      ],
+      "path": "full-content/mobile/slide-06-part01of04.jpg"
+    },
+    {
+      "file": "slide-06-part02of04.jpg",
+      "bytes": 343029,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 4,
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        12372
+      ],
+      "path": "full-content/mobile/slide-06-part02of04.jpg"
+    },
+    {
+      "file": "slide-06-part03of04.jpg",
+      "bytes": 288861,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 10640,
+      "part": 3,
+      "parts": 4,
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        12372
+      ],
+      "path": "full-content/mobile/slide-06-part03of04.jpg"
+    },
+    {
+      "file": "slide-06-part04of04.jpg",
+      "bytes": 188387,
+      "quality": 85,
+      "dimensions": [
+        358,
+        1812
+      ],
+      "y_start_px": 10560,
+      "y_end_px": 12372,
+      "part": 4,
+      "parts": 4,
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        12372
+      ],
+      "path": "full-content/mobile/slide-06-part04of04.jpg"
+    },
+    {
+      "file": "slide-08-part01of03.jpg",
+      "bytes": 344764,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 3,
+      "slide": 8,
+      "title": "8. Diathesis–Stress Model",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        10633
+      ],
+      "path": "full-content/mobile/slide-08-part01of03.jpg"
+    },
+    {
+      "file": "slide-08-part02of03.jpg",
+      "bytes": 365129,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 3,
+      "slide": 8,
+      "title": "8. Diathesis–Stress Model",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        10633
+      ],
+      "path": "full-content/mobile/slide-08-part02of03.jpg"
+    },
+    {
+      "file": "slide-08-part03of03.jpg",
+      "bytes": 402366,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3593
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 10633,
+      "part": 3,
+      "parts": 3,
+      "slide": 8,
+      "title": "8. Diathesis–Stress Model",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        10633
+      ],
+      "path": "full-content/mobile/slide-08-part03of03.jpg"
+    },
+    {
+      "file": "slide-10-part01of02.jpg",
+      "bytes": 352698,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 2,
+      "slide": 10,
+      "title": "10. Neurotransmission & the Serotonin Debate",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        6927
+      ],
+      "path": "full-content/mobile/slide-10-part01of02.jpg"
+    },
+    {
+      "file": "slide-10-part02of02.jpg",
+      "bytes": 284299,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3407
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 6927,
+      "part": 2,
+      "parts": 2,
+      "slide": 10,
+      "title": "10. Neurotransmission & the Serotonin Debate",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        6927
+      ],
+      "path": "full-content/mobile/slide-10-part02of02.jpg"
+    },
+    {
+      "file": "slide-12-part01of03.jpg",
+      "bytes": 306724,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 3,
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        7904
+      ],
+      "path": "full-content/mobile/slide-12-part01of03.jpg"
+    },
+    {
+      "file": "slide-12-part02of03.jpg",
+      "bytes": 355007,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 3,
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        7904
+      ],
+      "path": "full-content/mobile/slide-12-part02of03.jpg"
+    },
+    {
+      "file": "slide-12-part03of03.jpg",
+      "bytes": 79264,
+      "quality": 85,
+      "dimensions": [
+        358,
+        864
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 7904,
+      "part": 3,
+      "parts": 3,
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        7904
+      ],
+      "path": "full-content/mobile/slide-12-part03of03.jpg"
+    },
+    {
+      "file": "slide-14-part01of03.jpg",
+      "bytes": 387054,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 3,
+      "slide": 14,
+      "title": "14. Environmental Factors & Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        8667
+      ],
+      "path": "full-content/mobile/slide-14-part01of03.jpg"
+    },
+    {
+      "file": "slide-14-part02of03.jpg",
+      "bytes": 362485,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 3,
+      "slide": 14,
+      "title": "14. Environmental Factors & Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        8667
+      ],
+      "path": "full-content/mobile/slide-14-part02of03.jpg"
+    },
+    {
+      "file": "slide-14-part03of03.jpg",
+      "bytes": 106434,
+      "quality": 85,
+      "dimensions": [
+        358,
+        1627
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 8667,
+      "part": 3,
+      "parts": 3,
+      "slide": 14,
+      "title": "14. Environmental Factors & Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        8667
+      ],
+      "path": "full-content/mobile/slide-14-part03of03.jpg"
+    },
+    {
+      "file": "slide-18.jpg",
+      "bytes": 137809,
+      "quality": 85,
+      "dimensions": [
+        358,
+        1653
+      ],
+      "y_start_px": 0,
+      "y_end_px": 1653,
+      "part": 1,
+      "parts": 1,
+      "slide": 18,
+      "title": "18. Apply the Diathesis-Stress Model",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        1653
+      ],
+      "path": "full-content/mobile/slide-18.jpg"
+    },
+    {
+      "file": "slide-19-part01of05.jpg",
+      "bytes": 333710,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 5,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        14353
+      ],
+      "path": "full-content/mobile/slide-19-part01of05.jpg"
+    },
+    {
+      "file": "slide-19-part02of05.jpg",
+      "bytes": 318912,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 5,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        14353
+      ],
+      "path": "full-content/mobile/slide-19-part02of05.jpg"
+    },
+    {
+      "file": "slide-19-part03of05.jpg",
+      "bytes": 310058,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 10640,
+      "part": 3,
+      "parts": 5,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        14353
+      ],
+      "path": "full-content/mobile/slide-19-part03of05.jpg"
+    },
+    {
+      "file": "slide-19-part04of05.jpg",
+      "bytes": 331240,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 10560,
+      "y_end_px": 14160,
+      "part": 4,
+      "parts": 5,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        14353
+      ],
+      "path": "full-content/mobile/slide-19-part04of05.jpg"
+    },
+    {
+      "file": "slide-19-part05of05.jpg",
+      "bytes": 28449,
+      "quality": 85,
+      "dimensions": [
+        358,
+        273
+      ],
+      "y_start_px": 14080,
+      "y_end_px": 14353,
+      "part": 5,
+      "parts": 5,
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        14353
+      ],
+      "path": "full-content/mobile/slide-19-part05of05.jpg"
+    },
+    {
+      "file": "slide-20.jpg",
+      "bytes": 204827,
+      "quality": 85,
+      "dimensions": [
+        358,
+        2760
+      ],
+      "y_start_px": 0,
+      "y_end_px": 2760,
+      "part": 1,
+      "parts": 1,
+      "slide": 20,
+      "title": "20. Spot the Methodological Issues",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "classification activity initial state (no items placed or answers exposed)",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        2760
+      ],
+      "path": "full-content/mobile/slide-20.jpg"
+    },
+    {
+      "file": "slide-21.jpg",
+      "bytes": 287388,
+      "quality": 85,
+      "dimensions": [
+        358,
+        2518
+      ],
+      "y_start_px": 0,
+      "y_end_px": 2518,
+      "part": 1,
+      "parts": 1,
+      "slide": 21,
+      "title": "21. Scenario Application — Major Depressive Disorder",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "model-answer reveal opened for capture (closed again afterwards)",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        2518
+      ],
+      "path": "full-content/mobile/slide-21.jpg"
+    },
+    {
+      "file": "slide-24-part01of03.jpg",
+      "bytes": 354016,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 3,
+      "slide": 24,
+      "title": "24. Prevalence: Why Does It Differ?",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        9527
+      ],
+      "path": "full-content/mobile/slide-24-part01of03.jpg"
+    },
+    {
+      "file": "slide-24-part02of03.jpg",
+      "bytes": 346117,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 3,
+      "slide": 24,
+      "title": "24. Prevalence: Why Does It Differ?",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        9527
+      ],
+      "path": "full-content/mobile/slide-24-part02of03.jpg"
+    },
+    {
+      "file": "slide-24-part03of03.jpg",
+      "bytes": 239268,
+      "quality": 85,
+      "dimensions": [
+        358,
+        2487
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 9527,
+      "part": 3,
+      "parts": 3,
+      "slide": 24,
+      "title": "24. Prevalence: Why Does It Differ?",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        9527
+      ],
+      "path": "full-content/mobile/slide-24-part03of03.jpg"
+    },
+    {
+      "file": "slide-30-part01of04.jpg",
+      "bytes": 382682,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 4,
+      "slide": 30,
+      "title": "30. Stress & Health",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "all three stress Part sections expanded (initial default); answer reveals left closed",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        12803
+      ],
+      "path": "full-content/mobile/slide-30-part01of04.jpg"
+    },
+    {
+      "file": "slide-30-part02of04.jpg",
+      "bytes": 393323,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 4,
+      "slide": 30,
+      "title": "30. Stress & Health",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "all three stress Part sections expanded (initial default); answer reveals left closed",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        12803
+      ],
+      "path": "full-content/mobile/slide-30-part02of04.jpg"
+    },
+    {
+      "file": "slide-30-part03of04.jpg",
+      "bytes": 305032,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 10640,
+      "part": 3,
+      "parts": 4,
+      "slide": 30,
+      "title": "30. Stress & Health",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "all three stress Part sections expanded (initial default); answer reveals left closed",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        12803
+      ],
+      "path": "full-content/mobile/slide-30-part03of04.jpg"
+    },
+    {
+      "file": "slide-30-part04of04.jpg",
+      "bytes": 220126,
+      "quality": 85,
+      "dimensions": [
+        358,
+        2243
+      ],
+      "y_start_px": 10560,
+      "y_end_px": 12803,
+      "part": 4,
+      "parts": 4,
+      "slide": 30,
+      "title": "30. Stress & Health",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "all three stress Part sections expanded (initial default); answer reveals left closed",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        12803
+      ],
+      "path": "full-content/mobile/slide-30-part04of04.jpg"
+    },
+    {
+      "file": "slide-35-part01of03.jpg",
+      "bytes": 382484,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 3,
+      "slide": 35,
+      "title": "35. Biological Treatment of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        10445
+      ],
+      "path": "full-content/mobile/slide-35-part01of03.jpg"
+    },
+    {
+      "file": "slide-35-part02of03.jpg",
+      "bytes": 386010,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 3,
+      "slide": 35,
+      "title": "35. Biological Treatment of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        10445
+      ],
+      "path": "full-content/mobile/slide-35-part02of03.jpg"
+    },
+    {
+      "file": "slide-35-part03of03.jpg",
+      "bytes": 266847,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3405
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 10445,
+      "part": 3,
+      "parts": 3,
+      "slide": 35,
+      "title": "35. Biological Treatment of Depression",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        10445
+      ],
+      "path": "full-content/mobile/slide-35-part03of03.jpg"
+    },
+    {
+      "file": "slide-45-part01of03.jpg",
+      "bytes": 397252,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 3,
+      "slide": 45,
+      "title": "45. HL Extension: Culture & Health",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        8471
+      ],
+      "path": "full-content/mobile/slide-45-part01of03.jpg"
+    },
+    {
+      "file": "slide-45-part02of03.jpg",
+      "bytes": 384159,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 7120,
+      "part": 2,
+      "parts": 3,
+      "slide": 45,
+      "title": "45. HL Extension: Culture & Health",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        8471
+      ],
+      "path": "full-content/mobile/slide-45-part02of03.jpg"
+    },
+    {
+      "file": "slide-45-part03of03.jpg",
+      "bytes": 132771,
+      "quality": 85,
+      "dimensions": [
+        358,
+        1431
+      ],
+      "y_start_px": 7040,
+      "y_end_px": 8471,
+      "part": 3,
+      "parts": 3,
+      "slide": 45,
+      "title": "45. HL Extension: Culture & Health",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        8471
+      ],
+      "path": "full-content/mobile/slide-45-part03of03.jpg"
+    },
+    {
+      "file": "slide-51.jpg",
+      "bytes": 228825,
+      "quality": 85,
+      "dimensions": [
+        358,
+        2446
+      ],
+      "y_start_px": 0,
+      "y_end_px": 2446,
+      "part": 1,
+      "parts": 1,
+      "slide": 51,
+      "title": "51. Scenario Application — HL Health & Well-being",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        2446
+      ],
+      "path": "full-content/mobile/slide-51.jpg"
+    },
+    {
+      "file": "slide-53.jpg",
+      "bytes": 62900,
+      "quality": 85,
+      "dimensions": [
+        358,
+        865
+      ],
+      "y_start_px": 0,
+      "y_end_px": 865,
+      "part": 1,
+      "parts": 1,
+      "slide": 53,
+      "title": "53. Health and Well-being Synthesis",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        865
+      ],
+      "path": "full-content/mobile/slide-53.jpg"
+    },
+    {
+      "file": "slide-54-part01of02.jpg",
+      "bytes": 344516,
+      "quality": 85,
+      "dimensions": [
+        358,
+        3600
+      ],
+      "y_start_px": 0,
+      "y_end_px": 3600,
+      "part": 1,
+      "parts": 2,
+      "slide": 54,
+      "title": "54. HL Data Analysis & Interpretation",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        4251
+      ],
+      "path": "full-content/mobile/slide-54-part01of02.jpg"
+    },
+    {
+      "file": "slide-54-part02of02.jpg",
+      "bytes": 82249,
+      "quality": 85,
+      "dimensions": [
+        358,
+        731
+      ],
+      "y_start_px": 3520,
+      "y_end_px": 4251,
+      "part": 2,
+      "parts": 2,
+      "slide": 54,
+      "title": "54. HL Data Analysis & Interpretation",
+      "viewport": "mobile",
+      "viewport_size": [
+        390,
+        844
+      ],
+      "state": "initial state",
+      "source_rect_document_px": [
+        16,
+        166,
+        358,
+        4251
+      ],
+      "path": "full-content/mobile/slide-54-part02of02.jpg"
+    }
+  ],
+  "scroll_details": [
+    {
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "mobile",
+      "element": "div.bex-tablewrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 540,
+      "max_scroll_left": 182,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-06-bex-tablewrap-1-left.jpg",
+      "bytes": 20490,
+      "quality": 85,
+      "dimensions": [
+        358,
+        244
+      ]
+    },
+    {
+      "slide": 6,
+      "title": "6. Biological Explanations of Depression",
+      "viewport": "mobile",
+      "element": "div.bex-tablewrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 540,
+      "max_scroll_left": 182,
+      "scroll_left": 182,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-06-bex-tablewrap-1-right.jpg",
+      "bytes": 22964,
+      "quality": 85,
+      "dimensions": [
+        358,
+        244
+      ]
+    },
+    {
+      "slide": 10,
+      "title": "10. Neurotransmission & the Serotonin Debate",
+      "viewport": "mobile",
+      "element": "div.sx-svgwrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 420,
+      "max_scroll_left": 62,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-10-sx-svgwrap-1-left.jpg",
+      "bytes": 15341,
+      "quality": 85,
+      "dimensions": [
+        358,
+        250
+      ]
+    },
+    {
+      "slide": 10,
+      "title": "10. Neurotransmission & the Serotonin Debate",
+      "viewport": "mobile",
+      "element": "div.sx-svgwrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 420,
+      "max_scroll_left": 62,
+      "scroll_left": 62,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-10-sx-svgwrap-1-right.jpg",
+      "bytes": 14274,
+      "quality": 85,
+      "dimensions": [
+        358,
+        250
+      ]
+    },
+    {
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "mobile",
+      "element": "div.hw-s12-imgwrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 356,
+      "scroll_width": 620,
+      "max_scroll_left": 264,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-12-hw-s12-imgwrap-1-left.jpg",
+      "bytes": 15267,
+      "quality": 85,
+      "dimensions": [
+        358,
+        339
+      ]
+    },
+    {
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "mobile",
+      "element": "div.hw-s12-svgwrap",
+      "element_index": 2,
+      "aria_label": null,
+      "client_width": 327,
+      "scroll_width": 620,
+      "max_scroll_left": 293,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-12-hw-s12-svgwrap-2-left.jpg",
+      "bytes": 16982,
+      "quality": 85,
+      "dimensions": [
+        328,
+        330
+      ]
+    },
+    {
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "mobile",
+      "element": "div.hw-s12-imgwrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 356,
+      "scroll_width": 620,
+      "max_scroll_left": 264,
+      "scroll_left": 264,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-12-hw-s12-imgwrap-1-right.jpg",
+      "bytes": 15629,
+      "quality": 85,
+      "dimensions": [
+        358,
+        339
+      ]
+    },
+    {
+      "slide": 12,
+      "title": "12. Beck's Cognitive Model of Depression",
+      "viewport": "mobile",
+      "element": "div.hw-s12-svgwrap",
+      "element_index": 2,
+      "aria_label": null,
+      "client_width": 327,
+      "scroll_width": 620,
+      "max_scroll_left": 293,
+      "scroll_left": 293,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-12-hw-s12-svgwrap-2-right.jpg",
+      "bytes": 15391,
+      "quality": 85,
+      "dimensions": [
+        328,
+        330
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.p3g-svgwrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 324,
+      "scroll_width": 420,
+      "max_scroll_left": 96,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-19-p3g-svgwrap-1-left.jpg",
+      "bytes": 5958,
+      "quality": 85,
+      "dimensions": [
+        324,
+        256
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.p3g-svgwrap",
+      "element_index": 2,
+      "aria_label": null,
+      "client_width": 324,
+      "scroll_width": 420,
+      "max_scroll_left": 96,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-19-p3g-svgwrap-2-left.jpg",
+      "bytes": 5925,
+      "quality": 85,
+      "dimensions": [
+        324,
+        228
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.hlrc-twrap",
+      "element_index": 3,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 420,
+      "max_scroll_left": 62,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-19-hlrc-twrap-3-left.jpg",
+      "bytes": 11698,
+      "quality": 85,
+      "dimensions": [
+        358,
+        218
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.hlrc-twrap",
+      "element_index": 4,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 420,
+      "max_scroll_left": 62,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-19-hlrc-twrap-4-left.jpg",
+      "bytes": 12775,
+      "quality": 85,
+      "dimensions": [
+        358,
+        174
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.hlrc-twrap",
+      "element_index": 5,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 420,
+      "max_scroll_left": 62,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-19-hlrc-twrap-5-left.jpg",
+      "bytes": 11353,
+      "quality": 85,
+      "dimensions": [
+        358,
+        225
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.p3g-svgwrap",
+      "element_index": 6,
+      "aria_label": null,
+      "client_width": 324,
+      "scroll_width": 420,
+      "max_scroll_left": 96,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-19-p3g-svgwrap-6-left.jpg",
+      "bytes": 7385,
+      "quality": 85,
+      "dimensions": [
+        324,
+        228
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.p3g-svgwrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 324,
+      "scroll_width": 420,
+      "max_scroll_left": 96,
+      "scroll_left": 96,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-19-p3g-svgwrap-1-right.jpg",
+      "bytes": 5088,
+      "quality": 85,
+      "dimensions": [
+        324,
+        256
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.p3g-svgwrap",
+      "element_index": 2,
+      "aria_label": null,
+      "client_width": 324,
+      "scroll_width": 420,
+      "max_scroll_left": 96,
+      "scroll_left": 96,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-19-p3g-svgwrap-2-right.jpg",
+      "bytes": 5056,
+      "quality": 85,
+      "dimensions": [
+        324,
+        228
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.hlrc-twrap",
+      "element_index": 3,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 420,
+      "max_scroll_left": 62,
+      "scroll_left": 62,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-19-hlrc-twrap-3-right.jpg",
+      "bytes": 11049,
+      "quality": 85,
+      "dimensions": [
+        358,
+        218
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.hlrc-twrap",
+      "element_index": 4,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 420,
+      "max_scroll_left": 62,
+      "scroll_left": 62,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-19-hlrc-twrap-4-right.jpg",
+      "bytes": 11910,
+      "quality": 85,
+      "dimensions": [
+        358,
+        174
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.hlrc-twrap",
+      "element_index": 5,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 420,
+      "max_scroll_left": 62,
+      "scroll_left": 62,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-19-hlrc-twrap-5-right.jpg",
+      "bytes": 8729,
+      "quality": 85,
+      "dimensions": [
+        358,
+        225
+      ]
+    },
+    {
+      "slide": 19,
+      "title": "19. MDD Application Challenge",
+      "viewport": "mobile",
+      "element": "div.p3g-svgwrap",
+      "element_index": 6,
+      "aria_label": null,
+      "client_width": 324,
+      "scroll_width": 420,
+      "max_scroll_left": 96,
+      "scroll_left": 96,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-19-p3g-svgwrap-6-right.jpg",
+      "bytes": 6664,
+      "quality": 85,
+      "dimensions": [
+        324,
+        228
+      ]
+    },
+    {
+      "slide": 35,
+      "title": "35. Biological Treatment of Depression",
+      "viewport": "mobile",
+      "element": "div.hw35-tablewrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 520,
+      "max_scroll_left": 162,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-35-hw35-tablewrap-1-left.jpg",
+      "bytes": 22338,
+      "quality": 85,
+      "dimensions": [
+        358,
+        280
+      ]
+    },
+    {
+      "slide": 35,
+      "title": "35. Biological Treatment of Depression",
+      "viewport": "mobile",
+      "element": "div.hw35-tablewrap",
+      "element_index": 1,
+      "aria_label": null,
+      "client_width": 358,
+      "scroll_width": 520,
+      "max_scroll_left": 162,
+      "scroll_left": 162,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-35-hw35-tablewrap-1-right.jpg",
+      "bytes": 23110,
+      "quality": 85,
+      "dimensions": [
+        358,
+        280
+      ]
+    },
+    {
+      "slide": 54,
+      "title": "54. HL Data Analysis & Interpretation",
+      "viewport": "mobile",
+      "element": "div.hw54-twrap",
+      "element_index": 1,
+      "aria_label": "Fictional summary data table. Scroll horizontally on a narrow screen to view all columns.",
+      "client_width": 314,
+      "scroll_width": 620,
+      "max_scroll_left": 306,
+      "scroll_left": 0,
+      "segment": "left/start",
+      "path": "scroll-details/mobile/slide-54-hw54-twrap-1-left.jpg",
+      "bytes": 25570,
+      "quality": 85,
+      "dimensions": [
+        316,
+        368
+      ]
+    },
+    {
+      "slide": 54,
+      "title": "54. HL Data Analysis & Interpretation",
+      "viewport": "mobile",
+      "element": "div.hw54-twrap",
+      "element_index": 1,
+      "aria_label": "Fictional summary data table. Scroll horizontally on a narrow screen to view all columns.",
+      "client_width": 314,
+      "scroll_width": 620,
+      "max_scroll_left": 306,
+      "scroll_left": 306,
+      "segment": "right/end",
+      "path": "scroll-details/mobile/slide-54-hw54-twrap-1-right.jpg",
+      "bytes": 17037,
+      "quality": 85,
+      "dimensions": [
+        316,
+        368
+      ]
+    }
+  ],
+  "initial_viewport_verification": {
+    "desktop": {
+      "slides_captured": 54,
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "counter_matches_all_slides": true,
+      "active_slide_matches_all": true,
+      "headings_present_all": true,
+      "all_images_loaded": true,
+      "no_reveals_or_collapsibles_open": true,
+      "scroll_y_top": true,
+      "individual_screenshots_saved": false,
+      "note": "Individual initial-viewport PNGs were captured and verified, then scaled/composited into the 9 ordered contact sheets of 6 slides each for this viewport."
+    },
+    "mobile": {
+      "slides_captured": 54,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "counter_matches_all_slides": true,
+      "active_slide_matches_all": true,
+      "headings_present_all": true,
+      "all_images_loaded": true,
+      "no_reveals_or_collapsibles_open": true,
+      "scroll_y_top": true,
+      "individual_screenshots_saved": false,
+      "note": "Individual initial-viewport PNGs were captured and verified, then scaled/composited into the 9 ordered contact sheets of 6 slides each for this viewport."
+    }
+  },
+  "font_status": {
+    "status": "loaded",
+    "interCheck": true,
+    "bodyFont": "Inter, \"Segoe UI\", system-ui, -apple-system, sans-serif"
+  },
+  "browser": "Playwright Chromium 151.0.7922.34 (headless), deviceScaleFactor=1"
+}
