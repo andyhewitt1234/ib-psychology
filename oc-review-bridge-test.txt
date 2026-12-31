@@ -1,0 +1,6 @@
+OpenCode-GitHub review bridge test file
+
+This harmless file exists only on the test pull request branch.
+It is not part of the live website and does not change deployment.
+Bridge round 1 confirmed.
+Bridge round 2 confirmed.
