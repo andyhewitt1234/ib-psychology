@@ -2432,7 +2432,7 @@
 </div>
 <div class="slide" data-slide="30" id="slide-30">
 <h2>Stress &amp; Health</h2>
-<p class="slide-intro">How the body responds to stress, why people react differently, and how prolonged stress can affect health.</p>
+<p class="slide-intro">What stress is, how the body responds, and how stress may contribute to health behaviour such as problematic social-media use.</p>
 <style>
 #slide-30{scroll-margin-top:72px}
 #slide-30 .hw30-part{margin:1.7rem 0 0;padding:0;border-bottom:1px solid #E5E7EB}
@@ -2447,22 +2447,29 @@
 #slide-30 p{margin:0 0 .65rem;line-height:1.65}
 #slide-30 ul,#slide-30 ol{margin:.4rem 0 .85rem;padding-left:1.3rem}
 #slide-30 li{margin:0 0 .35rem;line-height:1.65}
-#slide-30 .hw30-seq{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .6rem;margin:1.1rem 0 .5rem}
-#slide-30 .hw30-seq-step{font-weight:600;font-size:.95rem;color:var(--text);background:#FFFFFF;border:1px solid #CBD5E1;border-radius:6px;padding:.35rem .65rem}
-#slide-30 .hw30-seq-arrow{color:#64748B;font-size:.95rem}
-#slide-30 .hw30-seq-note{font-size:.88rem;line-height:1.6;color:var(--text-secondary);margin:0 0 1rem}
-#slide-30 .hw30-term{margin:0 0 1rem}
-#slide-30 .hw30-term h4{margin:0 0 .2rem}
-#slide-30 .hw30-term p{margin:0 0 .35rem}
-#slide-30 .hw30-activity{background:#EFF6FF;border:1px solid #D6E4F7;border-radius:10px;padding:1rem 1.15rem;margin:1rem 0 0}
-#slide-30 .hw30-activity h4{margin:0 0 .45rem;font-size:.95rem}
-#slide-30 .hw30-activity > p:last-child{margin-bottom:0}
-#slide-30 .hw30-figure{margin:1rem 0 .35rem;text-align:center}
-#slide-30 .hw30-figure img{display:block;width:100%;max-width:600px;height:auto;margin:0 auto;border-radius:4px}
-#slide-30 .hw30-caption{max-width:600px;margin:0 auto 1rem;font-size:.82rem;line-height:1.5;color:var(--text-secondary);text-align:center}
+#slide-30 .hw30-pathways{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.7rem 0 .8rem}
+#slide-30 .hw30-path{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:8px;padding:.8rem .95rem}
+#slide-30 .hw30-path h4{margin:0 0 .35rem;font-size:.93rem}
+#slide-30 .hw30-path p{margin:0;font-size:.88rem;line-height:1.6;color:var(--text-secondary)}
+#slide-30 .hw30-hpa-fig{margin:1rem 0 .35rem}
+#slide-30 .hw30-hpa{max-width:560px;margin:0 auto;text-align:left}
+#slide-30 .hw30-hpa-step{background:#FFFFFF;border:1px solid #CBD5E1;border-radius:8px;padding:.55rem .75rem}
+#slide-30 .hw30-hpa-name{display:block;font-weight:700;font-size:.95rem;color:var(--text)}
+#slide-30 .hw30-hpa-link{display:flex;align-items:flex-start;gap:.5rem;padding:.2rem .2rem .2rem .95rem;font-size:.86rem;line-height:1.45;color:var(--text-secondary)}
+#slide-30 .hw30-hpa-link > span:last-child{min-width:0;overflow-wrap:break-word}
+#slide-30 .hw30-hpa-arrow{flex:0 0 auto;font-weight:700;font-size:1rem;line-height:1.35;color:#64748B}
+#slide-30 .hw30-hpa-feedback{margin-top:.55rem;background:#F8FAFC;border:1px dashed #94A3B8;border-radius:8px;padding:.6rem .75rem;font-size:.85rem;line-height:1.55;color:var(--text-secondary)}
+#slide-30 .hw30-caption{max-width:560px;margin:.5rem auto 1rem;font-size:.82rem;line-height:1.5;color:var(--text-secondary);text-align:left}
 #slide-30 .hw30-table{width:100%;border-collapse:collapse;margin:1rem 0 0;font-size:.9rem}
 #slide-30 .hw30-table th,#slide-30 .hw30-table td{border:1px solid #D6E4F7;padding:.5rem .7rem;text-align:left;vertical-align:top;line-height:1.5}
 #slide-30 .hw30-table th{background:#EFF6FF;font-weight:600}
+#slide-30 .hw30-study{background:#FFFFFF;border:1px solid #E5E7EB;border-radius:10px;padding:.9rem 1.05rem;margin:.75rem 0}
+#slide-30 .hw30-study p{margin:0 0 .55rem;font-size:.9rem;line-height:1.65;color:var(--text-secondary)}
+#slide-30 .hw30-study p:last-child{margin-bottom:0}
+#slide-30 .hw30-study strong{color:var(--text)}
+#slide-30 .hw30-activity{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:10px;padding:.9rem 1.05rem;margin:1rem 0 0}
+#slide-30 .hw30-activity h4{margin:0 0 .45rem;font-size:.95rem}
+#slide-30 .hw30-activity > p:last-child{margin-bottom:0}
 #slide-30 .reveal{background:transparent;border:0;border-radius:0;padding:0;margin:.7rem 0 0;cursor:default;transition:none}
 #slide-30 .reveal:hover{border-color:transparent}
 #slide-30 .reveal.open{padding:0}
@@ -2480,283 +2487,132 @@
 #slide-30 .hw30-summary{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:10px;padding:1.1rem 1.3rem;margin:1.5rem 0 0}
 #slide-30 .hw30-summary h3{margin:0 0 .6rem;font-size:1rem}
 #slide-30 .hw30-summary ol{margin:0;padding-left:1.25rem;font-size:.9rem;line-height:1.65;color:var(--text-secondary)}
-@media (max-width:640px){#slide-30 .hw30-activity{padding:.85rem .9rem}#slide-30 .hw30-seq{flex-direction:column;align-items:flex-start;gap:.3rem}#slide-30 .hw30-seq-arrow{transform:rotate(90deg);line-height:1}#slide-30 .hw30-table{font-size:.84rem}#slide-30 .hw30-table th,#slide-30 .hw30-table td{padding:.4rem .5rem}}
+@media (max-width:640px){#slide-30 .hw30-pathways{grid-template-columns:1fr}#slide-30 .hw30-activity,#slide-30 .hw30-study{padding:.8rem .85rem}#slide-30 .hw30-hpa-link{padding-left:.5rem}#slide-30 .hw30-table{font-size:.84rem}#slide-30 .hw30-table th,#slide-30 .hw30-table td{padding:.4rem .5rem}#slide-30 .hw30-summary{padding:.9rem 1rem}}
 </style>
-<p>Stress is a normal part of life. Before an important exam, you might notice your heart beating faster, feel more alert, or find it difficult to concentrate.</p>
-<p>However, people do not always respond to the same situation in the same way. One student may see an exam as a challenge, while another sees it as a threat.</p>
-<p>Psychologists study how we interpret stressful situations, how our bodies respond, and why prolonged stress can sometimes contribute to health problems.</p>
-<div class="hw30-seq" role="list" aria-label="Stressor, cognitive appraisal, and stress response">
-<span class="hw30-seq-step" role="listitem">Stressor</span>
-<span class="hw30-seq-arrow" aria-hidden="true">&rarr;</span>
-<span class="hw30-seq-step" role="listitem">Cognitive Appraisal</span>
-<span class="hw30-seq-arrow" aria-hidden="true">&rarr;</span>
-<span class="hw30-seq-step" role="listitem">Stress Response</span>
+<p>Stress is a normal response to demands. A <strong>stressor</strong> is a situation or demand that may cause stress, such as an important exam, an argument with a friend or money worries. The <strong>stress response</strong> is the set of psychological and physical changes associated with stress, such as worry, a faster heartbeat, muscle tension or difficulty concentrating.</p>
+<p><strong>Cognitive appraisal</strong> is how someone interprets a situation and evaluates their ability to cope with it. Lazarus and Folkman (1984) described two related judgments. <strong>Primary appraisal</strong> evaluates what the situation means for the person: it may be judged irrelevant, benign or stressful, and stressful appraisals include harm/loss (something bad has happened), threat (something bad may happen) and challenge (a demanding situation that may be manageable). <strong>Secondary appraisal</strong> evaluates the coping resources and options available. <strong>Reappraisal</strong> occurs as circumstances or information change. These judgments are not a rigid sequence, they interact, and they are not always conscious. Appraisal helps explain why the same event can affect people differently, but it does not guarantee a particular response or outcome.</p>
+<p>For example, Sam faces several weeks of exam pressure. If Sam appraises the exams as a challenge and sees a revision plan and a teacher&rsquo;s help as available, the response may differ from a classmate who appraises the same exams as a threat and feels unable to cope. If Sam&rsquo;s sleep worsens and a friend offers support, Sam&rsquo;s appraisal may change. These are possible patterns, not evidence that appraisal alone determined what happened.</p>
+<h3 class="hw30-part"><button class="hw30-part-toggle" type="button" id="hw30-part1-toggle" aria-expanded="true" aria-controls="hw30-part1-body"><span class="hw30-part-label">Part 1 &mdash; Stress and the Body&rsquo;s Response</span><span class="hw30-chevron" aria-hidden="true"></span></button></h3><div class="hw30-part-body" id="hw30-part1-body" role="region" aria-labelledby="hw30-part1-toggle">
+<h3>How the Body Responds</h3>
+<p>A <strong>hormone</strong> is a chemical messenger released into the blood that travels to target tissues. Stress can activate a rapid sympathetic response and a slower endocrine HPA response; these are related pathways, not one fixed sequence.</p>
+<div class="hw30-pathways">
+<div class="hw30-path">
+<h4>Sympathetic&ndash;adrenal&ndash;medulla pathway (rapid)</h4>
+<p>Nerve signals from the sympathetic nervous system stimulate the <strong>adrenal medulla</strong> to release <strong>adrenaline</strong>. This can raise heart rate and breathing, sharpen alertness and prepare the body for action within seconds. This is often called the fight-or-flight response.</p>
 </div>
-<p class="hw30-seq-note">How someone interprets a situation can influence their stress response. The same event does not affect everyone in exactly the same way.</p>
-<h3 class="hw30-part"><button class="hw30-part-toggle" type="button" id="hw30-part1-toggle" aria-expanded="true" aria-controls="hw30-part1-body"><span class="hw30-part-label">Part 1 &mdash; Understanding Stress and the Body's Response</span><span class="hw30-chevron" aria-hidden="true"></span></button></h3><div class="hw30-part-body" id="hw30-part1-body" role="region" aria-labelledby="hw30-part1-toggle">
-<h3>Understanding Stress</h3>
-<div class="hw30-term">
-<h4>Stressor</h4>
-<p>A situation or demand that may cause stress.</p>
-<p>Examples include an important exam, an argument with a friend, or financial difficulties.</p>
-</div>
-<div class="hw30-term">
-<h4>Cognitive appraisal</h4>
-<p>How someone interprets a situation and evaluates their ability to cope with it.</p>
-</div>
-<div class="hw30-term">
-<h4>Stress response</h4>
-<p>The psychological and physical changes associated with experiencing stress. These may include worry, a faster heartbeat, muscle tension, or difficulty concentrating.</p>
-</div>
-<h3>Example: Two Students, One Exam</h3>
-<p>Two students receive the same disappointing exam result.</p>
-<p>One thinks, &ldquo;I need to change how I study next time.&rdquo;</p>
-<p>The other thinks, &ldquo;I'm going to fail everything.&rdquo;</p>
-<p>The first student sees the result as a problem they can address. The second sees it as a threat to their future.</p>
-<p>Their different interpretations may help explain why they experience different levels of stress.</p>
-<h3>Cognitive Appraisal</h3>
-<p>Lazarus and Folkman (1984) emphasized the role of cognitive appraisal in stress. People evaluate what a situation means for them and whether they have the resources to cope with it.</p>
-<p>This helps explain why the same event can produce different stress responses.</p>
-<div class="hw30-activity">
-<h4>Apply Your Understanding</h4>
-<p>Two students receive the same disappointing exam result. One feels motivated to improve, while the other feels overwhelmed.</p>
-<div class="reveal">
-<div class="reveal-question">Explain how cognitive appraisal might account for their different responses.</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>Although both students experienced the same event, they interpreted it differently. The first student may see the result as a challenge they can overcome, while the second may see it as evidence that they cannot succeed. These different appraisals can influence how much stress they experience.</p></div></div>
+<div class="hw30-path">
+<h4>HPA axis (slower endocrine pathway)</h4>
+<p>The <strong>hypothalamus</strong> releases <strong>CRH</strong> (corticotropin-releasing hormone). CRH acts on the <strong>anterior pituitary</strong>, which releases <strong>ACTH</strong> (adrenocorticotropic hormone). ACTH acts on the <strong>adrenal cortex</strong>, which releases <strong>cortisol</strong> into the blood. Hormonal signalling is generally slower than the sympathetic response: cortisol levels typically rise over minutes to hours, and their effects can last longer.</p>
 </div>
 </div>
-<h3>How the Body Responds: The Sympathetic Nervous System and HPA Axis</h3>
-<h4>The Sympathetic Nervous System &mdash; The Fast Response</h4>
-<p>When we perceive a threat, the sympathetic nervous system helps prepare the body for action. This is often called the fight-or-flight response.</p>
-<p>The heart beats faster, breathing may increase, and the body becomes more alert. These changes help us respond quickly to a challenge.</p>
-<p>For example, just before giving a presentation, you might notice your heart racing and your hands becoming sweaty. This is part of the body's immediate stress response.</p>
-<p>Once the challenge has passed, the parasympathetic nervous system helps the body return toward its resting state.</p>
-<h4>The HPA Axis &mdash; The Hormonal Response</h4>
-<p>The hypothalamic-pituitary-adrenal (HPA) axis is another system involved in responding to stress. It works through a series of hormonal signals that lead to the release of cortisol.</p>
-<p class="hw30-figure"><img src="../images/hpa-axis-stress-response.png" alt="HPA-axis diagram showing CRH signaling from the hypothalamus to the pituitary gland, ACTH signaling to the adrenal cortex, cortisol release, and negative feedback to the hypothalamus and pituitary." loading="lazy"></p>
-<p class="hw30-caption"><em>Figure: The HPA axis. CRH stimulates the pituitary gland to release ACTH, which stimulates the adrenal cortex to release cortisol. Cortisol also helps regulate the system through negative feedback.</em></p>
+<p>Both pathways can be active during acute stress. The rapid sympathetic response may occur alongside the slower HPA response, and cortisol is not released immediately within seconds in the way adrenaline is. After a stressor has passed, the <strong>parasympathetic nervous system</strong> helps the body return towards its resting state.</p>
+<figure class="hw30-hpa-fig">
+<div class="hw30-hpa" role="img" aria-label="HPA axis pathway. The hypothalamus releases corticotropin-releasing hormone, CRH. CRH acts on the anterior pituitary, which releases adrenocorticotropic hormone, ACTH. ACTH acts on the adrenal cortex, which releases cortisol. Cortisol also feeds back to the hypothalamus and anterior pituitary, reducing further CRH and ACTH signalling.">
+<div class="hw30-hpa-step"><span class="hw30-hpa-name">Hypothalamus</span></div>
+<div class="hw30-hpa-link"><span class="hw30-hpa-arrow" aria-hidden="true">&darr;</span><span>releases CRH (corticotropin-releasing hormone)</span></div>
+<div class="hw30-hpa-step"><span class="hw30-hpa-name">Anterior pituitary</span></div>
+<div class="hw30-hpa-link"><span class="hw30-hpa-arrow" aria-hidden="true">&darr;</span><span>releases ACTH (adrenocorticotropic hormone)</span></div>
+<div class="hw30-hpa-step"><span class="hw30-hpa-name">Adrenal cortex</span></div>
+<div class="hw30-hpa-link"><span class="hw30-hpa-arrow" aria-hidden="true">&darr;</span><span>releases cortisol into the blood</span></div>
+<div class="hw30-hpa-step"><span class="hw30-hpa-name">Cortisol</span></div>
+<div class="hw30-hpa-feedback"><strong>Inhibitory feedback:</strong> cortisol acts on the hypothalamus and anterior pituitary, reducing further CRH and ACTH release.</div>
+</div>
+<figcaption class="hw30-caption"><em>Figure: The HPA axis.</em> The hypothalamus releases CRH, which stimulates the anterior pituitary to release ACTH. ACTH stimulates the adrenal cortex to release cortisol. Cortisol also provides inhibitory feedback to the hypothalamus and anterior pituitary.</figcaption>
+</figure>
 <h4>What Does Cortisol Do?</h4>
-<p>Cortisol helps the body respond to demands by making energy available and influencing several body systems.</p>
-<p>Cortisol is not inherently harmful. However, prolonged stress can affect how stress-related biological systems are regulated, potentially contributing to difficulties with sleep, mood, and immune functioning.</p>
-<p>Cortisol also helps regulate the HPA axis through negative feedback, reducing further hormonal signaling when appropriate.</p>
+<p>Cortisol helps make energy available and influences several body systems. It also helps regulate the HPA axis through <strong>inhibitory feedback</strong>, reducing further CRH and ACTH signalling when appropriate. Chronic stress can change the timing, regulation and responsiveness of these systems. Cortisol is not necessarily persistently high: levels can be higher or lower depending on when they are measured, the stressor and individual differences (Miller et al. 2007). Chronic stress does not inevitably cause immune suppression or illness.</p>
 <div class="hw30-activity">
-<h4>Apply Your Understanding</h4>
+<h4>Check: Two Pathways</h4>
 <div class="reveal">
-<div class="reveal-question">A student notices that their heart is racing immediately before an exam. Another student experiences ongoing stress for several weeks. Explain how the sympathetic nervous system and HPA axis may contribute to their stress responses.</div>
+<div class="reveal-question">A student&rsquo;s heart races seconds before a presentation. After weeks of exam pressure, the same student notices poor sleep and feels run down. Explain which pathway is likely to produce the immediate change, and how the slower HPA pathway may be involved over time.</div>
 <button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>The sympathetic nervous system produces rapid changes such as an increased heart rate and heightened alertness. The HPA axis involves hormonal signals that lead to cortisol release. Both systems can respond to stress, but they operate through different mechanisms and timescales. Prolonged stress may involve changes in how these systems are regulated.</p></div></div>
+<div class="reveal-answer"><div><p>The immediate racing heart is mainly the rapid sympathetic&ndash;adrenal&ndash;medulla response: nerve signals stimulate the adrenal medulla to release adrenaline, increasing heart rate within seconds. The HPA axis may also become active, but its hormonal signalling is slower: the hypothalamus releases CRH, the anterior pituitary releases ACTH and the adrenal cortex releases cortisol. With continuing stress, the timing and regulation of these responses may change. This does not show that stress caused the sleep difficulties or that the student is ill; other factors and individual differences also matter.</p></div></div>
 </div>
 </div>
 <h3>Acute and Chronic Stress</h3>
-<h4>Acute Stress</h4>
-<p>Acute stress is a short-term response to a particular situation.</p>
-<p>For example, you may feel nervous before speaking in front of your class. Your heart rate increases, but the response usually decreases after the presentation.</p>
-<p>Acute stress is not always harmful. In some situations, increased alertness can help performance.</p>
-<h4>Chronic Stress</h4>
-<p>Chronic stress occurs when stressful demands continue over a long period.</p>
-<p>Examples include ongoing family conflict, financial difficulties, or persistent academic pressure.</p>
-<p>Prolonged stress can affect sleep, concentration, mood, and physical health. However, the effects vary between people and depend partly on coping strategies and social support.</p>
+<p><strong>Acute stress</strong> is the short-term response to a particular situation or event. <strong>Chronic stress</strong> occurs when stressful demands continue or recur over a longer period. A concise contrast:</p>
 <table class="hw30-table">
 <thead><tr><th>Acute stress</th><th>Chronic stress</th></tr></thead>
 <tbody>
-<tr><td>Usually short-term</td><td>Continues over time</td></tr>
+<tr><td>Usually short-term</td><td>Continues or recurs over time</td></tr>
 <tr><td>Often linked to a specific event</td><td>Often linked to ongoing demands</td></tr>
-<tr><td>Example: Giving a presentation</td><td>Example: Months of academic pressure</td></tr>
 <tr><td>May temporarily increase alertness</td><td>May contribute to longer-term health difficulties</td></tr>
+<tr><td>Example: nerves before a presentation</td><td>Example: months of academic pressure</td></tr>
 </tbody>
 </table>
-<h3>Key Study: Selye's General Adaptation Syndrome</h3>
-<p>Hans Selye proposed that the body responds to prolonged stress through three stages, known as the General Adaptation Syndrome (GAS).</p>
-<h4>Alarm</h4>
-<p>The body detects a stressor and activates its stress-response systems.</p>
-<h4>Resistance</h4>
-<p>If the stressor continues, the body attempts to adapt while maintaining a physiological response.</p>
-<h4>Exhaustion</h4>
-<p>Under prolonged or severe stress, the body's capacity to maintain its response may become compromised.</p>
-<h4>What Selye's Animal Research Found</h4>
-<p>Selye's findings came from his animal experiments. Rats were exposed to various prolonged stressors, and their bodies showed consistent physiological changes.</p>
-<p>The changes included enlarged adrenal glands, reduced weight of immune-related organs such as the thymus and spleen, and ulcers in the stomach.</p>
-<h4>Example</h4>
-<p>Imagine a student facing several weeks of demanding examinations. They may initially feel highly alert, continue coping with the workload for some time, and eventually experience fatigue or difficulty concentrating.</p>
-<p>Selye's findings suggest that the body responds physiologically to sustained demands. His model can help explain why prolonged stress may place strain on the body. However, the stages were developed largely from animal research and should not be used to diagnose a person's stress level from symptoms such as tiredness or catching a cold.</p>
-<div class="hw30-activity">
-<h4>Apply Your Understanding</h4>
-<div class="reveal">
-<div class="reveal-question">A student studies intensely for several weeks and then becomes ill. A friend claims this proves the student has reached the exhaustion stage of GAS. Explain why this conclusion is not justified.</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>GAS suggests that prolonged stress can place demands on the body's ability to adapt. However, becoming ill does not prove that someone has entered a particular stage. Illness can have many causes, and the three stages are part of a theoretical model rather than a diagnostic test.</p></div></div>
 </div>
+<h3 class="hw30-part"><button class="hw30-part-toggle" type="button" id="hw30-part2-toggle" aria-expanded="true" aria-controls="hw30-part2-body"><span class="hw30-part-label">Part 2 &mdash; Stress, Coping and Health Behaviour</span><span class="hw30-chevron" aria-hidden="true"></span></button></h3><div class="hw30-part-body" id="hw30-part2-body" role="region" aria-labelledby="hw30-part2-toggle">
+<h3>Individual Differences, Coping and Support</h3>
+<p>People differ in how they interpret stressful situations and in the resources available to them. Previous experience, coping strategies, social support and individual characteristics can all influence their responses. <strong>Coping</strong> means what people do to manage a demand or the feelings it produces: they may tackle the problem (for example, making a revision plan) or manage their emotions (for example, seeking support or taking a break). Social support can change secondary appraisal and make a demand feel more manageable, but it does not guarantee a particular outcome.</p>
+<h3>Stress and Health Behaviour</h3>
+<p>Stress can influence what people do as well as how they feel. Some people seek support, plan how to solve a problem or make time to recover. Others may avoid a difficult task or turn to something that offers temporary relief, such as checking social media. These behaviours may help in the short term without solving the original problem.</p>
+<p>For Sam, exam stress may make social media feel like a quick way to escape worries. If checking briefly reduces the unpleasant feeling, <strong>negative reinforcement</strong> would occur only if that relief makes checking more likely in future. If late-night checking also reduces sleep, Sam may feel more tired and stressed the next day, which could make checking more likely again. This is a possible stress&ndash;checking&ndash;relief&ndash;sleep cycle, not an established fact: stress may contribute to checking, checking may contribute to stress, or both may be maintained by other factors. Stress is a possible contributing or maintaining factor, not a deterministic cause. Using social media for relief does not by itself show that use is problematic.</p>
+<p>Appraisal and coping also shape whether stress prompts checking, seeking support or another response. Interpersonal support could offer a different way to cope, although online contact can itself be a source of support. These pathways vary between people and are not fixed.</p>
+<h3>Research Evidence: Stress and Problematic Social-Media Use</h3>
+<div class="hw30-study">
+<p><strong>Aim:</strong> to examine whether perceived stress is associated with problematic social-media use (PSMU) among adolescents.</p>
+<p><strong>Sample and method:</strong> Arrivillaga, Rey and Extremera (2022) studied 2,068 Spanish adolescents aged 12&ndash;19 (mean age 14.61; 46.2% male, 53.8% female). During school hours, students completed self-report questionnaires measuring perceived stress (how overwhelming and unmanageable life seems), emotional intelligence, depressive symptoms and PSMU. The design was cross-sectional: students were not assigned to conditions or followed over time.</p>
+<p><strong>Findings:</strong> The original Table 1 reports N = 2,062 for the analysed sample. Higher perceived stress was associated with higher PSMU, Pearson r = .33, p &lt; .01. This is a moderate positive association: students who reported feeling more overwhelmed tended to report more problematic social-media use.</p>
+<p><strong>What this can and cannot show:</strong> The study links stress and PSMU in one sample, but it cannot show that stress caused PSMU, which came first, or that someone has an addiction. It does not test whether stress-reduction therapy works. Any statistical mediation reported in such a study is a fitted association pattern, not an established causal chain.</p>
 </div>
 <div class="hw30-activity">
-<h4>Evaluate the Research</h4>
 <div class="reveal">
-<div class="reveal-question">Selye's model was developed largely through animal experiments. Explain one limitation of using this research to understand human stress and one reason it remains useful.</div>
+<div class="reveal-question">A journalist writes: &ldquo;Feeling stressed causes teenagers to become addicted to social media.&rdquo; Using Arrivillaga et al. (2022), explain one reason this claim goes beyond the study.</div>
 <button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>Animal research cannot fully explain human stress because people's interpretations, relationships, and coping strategies influence their responses. However, the research helped identify physiological patterns associated with prolonged exposure to stressors and contributed to later stress research.</p></div></div>
+<div class="reveal-answer"><div><p>The study was cross-sectional: it measured perceived stress and PSMU at around the same time, so it cannot establish that stress came first or caused PSMU. It used self-report questionnaires and found a moderate correlation (r = .33), not an experimental effect. A PSMU score is not the same as a diagnosis of addiction, and the study did not test stress-reduction therapy.</p></div></div>
 </div>
 </div>
-<h3>Key Study: Cohen et al. (1993) &mdash; Stress and Catching a Cold</h3>
-<h4>Aim</h4>
-<p>To investigate whether psychological stress was associated with greater susceptibility to developing a common cold following exposure to a respiratory virus.</p>
-<h4>Method</h4>
-<p>Researchers assessed participants' psychological stress and exposed them to respiratory viruses under controlled conditions.</p>
-<p>The study included 394 healthy volunteers. Participants completed questionnaires measuring three aspects of stress: negative life events, perceived stress, and negative affect.</p>
-<p>They were then intentionally exposed to a common cold virus through nasal drops and monitored in quarantine for a clinically verified cold.</p>
-<h4>Findings</h4>
-<p>Participants reporting higher levels of psychological stress were more likely to develop a clinical cold after exposure.</p>
-<p>Higher scores on each of the three stress measures were associated with greater risk.</p>
-<h4>Conclusion</h4>
-<p>The findings support an association between psychological stress and susceptibility to respiratory illness.</p>
-<p>Stress levels were measured rather than assigned, so the study does not prove that stress directly caused the illness.</p>
-<div class="hw30-activity">
-<h4>Apply the Findings</h4>
-<div class="reveal">
-<div class="reveal-question">Two students are exposed to the same cold virus. One has experienced considerable psychological stress, while the other reports little stress. Based on Cohen et al. (1993), what might we predict, and what can we not conclude?</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>Cohen et al. found that higher psychological stress was associated with a greater likelihood of developing a clinical cold following controlled viral exposure. We might therefore predict a greater risk of illness for the more stressed student. However, we cannot predict either student's outcome with certainty or conclude that stress alone caused any difference.</p></div></div>
 </div>
+<h3 class="hw30-part"><button class="hw30-part-toggle" type="button" id="hw30-part3-toggle" aria-expanded="true" aria-controls="hw30-part3-body"><span class="hw30-part-label">Part 3 &mdash; Research Evidence and Evaluation</span><span class="hw30-chevron" aria-hidden="true"></span></button></h3><div class="hw30-part-body" id="hw30-part3-body" role="region" aria-labelledby="hw30-part3-toggle">
+<h3>Selye&rsquo;s General Adaptation Syndrome</h3>
+<p>Hans Selye (1936 and later work) proposed that the body responds to prolonged stress through three stages, called the <strong>General Adaptation Syndrome (GAS)</strong>: <strong>alarm</strong> (the body detects a stressor and activates stress-response systems), <strong>resistance</strong> (if the stressor continues, the body keeps adapting while maintaining a physiological response) and <strong>exhaustion</strong> (under prolonged or severe stress, the body&rsquo;s capacity to maintain its response may become compromised).</p>
+<div class="hw30-study">
+<p><strong>Historical findings:</strong> Selye&rsquo;s early evidence came largely from animal experiments, including rodents exposed to prolonged stressors. He described a triad of changes: enlargement of the adrenal cortex, reduced size of the thymus and other lymphatic tissue, and gastric or duodenal ulceration.</p>
+<p><strong>Limitations:</strong> Animal findings cannot simply be assumed to describe every human stress response. The three stages are a broad historical model, not a precise timetable, a fixed sequence that everyone passes through, or a literal measure of &ldquo;reserves&rdquo; being depleted. They should not be used to diagnose a stage or an illness from tiredness, catching a cold or other non-specific symptoms.</p>
 </div>
 <div class="hw30-activity">
-<h4>Evaluate the Evidence</h4>
 <div class="reveal">
-<div class="reveal-question">Why does Cohen et al. (1993) provide stronger evidence about the relationship between stress and illness than simply asking people whether they often become sick when stressed? Why can it still not establish that stress itself caused the illness?</div>
+<div class="reveal-question">Explain one limitation of using Selye&rsquo;s animal research to understand human stress, and one reason the model remains useful.</div>
 <button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>The researchers measured psychological stress and used controlled viral exposure rather than relying only on participants' memories of becoming ill. This helped reduce some alternative explanations. However, stress levels were measured rather than experimentally assigned, so other differences between participants could still have contributed to the results.</p></div></div>
+<div class="reveal-answer"><div><p>Animal experiments cannot fully capture human appraisal, relationships, coping and social context, so the model cannot be applied unchanged to people. However, the work helped identify physiological patterns linked to prolonged stress and stimulated later research on stress and health.</p></div></div>
 </div>
 </div>
-</div>
-<h3 class="hw30-part"><button class="hw30-part-toggle" type="button" id="hw30-part2-toggle" aria-expanded="false" aria-controls="hw30-part2-body"><span class="hw30-part-label">Part 2 &mdash; Stress, Behavior and Individual Differences</span><span class="hw30-chevron" aria-hidden="true"></span></button></h3><div class="hw30-part-body" id="hw30-part2-body" role="region" aria-labelledby="hw30-part2-toggle" hidden>
-<h3>Individual Differences</h3>
-<p>People differ in how they interpret stressful situations and the resources they have available. Previous experiences, social support, coping strategies, and individual characteristics can all influence their responses.</p>
-<h3>Stress and Behavior</h3>
-<p>Stress can influence what people do. Some people seek support, exercise, or plan how to solve a problem. Others may avoid difficult tasks or turn to activities that provide temporary relief.</p>
-<p>These behaviors may help in the short term without necessarily solving the original problem.</p>
-<h3>Applying Stress to Leo</h3>
-<p>Leo sometimes checks social media when he feels stressed about school. If checking provides temporary relief, he may become more likely to use social media again when stressed.</p>
-<p>However, late-night checking may interfere with his sleep and schoolwork, potentially creating further difficulties.</p>
-<div class="hw30-activity">
-<h4>Apply Your Understanding</h4>
-<div class="reveal">
-<div class="reveal-question">Leo checks social media when he feels stressed about homework. He sometimes feels better afterwards but continues to struggle with sleep and schoolwork. Explain how stress and negative reinforcement might interact to maintain his checking behavior.</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>Stress may encourage Leo to check social media. If checking reduces his unpleasant feelings and makes him more likely to check again when stressed, this would be negative reinforcement. Continued checking could also interfere with sleep and homework, potentially creating more stress. The case suggests this possible cycle but does not establish that it occurs.</p></div></div>
-</div>
-</div>
-<h3>The Possible Stress Cycle</h3>
-<p>One relieved check is harmless. A loop is different. Follow a realistic scenario:</p>
-<ol>
-<li>A student experiences academic stress.</li>
-<li>They use social media to escape unpleasant emotions.</li>
-<li>They spend longer online than intended.</li>
-<li>They sleep less.</li>
-<li>They feel more tired and stressed the next day.</li>
-<li>They use social media again to cope.</li>
-</ol>
-<p>This represents a possible cycle &mdash; each turn leaves the student slightly worse placed to cope, which makes the next escape slightly more likely. Crucially, the relationship is not one-directional: stress may contribute to problematic use (escape &rarr; habit), and problematic use may contribute to stress (lost sleep, missed work, comparison, conflict &rarr; more stress). Either direction alone is an oversimplification; researchers must test both, and must avoid claiming simple causation from correlation between stress and use.</p>
-<p>Stress is therefore a contributing factor, not a deterministic cause: most stressed students never develop problematic use, and social media sometimes provides genuine support and connection.</p>
-<h3>Why the Same Stressor Hits Differently: Appraisal</h3>
-<p>Lazarus and Folkman's transactional model splits interpretation into two judgments:</p>
-<ul>
-<li><strong>Primary appraisal</strong> &mdash; interpreting the event: &ldquo;Is this situation threatening?&rdquo;</li>
-<li><strong>Secondary appraisal</strong> &mdash; evaluating coping resources: &ldquo;Do I have the resources and support to manage this?&rdquo;</li>
-</ul>
-<p>Appraisal is not always a fully conscious, deliberate judgment: rapid evaluations can trigger physiological responses, and cognitive and biological processes interact rather than running in a strict order.</p>
-<p>For example, two students face the same workload. Student A thinks, &ldquo;I have a plan and support,&rdquo; judging the threat as manageable and their resources as adequate. Student B thinks, &ldquo;I cannot handle this,&rdquo; judging the threat as overwhelming and their resources as absent. The same workload produces different levels of stress and different coping choices.</p>
-<p>This connects to individual differences &mdash; coping skills, personality, previous experience, and support networks all feed into appraisal &mdash; and to the cognitive perspective, in which thought mediates between the environment and the response.</p>
-</div>
-<h3 class="hw30-part"><button class="hw30-part-toggle" type="button" id="hw30-part3-toggle" aria-expanded="false" aria-controls="hw30-part3-body"><span class="hw30-part-label">Part 3 &mdash; Research Evaluation and Application</span><span class="hw30-chevron" aria-hidden="true"></span></button></h3><div class="hw30-part-body" id="hw30-part3-body" role="region" aria-labelledby="hw30-part3-toggle" hidden>
-<h3>Correlation and Causation</h3>
-<p>Stress research often finds that two things occur together: people who report more stress are also more likely to report poorer health. This is a correlation. It does not, by itself, show that stress caused the difference.</p>
-<p>Reverse causation is possible: health problems can create stress. A third factor, such as poverty or lack of sleep, could influence both stress and health. Researchers therefore use controlled designs, longitudinal studies, and measures of biological mechanisms to narrow the range of explanations.</p>
-<p>Cohen et al. (1993) reduced one alternative explanation by giving everyone the same viral exposure. Stress itself was still measured rather than assigned, so the study supports an association, not proof of direct causation.</p>
-<h3>Strengths and Limitations of Evidence</h3>
-<p>Stress research has several strengths.</p>
-<ul>
-<li>Studies such as Cohen et al. (1993) use controlled exposure, which rules out the possibility that stressed people simply encounter more viruses.</li>
-<li>Research on the sympathetic nervous system and HPA axis identifies specific biological mechanisms, making the link between stress and health testable.</li>
-<li>Findings have practical applications: reappraisal, social support, sleep routines, and stress-management strategies can change the conditions that maintain stress.</li>
-</ul>
-<p>There are also important limitations.</p>
-<ul>
-<li>Stress is difficult to measure. Researchers may count stressful events, ask people to rate perceived stress, or measure biological responses such as cortisol. These measures do not always agree, and self-reports depend on memory and honesty.</li>
-<li>Individual differences matter. Two people facing the same event may differ in coping skills, personality, social support, and previous experience. An explanation that ignores these differences will overpredict stress.</li>
-<li>Much research is correlational. Brown and Harris (1978) found that severe life events and ongoing difficulties were more common before the onset of depression among the women they studied. This suggests that stressful experiences may contribute to depression risk, particularly alongside vulnerability factors. However, the observational findings do not prove that stress independently caused depression.</li>
-</ul>
-<p>These strengths and limitations are complementary: mechanisms explain how stress could affect health, while cautious interpretation keeps the claims proportionate to the evidence.</p>
-<h3>Synthesis Check: Emma's Exams</h3>
-<div class="hw30-activity">
-<p>Emma is preparing for final exams. She often interprets mistakes as evidence that she is not good enough. She has limited social support and has started checking social media late at night because it temporarily distracts her from stress.</p>
-<div class="reveal">
-<div class="reveal-question">Identify one stressor in Emma's situation.</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>The final exams, or the exam-preparation workload, are the external demand requiring a response. Her interpretations and late-night checking are responses and coping, not stressors themselves.</p></div></div>
-</div>
-<div class="reveal">
-<div class="reveal-question">Explain one cognitive factor influencing Emma's stress response.</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>Her primary appraisal: interpreting mistakes as evidence she is &ldquo;not good enough&rdquo; frames ordinary setbacks as threats to self-worth, amplifying the response. Limited social support worsens her secondary appraisal, so demands feel unmanageable. The same exams interpreted as &ldquo;mistakes show me what to fix,&rdquo; with a study group, would produce less stress.</p></div></div>
-</div>
-<div class="reveal">
-<div class="reveal-question">Explain one biological mechanism involved in Emma's stress.</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>Perceived threat activates the sympathetic nervous system, producing a racing heart, alertness, and tension before study or exams. It also activates the HPA axis: the hypothalamus signals the pituitary gland, which signals the adrenal cortex to release cortisol. If exam pressure stays high for weeks, repeated activation may disrupt her sleep and mood regulation, increasing vulnerability rather than guaranteeing illness.</p></div></div>
-</div>
-<div class="reveal">
-<div class="reveal-question">Explain how social media may temporarily reduce Emma's stress.</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>Late-night scrolling distracts her from stressful thoughts about exams, removing an unpleasant experience. If the relief makes her more likely to check again, this is negative reinforcement. It is about the removal of discomfort, not punishment, and it is not the same as likes rewarding a post, which would be positive reinforcement.</p></div></div>
-</div>
-<div class="reveal">
-<div class="reveal-question">Explain why this behavior could become problematic &mdash; and why it might not.</div>
-<button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div><p>It could become problematic through the stress cycle: longer-than-intended scrolling leads to less sleep, more tiredness and stress, and more escape-scrolling. Over time, this could become difficult to control and interfere with revision and sleep. It might not become problematic if Emma retains control, puts the phone away, sleeps adequately, and completes her work. In that case, scrolling may be frequent but harmless coping, and it may even provide genuine connection.</p></div></div>
-</div>
-</div>
-<div class="hw30-activity">
-<h4>Evidence Check &mdash; Stages and Stressors</h4>
 <div class="act-container" id="hw-gas-stage"></div>
+<h3>Cohen, Tyrrell and Smith (1991): Stress and Colds</h3>
+<div class="hw30-study">
+<p><strong>Aim:</strong> to investigate whether psychological stress is associated with developing a cold after controlled exposure to respiratory viruses.</p>
+<p><strong>Sample and procedure:</strong> 394 healthy volunteers received nasal drops containing one of five respiratory viruses; 26 additional volunteers received saline placebo. Before exposure, participants completed questionnaires measuring stress. They were then quarantined and monitored. A clinical cold was defined as symptoms plus verified infection.</p>
+<p><strong>Findings:</strong> Across levels of composite stress, the proportion of participants who developed a clinical cold was approximately 27&ndash;47%. The association persisted when the researchers accounted for multiple measured variables.</p>
+<p><strong>What this shows and does not show:</strong> Controlled exposure addresses one alternative explanation: stressed people may simply encounter more viruses in everyday life. However, participants did not all receive the same virus, and not every possible confound was ruled out. Stress was measured rather than manipulated, so the study does not prove that stress itself caused disease.</p>
 </div>
-<h3>Final Application &mdash; Stress and Health</h3>
+<p><strong>Companion analysis &mdash; Cohen et al. (1993):</strong> This analysed the same 394 exposed participants, not an independent replication. Higher scores on three measures &mdash; negative life events, perceived stress and negative affect &mdash; were associated with higher cold risk, though statistical reliability varied across adjusted and subgroup analyses. The life-events association was mainly with symptom development among infected participants, whereas perceived stress and negative affect were primarily associated with infection. These are related findings from one sample, not proof of a single mechanism.</p>
 <div class="hw30-activity">
 <div class="reveal">
-<div class="reveal-question">
-<p>A student has experienced several months of academic pressure. They report difficulty sleeping, frequent worry, and feeling physically exhausted.</p>
-<p>Using psychological concepts and research from this page, explain how prolonged stress might contribute to these experiences. Evaluate why the information is insufficient to establish that stress caused all of the student's difficulties.</p>
-<p>Your response should:</p>
-<ol>
-<li>Explain the role of cognitive appraisal.</li>
-<li>Apply relevant physiological mechanisms.</li>
-<li>Distinguish acute and chronic stress.</li>
-<li>Refer to at least one relevant study.</li>
-<li>Consider alternative explanations and limitations of the evidence.</li>
-</ol>
-</div>
+<div class="reveal-question">A student says, &ldquo;Cohen et al. (1991) proved that stress causes colds because everyone received the same virus.&rdquo; Identify one correct feature of the study and one overstatement in this sentence.</div>
 <button class="reveal-btn" type="button" aria-expanded="false">Answer</button>
-<div class="reveal-answer"><div>
-<p>The student may interpret ongoing academic demands as exceeding their ability to cope, which could contribute to their experience of stress. According to Lazarus and Folkman's cognitive appraisal approach, the student's interpretation of these demands is important in understanding their response.</p>
-<p>Stress can activate the sympathetic nervous system and the HPA axis. The sympathetic nervous system produces rapid physiological changes, while the HPA axis involves hormonal signals leading to cortisol release. Prolonged stress may affect the regulation of these systems and contribute to difficulties involving sleep, mood, and concentration.</p>
-<p>Unlike acute stress, which is generally short-term, chronic stress involves demands that continue over time. Research such as Cohen et al. (1993) suggests an association between psychological stress and some physical health outcomes.</p>
-<p>However, the student's symptoms do not prove that stress caused all of their difficulties. Sleep problems, illness, lifestyle factors, and other circumstances could also contribute. Additional information would be needed before drawing a causal conclusion.</p>
-</div></div>
+<div class="reveal-answer"><div><p>Correct: the study used controlled viral exposure and measured stress before exposure, which addresses some alternative explanations such as stressed people encountering more viruses. Overstatement: participants did not all receive the same virus &mdash; they received one of five respiratory viruses, with a separate saline placebo group. Stress was measured rather than assigned, so the study supports an association, not proof that stress caused disease.</p></div></div>
 </div>
 </div>
+<h3>Connecting to Depression Research</h3>
+<p>Brown and Harris (1978) studied women in Camberwell and found that severe life events and ongoing difficulties were more common before the onset of depression, particularly among women with certain vulnerability factors. The design was observational, so it shows an association and does not prove that stress independently caused depression. It provides a brief link to the diathesis-stress model.</p>
+<h3>What the Evidence Can and Cannot Show</h3>
+<p>The evidence has strengths: controlled exposure can test specific mechanisms, biological measures make links between stress and health testable, and findings can inform coping, support and stress-management strategies.</p>
+<ul>
+<li>Correlation does not establish causation. Reverse direction and third factors (such as poverty or poor sleep) can influence both stress and health. Longitudinal studies help with temporal order but do not remove all alternatives.</li>
+<li>Controlled exposure can test specific mechanisms, as in Cohen et al. (1991), but it does not manipulate all aspects of stress and cannot rule out every confound.</li>
+<li>Stress measures (life-event checklists, perceived-stress questionnaires, cortisol) do not always agree; self-reports depend on memory and honesty. Measurements at one time point may miss changes in timing and responsiveness.</li>
+<li>Individual differences in appraisal, coping, social support and experience matter. Explanations that ignore them overpredict stress.</li>
+</ul>
 <div class="hw30-summary">
-<h3>What Should I Remember?</h3>
+<h3>Key Points</h3>
 <ol>
-<li>A stressor is a situation or demand that may cause stress. The stress response is the psychological and physical reaction to it.</li>
-<li>Cognitive appraisal is how someone interprets a situation and evaluates their ability to cope. The same event can produce different responses.</li>
-<li>Lazarus and Folkman (1984) distinguished primary appraisal (&ldquo;Is this threatening?&rdquo;) from secondary appraisal (&ldquo;Can I cope?&rdquo;).</li>
-<li>The sympathetic nervous system produces rapid changes such as a faster heart rate and increased alertness. The parasympathetic nervous system helps the body return to rest.</li>
-<li>The HPA axis releases CRH, then ACTH, then cortisol. Cortisol mobilises energy and helps regulate the axis through negative feedback.</li>
-<li>Acute stress is short-term and can sometimes help performance. Chronic stress continues over time and may affect sleep, mood, concentration, and physical health.</li>
-<li>Selye's animal research found that prolonged stressors produced enlarged adrenal glands, reduced immune-related organs, and stomach ulcers. His GAS stages describe how the body responds to sustained demands, though the model is simplified and not a diagnostic test.</li>
-<li>Cohen et al. (1993) found that higher stress was associated with more clinical colds after controlled viral exposure. Stress was measured, not assigned, so causation is not proven.</li>
-<li>Brown and Harris (1978) found that severe life events and ongoing difficulties were more common before the onset of depression among the women they studied, suggesting stress may contribute to depression risk alongside vulnerability factors.</li>
-<li>Individual differences in appraisal, coping, support, and experience help explain why the same stressor affects people differently.</li>
-<li>Negative reinforcement occurs when a behavior becomes more likely because it removes or reduces something unpleasant. Relief alone is not enough; the behavior must increase.</li>
-<li>Correlation does not establish causation. Reverse causation and third factors must be considered, and stress research faces measurement limits.</li>
+<li>A stressor is a demand that may cause stress; the stress response is the psychological and physical reaction. Cognitive appraisal (primary, secondary and reappraisal) helps explain individual differences without guaranteeing outcomes.</li>
+<li>The rapid sympathetic&ndash;adrenal&ndash;medulla pathway uses adrenaline; the slower HPA axis uses CRH, ACTH and cortisol, with inhibitory feedback. Chronic stress can alter regulation, and cortisol may be higher or lower.</li>
+<li>Selye&rsquo;s GAS is a historical three-stage model based largely on animal research; it is not a diagnostic test or a literal energy reserve.</li>
+<li>Cohen et al. (1991) found an association between stress and clinical colds after controlled exposure; stress was not manipulated. Arrivillaga et al. (2022) found a moderate positive correlation between perceived stress and PSMU (r = .33) in a cross-sectional sample. Neither proves causation.</li>
+<li>Stress may contribute to health behaviour such as checking social media; conditional negative reinforcement and sleep loss are possible maintaining processes, not inevitable outcomes.</li>
 </ol>
+</div>
 </div>
 </div>
 <script>
@@ -2794,13 +2650,13 @@
 
 
 <div class="slide activity-slide" data-slide="31" id="slide-31"><h2>Stress Response Mechanism</h2>
-<p class="slide-intro">Order the steps of the stress response.</p>
-<p>Understanding the body&rsquo;s stress response gives us useful background, but remember the main health question in this unit: stress can influence behavior as well as physiology. In problematic social-media use, stress may increase the motivation to seek distraction, reassurance or relief through social media.</p>
+<p class="slide-intro">Two related pathways and their timescales.</p>
+<p>Stress can activate a rapid sympathetic response through adrenaline and a slower HPA response through hormones including cortisol. Both can be active at the same time. This matters for health behaviour because stress may increase the motivation to seek distraction, reassurance or relief through social media, without determining what a person does.</p>
 <div class="act-container" id="hw-stress-mechanism"></div>
 </div>
 
 <div class="slide activity-slide" data-slide="32" id="slide-32"><h2>Unit Checkpoint: Health and Well-being</h2>
-<p class="slide-intro">Test your integrated understanding across the unit.</p>
+<p class="slide-intro">An integrated check on vulnerability&ndash;stress reasoning, causality and the limits of evidence.</p>
 <div class="act-container" id="hw-section-checkpoint"></div>
 </div>
 
@@ -2808,66 +2664,54 @@
         
 <div class="slide" data-slide="33" id="slide-33">
 <h2>Health Problem Application Challenge</h2>
-<p class="slide-intro">Applying psychological explanations, measurement, and causality to problematic social-media use.</p>
-<p>In this challenge, you will use what you have learned about social learning, reinforcement, stress, and measurement to explain Leo's problematic social-media use. You will also consider whether the evidence supports a causal explanation.</p>
-<p>Read Leo's case, answer each question, and reveal the model answer to check your reasoning.</p>
-
-<h3>Leo's Case</h3>
-<div style="background:#EDF5FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.9rem 1.1rem;margin:.75rem 0;">
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;">Leo is 17 years old and regularly uses social media throughout the day. He often sees his friends and popular influencers receiving likes, comments, and attention for their posts.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Leo enjoys receiving likes and messages himself. He frequently checks his phone to see whether someone has responded to him.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">When Leo feels stressed about schoolwork, he often scrolls through social media because it temporarily distracts him from his worries.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Over the past few months, Leo has found it increasingly difficult to stop checking his phone. He sometimes continues scrolling when he intended to study or sleep, and his schoolwork and sleep have begun to suffer.</p>
+<p class="slide-intro">Guided practice with Leo: linking mechanisms, measurement and causal reasoning.</p>
+<style>
+#slide-33 .hw33-case{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.9rem 1.1rem;margin:.75rem 0}
+#slide-33 .hw33-case p{font-size:.9rem;line-height:1.6;color:var(--text);margin:0 0 .45rem}
+#slide-33 .hw33-case p:last-child{margin-bottom:0}
+#slide-33 .hw33-q{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1rem;margin:.85rem 0 .45rem}
+#slide-33 .hw33-q p{margin:0;font-size:.95rem;font-weight:600;line-height:1.55;color:var(--text)}
+#slide-33 .reveal{background:#FFFFFF;border:1px solid #E5E7EB;border-radius:8px;padding:.6rem .85rem;margin:.5rem 0 1rem}
+#slide-33 .reveal:hover{border-color:#C9CFD6}
+#slide-33 .reveal-question{font-size:.9rem;font-weight:700;color:var(--text)}
+#slide-33 .reveal-answer{font-size:.9rem;line-height:1.65;color:var(--text-secondary)}
+#slide-33 .reveal-answer p{margin:0 0 .55rem}
+#slide-33 .reveal-answer p:last-child{margin-bottom:0}
+#slide-33 .hw33-note{font-size:.88rem;line-height:1.6;color:var(--text-secondary);margin:.2rem 0 .6rem}
+#slide-33 .hw33-prompt{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1rem;margin:.6rem 0 .5rem}
+#slide-33 .hw33-prompt p{margin:0;font-size:.95rem;font-weight:600;line-height:1.55;color:var(--text)}
+</style>
+<h3>Leo&rsquo;s Case (fictional)</h3>
+<div class="hw33-case">
+<p>Leo is 17 and uses social media regularly throughout the day. He often sees friends and influencers receiving likes, comments and attention for their posts.</p>
+<p>Leo enjoys receiving likes and messages himself, and frequently checks his phone to see whether someone has responded.</p>
+<p>When he feels stressed about schoolwork, he often scrolls through social media because it temporarily distracts him from his worries.</p>
+<p>Over the past few months, Leo has found it increasingly difficult to stop checking his phone. He sometimes continues scrolling when he intended to study or sleep, and his schoolwork and sleep have begun to suffer.</p>
 </div>
-
-<h3>1. How Might Learning Explain Leo's Behavior?</h3>
-<div style="background:#E5F0FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1.05rem;margin:.8rem 0 .5rem;"><p style="font-size:.95rem;font-weight:600;margin:0;color:var(--text);">Explain how Social Learning Theory, positive reinforcement, and negative reinforcement might contribute to Leo's repeated social-media checking.</p></div>
-<div class="reveal" style="background:#FFFFFF;border:1px solid #E5E7EB;"><div class="reveal-question">Model Answer</div><div class="reveal-answer" style="background:#FFFFFF;"><div><p>Social Learning Theory suggests that Leo may learn checking and posting behaviors by observing friends and influencers who receive attention online. Seeing their behavior rewarded may make him more likely to imitate it.</p><p>Positive reinforcement may occur if receiving likes and messages increases how often Leo checks his phone. Negative reinforcement may occur if scrolling temporarily reduces his stress and makes him more likely to check again.</p><p>These processes could help maintain Leo's behavior, although the case does not prove that they are occurring.</p></div></div></div>
-
-<h3>2. How Might Stress and Leo's Environment Contribute?</h3>
-<div style="background:#E5F0FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1.05rem;margin:.8rem 0 .5rem;"><p style="font-size:.95rem;font-weight:600;margin:0;color:var(--text);">Explain how school-related stress and Leo's social environment might contribute to his problematic social-media use.</p></div>
-<div class="reveal" style="background:#FFFFFF;border:1px solid #E5E7EB;"><div class="reveal-question">Model Answer</div><div class="reveal-answer" style="background:#FFFFFF;"><div><p>Leo may use social media as a way of coping with school-related stress. Scrolling temporarily distracts him from his worries, which could encourage repeated use.</p><p>His social environment may also contribute. Friends and influencers provide examples of frequent social-media use, while notifications and opportunities for online interaction make checking easy.</p><p>These factors may increase the likelihood of repeated checking, but they do not establish that stress or the environment caused Leo's behavior.</p></div></div></div>
-
-<h3>3. How Might These Factors Interact?</h3>
-<div style="background:#E5F0FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1.05rem;margin:.8rem 0 .5rem;"><p style="font-size:.95rem;font-weight:600;margin:0;color:var(--text);">Explain how stress, reinforcement, and Leo's social environment might interact to maintain his social-media use.</p></div>
-<div class="reveal" style="background:#FFFFFF;border:1px solid #E5E7EB;"><div class="reveal-question">Model Answer</div><div class="reveal-answer" style="background:#FFFFFF;"><div><p>School-related stress may make Leo more likely to seek distraction through social media. His friends' behavior and the attention available online may encourage him to check frequently.</p><p>If checking produces rewarding experiences or temporarily reduces unpleasant feelings, these consequences may increase future checking.</p><p>Repeated checking could then interfere with Leo's studying and sleep, potentially increasing his stress and encouraging further use. This is a possible cycle, not one that has been established by the information in the case.</p></div></div></div>
-
-<h3>4. Concept Connection &mdash; Measurement</h3>
-<p>Psychologists need to decide how to measure problematic social-media use. Spending a long time online does not necessarily mean someone's behavior is problematic. Researchers may also consider whether the behavior is difficult to control and whether it interferes with everyday functioning.</p>
-<div style="background:#E5F0FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1.05rem;margin:.8rem 0 .5rem;"><p style="font-size:.95rem;font-weight:600;margin:0;color:var(--text);">A researcher measures Leo's social-media use by recording his daily screen time.</p><p style="font-size:.95rem;font-weight:600;margin:.4rem 0 0;color:var(--text);">Explain one advantage and one limitation of using screen time to measure problematic social-media use.</p></div>
-<div class="reveal" style="background:#FFFFFF;border:1px solid #E5E7EB;"><div class="reveal-question">Model Answer</div><div class="reveal-answer" style="background:#FFFFFF;"><div><p>One advantage is that screen time provides a numerical measure of how long Leo uses social media. If recorded automatically, it may be more accurate than asking him to estimate his usage.</p><p>However, screen time alone does not show whether his behavior is problematic. Someone may spend several hours online without experiencing significant difficulties, while another person may experience problems with less use.</p><p>Researchers could also measure loss of control and interference with studying, sleep, or relationships.</p></div></div></div>
-
-<h3>5. Concept Connection &mdash; Causality</h3>
-<p>When two things occur together, this does not necessarily mean that one causes the other. Psychologists must consider the direction of the relationship and other possible explanations.</p>
-<div style="background:#E5F0FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1.05rem;margin:.8rem 0 .5rem;"><p style="font-size:.95rem;font-weight:600;margin:0;color:var(--text);">Leo reports that he feels stressed and frequently checks social media.</p><p style="font-size:.95rem;font-weight:600;margin:.4rem 0 0;color:var(--text);">Why can we not conclude from this information that social-media use causes his stress?</p></div>
-<div class="reveal" style="background:#FFFFFF;border:1px solid #E5E7EB;"><div class="reveal-question">Model Answer</div><div class="reveal-answer" style="background:#FFFFFF;"><div><p>The information does not establish which came first or whether one factor caused the other.</p><p>Stress might encourage Leo to check social media more frequently. Alternatively, excessive checking might interfere with studying or sleep and contribute to stress. Both processes could also occur.</p><p>Other factors, such as academic pressure, might influence both his stress and his social-media use. More systematic research would be needed to investigate these explanations.</p></div></div></div>
-
-<h3>Paper 1 &mdash; Section B Practice</h3>
-<div style="background:#EDF5FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.8rem 0 .5rem;">
-<p style="font-size:.88rem;font-weight:600;color:var(--text);margin:.2rem 0 .3rem;">SCENARIO</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;">Leo frequently checks social media when he feels stressed about school. He enjoys receiving likes and messages but has increasingly struggled to concentrate on homework and maintain regular sleep.</p>
-</div>
-<div style="background:#E5F0FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1.05rem;margin:.5rem 0 .5rem;"><p style="font-size:.95rem;font-weight:600;margin:0;color:var(--text);">Using relevant psychological knowledge, explain how learning processes and stress may contribute to Leo's problematic social-media use.</p></div>
-<div class="reveal" style="background:#FFFFFF;border:1px solid #E5E7EB;"><div class="reveal-question">Model Answer</div><div class="reveal-answer" style="background:#FFFFFF;"><div><p>Social Learning Theory suggests that Leo's behavior may be influenced by observing other people use social media and receive attention. If he sees this behavior rewarded, he may become more likely to imitate it.</p><p>Positive reinforcement could occur if likes and messages increase his future checking. Negative reinforcement could occur if scrolling reduces unpleasant feelings associated with school stress and increases his likelihood of checking again.</p><p>Stress may therefore encourage Leo to use social media as a coping response, while rewarding consequences may help maintain the behavior. However, the case does not prove that these processes caused his problematic use.</p></div></div></div>
-
-<div style="background:#F3F5F7;border:1px solid #E5E7EB;border-radius:var(--radius);padding:1.2rem 1.5rem;margin-bottom:1rem;">
-<h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3>
-<ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;">
-<li>Social Learning Theory explains how observing other people's behavior and its consequences may influence social-media use.</li>
-<li>Positive and negative reinforcement may help maintain repeated checking when their consequences increase future behavior.</li>
-<li>Stress, learning processes, and environmental influences may interact rather than operate independently.</li>
-<li>Screen time can measure usage, but problematic use also involves difficulties such as loss of control and interference with everyday functioning.</li>
-<li>A psychological explanation is not the same as evidence that a particular factor caused someone's behavior.</li>
-</ol></div>
-
+<h3>1. Learning and Reinforcement</h3>
+<div class="hw33-q"><p>Explain how social learning, positive reinforcement and negative reinforcement might contribute to Leo&rsquo;s checking and posting. Distinguish what the case states from what remains a hypothesis.</p></div>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div><p>Leo sees friends and influencers receive likes, comments and attention for their posts. If he values that attention, this could be vicarious reinforcement for <strong>posting</strong>: he may become more likely to imitate posting behaviour. The case does not say that other people&rsquo;s <strong>checking</strong> was rewarded, so we should not infer vicarious reinforcement for checking.</p><p>Leo also enjoys receiving likes and messages himself. Those consequences could positively reinforce his checking only if receiving them makes him check more often. When he is stressed, scrolling temporarily distracts him. This could negatively reinforce checking only if the relief makes checking more likely in future. The case makes these processes plausible but does not prove that they are occurring.</p></div></div></div>
+<h3>2. Stress, Appraisal and Support</h3>
+<div class="hw33-q"><p>Using Arrivillaga, Rey and Extremera (2022) and Leo&rsquo;s case, explain how stress might contribute to his social-media use. Include one limitation of the evidence.</p></div>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div><p>Leo may appraise schoolwork demands as overwhelming and see scrolling as an available way to cope. Scrolling may offer temporary distraction; if that relief makes checking more likely, it would be negative reinforcement. Friends and influencers may also model frequent social-media use, and notifications make checking easy. Interpersonal support could be a different coping resource, although online contact can itself provide connection.</p><p>Arrivillaga, Rey and Extremera (2022) found a moderate positive correlation between perceived stress and problematic social-media use (r = .33) in 2,062 Spanish adolescents. The study was cross-sectional and used self-report questionnaires, so it cannot show that stress caused Leo&rsquo;s checking or which came first. It also does not test whether stress-reduction therapy would help.</p></div></div></div>
+<h3>3. Measurement</h3>
+<div class="hw33-q"><p>A researcher measures Leo&rsquo;s social-media use by recording automatic app-specific screen time on his phone. Explain one advantage and one limitation of this measure for studying problematic social-media use.</p></div>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div><p>An advantage is that automatic app-specific screen time gives a detailed, objective record of time spent on particular apps and avoids some errors in estimating usage from memory.</p><p>A limitation is that screen time measures <strong>use</strong>, not the construct of <strong>problematic use</strong>. It does not show whether Leo has difficulty controlling his use or whether use interferes with studying, sleep or relationships. The case describes both difficulty stopping and interference with schoolwork and sleep, which screen time alone would not capture. Researchers should combine usage data with measures of loss of control and interference.</p></div></div></div>
+<h3>4. Causality</h3>
+<div class="hw33-q"><p>Leo reports that he feels stressed and checks social media frequently. Explain why this information does not show that social-media use caused his stress.</p></div>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div><p>The information describes an association; it does not show which came first. Stress might increase checking as a way to cope, while frequent checking and late-night scrolling might contribute to stress by reducing sleep or study time. Both directions could occur, and other factors such as academic pressure or sleep difficulties might influence both.</p><p>Arrivillaga et al. (2022) found a cross-sectional correlation, not a causal finding. A longitudinal study could help with temporal order, and a well-controlled intervention could test a specific effect, but neither would by itself prove the original cause of Leo&rsquo;s use.</p></div></div></div>
+<h3>Paper 1 Section B Practice &mdash; Teacher-Created Scenario</h3>
+<p class="hw33-note">This is a teacher-created practice question, not an official IB examination paper. Use Leo&rsquo;s case above.</p>
+<div class="hw33-prompt"><p>Using relevant psychological knowledge and research, explain how learning processes and stress may contribute to Leo&rsquo;s problematic social-media use. Explain one limitation of the evidence you use.</p></div>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div><p>Social learning theory suggests Leo may learn posting by observing friends and influencers whose posts receive likes, comments and attention. If he values that attention, seeing it rewarded could make posting seem worthwhile; Bandura, Ross and Ross (1961) found short-term imitation of an adult model in a nursery setting, but that study did not manipulate rewards to the model and cannot show long-term social-media use. Bandura (1965) found children who saw a model punished reproduced fewer behaviours spontaneously, and group differences disappeared when incentives were offered; this suggests observed consequences affected performance more than acquisition, and it did not confirm a rewarded-versus-no-consequence difference.</p><p>For Leo&rsquo;s own checking, likes and messages could act as positive reinforcement only if they make checking more likely. When stressed, scrolling could act as negative reinforcement only if the relief makes future checking more likely. The case describes difficulty stopping and interference with schoolwork and sleep, which supports a problematic pattern rather than merely high use; it does not establish a diagnosis or prove that reinforcement caused the behaviour.</p><p>Stress may prompt checking as a coping response. Arrivillaga, Rey and Extremera (2022) found a moderate positive correlation between perceived stress and problematic social-media use (r = .33) in 2,062 Spanish adolescents, but the design was cross-sectional and self-report, so it cannot show temporal order or causation. Vogel et al. (2015) found short-term effects of profile exposure on state self-esteem in a laboratory experiment, but those were immediate measures in a student sample, not long-term outcomes. A careful conclusion is that learning and stress may contribute to Leo&rsquo;s use, but the case and evidence do not prove a single cause.</p></div></div></div>
 </div>
 <div class="slide" data-slide="34" id="slide-34">
 <style>
 #slide-34 .btx-sec{font-size:1.08rem;font-weight:700;color:var(--text);margin:1.7rem 0 .55rem;line-height:1.35}
 #slide-34 .slide-intro{margin-bottom:.9rem}
 #slide-34 .btx-note{font-size:.88rem;color:var(--text-secondary);line-height:1.55;margin:.2rem 0 .9rem}
-#slide-34 .reveal{background:#E5F0FF;border:1px solid #D0E2F5;border-radius:var(--radius);padding:.7rem .95rem;margin:0 0 1rem}
-#slide-34 .reveal:hover{border-color:#9DBBDF}
+#slide-34 .reveal{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.7rem .95rem;margin:0 0 1rem}
+#slide-34 .reveal:hover{border-color:#CBD5E1}
 #slide-34 .hlc{background:#FEF3C7;border-color:#F59E0B}
 #slide-34 .hlc:hover{border-color:#B45309}
 #slide-34 .hlc-badge{display:inline-block;margin:0 0 .5rem;font-size:.72rem;font-weight:700;color:#B45309;background:#FFFFFF;border:1px solid #F59E0B;padding:.12rem .55rem;border-radius:4px}
@@ -2881,37 +2725,40 @@
 #slide-34 .reveal-answer{background:#FFFFFF;border-radius:6px}
 #slide-34 .reveal-answer p{margin:0 0 .55rem;line-height:1.6}
 #slide-34 .reveal-answer p:last-child{margin-bottom:0}
+#slide-34 .hw34-case{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.9rem 1.1rem;margin:.75rem 0}
+#slide-34 .hw34-case p{font-size:.9rem;line-height:1.6;color:var(--text);margin:0 0 .4rem}
+#slide-34 .hw34-case p:last-child{margin-bottom:0}
+#slide-34 .hw34-prompt{background:#F8FAFC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1.05rem;margin:1rem 0 .7rem}
+#slide-34 .hw34-prompt p{font-size:.95rem;font-weight:600;margin:0;color:var(--text);line-height:1.55}
+@media (max-width:640px){#slide-34 .hw34-case,#slide-34 .hw34-prompt{padding:.8rem .85rem}}
 </style>
 <h2>Scenario Application &mdash; Problematic Social-Media Use</h2>
-<div class="slide-intro">Consolidate the psychology from the whole of Part B. Recognize which mechanisms are relevant to an unfamiliar scenario and explain the connections.</div>
-<div style="background:#EDF5FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.9rem 1.1rem;margin:.75rem 0;">
-<p style="font-size:.88rem;font-weight:600;color:var(--text);margin-bottom:.25rem;">SCENARIO</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;">Daniel is 16.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Over the past year, his social-media use has increased substantially. He now checks several platforms almost constantly throughout the day and often stays awake late scrolling.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Most of Daniel&rsquo;s close friends also spend large amounts of time online. They regularly share screenshots showing how many likes and followers they have, and Daniel has started doing the same.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">When Daniel sees classmates posting parties, holidays and fitness photos, he often compares his own life with theirs and feels that everyone else is doing better than him.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">If he tries to put his phone away, he worries that something important will happen without him. Checking his phone briefly makes this anxiety decrease.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Recently, Daniel has stopped attending football practice because he says he would rather stay online. He is sleeping less and says he feels increasingly stressed.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Daniel&rsquo;s father says:</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;font-style:italic;">&ldquo;The problem is simple. Social media has caused all of this.&rdquo;</p>
+<p class="slide-intro">Unfamiliar integrated application with Daniel: connecting mechanisms, evaluating a causal claim and considering research design.</p>
+<div class="hw34-case">
+<p style="font-size:.88rem;font-weight:600;margin-bottom:.25rem;">SCENARIO &mdash; FICTIONAL CASE</p>
+<p>Daniel is 16.</p>
+<p>Over the past year, his social-media use has increased substantially. He now checks several platforms almost constantly throughout the day and often stays awake late scrolling. He has tried several times to cut down, but finds it difficult to stop and returns to checking within a day or two.</p>
+<p>Most of Daniel&rsquo;s close friends also spend large amounts of time online. They regularly share screenshots showing how many likes and followers they have, and Daniel has started doing the same.</p>
+<p>When Daniel sees classmates posting parties, holidays and fitness photos, he often compares his own life with theirs and feels that everyone else is doing better than him.</p>
+<p>If he tries to put his phone away, he worries that something important will happen without him. Checking his phone briefly makes this anxiety decrease.</p>
+<p>Since his use increased, Daniel has stopped attending football practice because he says he would rather stay online. He is sleeping less and says he feels increasingly stressed.</p>
+<p>Daniel&rsquo;s father says:</p>
+<p style="font-style:italic;">&ldquo;The problem is simple. Social media has caused all of this.&rdquo;</p>
 </div>
-<div style="background:#E5F0FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.8rem 1.05rem;margin:1rem 0 .7rem;">
-<p style="font-size:.95rem;font-weight:600;margin:0;color:var(--text);">Using relevant psychological theories and research, explain how Daniel&rsquo;s social-media use may have developed and continued. Evaluate his father&rsquo;s claim that social media has caused all of Daniel&rsquo;s difficulties.</p>
+<div class="hw34-prompt">
+<p>Using relevant psychological theories and research, explain how Daniel&rsquo;s social-media use may have developed and continued. Evaluate his father&rsquo;s claim that social media has caused all of Daniel&rsquo;s difficulties.</p>
 </div>
 <div class="btx-sec">Before You Write</div>
-<p>Your response should demonstrate three things:</p>
-<p><strong>Explain the mechanisms.</strong> Show how at least two relevant psychological processes could contribute to Daniel's behavior. Use specific details from the scenario.</p>
-<p><strong>Connect the explanations.</strong> Consider how peer influence, social comparison and anxiety-related checking might interact rather than treating them as entirely separate causes.</p>
-<p><strong>Evaluate the causal claim.</strong> Distinguish what the scenario suggests from what it proves. Consider whether social-media use could be a cause, consequence or maintaining factor.</p>
+<p>Your response should: explain at least two relevant mechanisms using details from the scenario; connect the mechanisms rather than treating them as separate causes; and evaluate the causal claim by distinguishing what the scenario suggests from what it proves.</p>
 <p class="btx-note"><em>Write one connected response rather than three separate answers. Complete your response before revealing the model.</em></p>
 <div class="reveal model">
 <div class="reveal-question">When you have finished writing, compare your response with the model.</div>
-<div class="reveal-answer"><div><p>Social learning theory offers one explanation of how Daniel's social-media use developed. His close friends spend large amounts of time online and regularly share screenshots showing how many likes and followers they have. In terms of social learning theory, the friends act as models whose behavior is publicly rewarded, and these apparent social rewards may have made imitation more likely. Daniel has started posting the same screenshots, which is consistent with observational learning of a behavior that seems to bring status and approval.</p><p>Social comparison offers a further explanation of why the behavior may continue. Daniel compares his own life with classmates' carefully selected positive posts about parties, holidays and fitness. This is largely upward comparison, and it may contribute to his feeling that everyone else is doing better than him. His worry that something important will happen without him when he tries to put the phone away suggests an anxiety-related checking pattern. If checking briefly reduces this anxiety, and that relief makes checking more likely in future, the checking would count as negative reinforcement: the removal of an unpleasant feeling strengthens the behavior that produced it.</p><p>These mechanisms do not operate separately. Peer models make heavy use seem normal and socially rewarded, social comparison supplies the content that feeds dissatisfaction, and anxiety-driven checking then provides short-term relief that consolidates the habit. The pattern also appears to interfere with everyday functioning: Daniel has withdrawn from football practice, sleeps less, and reports rising stress. The combination of loss of control and interference with daily activities is characteristic of problematic use rather than merely high use. This describes a pattern of behavior; it does not by itself imply that Daniel has a diagnosed disorder, and no single mechanism explains everything. Late-night scrolling, reduced sleep and stress may also sustain one another, so it is more accurate to describe interacting processes than one simple cause.</p><p>His father's conclusion is therefore too strong. The scenario shows that Daniel's difficulties began alongside increased use, which establishes an association, not proof of causation. The direction of influence is unclear: heavy use may contribute to stress and sleep loss, but stress, low mood or poor sleep could also have encouraged more checking in the first place. Other contributing variables, such as academic pressure, sleep habits or changes in his friendships, are not described in enough detail to be ruled out. A more defensible evaluation is that social-media use may have acted as a cause, a consequence or a maintaining factor in this pattern, and careful reasoning would treat it as one contributing influence among several rather than the single cause of everything.</p></div></div>
+<div class="reveal-answer"><div><p>Social learning theory offers one explanation for how Daniel&rsquo;s posting developed. His close friends spend large amounts of time online and share screenshots showing likes and followers; Daniel has started doing the same. If Daniel sees peers&rsquo; posts receiving attention and values that response, their behaviour could act as a model and the apparent attention could act as vicarious reinforcement for posting. The scenario does not state what reward the friends actually received, or that Daniel&rsquo;s own posting increased because of likes; screenshots show that engagement is displayed, not that it proves status or reward. Bandura, Ross and Ross (1961) found short-term imitation of an adult model in a nursery setting, but the study did not manipulate rewards to the model and cannot establish long-term social-media effects. Bandura (1965) found that children who saw a model punished reproduced fewer behaviours spontaneously, and the group differences disappeared when incentives were offered; this is consistent with observed consequences affecting performance rather than acquisition, and it did not confirm a rewarded-versus-no-consequence difference.</p><p>Social comparison and fear of missing out are different processes. Daniel compares his own life with classmates&rsquo; positive posts about parties, holidays and fitness; this is mainly <strong>upward comparison</strong> and may contribute to his feeling that everyone else is doing better. FOMO is different: worrying that something important will happen without him is a fear of missing out on rewarding experiences, which can motivate checking to stay connected. Vogel et al. (2015) found short-term effects of viewing high-activity profiles on state self-esteem in a laboratory experiment with students, but that was an immediate state measure, not long-term harm. When Daniel checks and his anxiety briefly decreases, this would count as negative reinforcement only if that relief makes checking more likely in future. The scenario says checking makes anxiety decrease, but it does not directly show that relief increased later checking, so the reinforcement account is plausible rather than established. Arrivillaga, Rey and Extremera (2022) found a moderate positive correlation between perceived stress and problematic social-media use (r = .33) in 2,062 Spanish adolescents; the design was cross-sectional, so it cannot show that stress caused Daniel&rsquo;s use or which came first.</p><p>These mechanisms may interact rather than operate separately. Peer models may make heavy use seem normal, comparison and FOMO provide reasons to check, and relief may maintain checking. The pattern includes difficulty cutting down, continued use despite sleep loss, and withdrawal from football practice; difficulty controlling use together with interference with everyday functioning supports a problematic pattern rather than merely high use. This is a description of a pattern, not a diagnosis, and the scenario does not establish that Daniel has a disorder. Reduced sleep and missed practice may also add to stress, which could in turn prompt more checking, so the direction of influence may run both ways.</p><p>His father&rsquo;s claim is too strong. Daniel&rsquo;s difficulties began after his use increased, which is consistent with use contributing, but temporal order alone does not prove causation. Stress, anxiety or poor sleep could have encouraged more checking in the first place, and other factors such as academic pressure or changes in friendships are not fully described. The scenario supports an association and a plausible maintaining pattern, not proof that social media caused all of Daniel&rsquo;s difficulties. A careful conclusion is that social-media use may have acted as a cause, a consequence or a maintaining factor, as one contributing influence among several.</p></div></div>
 </div>
 <div class="reveal hlc">
 <span class="hlc-badge">HL &mdash; Causality and Measurement</span>
-<div class="reveal-question"><p>A researcher finds that teenagers who report more problematic social-media use also report higher levels of anxiety.</p><p>Explain why this finding does not establish causation. Propose one research design that could strengthen causal conclusions and identify one limitation that would remain.</p></div>
-<div class="reveal-answer"><div><p>A correlation between problematic use and anxiety does not establish which variable causes the other. It is possible that heavier use increases anxiety, that anxiety encourages more checking of social media, or that both tendencies reflect an underlying pattern in either direction.</p><p>Anxiety could be the driving variable: a teenager who feels anxious may check social media more often for reassurance or to avoid missing out, so the reported correlation could mainly reflect anxiety leading to more problematic use rather than the reverse.</p><p>Third variables could also contribute to both measures. Existing stress, sleep difficulties, academic pressure or family circumstances could independently increase both problematic use and anxiety, producing a correlation without a direct causal link between the two.</p><p>A stronger design would be a randomized intervention: assign some participants to reduce or modify their social-media use over a set period while a comparison group continues as usual, and measure anxiety before and after. Because participants are randomly assigned and only the intervention differs, a subsequent difference in anxiety would provide stronger evidence about the effects of the intervention itself.</p><p>However, even this experiment would not establish the original cause of problematic use, because it studies a change imposed by researchers rather than the way use developed naturally. It would also say little about long-term effects beyond the study period, and self-report measures of both use and anxiety may not be fully accurate or comparable across participants.</p></div></div>
+<div class="reveal-question"><p>This is a hypothetical research scenario, not a real finding. A researcher finds that teenagers who report more problematic social-media use also report higher anxiety. The researcher plans a randomised study: some participants are assigned to a programme that reduces or modifies their social-media use for a set period, while a comparison group continues as usual. Anxiety is measured before and after.</p><p>Explain why the original correlation does not establish causation. Evaluate how well the planned study could strengthen causal conclusions about the intervention&rsquo;s effect on measured anxiety, and identify one measurement issue and one further limitation that would remain.</p></div>
+<div class="reveal-answer"><div><p>The correlation does not establish which variable causes the other. Heavier use might increase anxiety, anxiety might encourage checking for reassurance or to avoid missing out, or a third factor such as stress, poor sleep or family circumstances could influence both. The measures are also self-report, so they may not be fully accurate.</p><p>A randomised intervention can strengthen causal conclusions about the intervention&rsquo;s effect on measured anxiety over the defined period if it is well conducted. Random assignment tends to balance known and unknown differences between groups on average, and measuring anxiety at baseline allows later change to be compared. However, the groups do not automatically differ only in the intervention: participants may not adhere to the programme, may change other behaviour at the same time, or may differ in attention and expectations. Researchers would need to record adherence and co-interventions, consider ethical issues such as informed consent and not withholding help from those who need it, and account for dropout. The study would estimate the effect of the intervention as delivered on the measured anxiety outcome over that period; it would not establish the original cause of Daniel&rsquo;s or anyone else&rsquo;s problematic use, because it studies an imposed change rather than how use developed naturally.</p><p>For measurement, automatic app-specific screen time records use of particular apps but does not capture the construct of problematic use, which also involves loss of control and interference with everyday functioning; the study would need to measure those separately. Self-report anxiety scales measure reported anxiety, not a clinical diagnosis. A further limitation is that the study period and sample would limit generalisation and long-term conclusions, and it would not show that reduced use was the mechanism behind any change in anxiety unless that mediator was actually measured and tested, not simply assumed.</p></div></div>
 </div>
 </div>
 
@@ -5062,21 +4909,27 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
   });
   initActivity('hw-gas-stage', {
     type: 'classification',
-    title: 'GAS in Action',
-    subtitle: 'Place each situation into its stage.',
-    hints: ['Alarm = sudden mobilisation.','Resistance = coping continues at a hidden cost.','Exhaustion = reserves depleted, breakdown appears.'],
+    title: 'Evidence Check: General Adaptation Syndrome',
+    subtitle: 'Decide whether each statement describes Selye&rsquo;s model or findings accurately, states a reasonable limitation, or makes a claim the evidence does not support.',
+    hints: [
+      'Ask whether the statement reports what Selye described or observed, or adds an inference that goes beyond it.',
+      'A valid limitation is a fair qualification of the model or the animal evidence, not a dismissal of all stress research.',
+      'Overstated claims include diagnosing a stage from symptoms, treating the model as a literal measure of energy reserves, or assuming animal findings apply identically to people.'
+    ],
     bins: [
-      { label: 'Alarm' },
-      { label: 'Resistance' },
-      { label: 'Exhaustion' }
+      { label: 'Accurate description of the model or findings' },
+      { label: 'Reasonable limitation or qualification' },
+      { label: 'Overstated or unsupported claim' }
     ],
     items: [
-      { id: 'g1', text: 'Heart pounds and mouth dries seconds before your name is called on stage', bin: 0 },
-      { id: 'g2', text: 'Weeks into caring for a sick relative, you keep functioning but catch every passing cold', bin: 1 },
-      { id: 'g3', text: 'After months of unrelenting pressure, you cannot get out of bed and feel constantly ill', bin: 2 },
-      { id: 'g4', text: 'Cortisol spikes as a car swerves toward you', bin: 0 },
-      { id: 'g5', text: 'Term-long revision grind: tired but pushing through on caffeine', bin: 1 },
-      { id: 'g6', text: 'Blood pressure crashes; doctor warns of burnout following two years of overwork', bin: 2 }
+      { id: 'g1', text: 'Selye&rsquo;s rodent research linked prolonged stressors to enlargement of the adrenal cortex, shrinkage of the thymus and lymphatic tissue, and gastric or duodenal ulceration.', bin: 0, explain: 'Accurate: this is the triad of changes Selye described from animal research. It describes responses observed in those studies, not a universal diagnosis for humans.' },
+      { id: 'g2', text: 'Selye proposed three stages of the General Adaptation Syndrome: alarm, resistance and exhaustion.', bin: 0, explain: 'Accurate: this summarises the GAS model as a broad description of responding to prolonged stress. The stages are not a precise timetable that every person follows.' },
+      { id: 'g3', text: 'Selye&rsquo;s findings came largely from animal experiments, so they cannot simply be assumed to describe every human stress response.', bin: 1, explain: 'Reasonable limitation: animal studies cannot capture human appraisal, relationships, coping and social context, so the model cannot be applied unchanged to people. This does not make the research useless.' },
+      { id: 'g4', text: 'The three stages are a general description rather than a diagnostic test, so they should not be used to diagnose a stage or illness from tiredness or catching a cold.', bin: 1, explain: 'Reasonable qualification: tiredness and colds have many possible causes, people vary, and the stage model is not a clinical diagnostic tool. The model describes tendencies, not a way to classify an individual.' },
+      { id: 'g5', text: 'A student who feels exhausted after several weeks of exams has reached Selye&rsquo;s exhaustion stage.', bin: 2, explain: 'Overstated: feeling tired is non-specific and can have many causes. GAS is a historical model, not a diagnostic test, so a symptom cannot establish a stage.' },
+      { id: 'g6', text: 'Selye&rsquo;s model proves that stress uses up a fixed reserve of energy that eventually runs out.', bin: 2, explain: 'Overstated: the model does not measure a finite energy reserve. &ldquo;Exhaustion&rdquo; is a stage label in a historical model, not a literal depleted battery.' },
+      { id: 'g7', text: 'Every stressor moves a person through alarm, resistance and exhaustion in that fixed order.', bin: 2, explain: 'Overstated: GAS describes a broad pattern proposed for prolonged stress; it is not a fixed sequence that every stressor or every person passes through.' },
+      { id: 'g8', text: 'Selye&rsquo;s work helped identify physiological patterns associated with prolonged stress and stimulated later research, even though later evidence has refined the model.', bin: 0, explain: 'Accurate: this describes the historical contribution of Selye&rsquo;s research. The model was important in developing stress research, while later work showed individual differences and limits to applying it directly to humans.' }
     ]
   });
 
@@ -5343,22 +5196,34 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
     modelAnswer: '<p><strong>(1) Case A</strong> is upward comparison: Priya compares her &pound;80 with a classmate who appears to have raised more (&pound;300). It could motivate her to raise more, as described here, but upward comparison can also discourage someone if the gap feels too large. <strong>Case B</strong> is downward comparison: Ben compares his 72% with a classmate&rsquo;s lower mark of 54%. It briefly reassures him, but then he worries that he might also fall behind if he stops revising; downward comparison can reassure or provoke concern, and is not automatically comforting.</p><p><strong>(2) Case C</strong> is better described as FOMO &mdash; the fear of missing out on rewarding experiences with friends, together with an urge to stay connected &mdash; which is why Camille keeps checking the group chat. It may also involve comparison, but the key feature is fear of missing out. The photos show a gathering she did not attend; they do not show whether she was intentionally left out, and one instance does not establish a disorder.</p><p><strong>(3) Case D</strong> is a correlation. The direction could be the reverse: students who already feel lower in mood might compare themselves more online. Alternatively, a third factor such as loneliness, stress or poor sleep could influence both online comparison and mood. Longitudinal evidence showing that changes in comparison precede changes in mood would strengthen the inference about temporal order, but it would still not prove causation on its own, because third factors can still explain the association and reverse direction remains possible. A well-controlled experiment that directly manipulates comparison could more directly test a causal effect of comparison, although its conclusions would be limited to the manipulated conditions, sample and timeframe.</p><p><strong>(4)</strong> The hypothetical experiment manipulated exposure to curated versus neutral profiles, not social comparison itself unless comparison was measured or manipulated. Random assignment supports a short-term causal contrast between the conditions in that sample: if well conducted, the curated profiles caused a small immediate difference in mood. It cannot show that comparison was the mechanism, or show long-term effects, clinical outcomes such as depression, or that every user is affected; the exposure lasted 10 minutes, the outcome was measured immediately, and the sample and content were specific. A short-term experimental result is therefore stronger than a correlation for that immediate condition contrast, but it does not establish lasting harm.</p>'
   });
   initActivity('hw-section-checkpoint', {
-    type: 'conclude',
-    title: 'Unit Checkpoint: Health and Well-being',
-    subtitle: 'Test your integrated understanding across the unit.',
-    hints: ['Think about how biological, psychological, and social factors interact.','Consider both causes and treatments.'],
-    questions: [
-      { label: 'The diathesis-stress model suggests that depression results from:',
-        options: ['Stress alone','A biological vulnerability combined with environmental stress','Genetic factors only','Negative thinking patterns alone'],
-        correct: 1,
-        feedback: 'The diathesis-stress model integrates biological vulnerability with environmental triggers.' },
-      { label: 'Which is the strongest evidence that social media CAN cause depression (rather than just correlating with it)?',
-        options: ['Surveys showing teens who use more social media are more depressed','Longitudinal studies showing increases in social media use PRECEDE increases in depression','Cross-sectional studies finding a correlation','Self-report studies asking teens if social media makes them feel bad'],
-        correct: 1,
-        feedback: 'Longitudinal data showing temporal precedence provides the strongest evidence for causation short of a true experiment.' }
+    type: 'classification',
+    title: 'Unit Checkpoint: Evidence and Case Reasoning',
+    subtitle: 'Classify each statement about the fictional case and studies as supported, overstated, or not tested or answered by the information.',
+    scenario: 'This is a fictional case and two fictional studies, written for practice; they are hypothetical and are not real results.<br><br><strong>Case &mdash; Aisha.</strong> Aisha is 16. She has a long-standing pattern of interpreting small mistakes as proof that she will fail, and for several months she has faced demanding exams. She has few sources of support and has recently begun checking social media at night. The description does not say whether Aisha meets criteria for any disorder.<br><br><strong>Study 1 (fictional longitudinal survey).</strong> A survey of 2,000 students finds that more social-media use in Year 10 predicts higher depression scores in Year 11. It measured self-reported use and mood, did not test whether depression predicted later use, and did not control for all third factors.<br><br><strong>Study 2 (fictional experiment).</strong> A randomised experiment assigns students to 30 minutes of browsing curated social-media profiles or neutral profiles, then measures mood immediately afterwards. The curated group reports slightly lower mood. The study did not measure clinical depression, long-term outcomes or social comparison.',
+    hints: [
+      'A diathesis is a vulnerability or predisposition; it can be biological or cognitive, and a person may have more than one kind.',
+      'Temporal precedence from a longitudinal study can help with direction, but it does not rule out third factors or prove causation.',
+      'An experiment supports a causal claim about the conditions and outcomes it actually manipulated and measured. Check whether comparison or clinical outcomes were assessed.'
+    ],
+    bins: [
+      { label: 'Supported or accurate inference' },
+      { label: 'Overstated or unsupported claim' },
+      { label: 'Not tested or not answered by the information' }
+    ],
+    items: [
+      { id: 'cp1', text: 'Aisha&rsquo;s long-standing tendency to interpret small mistakes as failure could count as a cognitive vulnerability in the diathesis-stress model.', bin: 0, explain: 'Supported: diathesis means a vulnerability or predisposition and can be cognitive as well as biological. The case describes a long-standing thinking pattern that existed before the current exam pressure. This is an application of the model, not a diagnosis.' },
+      { id: 'cp2', text: 'The diathesis-stress model treats vulnerability as only biological, so Aisha cannot have a cognitive vulnerability.', bin: 1, explain: 'Overstated: the model does not restrict vulnerability to biology. Biological, cognitive and other vulnerabilities can contribute, and a person may have more than one kind.' },
+      { id: 'cp3', text: 'The model predicts that the same exam pressure may carry more risk for someone with a vulnerability, but the outcome is not guaranteed.', bin: 0, explain: 'Supported: the model describes a probabilistic interaction between vulnerability and stress, not a universal or guaranteed outcome. Protective factors, coping and support also matter.' },
+      { id: 'cp4', text: 'Because Aisha has a cognitive vulnerability, the exam pressure will definitely cause her to develop depression.', bin: 1, explain: 'Overstated: the model predicts increased risk or probability, not certainty. The case also does not establish that Aisha has depression, and many factors shape outcomes.' },
+      { id: 'cp5', text: 'In Study 1 (fictional), Year 10 social-media use predicting Year 11 depression scores provides some evidence about temporal order but does not prove causation.', bin: 0, explain: 'Supported: the longitudinal design gives some information about which measure came first, which can strengthen a causal hypothesis. It cannot by itself prove causation, because third factors and measurement issues were not fully addressed.' },
+      { id: 'cp6', text: 'Study 1 (fictional) proves that social-media use causes depression because use was measured before depression.', bin: 1, explain: 'Overstated: temporal precedence helps with direction but is not proof of causation. The survey was self-report, did not test the reverse direction and did not control for all third factors; it measured associations, not manipulated use.' },
+      { id: 'cp7', text: 'Study 2 (fictional) supports a short-term causal effect of the exposure conditions on immediate mood in that sample, but not a claim about clinical depression or lasting harm.', bin: 0, explain: 'Supported: random assignment to curated or neutral profiles supports a causal contrast between those conditions for the immediate mood measure in that sample. It did not measure clinical depression or long-term outcomes, and the exposure was brief.' },
+      { id: 'cp8', text: 'Study 2 (fictional) proves that social media causes clinical depression and lasting harm.', bin: 1, explain: 'Overstated: the experiment measured mood immediately after a short exposure, not clinical depression or lasting harm. Its causal conclusion is limited to the manipulated conditions, measure, sample and timeframe.' },
+      { id: 'cp9', text: 'Study 2 (fictional) shows that social comparison was the mechanism that lowered mood.', bin: 2, explain: 'Not tested: the experiment did not measure or manipulate social comparison, so it cannot show that comparison was the mechanism. Random assignment supports an effect of the exposure conditions, not a specific mediator.' },
+      { id: 'cp10', text: 'The case tells us whether Aisha meets criteria for depression.', bin: 2, explain: 'Not answered: the description gives some thoughts, stressors and behaviour but does not report a clinical assessment, duration or full symptom pattern. The case does not diagnose Aisha.' }
     ]
   });
-
+
   initActivity('hw-bio-sequencing', {
     type: 'sequencing',
     title: 'Biological Treatment: How SSRIs Work',
@@ -5470,19 +5335,31 @@ Not by themselves. Differences <em>may</em> include genuine risk variation &mdas
     ]
   });
   initActivity('hw-stress-mechanism', {
-    type: 'sequencing',
+    type: 'classification',
     title: 'Stress Response Mechanism',
-    subtitle: 'Order the steps of how the body responds to stress.',
-    hints: ['The process starts with perceiving a threat.','Cortisol is released by the adrenal glands.','Chronic stress means this system stays activated.'],
+    subtitle: 'Decide whether each step belongs to the rapid sympathetic&ndash;adrenal&ndash;medulla pathway, the slower HPA axis, or is an inaccurate claim.',
+    hints: [
+      'Ask whether the step is a nerve-driven response using adrenaline, or a hormonal chain using CRH, ACTH and cortisol.',
+      'The HPA axis involves the hypothalamus, anterior pituitary and adrenal cortex. Cortisol feeds back to reduce further signalling.',
+      'Check timing: the sympathetic response can act within seconds; cortisol release is generally slower. Chronic stress does not always mean permanently high cortisol.'
+    ],
+    bins: [
+      { label: 'Rapid sympathetic&ndash;adrenal&ndash;medulla pathway' },
+      { label: 'HPA axis (slower endocrine pathway)' },
+      { label: 'Inaccurate or overstated claim' }
+    ],
     items: [
-      { id: 'sm1', text: 'A stressor is perceived (e.g. exam, threat, conflict)', order: 0 },
-      { id: 'sm2', text: 'The hypothalamus activates the sympathetic nervous system', order: 1 },
-      { id: 'sm3', text: 'The adrenal glands release adrenaline and cortisol', order: 2 },
-      { id: 'sm4', text: 'Heart rate increases, muscles tense, attention sharpens (fight-or-flight)', order: 3 },
-      { id: 'sm5', text: 'If stress continues, cortisol remains elevated (chronic stress)', order: 4 },
-      { id: 'sm6', text: 'Prolonged cortisol impairs immune function and disrupts sleep', order: 5 }
+      { id: 'sm1', text: 'Nerve signals from the sympathetic nervous system stimulate the adrenal medulla to release adrenaline.', bin: 0, explain: 'Rapid sympathetic&ndash;adrenal&ndash;medulla pathway: this is the nerve-driven response. Adrenaline can raise heart rate and alertness within seconds.' },
+      { id: 'sm2', text: 'Heart rate and alertness increase within seconds of a sudden challenge.', bin: 0, explain: 'Rapid sympathetic&ndash;adrenal&ndash;medulla pathway: this immediate change is consistent with adrenaline acting on the body within seconds, not with the slower cortisol pathway.' },
+      { id: 'sm3', text: 'The hypothalamus releases CRH (corticotropin-releasing hormone).', bin: 1, explain: 'HPA axis: the hypothalamus releases CRH, which acts on the anterior pituitary. This is a hormonal step, not part of the rapid sympathetic nerve response.' },
+      { id: 'sm4', text: 'The anterior pituitary releases ACTH (adrenocorticotropic hormone).', bin: 1, explain: 'HPA axis: CRH stimulates the anterior pituitary to release ACTH, which acts on the adrenal cortex.' },
+      { id: 'sm5', text: 'The adrenal cortex releases cortisol into the blood.', bin: 1, explain: 'HPA axis: the adrenal cortex releases cortisol. This endocrine response is generally slower than adrenaline release from the adrenal medulla.' },
+      { id: 'sm6', text: 'Cortisol acts on the hypothalamus and anterior pituitary, reducing further CRH and ACTH release.', bin: 1, explain: 'HPA axis: this is inhibitory feedback. Cortisol helps regulate the axis by reducing further signalling rather than driving it endlessly upward.' },
+      { id: 'sm7', text: 'When a car swerves towards you, cortisol is released immediately within seconds, just like adrenaline.', bin: 2, explain: 'Inaccurate: the rapid response within seconds is mainly the sympathetic&ndash;adrenal&ndash;medulla pathway releasing adrenaline. The HPA axis may also become active, but cortisol release is generally slower. The two pathways are not one fixed sequence.' },
+      { id: 'sm8', text: 'Chronic stress always keeps cortisol permanently high and suppresses the immune system in everyone.', bin: 2, explain: 'Overstated: chronic stress can change the timing, regulation and responsiveness of the HPA axis, but cortisol may be higher or lower depending on timing, stressor and individual. Chronic stress does not inevitably cause immune suppression or illness.' }
     ]
   });
+
   initActivity('hw-cbt-classify', {
     type: 'classification',
     title: 'CBT in Action',
