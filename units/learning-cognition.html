@@ -280,7 +280,7 @@
         <div class="rail-dot" data-slide="7"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">7. Using Operant Conditioning to Change Behaviour</span></div>
                 <div class="rail-dot" data-slide="8"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">8. Scenario Application &mdash; Conditioning</span></div>
 <div class="rail-dot" data-slide="9"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">9. Social Learning Theory: Bandura</span></div>
-        <div class="rail-dot activity-dot" data-slide="10"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">10. Sequence the Processes</span></div>
+        <div class="rail-dot activity-dot" data-slide="10"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">10. Which Process Is Involved?</span></div>
         <div class="rail-dot" data-slide="11"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">11. Using SLT to Explain & Change Behaviour</span></div>
                 <div class="rail-dot" data-slide="12"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">12. Scenario Application &mdash; Social Learning</span></div>
 <div class="rail-dot" data-slide="13"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">13. Schema Theory</span></div>
@@ -885,175 +885,213 @@
 </div>
 <div class="slide" data-slide="9" id="slide-9">
 <h2>Social Learning Theory</h2>
-<p class="slide-intro">Learning by watching others: the processes of observational learning, modelling, identification and vicarious reinforcement &mdash; plus the research that made the theory famous.</p>
+<p class="slide-intro">People learn a great deal by watching others. This section sets out what observational learning is, which processes it depends on, and the three experiments that made the theory famous.</p>
 <style>
-#slide-9 .slt-procs{display:flex;flex-wrap:wrap;gap:.5rem;align-items:stretch}
-#slide-9 .slt-proc{flex:1 1 150px;min-width:140px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:6px;padding:.6rem .75rem}
+#slide-9 .slt-terms{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:.6rem 0 .9rem}
+#slide-9 .slt-term{background:#F3F5F7;border:1px solid #E5E7EB;border-radius:8px;padding:.7rem .85rem;min-width:0}
+#slide-9 .slt-term h4{margin:0 0 .3rem;font-size:.92rem;font-weight:700;color:var(--text)}
+#slide-9 .slt-term p{margin:0;font-size:.86rem;line-height:1.55;color:var(--text-secondary)}
+#slide-9 .slt-band{background:#F3F5F7;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.9rem 1.1rem;margin:.5rem 0 .8rem}
+#slide-9 .slt-band-label{margin:0 0 .55rem;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-secondary)}
+#slide-9 .slt-pair{display:flex;flex-wrap:wrap;gap:.5rem;align-items:stretch}
+#slide-9 .slt-proc{flex:1 1 170px;min-width:150px;background:#FFFFFF;border:1px solid #E5E7EB;border-radius:6px;padding:.6rem .75rem}
 #slide-9 .slt-proc h4{margin:0 0 .3rem;font-size:.95rem;font-weight:700;color:var(--text)}
 #slide-9 .slt-proc p{margin:0;font-size:.85rem;line-height:1.5;color:var(--text-secondary)}
-#slide-9 .slt-arrow{flex:0 0 auto;align-self:center;color:var(--text-muted);font-size:1.05rem;line-height:1}
-#slide-9 .collapsible{border-color:#E5E7EB}
-#slide-9 .collapsible-trigger{background:#FFFFFF;color:var(--text)}
-#slide-9 .collapsible-trigger:hover{background:var(--bg-tertiary)}
-#slide-9 .collapsible-body{background:#F3F5F7;border-top:1px solid #E5E7EB}
-#slide-9 .collapsible-body .reveal{background:#FFFFFF;border-color:#E5E7EB}
+#slide-9 .slt-band-note{margin:.7rem 0 0;font-size:.82rem;line-height:1.55;color:var(--text-secondary)}
+#slide-9 .slt-h{font-size:1.02rem;font-weight:700;color:var(--text);margin:1.3rem 0 .45rem;line-height:1.35}
+#slide-9 .slt-h4{font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;color:var(--text)}
+#slide-9 .slt-body p{font-size:.94rem;line-height:1.7;color:var(--text);margin:0 0 .6rem;max-width:76ch}
+#slide-9 .slt-body p:last-child{margin-bottom:0}
+#slide-9 .slt-body ul{margin:.2rem 0 .6rem;padding-left:1.2rem}
+#slide-9 .slt-body li{font-size:.94rem;line-height:1.65;color:var(--text);margin-bottom:.3rem;max-width:74ch}
+#slide-9 .reveal{background:#FFFFFF;border:1px solid #E5E7EB}
 #slide-9 .reveal:hover{border-color:#9CA3AF}
-@media (max-width:640px){#slide-9 .slt-arrow{display:none}}
+@media (max-width:700px){#slide-9 .slt-terms{grid-template-columns:1fr}}
 </style>
-<div class="collapsible"><button class="collapsible-trigger">Learning Without Direct Experience</button><div class="collapsible-body">
-<p>A younger brother has never crashed a car, never been fined and never driven at all &mdash; yet he already drives like his older sister: same mirror-checking habits, same shortcuts. He learned by <em>watching</em>.</p>
-<p>Albert Bandura argued that classical and operant conditioning alone cannot explain how rapidly humans acquire complex social behaviour. Much of what we know &mdash; speech, manners, aggression, fashion, study habits &mdash; we learn by observing models. <strong>Social Learning Theory (SLT)</strong> proposes that learning can occur through observation and imitation, even with no direct reinforcement of the learner.</p>
-</div></div>
-<div style="background:#F3F5F7;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.9rem 1.1rem;margin:.5rem 0 .7rem;">
-<p style="font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-secondary);margin:0 0 .6rem;">The four processes of observational learning</p>
-<div class="slt-procs">
-<div class="slt-proc"><h4>Attention</h4><p>Notice the behaviour.</p></div>
-<div class="slt-arrow" aria-hidden="true">&rarr;</div>
-<div class="slt-proc"><h4>Retention</h4><p>Remember what was observed.</p></div>
-<div class="slt-arrow" aria-hidden="true">&rarr;</div>
-<div class="slt-proc"><h4>Reproduction</h4><p>Be capable of performing it.</p></div>
-<div class="slt-arrow" aria-hidden="true">&rarr;</div>
-<div class="slt-proc"><h4>Motivation</h4><p>Have a reason to perform it.</p></div>
+
+<div class="slt-body">
+<p>In a science lesson, a pupil watches the teacher draw a graph on the board: axes first, both labelled, a scale chosen so the line will fit the page, then the points plotted. She has never drawn one herself and no one has shown her at her own desk. Two weeks later she draws her own graph the same way, labelling the axes before she plots anything.</p>
+<p>Nothing was given to her for drawing graphs and nothing was taken away when she did not. She learned the routine by watching someone else perform it, and that is the kind of learning social learning theory was developed to explain. Albert Bandura argued that classical and operant conditioning cannot by themselves account for how quickly people pick up complex social behaviour &mdash; speech, manners, fashions, study habits, ways of handling a disagreement. Much of it is acquired from other people rather than from our own consequences.</p>
 </div>
+
+<h3 class="slt-h">Terms Used in This Section</h3>
+<div class="slt-terms">
+<div class="slt-term"><h4>Model</h4><p>The person &mdash; or the character in a film, book or game &mdash; whose behaviour is observed. A model can be present in the room, shown on a screen, or described in words.</p></div>
+<div class="slt-term"><h4>Observational learning</h4><p>Learning a behaviour by watching a model perform it, without performing it oneself at the time.</p></div>
+<div class="slt-term"><h4>Imitation</h4><p>Performing behaviour that resembles what was observed. Imitation is what a researcher can record; the learning behind it has to be inferred.</p></div>
+<div class="slt-term"><h4>Identification</h4><p>The observer&rsquo;s sense of similarity to, or admiration for, the model. It is the observer&rsquo;s perception, not a property of the model.</p></div>
+<div class="slt-term"><h4>Vicarious reinforcement</h4><p>Seeing a model receive a consequence and adjusting what one does because of what happened to the model rather than to oneself.</p></div>
+<div class="slt-term"><h4>Acquisition and performance</h4><p><strong>Acquisition</strong> is learning the behaviour; <strong>performance</strong> is carrying it out. They are different claims and need different evidence.</p></div>
 </div>
-<div class="collapsible"><button class="collapsible-trigger">The Four Processes: Attention, Retention, Reproduction, Motivation</button><div class="collapsible-body">
-<p>Observation alone is not enough. For learning from a model to occur, four processes must operate:</p>
-<ol>
-<li><strong>Attention:</strong> the observer must notice the model's behaviour. Distraction, unfamiliarity or low status of the model reduces attention. Example: a student actually watches how the calmest student in class handles exam stress.</li>
-<li><strong>Retention:</strong> the observed behaviour must be stored in memory as a representational guide. Example: mentally rehearsing the steps of the practical demonstration before trying it yourself.</li>
-<li><strong>Reproduction:</strong> the observer must be physically and cognitively capable of producing the behaviour. Watching a backflip does not make you able to do one. Example: a beginner imitates a serve slowly before matching full speed.</li>
-<li><strong>Motivation:</strong> the observer must expect the behaviour to pay off &mdash; through direct reward, vicarious reinforcement, or anticipated outcomes. Example: you copy a classmate's revision method after hearing their grade improved.</li>
-</ol>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Modelling, Identification &amp; Vicarious Reinforcement</button><div class="collapsible-body">
-<ul>
-<li><strong>Modelling:</strong> demonstrating a behaviour that others may imitate. Models can be live (people present), symbolic (characters in film, books, games) or verbal (instructions).</li>
-<li><strong>Identification:</strong> imitation is stronger when the observer identifies with the model &mdash; sees them as similar, admirable or relevant to themselves. This explains why children imitate same-sex models more, and why influencer marketing works.</li>
-<li><strong>Vicarious reinforcement:</strong> witnessing a model being rewarded increases imitation; witnessing punishment decreases it. You did not experience the consequence yourself &mdash; you experienced it second-hand. Example: seeing a classmate praised for neat working makes you set out calculations neatly too.</li>
-</ul>
-<p>SLT keeps conditioning concepts (reinforcement matters) but places them inside a cognitive framework: expectations, memory representations and self-perceptions mediate whether observation changes behaviour. That makes SLT a bridge between the conditioning unit-section and the cognition section.</p>
-</div></div>
-<div style="background:#F3F5F7;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.95rem 1.2rem;margin:.6rem 0 .7rem;">
-<h4 style="font-size:.95rem;font-weight:700;margin:0 0 .45rem;color:var(--text);">Learning Is Not the Same as Performing</h4>
-<p style="margin:0 0 .5rem;"><strong>Acquisition</strong> is learning a behaviour through observation; <strong>performance</strong> is actually demonstrating it. The four processes above describe how a behaviour is acquired. Whether it is then performed depends on the observer's motivation: the consequences they expect &mdash; direct reward, vicarious reinforcement or punishment &mdash; and whether they have the opportunity to reproduce it.</p>
-<p style="margin:0;">This is why observed imitation is good evidence that learning has taken place, while the absence of imitation is not evidence that learning has not. A child may have acquired a behaviour completely and simply have no reason, or no opportunity, to perform it. Researchers therefore read performance as evidence of learning only when the observer is motivated and able to act.</p>
+
+<h3 class="slt-h">What Learning by Observation Depends On</h3>
+<div class="slt-body">
+<p>Bandura described processes involved when a behaviour is learned from a model, and further influences that decide whether it is ever carried out. These are often taught as four numbered steps. They are better understood as two groups with different jobs.</p>
 </div>
-<div style="background:#FFF9EC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.95rem 1.2rem;margin:.7rem 0 .7rem;">
-<h4 style="font-size:1rem;font-weight:700;margin:0 0 .5rem;color:var(--text);">Predict First &mdash; What Will the Children Learn?</h4>
-<p style="margin:0 0 .5rem;">Children observe either an adult behaving aggressively toward an inflatable doll or an adult playing quietly with other toys.</p>
-<p style="font-size:.88rem;color:var(--text-secondary);margin:0 0 .6rem;"><em>Attempt both questions before revealing either model answer &mdash; commit to your prediction first.</em></p>
-<div class="reveal" style="background:#FFFFFF;border:1px solid #E5E7EB;"><div class="reveal-question">Question 1: What differences would Social Learning Theory predict in the children's behaviour afterward? Explain why.</div><div class="reveal-answer"><div>SLT predicts that the children who saw the aggressive model will reproduce specific aggressive acts they observed &mdash; punching, hitting with objects, repeating the model's distinctive phrases &mdash; far more than the quiet-model group, even though no child was rewarded for aggression themselves. Children in the quiet and control conditions may have acquired the behaviour too, with far less to imitate. Performing the acts is the evidence that learning occurred through observation, and this is exactly what Bandura, Ross and Ross tested.</div></div></div>
-<div class="reveal" style="background:#FFFFFF;border:1px solid #E5E7EB;"><div class="reveal-question">Question 2: Could a child learn the aggressive behaviour without demonstrating it immediately? How might researchers investigate this?</div><div class="reveal-answer"><div>Yes. Acquisition and performance are separate, so a child can store the actions without showing them. Imitation is good evidence that learning occurred, but no imitation does not mean no learning &mdash; the child may expect no reward, may have seen no consequence, or may simply not have had the chance to act. Researchers investigate learning that is not being performed by giving the child a reason and an opportunity: offering an incentive to reproduce what was observed (Bandura, 1965, found that children who had not imitated spontaneously reproduced the model's actions when rewarded for doing so), testing again after a delay, or prompting the child with the model's materials. If the behaviour appears under those conditions, it had been learned all along.</div></div></div>
+<div class="slt-band">
+<p class="slt-band-label">Acquisition &mdash; what has to happen for the behaviour to be learned</p>
+<div class="slt-pair">
+<div class="slt-proc"><h4>Attention</h4><p>The observer notices the behaviour and what distinguishes it, such as the order of the steps or a particular phrase. Features of the model and of the setting affect how much is noticed.</p></div>
+<div class="slt-proc"><h4>Retention</h4><p>The observer keeps something to work from &mdash; an image of the movements, a verbal description of the steps, or both &mdash; and may rehearse it afterwards.</p></div>
 </div>
-<div class="collapsible"><button class="collapsible-trigger">Core Study: Bandura, Ross &amp; Ross (1961) &mdash; Bobo Doll Experiment</button><div class="collapsible-body">
-<h4 style="font-size:.95rem;font-weight:700;margin:.25rem 0 .35rem;color:var(--text);">Aim</h4>
-<p>To test whether children would imitate aggressive behaviour demonstrated by an adult model, and whether the model's sex and the child's sex affected imitation.</p>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Who was studied</h4>
-<p>72 children (36 boys, 36 girls) aged roughly 37&ndash;69 months from Stanford University nursery school.</p>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Procedure</h4>
+<p class="slt-band-note">Noticing has to come before what was noticed can be stored, which is why these two are usually described in that order. They are the processes that make learning possible.</p>
+</div>
+<div class="slt-band">
+<p class="slt-band-label">Performance &mdash; what decides whether the behaviour is carried out</p>
+<div class="slt-pair">
+<div class="slt-proc"><h4>Ability and opportunity</h4><p>The observer is capable of the movements, has practised them enough to produce them, and has a setting in which trying is possible.</p></div>
+<div class="slt-proc"><h4>Motivation</h4><p>The observer expects performing the behaviour to be worth it &mdash; because of direct consequences, what was seen happening to the model, or what is expected from other people.</p></div>
+</div>
+<p class="slt-band-note">Neither of these is needed for learning to occur. A behaviour can be acquired and never performed, and a person can want to do something before they have watched anyone do it.</p>
+</div>
+
+<div class="slt-body">
+<p>Attention and retention are the processes that matter for learning. A pupil reading messages during a demonstration is unlikely to learn much, not because she lacks motivation but because little of it was noticed. A pupil who noticed but has no usable memory of the steps a week later has very little to work from.</p>
+<p>Being able to produce the movements, and having a reason to produce them, are influences on whether the learned behaviour is carried out. A pupil may know exactly how the calmest student in the class handles exam stress and still never do it, because she expects it to look affected in front of her friends. Bandura&rsquo;s later research was largely about this second group of influences: whether what a person has learned shows up in what they do.</p>
+</div>
+
+<h3 class="slt-h">Identification and Vicarious Reinforcement</h3>
+<div class="slt-body">
+<p><strong>Identification</strong> is the observer&rsquo;s sense of being like the model, or of wanting to be like them. Bandura suggested that imitation is more likely when observers identify with a model, and his work on the sex of models was an attempt to test that idea. What matters is the observer&rsquo;s own perception, so a model who matters to one pupil may mean nothing to another.</p>
+<p><strong>Vicarious reinforcement</strong> works in the same conditional way. Seeing another pupil praised for explaining their reasoning can make imitation more likely for someone who noticed the praise, sees that pupil as similar and expects the same response themselves. It does not switch imitation on in everyone. Watching a model being punished can make imitation less likely in an equally conditional way, which is not the same as removing what was learned.</p>
+</div>
+
+<h3 class="slt-h">Learning Is Not the Same as Performing</h3>
+<div class="slt-body">
+<p>Because acquisition and performance are separate, what a person does in one setting is an imperfect guide to what they have learned. A pupil who does not copy a model may have learned the behaviour and have no reason or opportunity to use it. That does not mean the absence of imitation shows that learning occurred: it shows only that the behaviour was not performed there. Two pupils who both sit still may be in quite different positions, and a single observation cannot tell them apart.</p>
+<p>Evidence about the processes helps. A pupil who cannot describe or recognise the behaviour afterwards gives little sign of having attended to it or retained it. A pupil who can perform it accurately when asked, but does not do so unprompted, gives a fairly clear sign that ability is not the obstacle. Offering an incentive is built on that logic, and the 1965 study below used it &mdash; although an incentive changes the reason to act, so its effect is evidence about performance rather than proof of what was stored beforehand.</p>
+</div>
+
+<div style="background:#FFF9EC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.95rem 1.2rem;margin:.9rem 0;">
+<h4 style="font-size:1rem;font-weight:700;margin:0 0 .5rem;color:var(--text);">Predict First</h4>
+<p style="margin:0 0 .5rem;font-size:.94rem;line-height:1.7;">In a nursery, one group of children watches an adult spend several minutes hitting, sitting on, kicking and throwing a large inflatable doll while saying &ldquo;Pow!&rdquo; and &ldquo;Sock him in the nose&rdquo;. A second group watches an adult quietly assembling construction toys and ignoring the doll. A third group sees no adult. Each child is then taken to a room with attractive toys, told that those particular toys are being kept for the other children, and left for a while in another room that contains a similar doll.</p>
+<p style="font-size:.88rem;color:var(--text-secondary);margin:0 0 .6rem;"><em>Write or say your answers before opening either one.</em></p>
+<div class="reveal"><div class="reveal-question">Question 1: What would social learning theory predict about the three groups, and why?</div><div class="reveal-answer"><div>
+<p>Children who watched the aggressive adult should produce more of those particular acts and phrases than the children in the other two groups, because the acts were distinctive, clearly visible and performed by an adult in the same room. The prediction is about which acts appear, not about how aggressive each child is in general. Whether a quiet model can reduce aggression below the level shown by children who saw no model at all is a separate prediction, and a design with a control group can test it.</p>
+</div></div></div>
+<div class="reveal" style="margin-bottom:0;"><div class="reveal-question">Question 2: The session ends there. How could a researcher find out whether a child who did not copy the adult had learned the actions anyway?</div><div class="reveal-answer"><div>
+<p>Give the child a reason and an opportunity: offer something for reproducing what was seen, ask the child to show what the adult did using the same materials, or test again after a delay. If the acts appear under those conditions, ability was not the obstacle. The conclusion would still be limited, because a first attempt with an incentive is not the same as a stored plan formed a week earlier, and it does not show how closely the child&rsquo;s version matches the original.</p>
+</div></div></div>
+</div>
+
+<h3 class="slt-h">Bandura, Ross and Ross (1961): Learning Aggression by Observation</h3>
+<div class="slt-body">
+<p><strong>Aim.</strong> To find out whether children who saw an adult behave aggressively towards an inflatable doll would later reproduce those acts in a different room, with no adult present and no reinforcement given to the child or to the model. A second aim was to test predictions about the sex of the child and the sex of the model.</p>
+<h4 class="slt-h4">Participants and design</h4>
+<p>Seventy-two children took part &mdash; 36 boys and 36 girls &mdash; from the nursery school at Stanford University, aged from 37 to 69 months with a mean age of 52 months. Before allocation, each child was rated on four five-point scales of aggressive behaviour in the nursery by the experimenter and a nursery teacher. Children were then arranged in triplets on the basis of those ratings and assigned at random within each triplet, so the conditions were matched on aggression before the study began.</p>
+<p>Each condition contained 24 children: an aggressive model, a non-aggressive model, and a control condition with no model. Within the two model conditions, half of the children saw an adult of the same sex and half saw an adult of the other sex; one man and one woman acted as the models.</p>
+<h4 class="slt-h4">Procedure</h4>
 <ul>
-<li>Children were matched for prior aggressiveness and allocated to three conditions of 24: exposed to an aggressive model, a non-aggressive model, or no model (control).</li>
-<li>Each child played in a corner while the adult model worked nearby. In the aggressive condition, the model attacked a large inflatable Bobo doll with distinctive acts (sitting on it, punching, throwing) and distinctive phrases (&ldquo;Pow!&rdquo;, &ldquo;Sock him in the nose&rdquo;).</li>
-<li>All children were then mildly frustrated (told toys reserved for other children were the best ones) and left for 20 minutes in a room with aggressive and non-aggressive toys including a Bobo doll.</li>
-<li>Observers recorded imitative physical and verbal aggression, and non-imitative aggression.</li>
+<li>Each child was taken individually to a room and settled at a table with potato prints and stickers. The adult model was in the opposite corner with construction toys, a mallet and a five-foot inflatable doll.</li>
+<li>In the aggressive condition the model assembled the toys for about a minute and then spent the rest of the ten minutes attacking the doll: laying it on its side and sitting on it, punching it in the nose, striking it with the mallet, throwing it in the air and kicking it, with phrases such as &ldquo;Pow!&rdquo;, &ldquo;Sock him in the nose&rdquo; and &ldquo;Kick him&rdquo;. In the non-aggressive condition the model assembled the toys and ignored the doll. Children were given no instruction to watch, and no consequence was given to the model.</li>
+<li>All the children were then mildly frustrated. They were taken to a room containing attractive toys, allowed to begin playing, and then told that these were the experimenter&rsquo;s best toys, kept for the other children. They moved to another room containing aggressive toys (including a smaller inflatable doll and a mallet) and non-aggressive toys.</li>
+<li>Each child was then observed alone for 20 minutes through a one-way mirror, with behaviour scored in 5-second intervals in fixed categories.</li>
 </ul>
-<p style="margin:.6rem 0 0;"><strong>Note:</strong> the 1961 experiment varied only what the child observed &mdash; an aggressive model, a non-aggressive model or no model. Children were not rewarded or punished for their own behaviour, and the consequences given to the model were not manipulated. Vicarious reinforcement was investigated in Bandura's later studies, not in this experiment.</p>
-<div class="reveal" style="margin:.75rem 0;"><div class="reveal-question">Before the findings: whose aggression was predicted to transfer best &mdash; when boys watched men, girls watched women, or the mismatched pairings?</div><div class="reveal-answer"><div>Identification predicts strongest imitation of <em>same-sex</em> models. Boys watching male models and girls watching female models were expected to reproduce the most &mdash; and this pattern appeared in the data, especially for boys copying male physical aggression.</div></div></div>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Key findings</h4>
+<h4 class="slt-h4">What was recorded</h4>
+<p>Three kinds of imitation were scored separately: imitative physical aggression (striking the doll with the mallet, sitting on it and punching it, kicking it, throwing it in the air), imitative verbal aggression (the model&rsquo;s aggressive phrases), and imitation of the model&rsquo;s two non-aggressive remarks. Partly imitative behaviour was scored separately again, for children who performed part of an act or aimed it at another object. Other aggression &mdash; punching the doll without the model&rsquo;s distinctive routine, aggressive gun play, and aggression directed at other objects &mdash; was recorded as non-imitative. The distinction matters: only the imitative categories show a child producing something resembling what the model did.</p>
+<h4 class="slt-h4">Findings</h4>
 <ul>
-<li>Children who observed the aggressive adult model displayed more imitative aggression than children in the non-aggressive and control conditions.</li>
-<li>Some children reproduced distinctive aggressive actions and verbal expressions demonstrated by the model.</li>
-<li>Boys generally displayed more physical aggression than girls, and the sex of the model influenced some patterns of imitation.</li>
-<li>The findings support observational learning: children reproduced behaviours they had seen without first receiving direct reinforcement for those behaviours.</li>
+<li>Children who saw the aggressive model reproduced physical and verbal aggression resembling the model&rsquo;s, at rates well above the non-aggressive and control conditions, which did not differ significantly from each other. About 70% of the scores in those two conditions were zero.</li>
+<li>Imitation was not limited to aggression: about a third of the children who saw the aggressive model repeated the model&rsquo;s two non-aggressive remarks, and no child in the other two conditions did.</li>
+<li>Boys reproduced more imitative physical aggression than girls. The two groups did not differ in imitative verbal aggression.</li>
+<li>The pattern by sex of model was qualified. Boys who saw the male model showed more imitative physical and verbal aggression than girls who saw him, and the authors described this interaction as much more consistent for the male model than for the female model. Girls who saw the female model produced more imitative verbal aggression than boys who saw her, but with six children in each cell those differences were not statistically significant.</li>
 </ul>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Conclusion</h4>
-<p>The experiment demonstrated that children can acquire and reproduce aggressive behaviours through observation. This supports social learning theory by showing that direct reinforcement of the learner is not necessary for imitation to occur.</p>
+<h4 class="slt-h4">Conclusion</h4>
+<p>The study showed that children reproduced distinctive, novel acts after watching an adult perform them, with no reinforcement given to the child or to the model. That is direct evidence that observation can produce learning which is then performed. The authors were careful about the sex findings: they suggested that behaviour which is strongly sex-typed, such as physical aggression, may be imitated more from a male model, while behaviour that is less sex-typed may follow the sex of the child. They also noted that their design could not separate the sex of the model from other characteristics of the two particular adults who acted as models.</p>
+<h4 class="slt-h4">Evaluation</h4>
 <ul>
-<li><strong>What the study shows:</strong> under controlled laboratory conditions, children who had observed an aggressive model reproduced specific acts they had seen &mdash; direct evidence that observation produced learning, which the children then performed.</li>
-<li><strong>What it cannot establish:</strong> that watching aggression causes lasting aggressive behaviour in everyday life. Twenty minutes of play with a toy designed to be hit, measured once and straight after the demonstration, does not show that the behaviour persists or transfers to aggression toward people.</li>
+<li><strong>Control.</strong> The conditions were matched on prior aggression, the setting was standardised, and coding used fixed categories with high agreement between the two observers, so a causal claim about exposure is reasonable.</li>
+<li><strong>Measurement.</strong> The main measure was imitation of specific acts, which is precise but narrow: it records whether children reproduced what they saw, not how aggressive they were in general.</li>
+<li><strong>Setting.</strong> A doll designed to be hit invites hitting. Twenty minutes of play in a laboratory room, recorded once and immediately after the demonstration, says nothing in itself about whether the behaviour would persist, generalise to people, or appear outside the laboratory.</li>
+<li><strong>Sample.</strong> Seventy-two children from one nursery school attached to a university. The published report does not describe the families&rsquo; backgrounds, so statements that the sample was middle-class cannot be checked against the source.</li>
+<li><strong>Ethics.</strong> Young children were deliberately exposed to an adult model of aggression. The published report does not describe what parents were told or what consent was recorded; modern ethical review would expect that to be explicit, along with provision for any distress.</li>
 </ul>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Further Research: Media Models and Observed Consequences</h4>
-<p>These studies came later and tested new questions of their own; their findings belong to the follow-up research rather than to the 1961 experiment.</p>
-<p>Bandura, Ross and Ross (1963) extended this research by investigating children's imitation of aggressive models presented through film and cartoons. Their findings showed that observational learning was not limited to watching a model physically present in the room.</p>
-<p>In later research, Bandura (1965) investigated how the consequences experienced by a model affected children's behaviour. Children were less likely to reproduce aggressive behaviour when they had observed the model being punished. However, when offered incentives to reproduce the behaviour, children could demonstrate actions they had previously observed.</p>
-<p>This is the acquisition&ndash;performance distinction in action: the children had learned the actions, but whether they performed them depended on what they expected would happen next.</p>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Strengths</h4>
-<ul>
-<li>Laboratory control with matched conditions allows causal conclusions about exposure &rarr; imitation.</li>
-<li>Careful behavioural coding (specific imitative acts) links observations directly to theory.</li>
-</ul>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Limitations / ethical issues</h4>
-<ul>
-<li>Ecological validity: a Bobo doll is designed to be hit; hitting it may not reflect aggression toward people.</li>
-<li>Demand characteristics possible &mdash; novel adult actions invited imitation; short-term play cannot establish lasting effects.</li>
-<li>Ethics: young children deliberately exposed to aggression; parents' consent obtained but modern standards question inducing aggressive responses.</li>
-<li>Sample: middle-class American nursery children &mdash; limited generalisability across age and culture.</li>
-</ul>
-<p style="margin-top:.75rem;"><strong>Link:</strong> Every stage of the experiment maps onto the theory: attention (distinctive display), retention (novel phrases reproduced later), reproduction (children physically capable), motivation and identification (same-sex advantage). It remains the classic evidence that learning can be observational.</p>
-</div></div>
-<div class="reveal" style="background:#FFF9EC;border:1px solid #E5E7EB;"><div class="reveal-question">A critic says: &ldquo;The Bobo doll studies just prove children imitate strangers in strange rooms.&rdquo; Use SLT concepts to answer the critic.</div><div class="reveal-answer" style="background:#FFFFFF;"><div>The studies demonstrate the mechanism under controlled conditions, not the whole theory. Three claims need separating. First, that children imitated specific aggressive acts they had observed in the laboratory: directly established. Second, that observation can produce learning without direct reinforcement of the child: supported, because performing the acts they had seen is evidence that learning occurred. Third, that watching aggression causes lasting aggressive behaviour in everyday life: not established, because the study measured twenty minutes of play with a toy in one session rather than lasting behaviour toward people. SLT itself predicts that real-world imitation depends on identification, attention and expected reinforcement &mdash; factors the lab simplified &mdash; and the 1963 follow-up showing filmed and cartoon models work strengthens ecological relevance by removing the need for a live model. So the critic is right that the lab limits generalisability, but wrong to treat that as disproof: the theory explains everyday learning precisely through the variables the experiment isolated.</div></div></div>
+</div>
+<div class="reveal"><div class="reveal-question">Quick check: one student says the children hit the doll simply because they had just been told that the best toys were being kept for other children. Which finding does that explanation not account for?</div><div class="reveal-answer"><div>
+<p>All three conditions were frustrated in the same way, so frustration cannot explain why children who saw the aggressive model produced that model&rsquo;s particular acts and phrases. About 70% of the scores in the other two conditions were zero, and only children who had seen the model repeated the model&rsquo;s phrases, including the non-aggressive ones. Frustration explains why aggression was more likely to appear at all, which is exactly why the design included a control condition.</p>
+</div></div></div>
+
+<h3 class="slt-h">The Two Follow-Up Studies</h3>
+<div class="slt-body">
+<p>The 1961 experiment left questions open, and they were answered by separate experiments. One asked whether the model had to be in the room at all. The other asked what difference it made if the model was rewarded or punished for what they did.</p>
+<h4 class="slt-h4">Bandura, Ross and Ross (1963): Film and Cartoon Models</h4>
+<p>Ninety-six children &mdash; 48 boys and 48 girls, aged 35 to 69 months, mean 52 months &mdash; from the same nursery were matched on nursery ratings of aggression and allocated to three experimental groups and a control group of 24 each. One group watched a live adult attack the doll. The second watched a film of the same acts. The third watched a film of a cartoon character performing them. The control group saw no model. All the children were then mildly frustrated and observed in a different room.</p>
+<p>All three experimental groups showed more aggression than the control group. The live and filmed versions did not differ significantly from each other, but children who watched the live model showed more imitative aggression than those who watched the cartoon. The design varied how the model was presented, not what happened to the model, so it says nothing about consequences.</p>
+<div class="reveal"><div class="reveal-question">Quick check: what does the 1963 study add to the 1961 findings, and what does it not show?</div><div class="reveal-answer"><div>
+<p>It shows that a model does not have to be physically present: filmed acts were imitated about as closely as live ones, while a cartoon model produced less imitation than a live person. It does not show that watching aggression on a screen makes children more aggressive in ordinary life, because the measure was still imitation in a laboratory playroom immediately afterwards. It also tells us nothing about consequences to the model, because it did not vary them.</p>
+</div></div></div>
+
+<h4 class="slt-h4">Bandura (1965): What Happened to the Model</h4>
+<p>Sixty-six children &mdash; 33 boys and 33 girls, aged 42 to 71 months &mdash; from the same nursery were assigned at random to three conditions of 22, with 11 boys and 11 girls in each. All of them watched a film of an adult model performing four distinctive aggressive acts with accompanying phrases. The film ended in one of three ways: the model was severely punished, the model was generously rewarded, or nothing happened to the model.</p>
+<p>The children were then observed in a room with the same materials and their reproduction of the model&rsquo;s acts was recorded. Children who had seen the model punished reproduced significantly fewer of them than children in the other two conditions, which did not differ from each other; the difference was carried mainly by the girls.</p>
+<p>Every child, in all three conditions, was then offered attractive incentives for reproducing the model&rsquo;s acts. The differences between the conditions disappeared, and the authors described an equivalent amount of imitative learning in the three groups. The incentive reduced the sex difference but did not remove it.</p>
+<div class="reveal"><div class="reveal-question">Quick check: how does the 1965 study support the distinction between learning and performance, and where does the evidence stop?</div><div class="reveal-answer"><div>
+<p>Children who had not reproduced the acts spontaneously did so once there was a reason to, which is what the distinction predicts: the consequence shown to the model changed what the children did, not what they were able to do. What the study does not show is that the three groups had learned exactly the same thing, or that every child had acquired every act. The measure was the number of different acts reproduced in a short session, so the claim supported is that much of the difference between the groups was a difference in performance, not that no difference in learning existed at all.</p>
+</div></div></div>
+</div>
+
+<div class="reveal" style="background:#FFF9EC;border:1px solid #E5E7EB;"><div class="reveal-question">A critic says: &ldquo;These experiments only show that children copy a stranger in a strange room.&rdquo; Use the theory and the evidence to answer the critic.</div><div class="reveal-answer" style="background:#FFFFFF;"><div>
+<p>Three claims need separating. That children reproduced specific acts and phrases they had just seen, in a different room from the model and with no reinforcement: this was directly demonstrated. That observation can therefore produce learning which is then performed, and that this does not depend on the model being present or on the child being rewarded: this is supported by the 1961 and 1963 experiments, within the limits of their measures.</p>
+<p>That watching aggression makes children more aggressive in everyday life: this was not demonstrated. The measures were imitation in a playroom, taken minutes after the demonstration, and the doll was designed to be hit. Nor is it what the theory claims, since it makes imitation depend on attention, identification, ability and expected consequences, only some of which were varied in 1961.</p>
+<p>The critic is right about the limits of the evidence and wrong to treat them as a disproof. What the experiments establish is a mechanism, under conditions chosen to make it visible, rather than a rate of imitation in ordinary life.</p>
+</div></div></div>
+
 <div style="background:#E5F0FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;">
   <h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check &mdash; Social Learning Theory</h4>
-  <p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Check your understanding of Bandura's social learning theory.</p>
+  <p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Write a short answer, then compare it with the model and the marking criteria.</p>
   <div class="act-container" id="lc-inline-slt-check"></div>
 </div>
 
 <div style="background:#F3F5F7;border:1px solid #E5E7EB;border-radius:var(--radius);padding:1.25rem 1.5rem;margin-top:1rem;">
 <h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3>
 <ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;">
-<li>SLT: learning can occur through observing models &mdash; no direct reinforcement needed &mdash; and learning a behaviour is not the same as performing it.</li>
-<li>Four processes: Attention &rarr; Retention &rarr; Reproduction &rarr; Motivation.</li>
-<li>Identification (similarity/admiration) strengthens imitation; vicarious reinforcement shifts it.</li>
-<li>Bandura, Ross and Ross (1961) demonstrated imitation of an adult's aggressive behaviour. Their 1963 research examined filmed and cartoon models, while Bandura (1965) investigated the influence of observed consequences on performance.</li>
-<li>Evaluation strengths: control, causal design. Limits: ecological validity, demand characteristics, ethics, sample.</li>
+<li>Observational learning: a behaviour can be learned by watching a model, without direct reinforcement of the observer.</li>
+<li>Acquisition depends on attention and retention. Performance also depends on ability, opportunity and motivation.</li>
+<li>Learning a behaviour is not the same as performing it, and neither the presence nor the absence of imitation settles on its own what was learned.</li>
+<li>Identification and vicarious reinforcement make imitation more likely; neither guarantees it.</li>
+<li>Bandura, Ross and Ross (1961) showed children reproducing an adult&rsquo;s distinctive aggressive acts. Their 1963 study varied how the model was presented &mdash; live, on film, or as a cartoon &mdash; and Bandura (1965) varied the consequences given to the model, finding performance differences that incentives largely removed.</li>
+<li>Limits: a laboratory playroom, a doll made to be hit, measurement immediately afterwards, and one nursery school.</li>
 </ol></div>
 </div>
-<div class="slide activity-slide" data-slide="10" id="slide-10"><h2>Trace the Social Learning Process</h2>
-<p class="slide-intro">Put the stages of observational learning into the correct order, then check how the mechanisms connect.</p>
+<div class="slide activity-slide" data-slide="10" id="slide-10"><h2>Which Process Is Involved?</h2>
+<p class="slide-intro">Sort each piece of evidence about an observer into the process it shows. The distinctions are the useful part: noticing and remembering are not the same as being able to act or wanting to.</p>
+<div style="background:#F3F5F7;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.6rem 0 .9rem;font-size:.92rem;line-height:1.65;color:var(--text);">
+<p style="margin:0 0 .5rem;">The four processes are a teaching framework, not a timetable. They give you a way of asking what is missing when someone does not do what they have seen.</p>
+<p style="margin:0;">They do not have to happen in this order. Motivation can come first: someone may want to learn a skill before watching anyone perform it, and may then watch closely because there is already a reason to. A pupil can also notice and remember a behaviour perfectly and never want to perform it.</p>
+</div>
 <div class="act-container" id="lc-p05-slt-seq"></div>
 </div>
 
 <div class="slide" data-slide="11" id="slide-11">
-<h2>Using Social Learning Theory to Explain &amp; Change Behavior</h2>
-<p class="slide-intro">Applying modeling, identification, and reinforcement processes to explain why behaviors spread &mdash; and to design interventions that change them.</p>
+<h2>Using Social Learning Theory to Explain &amp; Change Behaviour</h2>
+<p class="slide-intro">Explaining behaviour that has already happened and proposing something that might change it are two different jobs. The second is a plan, and a plan is not evidence that it works.</p>
 <style>
-#slide-11 .s11-lead{font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .8rem}
-#slide-11 .s11-subhead{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-secondary);margin:0 0 .55rem}
+#slide-11 .s11-lead{font-size:.92rem;line-height:1.7;color:var(--text);margin:0 0 .8rem;max-width:76ch}
+#slide-11 .s11-h{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .5rem;color:var(--text);line-height:1.35}
 #slide-11 .s11-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin:0 0 .75rem}
 #slide-11 .s11-card{background:#F3F5F7;border:1px solid #E2E8F0;border-radius:8px;padding:.75rem .85rem;min-width:0}
 #slide-11 .s11-card h4{margin:0 0 .3rem;font-size:.9rem;font-weight:700;line-height:1.3;color:var(--text)}
 #slide-11 .s11-card p{margin:0;font-size:.85rem;line-height:1.55;color:var(--text-secondary)}
-#slide-11 .s11-note{font-size:.8rem;line-height:1.55;color:#64748B;margin:0 0 .6rem}
+#slide-11 .s11-note{font-size:.83rem;line-height:1.6;color:var(--text-secondary);margin:0 0 .6rem;max-width:76ch}
 #slide-11 .s11-note:last-child{margin-bottom:0}
 #slide-11 .s11-principle{background:#F3F5F7;border:1px solid #E2E8F0;border-radius:8px;padding:.75rem .85rem;display:flex;gap:.6rem;align-items:flex-start;min-width:0}
 #slide-11 .s11-num{flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:#FFFFFF;border:1px solid #D1D5DB;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;color:var(--text-secondary)}
 #slide-11 .s11-principle h4{margin:0 0 .2rem;font-size:.9rem;font-weight:700;line-height:1.3;color:var(--text)}
 #slide-11 .s11-principle p{margin:0;font-size:.85rem;line-height:1.55;color:var(--text-secondary)}
-#slide-11 .s11-interventions{background:#F3F5F7;border:1px solid #E2E8F0;border-radius:10px;padding:.85rem .95rem;margin:0 0 .6rem}
-#slide-11 .s11-int{padding:.5rem 0;border-top:1px solid #E2E8F0}
-#slide-11 .s11-int:first-of-type{border-top:0;padding-top:0}
-#slide-11 .s11-int:last-of-type{padding-bottom:0}
-#slide-11 .s11-int p{margin:0;font-size:.85rem;line-height:1.55;color:var(--text-secondary)}
-#slide-11 .s11-int strong{color:var(--text)}
 #slide-11 .s11-apply{background:#FFF9EC;border:1px solid #E8DFC7;border-radius:10px;padding:1rem 1.1rem;margin:0 0 .9rem}
 #slide-11 .s11-apply-title{font-size:.95rem;font-weight:700;line-height:1.35;color:var(--text);margin:0 0 .5rem}
-#slide-11 .s11-scenario{font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin:0 0 .55rem}
+#slide-11 .s11-scenario{font-size:.9rem;line-height:1.6;color:var(--text);margin:0 0 .55rem}
 #slide-11 .s11-q{font-size:.92rem;font-weight:600;line-height:1.6;color:var(--text);margin:0 0 .45rem}
-#slide-11 .s11-instruction{font-size:.82rem;font-style:italic;line-height:1.55;color:#64748B;margin:0 0 .7rem}
+#slide-11 .s11-instruction{font-size:.82rem;font-style:italic;line-height:1.55;color:var(--text-secondary);margin:0 0 .7rem}
 #slide-11 .s11-apply .reveal{margin:0}
-#slide-11 .collapsible-body .s11-apply{margin:.9rem 0 0}
-#slide-11 .collapsible{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;margin:0 0 .9rem;overflow:hidden}
-#slide-11 .collapsible-trigger{background:#FFFFFF;padding:.8rem 1.05rem;font-size:.95rem;font-weight:700;color:var(--text)}
-#slide-11 .collapsible-trigger:hover{background:#F8FAFC}
-#slide-11 .collapsible-body{background:#FFFFFF;border-top:1px solid #E2E8F0;padding:.9rem 1.05rem}
 #slide-11 .reveal{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:.75rem 1rem;margin:0 0 .9rem}
 #slide-11 .reveal:hover{border-color:#CBD5E1}
 #slide-11 .reveal-question{font-size:.92rem;font-weight:700}
 #slide-11 .reveal-question::after{content:'Reveal';font-size:.75rem;font-weight:600;color:#475569;background:#F1F5F9;padding:.18rem .55rem;border-radius:4px}
-#slide-11 .s11-prose p{font-size:.9rem;line-height:1.75;color:var(--text-secondary);margin:0 0 .7rem}
+#slide-11 .s11-prose p{font-size:.9rem;line-height:1.75;color:var(--text);margin:0 0 .7rem}
 #slide-11 .s11-prose p:last-child{margin-bottom:0}
 #slide-11 .s11-prose strong{color:var(--text)}
-#slide-11 .s11-check-card{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:1rem 1.1rem;margin:0 0 .9rem}
+#slide-11 .s11-check-card{background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:1rem 1.1rem;margin:.6rem 0 .9rem}
 #slide-11 .s11-check-title{font-size:.95rem;font-weight:700;color:var(--text);margin:0 0 .3rem}
 #slide-11 .s11-check-sub{font-size:.85rem;line-height:1.55;color:var(--text-secondary);margin:0 0 .75rem}
 #slide-11 .s11-summary{background:#F3F5F7;border:1px solid #E2E8F0;border-radius:10px;padding:1rem 1.1rem;margin:0}
@@ -1062,183 +1100,175 @@
 #slide-11 .s11-summary li{font-size:.88rem;line-height:1.6;color:var(--text-secondary);margin:0 0 .3rem}
 #slide-11 .s11-summary li:last-child{margin-bottom:0}
 @media (max-width:700px){#slide-11 .s11-grid{grid-template-columns:1fr}}
-@media (max-width:640px){#slide-11 .collapsible-body,#slide-11 .s11-apply,#slide-11 .s11-check-card,#slide-11 .s11-summary{padding:.8rem .85rem}#slide-11 .collapsible-trigger{padding:.7rem .85rem}}
+@media (max-width:640px){#slide-11 .s11-apply,#slide-11 .s11-check-card,#slide-11 .s11-summary{padding:.8rem .85rem}}
 </style>
-<div class="collapsible">
-<button class="collapsible-trigger">Part 1 &mdash; Explaining Behavior with SLT</button>
-<div class="collapsible-body">
-<p class="s11-lead">Social Learning Theory helps explain how people acquire behaviors by observing others, even without experiencing the consequences themselves.</p>
+
+<h3 class="s11-h">Explaining What Has Already Happened</h3>
+<p class="s11-lead">A social learning explanation names the model, what the observer noticed and kept, and what the observer expected to happen to themselves. Without those details it collapses into &ldquo;people copy what they see&rdquo;, which explains nothing in particular.</p>
 <div class="s11-grid">
-<div class="s11-card"><h4>Trends among friends</h4><p>A student begins using a new slang phrase. Friends notice it, remember it, and may copy it, particularly if they admire the student or expect social approval.</p></div>
-<div class="s11-card"><h4>Fear and avoidance</h4><p>A child watches a parent react fearfully to dogs and later avoids dogs themselves. The child may have learned a fearful response through observation without being bitten.</p></div>
-<div class="s11-card"><h4>Media influence</h4><p>Characters and influencers can act as symbolic models. Viewers may imitate observed behaviors, depending on identification, expected consequences, and opportunities to reproduce them.</p></div>
-<div class="s11-card"><h4>Helping behavior</h4><p>A student sees a classmate receive praise for helping someone. Observing that positive consequence may increase the student&rsquo;s motivation to behave similarly.</p></div>
+<div class="s11-card"><h4>A phrase spreads through a year group</h4><p>Students hear one classmate use a phrase and see the reaction it gets. It is noticed because it is unusual, and it is taken up by those who see the classmate as similar and expect the same reaction. Others find it irritating and never use it.</p></div>
+<div class="s11-card"><h4>A child hangs back from dogs</h4><p>A child who has never been bitten watches a parent step back and go quiet whenever a dog comes near, and later avoids dogs too. Observation is a plausible explanation rather than a demonstrated one: the child may also have been frightened directly.</p></div>
+<div class="s11-card"><h4>A presenter&rsquo;s routine</h4><p>Characters and online presenters are symbolic models, available without ever being in the room. Whether a viewer takes up a routine depends on what is noticed, how well it is remembered, whether it can be done and what is expected in return.</p></div>
+<div class="s11-card"><h4>A class learns to line up quietly</h4><p>Staff demonstrate the routine, keep it the same every day, and give the class time to practise it before the corridor is busy. The routine is noticed, remembered and possible &mdash; three separate requirements.</p></div>
 </div>
-<p class="s11-note"><strong>Evidence note:</strong> Bandura, Ross, and Ross (1963) found that children imitated aggressive models shown on film and in cartoons, which shows that observational learning does not require a model who is physically present. It does not show that media exposure inevitably produces aggression.</p>
-<p class="s11-note">These examples describe possible mechanisms rather than guaranteed outcomes. Learning and performance are also distinct: an observer may acquire a behavior and still not reproduce it.</p>
+<p class="s11-note"><strong>Evidence note.</strong> Bandura, Ross and Ross (1963) found that children imitated a filmed model about as closely as a live one, and a cartoon model less closely. That is evidence about imitation in a laboratory playroom, not about violence in ordinary life.</p>
+
+<h3 class="s11-h">What a Missing Imitation Does Not Tell You</h3>
+<div class="s11-prose">
+<p>A pupil watches a demonstration and does not copy it. Two tempting conclusions are both too strong. It does not show that no learning occurred, because the pupil may have no reason or no opportunity to perform what was learned. Nor does it show that learning did occur, because nothing observed separates a pupil who stored the behaviour from one who was thinking about lunch.</p>
+<p>What can be said is narrower and more useful: the behaviour was not performed in that setting. Going further needs evidence about the processes &mdash; whether the pupil can describe or recognise the behaviour afterwards, whether they can produce it when given a chance, and whether they have any reason to. Two pupils who both do nothing may be in completely different positions, which is why &ldquo;nothing changed, so nothing was learned&rdquo; is not a conclusion the evidence supports.</p>
+</div>
+
+<h3 class="s11-h">Why Vicarious Reinforcement Does Not Guarantee Imitation</h3>
+<div class="s11-prose">
+<p>Seeing a model rewarded does not automatically make an observer copy them. The observer has to notice the consequence, see the model as someone comparable, and expect something similar for themselves. A pupil who assumes that the teacher praises everyone, or who thinks the model was praised for being quick rather than for showing working, may change nothing at all. Vicarious punishment is conditional in the same way: watching someone punished can make imitation less likely without removing what was learned.</p>
+</div>
+
+<h3 class="s11-h">Apply Your Understanding</h3>
 <div class="s11-apply">
-<p class="s11-apply-title">Apply Your Understanding</p>
-<p class="s11-scenario">A student watches a popular classmate begin volunteering at school. Several other students start volunteering, but some do not.</p>
-<p class="s11-q">Using Social Learning Theory, explain why students might respond differently to the same model.</p>
-<p class="s11-instruction">Think about attention, identification, motivation, and the difference between learning and performing a behavior. Answer before revealing the model.</p>
+<p class="s11-apply-title">The same model, different responses</p>
+<p class="s11-scenario">A pupil begins volunteering to read with a younger class at lunchtime, and several classmates start volunteering too. Others, who watched just as often, do not.</p>
+<p class="s11-q">Using social learning theory, explain why the same model could produce different responses.</p>
+<p class="s11-instruction">Answer in prose before revealing the model.</p>
 <div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div class="s11-prose">
-<p>Students who notice and admire the classmate may be more motivated to imitate the volunteering behavior, particularly if they expect positive outcomes. Others may pay less attention, identify less strongly with the model, or see little personal benefit. Some students may understand how to volunteer but lack the opportunity or motivation to participate. SLT therefore explains why observing the same model does not guarantee identical behavior.</p>
+<p>Those who volunteer may have noticed what the pupil did and what followed &mdash; thanks from staff and an appreciative younger partner &mdash; remembered enough to know how to start, and expected something similar for themselves. Those who do not may have identified less with the model, or may have the ability and no reason, or a reason and no free lunchtime. The scenario measures none of this, so it supports a plausible explanation rather than a demonstrated cause, and the same behaviour in two pupils could have quite different explanations.</p>
 </div></div></div>
 </div>
+
+<div class="s11-apply">
+<p class="s11-apply-title">A celebrity visit and a book club</p>
+<p class="s11-scenario">A school pays for a well-known presenter to visit and recommend reading. Library borrowing is unchanged. Later, a Year 13 student starts a lunchtime book club, and borrowing rises.</p>
+<p class="s11-q">Using social learning theory, what could explain the difference? What would you need to establish before concluding that identification with the model was the reason?</p>
+<p class="s11-instruction">Separate what the school knows from what it would need to find out. Answer before revealing the model.</p>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div class="s11-prose">
+<p>Identification is a plausible difference: students may see a Year 13 student as more like themselves than a presenter they have only watched. But the two events differ in several other ways at once, and each could explain the change on its own. The club offered a place, a time and other people to read with, so it supplied an opportunity the visit did not. Joining was voluntary, so those who came may already have been readers. It ran for weeks rather than one afternoon, so there was time for word to spread. Borrowing may also have been affected by other things that term, such as a new reading list or a display of new stock.</p>
+<p>None of this shows that identification with the peer caused the rise. It is an association between two events in one school, with no comparison group and no measure of identification. To test it, the school could compare forms that received the peer-led club with similar forms that did not, using the same measure of borrowing over the same number of weeks &mdash; for example the number of books issued per pupil per week from the library system. It could give the presenter the same repeated, small-group contact so that opportunity was comparable, and ask students how closely they identified with each model. Identification would then be something measured rather than assumed, and the comparison would make a causal claim defensible.</p>
+</div></div></div>
 </div>
+
+<div class="s11-apply">
+<p class="s11-apply-title">Testing an intervention</p>
+<p class="s11-scenario">A school trains twelve Year 12 volunteers to demonstrate the library&rsquo;s online catalogue to Year 8 form groups, hoping that Year 8 pupils will use it more.</p>
+<p class="s11-q">What would you measure before and after, and what comparison would you need before claiming that the demonstrations caused any change?</p>
+<p class="s11-instruction">Be specific about the measure and the comparison. Answer before revealing the model.</p>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div class="s11-prose">
+<p>The baseline is the same measure, recorded the same way, over the weeks before the demonstrations begin; the outcome is that measure recorded over the weeks afterwards. A concrete version is the number of catalogue searches per pupil per week taken from the catalogue&rsquo;s own log, which does not depend on pupils remembering what they did. Asking pupils how often they use the catalogue gives a second, weaker measure, because they may not know and may give the answer the school wants.</p>
+<p>Baseline and outcome on their own would not show that the demonstrations caused the change: form groups move through different topics, teachers set research tasks, and the term affects how much time there is. A comparison is needed &mdash; Year 8 forms that did not receive the demonstrations, similar in prior library use and measured over the same weeks. Allocating forms to receive the demonstrations at random would be stronger still. If the demonstrating forms rose and the comparison forms did not, the demonstrations are a plausible cause, though not the only possible one, since the two sets of forms also differ in teachers and timetables.</p>
+</div></div></div>
 </div>
-<div class="collapsible">
-<button class="collapsible-trigger">Part 2 &mdash; Changing Behavior with SLT</button>
-<div class="collapsible-body">
-<p class="s11-lead">If people can learn through observation, psychologists can design interventions that make helpful behaviors easier to observe, remember, and reproduce. Four principles can guide this process.</p>
-<p class="s11-subhead">Four Principles for Designing an SLT Intervention</p>
+
+<h3 class="s11-h">Designing Something That Might Work</h3>
+<p class="s11-lead">The theory suggests what an intervention would have to arrange. It does not supply evidence that any particular intervention works, and an intervention is a proposal until it has been tried and measured.</p>
 <div class="s11-grid">
-<div class="s11-principle"><span class="s11-num" aria-hidden="true">1</span><div><h4>Choose the Model</h4><p>Select someone credible and relatable to the intended audience.</p></div></div>
-<div class="s11-principle"><span class="s11-num" aria-hidden="true">2</span><div><h4>Demonstrate the Behavior</h4><p>Make the desired behavior clear, observable, and possible to remember.</p></div></div>
-<div class="s11-principle"><span class="s11-num" aria-hidden="true">3</span><div><h4>Show the Consequences</h4><p>Allow observers to see positive outcomes associated with the behavior.</p></div></div>
-<div class="s11-principle"><span class="s11-num" aria-hidden="true">4</span><div><h4>Support Imitation</h4><p>Provide opportunities, skills, and motivation to reproduce the behavior.</p></div></div>
+<div class="s11-principle"><span class="s11-num" aria-hidden="true">1</span><div><h4>Choose a model the audience sees as relevant</h4><p>Someone whose behaviour the intended audience is likely to notice and to compare themselves with.</p></div></div>
+<div class="s11-principle"><span class="s11-num" aria-hidden="true">2</span><div><h4>Make the behaviour visible and memorable</h4><p>Show the steps clearly enough to be noticed and kept, and leave something the observer can return to.</p></div></div>
+<div class="s11-principle"><span class="s11-num" aria-hidden="true">3</span><div><h4>Let observers see what follows</h4><p>If the behaviour has a consequence, make it visible &mdash; remembering that observers may not draw the conclusion you intend.</p></div></div>
+<div class="s11-principle"><span class="s11-num" aria-hidden="true">4</span><div><h4>Provide the ability and the chance</h4><p>Practice, materials and an occasion to perform what was learned, without which the plan tests nothing.</p></div></div>
 </div>
-<p class="s11-note">These principles can inform an intervention, but they do not guarantee that behavior will change.</p>
-<div class="s11-interventions">
-<p class="s11-subhead">Interventions in Practice</p>
-<div class="s11-int"><p><strong>Reading role models.</strong> The intervention aims to make reading visible through models students respect, targeting attention and identification.</p></div>
-<div class="s11-int"><p><strong>Senior students mentoring younger students.</strong> Older peers demonstrate study routines that are attainable and easy to observe, targeting attention, retention, and reproduction.</p></div>
-<div class="s11-int"><p><strong>Anti-bullying programs.</strong> Influential students are trained to defend victims publicly, so bystanders see prosocial behavior being respected, targeting vicarious reinforcement.</p></div>
-<div class="s11-int"><p><strong>Workplace safety demonstrations.</strong> Respected staff demonstrate safe procedures step by step, and observers see safe practice being approved, targeting attention, retention, and reinforcement.</p></div>
-</div>
-<p class="s11-note">Each example is designed to target a particular mechanism. Whether an intervention actually works still has to be demonstrated.</p>
-<div class="s11-apply">
-<p class="s11-apply-title">Apply Your Understanding</p>
-<p class="s11-scenario">A school hires a celebrity to promote reading, but students&rsquo; reading habits do not change. Later, a Year 13 student starts a book club, and reading participation increases.</p>
-<p class="s11-q">How could Social Learning Theory explain these different outcomes? What additional information would you need before concluding that identification caused the difference?</p>
-<p class="s11-instruction">Separate what the scenario establishes from what you would need to find out. Answer before revealing the model.</p>
-<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div class="s11-prose">
-<p>Students may identify more strongly with a relatable peer than a distant celebrity, making them more likely to attend to and imitate the model. However, the scenario does not establish that identification caused the increase. The book club may also have provided more opportunities to read, greater social encouragement, or easier access to reading activities. To investigate identification, researchers could ask students how strongly they related to each model and examine whether this was associated with changes in reading behavior.</p>
-</div></div></div>
-</div>
-<div class="s11-apply">
-<p class="s11-apply-title">Checking Whether an Intervention Works</p>
-<p class="s11-scenario">A school introduces peer role models to encourage students to read more frequently.</p>
-<p class="s11-q">What would you measure before and after the intervention? Why would an increase in reading alone not prove that the intervention caused it?</p>
-<p class="s11-instruction">Think about measurement and comparison before revealing the model.</p>
-<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div class="s11-prose">
-<p>Researchers could measure students&rsquo; reading frequency or time spent reading before introducing the peer models, then measure the same behavior afterward. An increase would suggest improvement, but other influences, such as teacher encouragement or new reading assignments, could explain the change. A suitable comparison group would strengthen the evaluation.</p>
-</div></div></div>
-</div>
-</div>
-</div>
-<div class="collapsible">
-<button class="collapsible-trigger">Limits of SLT-Based Interventions</button>
-<div class="collapsible-body">
-<p class="s11-lead">Learning a behavior does not guarantee performing it. An observer may remember what was demonstrated but lack the motivation, confidence, ability, or opportunity to reproduce it.</p>
-<div class="s11-interventions">
-<div class="s11-int"><p><strong>Competing models.</strong> Other models may show the opposite behavior more often or more vividly, so one demonstration may not be the strongest influence on what students observe.</p></div>
-<div class="s11-int"><p><strong>Motivation.</strong> Observers may acquire a behavior but see little reason to perform it. Expected consequences shape whether learning becomes action.</p></div>
-<div class="s11-int"><p><strong>Capability and opportunity.</strong> Demonstration does not supply skills the observer cannot yet perform, and imitation requires a chance to try the behavior.</p></div>
-<div class="s11-int"><p><strong>Ethical considerations.</strong> Deliberately exposing people to models of harmful behavior is difficult to justify outside controlled research, which limits what an intervention can do.</p></div>
-</div>
-<p class="s11-note">Unsuccessful imitation is therefore not evidence that observational learning did not occur. The behavior may have been learned and not performed.</p>
-</div>
-</div>
+<p class="s11-note">Two cautions belong with these principles. Competing models matter: a plan competes with everything else pupils observe, including what staff do when they think no one is watching. And a plan aimed at a harmful behaviour, such as bullying, needs far more than a demonstration; claims that modelling on its own solves bullying are not supported by this evidence, which is one reason the examples below are deliberately ordinary.</p>
+<p class="s11-note">What such a plan can look like: senior students showing younger ones how to use the library catalogue; a reading group run by pupils whom others see as similar to themselves; staff demonstrating a laboratory procedure step by step and then giving pupils time to practise it.</p>
+
 <div class="reveal">
-<div class="reveal-question">Why does SLT count as a cognitive theory even though it uses conditioning ideas like reinforcement?</div>
+<div class="reveal-question">Why does social learning theory count as a cognitive theory even though it uses reinforcement?</div>
 <div class="reveal-answer"><div class="s11-prose">
-<p>SLT keeps reinforcement, but it places learning inside the observer. Attention determines what is noticed, retention depends on a stored mental representation of the behavior, and performance depends on expected outcomes. Reinforcement works vicariously: the observer forms an expectation about what will happen to them by watching what happens to the model, and anticipated consequences guide whether they act. Because attention, representation, expectation, and anticipated consequences all stand between the model and the behavior, SLT goes beyond a simple stimulus&ndash;response account and bridges behaviorist and cognitive psychology.</p>
+<p>Social learning theory keeps reinforcement but places it inside the observer. Attention decides what is noticed, retention depends on a stored representation of the behaviour, and performance depends on expected outcomes. Reinforcement often works vicariously: the observer forms an expectation about what will happen to them from watching what happened to the model, and that expectation guides whether they act. Because attention, representation, expectation and anticipated consequences all sit between the model and the behaviour, the theory goes beyond a simple stimulus&ndash;response account and bridges behaviourist and cognitive psychology.</p>
 </div></div>
 </div>
+
 <div class="s11-check-card">
-<h3 class="s11-check-title">Evidence Check &mdash; Using SLT</h3>
-<p class="s11-check-sub">Apply social learning theory to a school scenario.</p>
+<h3 class="s11-check-title">Evidence Check &mdash; Using Social Learning Theory</h3>
+<p class="s11-check-sub">Plan an intervention in three parts, then compare your answers with the model.</p>
 <div class="act-container" id="lc-inline-slt-use"></div>
 </div>
+
 <div class="s11-summary">
 <h3>What Should I Remember?</h3>
 <ol>
-<li>SLT explains how people may acquire behaviors by observing models and their consequences.</li>
-<li>Attention, retention, reproduction, motivation, and identification help explain differences in imitation.</li>
-<li>Interventions can use credible models, clear demonstrations, visible consequences, and opportunities for imitation.</li>
-<li>Learning a behavior does not guarantee performing it.</li>
-<li>Behavioral improvement must be measured, and improvement alone does not prove that an intervention caused it.</li>
+<li>A social learning explanation names the model, what was noticed and retained, and what the observer expected to happen to themselves.</li>
+<li>Vicarious reinforcement and vicarious punishment make imitation more or less likely for some observers; neither is guaranteed.</li>
+<li>Neither copying nor not copying settles on its own what a person has learned, and &ldquo;nothing changed, so nothing was learned&rdquo; is not supported by the evidence.</li>
+<li>An intervention is a proposal until it is tried, measured with a baseline and an outcome measure, and compared with something comparable.</li>
+<li>An association between a model and a change in behaviour is not evidence that the model caused the change.</li>
 </ol>
 </div>
 </div>
 
 <div class="slide" data-slide="12" id="slide-12">
 <h2>Scenario Application &mdash; Social Learning</h2>
-<p class="slide-intro">Why do several students begin copying Hana while Daniel, who watches her just as often, does not? Use Social Learning Theory to explain the difference and evaluate the teacher&rsquo;s conclusion.</p>
+<p class="slide-intro">Several students begin copying Hana while Daniel, who watches her just as often, does not. Explain the difference and evaluate the teacher&rsquo;s conclusion.</p>
 <div style="background:#EFF6FF;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.8rem 0;font-size:.92rem;line-height:1.6;">
 <h3 style="font-size:1rem;font-weight:700;margin:0 0 .5rem;">Your Task</h3>
-<p style="margin:0 0 .7rem;">Complete both activities in <strong>ONE Word document (.docx)</strong>.</p>
-<p style="font-weight:600;margin:0 0 .2rem;">1. Scenario Application</p>
-<p style="margin:0 0 .7rem;">Explain Hana&rsquo;s and Daniel&rsquo;s different behaviors using Social Learning Theory, and evaluate the teacher&rsquo;s conclusion.</p>
+<p style="margin:0 0 .7rem;">Complete both parts in <strong>ONE Word document (.docx)</strong>.</p>
+<p style="font-weight:600;margin:0 0 .2rem;">1. Scenario application</p>
+<p style="margin:0 0 .7rem;">Explain why several students begin to copy Hana and why Daniel, who watches her as often, does not. Then evaluate the teacher&rsquo;s conclusion.</p>
 <p style="font-weight:600;margin:0 0 .2rem;">2. Paper 2 &mdash; Section B (15 marks)</p>
-<p style="margin:0 0 .7rem;">Evaluate Bandura&rsquo;s research using at least two of the specified psychological concepts.</p>
-<p style="margin:0;">Write your responses before revealing the model answers. Upload your completed document to ManageBac.</p>
+<p style="margin:0 0 .7rem;">Discuss the adapted research study below with reference to two or more of the concepts given.</p>
+<p style="margin:0;">Write both responses before revealing the model answers. Upload your completed document to ManageBac.</p>
 </div>
 
 <h3>Scenario: Hana and Daniel</h3>
 <div style="background:#FFFDF4;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.6rem 0 .8rem;">
 <p style="font-size:.95rem;font-weight:600;margin:0 0 .5rem;">Scenario</p>
-<p style="font-size:.95rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">A secondary school wants students to participate more actively in lessons.</p>
+<p style="font-size:.95rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">A secondary school wants students to take a more active part in lessons.</p>
 <p style="font-size:.95rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">In one Year 9 class, a confident and popular student named Hana regularly answers questions, explains her thinking and admits when she makes mistakes. The teacher responds positively and often praises Hana for explaining her reasoning rather than simply getting the correct answer.</p>
-<p style="font-size:.95rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Over the next month, several students begin copying Hana. They raise their hands more often, explain their answers in a similar way and become more willing to admit mistakes.</p>
-<p style="font-size:.95rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">However, another student, Daniel, watches Hana just as often but rarely participates. Daniel says that Hana is &ldquo;nothing like me&rdquo; and worries that classmates will laugh if he gives a wrong answer.</p>
+<p style="font-size:.95rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Over the next month, several students begin copying what Hana does. They raise their hands more often, explain their answers in a similar way and become more willing to admit mistakes.</p>
+<p style="font-size:.95rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Another student, Daniel, watches Hana just as often but rarely participates. Daniel says that Hana is &ldquo;nothing like me&rdquo; and worries that classmates will laugh if he gives a wrong answer.</p>
 <p style="font-size:.95rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;font-style:italic;">&ldquo;Everyone who observes a successful model will eventually copy that person.&rdquo;</p>
 <p style="font-size:.85rem;line-height:1.5;color:var(--text-secondary);margin:.5rem 0 0;">&mdash; the teacher&rsquo;s conclusion</p>
+<p style="font-size:.8rem;line-height:1.5;color:var(--text-secondary);margin:.6rem 0 0;">The scenario is a teacher-written example for this class, not data from a real school.</p>
 
-<p style="font-size:.95rem;font-weight:600;margin:.9rem 0 .4rem;color:var(--text);"><strong>The prompt:</strong> Using your knowledge of Social Learning Theory, explain the students&rsquo; behavior and evaluate the teacher&rsquo;s conclusion.</p>
+<p style="font-size:.95rem;font-weight:600;margin:.9rem 0 .4rem;color:var(--text);"><strong>The prompt:</strong> Using your knowledge of social learning theory, explain the two outcomes and evaluate the teacher&rsquo;s conclusion.</p>
 </div>
 
 <h3>Before You Write</h3>
 <div style="background:#F8FAFC;border:1px solid #E5E7EB;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.6rem 0 .8rem;">
-<p style="margin:0 0 .5rem;">Build your explanation around three questions:</p>
+<p style="margin:0 0 .5rem;">Build your answer around three questions:</p>
 <ol style="font-size:.92rem;line-height:1.65;margin:0 0 .6rem;padding-left:1.15rem;">
-<li><strong>Imitation:</strong> Why do some students copy Hana?</li>
-<li><strong>Individual differences:</strong> Why does Daniel respond differently?</li>
-<li><strong>Evaluation:</strong> Is the teacher&rsquo;s conclusion justified?</li>
+<li><strong>Copying Hana:</strong> what has to have happened for a student to reproduce what she does, and what could make it more likely?</li>
+<li><strong>Daniel:</strong> what does the scenario actually tell you about why he does not copy her, and what does it leave out?</li>
+<li><strong>Evaluation:</strong> which part of the teacher&rsquo;s conclusion goes beyond the scenario?</li>
 </ol>
-<p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .5rem;">Use specific details from the scenario to explain the relevant psychological processes.</p>
-<p style="font-size:.92rem;line-height:1.65;margin:0;"><strong>Develop a connected argument rather than answering the three questions separately.</strong></p>
+<p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .5rem;">Use specific details from the scenario, and keep separate what it reports from what you are inferring.</p>
+<p style="font-size:.92rem;line-height:1.65;margin:0;"><strong>Develop a connected argument rather than answering the three questions one after another.</strong></p>
 </div>
 
 <h3>Check Your Understanding</h3>
 <div style="background:var(--bg);border:1px solid #E5E7EB;border-radius:var(--radius);padding:.85rem 1.05rem;margin:.6rem 0 .8rem;">
-<p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .6rem;">Complete your response before revealing the model answer. Compare your explanation and evaluation with the model.</p>
+<p style="font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .6rem;">Complete your response before revealing the model. Compare the claims in your answer with the claims in the model.</p>
 <div class="reveal" style="margin-bottom:0;"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div>
-<p>Social Learning Theory can explain why several students begin behaving like Hana. Hana acts as a model whose behaviour is visible to the class. Students can attend to how she participates, retain a mental representation of the behaviour and later reproduce it themselves. Because Hana is popular and confident, some students may also identify with her, making imitation more likely.</p>
-<p>Vicarious reinforcement may further increase imitation. Students see Hana receive praise for explaining her reasoning, so they observe a positive consequence without having to experience it themselves. This can increase their motivation to behave similarly.</p>
-<p>Daniel shows why observation does not automatically produce imitation. Although he watches Hana, he reports weak identification with her and expects classmates might laugh if he makes a mistake. These anticipated consequences may reduce his motivation to perform the observed behaviour. He may therefore have learned what Hana does without reproducing it.</p>
-<p>The teacher&rsquo;s conclusion is consequently too absolute. Social Learning Theory predicts that observational learning and imitation depend on processes such as attention, retention, reproduction, motivation and identification. Observing a successful model can influence behaviour, but observation alone does not guarantee that everyone will copy the model.</p>
+<p>Social learning theory offers an explanation of why several students begin behaving like Hana. She acts as a model whose behaviour is visible to the whole class: students can notice how she answers, keep a usable memory of it, and later produce something similar themselves. Because she is confident and popular, some students may also identify with her, which the theory says makes imitation more likely. The praise she receives for explaining her reasoning may increase their motivation to do the same, if they noticed it and expect a similar response.</p>
+<p>Daniel shows why observation does not automatically produce imitation, and also why his case has to be read carefully. He watches Hana as often, but frequency of watching does not establish that he attended closely to what she did, that he retained it, or that he is unable to do it. What the scenario gives is his own account that Hana is &ldquo;nothing like me&rdquo;, which is his description of weak identification rather than a measured one, and his worry that classmates will laugh. That worry is an anticipated consequence, not a punishment he has observed, so it may reduce his motivation to perform what he has seen. He may therefore have learned what Hana does without reproducing it &mdash; though the scenario does not show that he has.</p>
+<p>The teacher&rsquo;s conclusion is too absolute in two ways. It says that everyone who observes a successful model will eventually copy that person, which the scenario itself contradicts, since Daniel observes her and does not copy her. It also assumes that observing a successful model is enough, when the theory makes imitation depend on attention, retention, ability, opportunity and expected consequences, and on identification with the model. Nothing in the scenario measures any of these, and the change in participation over one month is described rather than counted, with no comparison class and no check on anything else that changed at the same time. The scenario therefore supports a plausible social learning account of the difference between the students, not a demonstrated one.</p>
 </div></div></div>
 </div>
 
 <div class="p2sb-section" id="p2sb-section">
-<p class="p2sb-eyebrow">HL Exam Skills &mdash; Paper 2</p>
-<h3 class="p2sb-title">Part 2 &mdash; Paper 2 Section B Practice</h3>
+<p class="p2sb-eyebrow">Paper 2 &mdash; Section B</p>
+<h3 class="p2sb-title">Part 2 &mdash; Section B Practice</h3>
 <p class="p2sb-sub">Social Learning Theory | Research Evaluation | 15 marks</p>
-<p class="p2sb-intro">In Paper 2 Section B, you critically discuss a research study using psychological concepts. You must refer to specific evidence from the source material and develop an argument rather than simply describe the study.</p>
+<p class="p2sb-intro">In Paper 2 Section B you are given an unseen study and four concepts, and asked to discuss the study with reference to two or more of them. Take specific details from the source material and develop an argument rather than describing the study.</p>
 
 <div class="p2sb-source">
 <h4>Source Material: Observational Learning and Aggression</h4>
 <p class="p2sb-credit">Adapted research summary: Bandura, Ross, and Ross (1961)</p>
-<p>Psychologists Albert Bandura, Dorothea Ross, and Sheila Ross investigated whether children would imitate aggressive behavior after observing an adult model.</p>
-<p>The study involved 72 children, aged approximately 3&ndash;6 years, from Stanford University&rsquo;s nursery school. There were equal numbers of boys and girls. Before the experiment, the children were assessed for their existing levels of aggression. Researchers used these assessments to help distribute children across the experimental conditions.</p>
-<p>Children were assigned to one of three conditions:</p>
+<p>Psychologists Albert Bandura, Dorothea Ross and Sheila Ross investigated whether children would imitate aggressive behaviour after observing an adult model.</p>
+<p>Seventy-two children took part &mdash; 36 boys and 36 girls, aged from 37 to 69 months &mdash; from the nursery school at Stanford University. Before the study, each child was rated on four five-point scales of aggressive behaviour in the nursery by the experimenter and a nursery teacher. Using these ratings, the children were arranged in triplets and assigned at random within each triplet, so that the conditions were matched on aggression before the study began.</p>
+<p>Each condition contained 24 children:</p>
 <ul>
-<li><strong>Aggressive model:</strong> Children observed an adult behaving aggressively toward a large inflatable Bobo doll, including striking it and using aggressive language.</li>
-<li><strong>Non-aggressive model:</strong> Children observed an adult playing quietly without displaying aggression.</li>
-<li><strong>No-model control:</strong> Children did not observe either adult model.</li>
+<li><strong>Aggressive model:</strong> children watched an adult attack a large inflatable doll, including laying it on its side and sitting on it, punching it, striking it with a mallet, throwing it in the air and kicking it, with aggressive phrases.</li>
+<li><strong>Non-aggressive model:</strong> children watched an adult assemble construction toys quietly and ignore the doll.</li>
+<li><strong>No-model control:</strong> children saw no adult model.</li>
 </ul>
-<p>The researchers also varied whether the adult model was male or female.</p>
-<p>After exposure to the model, children experienced a mildly frustrating situation in which attractive toys were made unavailable. They were then taken to another room containing toys, including a Bobo doll. Their behavior was observed and recorded using predefined categories, including imitative physical and verbal aggression.</p>
-<p>The researchers found that children exposed to the aggressive model displayed substantially more imitative aggressive behavior than children in the non-aggressive and control conditions. Some differences were also observed according to the sex of the child and the adult model.</p>
-<p>The researchers concluded that aggressive behavior could be acquired through observation without requiring direct reinforcement of the child.</p>
+<p>In the two model conditions, half of the children saw an adult of the same sex and half saw an adult of the other sex. No consequence was given to the model and no instruction to watch was given to the children.</p>
+<p>All the children were then mildly frustrated: they were shown attractive toys, allowed to begin playing, and then told that these toys were being kept for other children. Each child was then observed alone for 20 minutes in another room containing aggressive and non-aggressive toys, including a smaller inflatable doll. Behaviour was scored in fixed categories, including imitative physical aggression, imitative verbal aggression, partly imitative acts, and other aggressive acts that did not resemble the model&rsquo;s.</p>
+<p>The researchers found that children exposed to the aggressive model reproduced distinctive physical and verbal aggression resembling the model&rsquo;s, at rates well above those of the non-aggressive and control groups, which did not differ significantly from each other. Boys reproduced more imitative physical aggression than girls, and the pattern by sex of model was qualified rather than uniform.</p>
+<p>The researchers concluded that aggressive behaviour could be acquired through observation without direct reinforcement of the child.</p>
 <p class="p2sb-note">Adapted for classroom practice from Bandura, Ross, and Ross (1961), &ldquo;Transmission of aggression through imitation of aggressive models.&rdquo; This is not an official IB examination source.</p>
 </div>
 
 <div class="p2sb-exam">
 <p class="p2sb-tag">Paper 2 &mdash; Section B [15 marks]</p>
-<blockquote>Discuss the research study presented in the source material with reference to at least two of the following concepts:</blockquote>
+<blockquote>Discuss the following study with reference to two or more of the following concepts:</blockquote>
 <p class="p2sb-concepts"><strong>Bias &middot; Causality &middot; Measurement &middot; Responsibility</strong></p>
 </div>
 
@@ -1258,13 +1288,13 @@
 <button type="button" class="p2sb-reveal-btn" id="p2sb-reveal-btn" aria-expanded="false" aria-controls="p2sb-model">Reveal Model Answer</button>
 <div class="p2sb-model" id="p2sb-model" hidden>
 <h4>High-Markband Model Answer (13&ndash;15 marks)</h4>
-<p>Bandura, Ross, and Ross&rsquo;s (1961) experiment provides evidence that children can acquire aggressive behavior through observation. However, the strength of its conclusions depends on how effectively the research establishes causality, measures aggression, and handles the responsibility of studying vulnerable children. These concepts help evaluate both the contribution and the limitations of the study.</p>
-<p>The concept of causality concerns whether one variable produces changes in another. Bandura and colleagues used an experimental design in which children were exposed to an aggressive model, a non-aggressive model, or no model. This allowed the researchers to compare subsequent behavior across different conditions. The use of a control group strengthened the investigation because it provided a comparison for behavior occurring without exposure to an adult model. Furthermore, assessing children&rsquo;s existing aggression before the experiment helped reduce the possibility that pre-existing differences explained the results.</p>
-<p>Children who observed the aggressive adult subsequently displayed more imitative aggressive behavior. This supports the interpretation that exposure to an aggressive model contributed to their behavior. Nevertheless, the study does not establish that observational learning alone explains aggression outside the experiment. The artificial setting, unusual inflatable doll, and immediate observation period limit what can be concluded about whether children would imitate aggression in ordinary social situations or over longer periods. Thus, the experiment offers relatively strong evidence of a short-term causal effect under controlled conditions, but its broader implications require caution.</p>
-<p>The concept of measurement also raises important questions. The researchers recorded observable behaviors, including physical and verbal aggression, using predefined categories. This made it possible to compare participants systematically rather than relying entirely on general impressions. In particular, the observation of behaviors resembling those demonstrated by the adult provided evidence relevant to imitation.</p>
-<p>However, aggression is a complex psychological construct. Striking an inflatable doll in a playroom may not have the same meaning as deliberately harming another person. The measurement therefore captures particular observable aggressive actions rather than every aspect of real-world aggression. Some children may also have interpreted the adult&rsquo;s actions as acceptable play within the experimental setting. Consequently, the recorded behavior is useful evidence of imitation, but its construct validity as a measure of everyday aggression is less certain.</p>
-<p>The study can additionally be considered through responsibility. Exposing young children to aggressive behavior raises ethical questions, particularly because the children could not provide fully informed consent themselves. Researchers must consider whether the scientific benefits justify possible distress or undesirable behavioral effects. This does not invalidate the findings, but it highlights the responsibility involved in studying behavior among vulnerable participants.</p>
-<p>Overall, Bandura and colleagues provided important experimental evidence that observing an adult can influence children&rsquo;s immediate aggressive behavior. The controlled comparisons strengthen causal interpretation, while systematic observation provides measurable evidence of imitation. Nevertheless, limitations concerning the meaning of the measured behavior, the artificial setting, and ethical responsibility restrict how confidently the findings can be generalized. The study therefore supports observational learning as one explanation of aggression, rather than a complete explanation of aggressive behavior.</p>
+<p>Bandura, Ross, and Ross&rsquo;s (1961) experiment provides evidence that children can acquire aggressive behaviour through observation. However, the strength of its conclusions depends on how effectively the research establishes causality, measures aggression, and handles the responsibility of studying young children. These concepts help evaluate both the contribution and the limitations of the study.</p>
+<p>The concept of causality concerns whether one variable produces changes in another. Bandura and colleagues used an experimental design in which children were exposed to an aggressive model, a non-aggressive model, or no model. This allowed the researchers to compare subsequent behaviour across conditions, and the control group provided a comparison for behaviour occurring without exposure to an adult model. Matching the children on nursery ratings of aggression before allocation also reduced the possibility that pre-existing differences explained the results.</p>
+<p>Children who observed the aggressive adult subsequently displayed more imitative aggressive behaviour. This supports the interpretation that exposure to an aggressive model contributed to their behaviour. Nevertheless, the study does not establish that observational learning alone explains aggression outside the experiment. The artificial setting, the unusual inflatable doll, and the immediate observation period limit what can be concluded about whether children would imitate aggression in ordinary social situations or over longer periods. The experiment therefore offers relatively strong evidence of a short-term causal effect under controlled conditions, but its broader implications require caution.</p>
+<p>The concept of measurement raises further questions. The researchers recorded observable behaviour in predefined categories, which made it possible to compare children systematically rather than relying on general impressions. The separate coding of imitative physical aggression, imitative verbal aggression, partly imitative acts and other aggressive acts was important, because only the imitative categories provide evidence that a child produced something resembling what the model did.</p>
+<p>However, aggression is a complex psychological construct. Striking an inflatable doll in a playroom may not have the same meaning as deliberately harming another person, and the measurement therefore captures particular observable aggressive actions rather than every aspect of real-world aggression. Some children may also have interpreted the adult&rsquo;s actions as acceptable play within the experimental setting. The recorded behaviour is useful evidence of imitation, but its construct validity as a measure of everyday aggression is less certain.</p>
+<p>The study can also be considered through responsibility. The participants were three to six years old, so any consent had to come from parents or guardians, and the study deliberately exposed them to an adult model of aggression. The source material does not describe what parents were told, what consent was recorded, or what provision was made for children who became distressed, so those questions have to be raised rather than answered from the source. Modern ethical review would expect such safeguards to be explicit and would ask whether the scientific value justified the procedure. This does not invalidate the findings, but it highlights the responsibility involved in studying behaviour among young children.</p>
+<p>Overall, Bandura and colleagues provided important experimental evidence that observing an adult can influence children&rsquo;s immediate aggressive behaviour. The controlled comparisons strengthen causal interpretation, while systematic observation provides measurable evidence of imitation. Nevertheless, limitations concerning the meaning of the measured behaviour, the artificial setting, and the ethics of the procedure restrict how confidently the findings can be generalised. The study therefore supports observational learning as one explanation of aggression, rather than a complete explanation of aggressive behaviour.</p>
 <h5>Why This Is a High-Markband Response</h5>
 <ul>
 <li>Critically discusses at least two specified concepts.</li>
@@ -1273,7 +1303,7 @@
 <li>Uses psychological terminology accurately.</li>
 <li>Reaches a reasoned conclusion supported by the discussion.</li>
 </ul>
-<p class="p2sb-disclaimer">This is an illustrative high-markband response, not an officially graded IB answer.</p>
+<p class="p2sb-disclaimer">This is an illustrative high-markband response written for this class, not an officially graded IB answer.</p>
 </div>
 </div>
 <script>
@@ -1297,7 +1327,7 @@
 <li>Your completed Hana and Daniel scenario response.</li>
 <li>Your completed 15-mark Paper 2 Section B response.</li>
 </ol>
-<p style="margin:0;"><strong>Upload ONE Word document (.docx) to ManageBac.</strong></p>
+<p style="margin:0;"><strong>Upload ONE Word document (.docx) to ManageBac.</strong> Both responses must be in that single file.</p>
 </div>
 
 </div>
@@ -6633,14 +6663,22 @@ document.querySelectorAll('#slide-54 [data-corr]').forEach(function(b){b.addEven
   });
 
   initActivity('lc-p05-slt-seq', {
-    type: 'sequencing',
-    title: 'Sequence the Social Learning Processes',
-    subtitle: 'Put the steps of Bandura\'s observational learning in the correct order.',
+    type: 'classification',
+    title: 'What Is Missing Here?',
+    subtitle: 'Sort each observation into the process it gives evidence about.',
+    bins: [
+      { label: 'Attention &mdash; the behaviour was noticed' },
+      { label: 'Retention &mdash; it was remembered' },
+      { label: 'Ability or opportunity' },
+      { label: 'Motivation &mdash; a reason to perform it' }
+    ],
     items: [
-      { id: 's1', text: 'Attention: the observer notices the model\'s behaviour.', order: 0 },
-      { id: 's2', text: 'Retention: the observer encodes and stores a mental representation.', order: 1 },
-      { id: 's3', text: 'Motor reproduction: the observer has the physical ability to replicate.', order: 2 },
-      { id: 's4', text: 'Motivation: the observer has a reason to imitate (vicarious reinforcement).', order: 3 }
+      { id: 'i1', text: 'During the demonstration a pupil is messaging a friend, and does not look up until the class has been told to start the task.', bin: 0, explain: 'The evidence is about noticing, not about what was learned. Nothing here shows whether she could have remembered or performed the routine; it shows only that little of it was attended to.' },
+      { id: 'i2', text: 'A week after the demonstration, a pupil can describe the three steps in the right order without looking at her notes.', bin: 1, explain: 'Describing the steps a week later is evidence that something was kept from the demonstration. It says nothing yet about whether she can carry out the routine or has any reason to.' },
+      { id: 'i3', text: 'A pupil who watched the demonstration says her left-handed grip will not hold the equipment the way the teacher held it.', bin: 2, explain: 'She noticed and remembers enough to compare her grip with the teacher\'s. The obstacle she describes is the ability to produce the movements, which is a performance influence rather than a failure of learning.' },
+      { id: 'i4', text: 'The department owns one set of the apparatus, and it is booked out to the examination group for the whole fortnight.', bin: 2, explain: 'Nothing is wrong with what was learned. There is no occasion to try the routine, so what can be observed is limited by opportunity rather than by attention, memory or motivation.' },
+      { id: 'i5', text: 'A pupil performs the routine correctly when the teacher asks her to show it, but never uses it in homework because it takes longer and homework is marked only for the final answer.', bin: 3, explain: 'She can do it, so ability is not the obstacle. The reason she gives is what she expects to gain from performing it, which is the motivation influence. It also shows why the same pupil can look like someone who has not learned the routine.' },
+      { id: 'i6', text: 'A pupil starts using a revision method after hearing that the classmate she saw using it had moved up a grade.', bin: 3, explain: 'The behaviour was noticed and copied because of what she saw happen to the model. That expected consequence is vicarious reinforcement acting as a reason to perform, and it is the motivation influence rather than a change in what she was able to do.' }
     ]
   });
 
@@ -6881,22 +6919,42 @@ initActivity('lc-inline-op-check', {
 
 
 initActivity('lc-inline-slt-check', {
-    type: 'conclude',
-    title: 'Social Learning Theory Check',
-    subtitle: 'Select the best answer for each question.',
-    questions: [
-      { label: "In Bandura's study, children who watched an aggressive model were most likely to:", options: ['Avoid the doll', 'Replicate the aggressive behaviours', 'Show reduced aggression', 'Only imitate if rewarded'], correct: 1, feedback: 'Children who observed the aggressive model reproduced specific imitative acts and phrases they had witnessed, with no direct reinforcement required. This demonstrates observational learning through attention, retention and reproduction.' },
-      { label: 'The key SLT mechanism explaining why children in violent homes may become violent is:', options: ['Classical conditioning', 'Observational learning through vicarious reinforcement', 'Genetic inheritance', 'Schema activation'], correct: 1, feedback: 'Children observe aggressive behaviour being modelled and potentially rewarded in the home environment. Through observational learning and vicarious reinforcement (seeing the model benefit from aggression), they acquire and later perform similar behaviours without direct punishment or reward to themselves.' }
+    type: 'short-response',
+    title: 'What the Evidence Does and Does Not Show',
+    scenario: '<p><strong>A student writes:</strong> &ldquo;Bandura proved that watching aggression makes children aggressive, and that the children who copy it must have been rewarded for doing so.&rdquo;</p>',
+    prompt: 'Using specific findings from Bandura, Ross and Ross (1961) and Bandura (1965), explain which parts of the claim the evidence supports and which it does not.',
+    scaffolding: 'Write two short paragraphs: one on what the studies do show, one on what they cannot show. Name a finding in each paragraph.',
+    placeholder: 'Write your answer here...',
+    hints: [
+      'Separate what the children did in the playroom from what the studies say about aggression in ordinary life.',
+      'Check the rewards claim against the designs: who, if anyone, was rewarded in 1961, and what was varied in 1965?',
+      'In 1965 every child was given an incentive at the end, so a change in what they did there is evidence about performance rather than proof of what was stored.'
+    ],
+    modelAnswer: '<p><strong>What the evidence supports.</strong> In Bandura, Ross and Ross (1961), children who watched an adult attack the inflatable doll reproduced distinctive physical and verbal aggression resembling the model\'s, at rates well above the non-aggressive and control conditions. Children who watched the aggressive model also repeated his non-aggressive remarks, which no child in the other two conditions did. That is evidence that children can acquire a novel behaviour by observation and then perform it in a different room, with the model absent.</p><p>The rewards part is not what the studies showed, and the studies say so in different ways. In 1961 nothing was given to the child and nothing was given to the model, so imitation occurred without any reward at all. In Bandura (1965) the consequences were given to the model in a film. Children who saw the model punished imitated less than those who saw the model rewarded or saw no consequence, and the difference largely disappeared once every child was offered an incentive to reproduce the acts. That shows that the children who had not imitated spontaneously could still perform the acts, and that what happens to a model affects whether an observer performs a behaviour.</p><p><strong>What the evidence does not support.</strong> It does not show that watching aggression makes children aggressive in ordinary life. The measure was imitation of specific acts in a playroom, recorded over 20 minutes and straight after the demonstration, with a doll designed to be hit. Nor does it show that the rewarded group had learned more than the punished group: the incentive study supports a difference in performance, not a difference in what had been acquired. It also does not show that every child learned every act, since the measure was the number of different matching responses produced in a short session.</p>',
+    rubric: [
+      'States a specific finding from the 1961 study showing imitation after observation with no reinforcement',
+      'Corrects the rewards claim: nothing was given to child or model in 1961, and in 1965 consequences to the model affected performance, with incentives for all removing the differences',
+      'Uses the acquisition/performance distinction and keeps the conclusion within what the measures can support',
+      'States at least one limit: the playroom setting, the doll, immediate measurement, or the number of acts that could be reproduced'
     ]
   });
 
 initActivity('lc-inline-slt-use', {
-    type: 'scenario-application',
-    title: 'Using SLT to Change Behavior',
-    subtitle: 'Choose the best intervention based on social learning theory.',
-    questions: [
-      { scenario: 'Bullying increases after a popular student is reinforced for aggression. What should the school do?', options: ['It will stop naturally', 'Model prosocial alternatives that are visibly reinforced', 'Classical conditioning will extinguish it', 'Victims should fight back'], correct: 1, feedback: { correct: 'Correct. SLT predicts that vicarious reinforcement drives imitation. If aggression is visibly rewarded, bystanders learn to imitate. The intervention: provide credible prosocial models whose alternative behaviours are visibly rewarded, changing what observers see being reinforced.', incorrect: 'SLT says the school must change what is being vicariously reinforced. Model prosocial alternatives through respected peers whose positive behaviour is visibly rewarded, replacing the aggressive model\'s reinforcement signal.' } }
-    ]
+    type: 'analysis',
+    title: 'Plan a Reading Club, Then Say What It Could Show',
+    scenario: '<p><strong>A teacher\'s proposal.</strong> A school wants more pupils in Years 7 and 8 to read for pleasure. A teacher suggests that a small group of Year 11 pupils should run a lunchtime club for them, and that posters should show the Year 11 pupils reading.</p>',
+    prompt: 'Answer the three parts below, then compare your plan with the model.',
+    parts: [
+      { label: '1. What the plan draws on from social learning theory', placeholder: 'Which processes is each part of the plan meant to make more likely?' },
+      { label: '2. What you would measure, before and after', placeholder: 'Name a baseline measure and the same measure taken again afterwards' },
+      { label: '3. What comparison would be needed, and what the result would still not show', placeholder: 'What would you compare with, and what would that leave open?' }
+    ],
+    hints: [
+      'A poster is meant to be noticed and remembered. The club is where pupils can try something and see what happens to others.',
+      'A measure of reading such as books issued per pupil per week comes from the library system; asking pupils how much they read is a weaker second measure.',
+      'Comparing forms that had the club with similar forms that did not over the same weeks is stronger than reading a single change over time.'
+    ],
+    modelAnswer: '<p><strong>1. What the plan draws on.</strong> The posters are aimed at attention and retention: pupils see Year 11 students reading and are shown what the book club involves. The club works on identification, because pupils in Years 7 and 8 may see Year 11 students as more like themselves than a teacher. It also supplies ability and opportunity, since the club gives a time, a place and other people to read with, and it shows consequences, because pupils can see what follows for those who join. None of this makes the plan work; it only states what the plan is meant to arrange.</p><p><strong>2. What to measure.</strong> The baseline is the same measure recorded the same way over the weeks before the club starts, and the outcome is that measure recorded over the weeks afterwards. A concrete choice is the number of books issued to each Year 7 and Year 8 pupil per week, taken from the library system, which does not depend on pupils remembering or on what they believe the school wants to hear.</p><p><strong>3. Comparison, and what would remain open.</strong> A comparison is needed: similar forms that did not have the club, measured over the same weeks, or forms allocated to receive it at random. If borrowing rose in the club forms and not in the comparison forms, the club is a plausible cause, though other things also differ between forms, such as teachers and timetables. What the result would not show is which process did the work. An increase in borrowing cannot separate identification from opportunity, from the posters, or from the fact that pupils who chose to come may already have been readers. Identification would have to be measured in its own right to be claimed.</p>'
   });
 
 initActivity('lc-inline-schema-check', {
