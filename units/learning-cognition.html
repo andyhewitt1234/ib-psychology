@@ -139,38 +139,13 @@
       padding: 0;
       margin-top: 0;
     }
-  /* ===== SLIDE 1 WHAT YOU WILL LEARN: scoped to #slide-1 ===== */
-#slide-1 .lc-fnd-sub { font-size: 1rem; line-height: 1.65; color: var(--text); border-left: 3px solid var(--primary); padding-left: .7rem; margin: 0 0 1.2rem; max-width: 72ch; }
-#slide-1 .lc-fnd-sec { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; margin: 1.7rem 0 .7rem; color: var(--text); }
-#slide-1 .lc-fnd-lead { font-size: .95rem; line-height: 1.65; color: var(--text); margin: 0 0 .7rem; max-width: 72ch; }
-#slide-1 .lc-fnd-quad { display: grid; grid-template-columns: repeat(4, 1fr); gap: .75rem; align-items: stretch; margin: .8rem 0 0; }
-#slide-1 .lc-fnd-duo { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; align-items: stretch; margin: .8rem 0 0; }
-#slide-1 .lc-fnd-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; align-items: stretch; margin: .8rem 0 0; }
-#slide-1 .lc-fnd-six { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; align-items: stretch; margin: .8rem 0 0; }
-#slide-1 .lc-fnd-card { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem 1rem; }
-#slide-1 .lc-fnd-card h4 { font-size: .95rem; font-weight: 700; margin: 0 0 .4rem; color: var(--text); }
-#slide-1 .lc-fnd-card p { font-size: .9rem; line-height: 1.6; color: var(--text); margin: 0 0 .5rem; }
-#slide-1 .lc-fnd-card p:last-child { margin-bottom: 0; }
-#slide-1 .lc-fnd-card .lc-fnd-q { font-weight: 700; color: var(--primary); }
-#slide-1 .lc-fnd-hook .lc-fnd-card { border-top: 3px solid var(--primary); }
-#slide-1 .lc-fnd-take { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .75rem 1rem; margin: .8rem 0 0; max-width: 72ch; font-size: .92rem; line-height: 1.65; color: var(--text); }
-#slide-1 .lc-fnd-model { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin: .8rem 0 0; max-width: 72ch; font-size: .92rem; line-height: 1.7; color: var(--text); }
-#slide-1 .lc-fnd-model strong { color: var(--primary); }
-#slide-1 .lc-fnd-final { background: var(--primary-light); border: 1px solid var(--primary); border-radius: var(--radius); padding: 1.25rem 1.2rem; margin: 0 0 .375rem; font-size: .95rem; line-height: 1.65; color: var(--text); }
-#slide-1 .lc-fnd-final-q { font-size: 1.1rem; font-weight: 800; color: var(--primary); margin: 0 0 .75rem; line-height: 1.4; }
-#slide-1 .lc-fnd-final-h { margin: 1.5rem 0 .875rem; }
-#slide-1 .lc-fnd-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; align-items: stretch; margin: .8rem 0 0; }
-#slide-1 .lc-fnd-step { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .7rem .85rem; }
-#slide-1 .lc-fnd-step h4 { font-size: .82rem; font-weight: 800; margin: 0 0 .3rem; color: var(--primary); line-height: 1.35; }
-#slide-1 .lc-fnd-step p { font-size: .86rem; line-height: 1.55; color: var(--text); margin: 0; }
-@media (max-width: 900px) {
-  #slide-1 .lc-fnd-quad { grid-template-columns: 1fr 1fr; }
-  #slide-1 .lc-fnd-steps { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 768px) {
-  #slide-1 .lc-fnd-trio, #slide-1 .lc-fnd-duo, #slide-1 .lc-fnd-six { grid-template-columns: 1fr; }
-  #slide-1 .lc-fnd-quad, #slide-1 .lc-fnd-steps { grid-template-columns: 1fr; }
-}
+  /* ===== SLIDE 1 WELCOME: scoped to #slide-1 ===== */
+  #slide-1 h2 { margin-bottom: .85rem; }
+  #slide-1 .lc-welcome { max-width: 74ch; }
+  #slide-1 .lc-welcome p { font-size: 1.02rem; line-height: 1.7; color: var(--text); margin: 0 0 1.05rem; }
+  #slide-1 .lc-welcome p:last-child { margin-bottom: 0; }
+  #slide-1 .lc-welcome strong { color: var(--primary); }
+
 
     /* ===== SLIDE 7 PAPER 3 GRAPH PRACTICE: scoped to #slide-7 ===== */
     #slide-7 .p3g-eyebrow { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--primary); margin: 1.9rem 0 .2rem; }
@@ -296,10 +271,10 @@
 
         <div class="progress-rail" id="progress-rail">
           <div class="rail-line"></div>
-        <div class="rail-dot" data-slide="1"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">1. Learning & Cognition: What You Will Learn</span></div>
-        <div class="rail-dot activity-dot" data-slide="2"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">2. Classify the Branches</span></div>
-        <div class="rail-dot" data-slide="3"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">3. Classical Conditioning: Pavlov & Watson</span></div>
-        <div class="rail-dot activity-dot" data-slide="4"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">4. Apply Conditioning to a Scenario</span></div>
+        <div class="rail-dot" data-slide="1"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">1. Welcome to Learning &amp; Cognition</span></div>
+        <div class="rail-dot activity-dot" data-slide="2"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">2. Learning or Cognition?</span></div>
+        <div class="rail-dot" data-slide="3"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">3. Classical Conditioning</span></div>
+        <div class="rail-dot activity-dot" data-slide="4"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">4. Identify the Conditioning Process</span></div>
         <div class="rail-dot" data-slide="5"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">5. Operant Conditioning: Reinforcement & Punishment</span></div>
         <div class="rail-dot activity-dot" data-slide="6"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">6. Classify the Consequences</span></div>
         <div class="rail-dot" data-slide="7"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">7. Using Operant Conditioning to Change Behaviour</span></div>
@@ -357,344 +332,130 @@
         </div>
 
 <div class="slide" data-slide="1" id="slide-1">
-<h2>Learning &amp; Cognition: What You Will Learn</h2>
-<p class="lc-fnd-sub">How do we learn from experience, how does the mind process information, and why do our thoughts, memories and decisions sometimes work differently from what we expect?</p>
-<h3 class="lc-fnd-sec">Your Mind Is Learning and Thinking All the Time</h3>
-<p class="lc-fnd-lead">Imagine Maya during one ordinary school day.</p>
-<div class="lc-fnd-quad lc-fnd-hook">
-<div class="lc-fnd-card">
-<h4>A Notification Sound</h4>
-<p>Maya hears the notification sound from her phone and immediately feels the urge to check it.</p>
-<p>The sound did not always produce that reaction.</p>
-<p>How could an association have been learned?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>A Reward</h4>
-<p>Maya starts completing revision questions every evening because each completed set earns points in a study app.</p>
-<p>Why might the consequence of a behaviour make that behaviour more likely to happen again?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Watching a Friend</h4>
-<p>Maya sees a successful student using flashcards every day and notices that teachers praise the student’s preparation.</p>
-<p>Maya begins using flashcards too.</p>
-<p>How can people learn by observing other people?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Remembering the Lesson</h4>
-<p>A week later, Maya tries to remember what she learned in class.</p>
-<p>She remembers some information accurately, forgets other information and reconstructs parts of the lesson using what she already knows.</p>
-<p>Why is memory not simply a perfect recording of experience?</p>
-</div>
-</div>
-<h3 class="lc-fnd-sec">What Connects These Situations?</h3>
-<p class="lc-fnd-lead">Psychologists study both <strong>learning</strong> and <strong>cognition</strong>.</p>
-<p class="lc-fnd-lead">Learning asks how experience can produce changes in behaviour or knowledge.</p>
-<p class="lc-fnd-lead">Cognition asks how mental processes allow us to process, interpret, store and use information.</p>
-<p class="lc-fnd-lead">These processes are connected: what we learn can influence how we think, and how we think can influence what and how we learn.</p>
-<h3 class="lc-fnd-sec">Two Ways We Will Investigate Learning &amp; Cognition</h3>
-<p class="lc-fnd-lead">This unit has two connected areas.</p>
-<div class="lc-fnd-duo">
-<div class="lc-fnd-card">
-<h4>Part 1 — Thinking &amp; Learning</h4>
-<p class="lc-fnd-q">How do people learn, think and make decisions — and how can behaviour sometimes be changed?</p>
-<p>We will investigate learning through association, consequences and observation.</p>
-<p>We will also investigate how schemas, different modes of thinking and cognitive biases can influence cognition, behaviour and decision-making.</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Part 2 — Cognitive Processes: Memory</h4>
-<p class="lc-fnd-q">How does memory work, what influences it, and can it be improved?</p>
-<p>Psychologists study cognitive processes such as attention, memory, perception, thinking and language.</p>
-<p>In this course, our main cognitive process will be <strong>memory</strong>.</p>
-<p>We will investigate memory from biological, cognitive, cultural and environmental perspectives and examine strategies that may improve it.</p>
-</div>
-</div>
-<div class="lc-fnd-take">
-<p>Part 1 asks how learning and thinking operate.</p>
-<p>Part 2 takes one cognitive process — <strong>memory</strong> — and investigates it in greater depth.</p>
-</div>
-<h3 class="lc-fnd-sec">How Do We Learn?</h3>
-<p class="lc-fnd-lead">Learning does not happen through one single process.</p>
-<p class="lc-fnd-lead">Psychologists have developed different explanations for how experience can influence behaviour.</p>
-<div class="lc-fnd-trio">
-<div class="lc-fnd-card">
-<h4>Learning Through Association</h4>
-<p>Events that repeatedly occur together can become associated.</p>
-<p>Eventually, one event may produce a response that originally depended on another event.</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Learning Through Consequences</h4>
-<p>What happens after a behaviour can influence whether that behaviour becomes more or less likely to happen again.</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Learning Through Other People</h4>
-<p>People can learn by observing models, noticing what they do and seeing the consequences of their behaviour.</p>
-</div>
-</div>
-<p class="lc-fnd-lead">These processes provide different explanations for learning.</p>
-<p class="lc-fnd-lead">A major skill in this unit is identifying <strong>which learning process actually explains the behaviour in a particular situation</strong>.</p>
-<h3 class="lc-fnd-sec">Explaining Learning Can Help Us Ask How Behaviour Might Change</h3>
-<p class="lc-fnd-lead">If psychologists understand a process involved in learning, they can ask whether that process can be deliberately used to influence behaviour.</p>
-<div class="lc-fnd-model">
-<p><strong>identify the behaviour</strong><br>↓<br><strong>identify the learning process</strong><br>↓<br><strong>change something relevant to that process</strong><br>↓<br><strong>observe whether behaviour changes</strong></p>
-</div>
-<p class="lc-fnd-lead">In this unit, we will investigate this especially through <strong>operant conditioning</strong> and <strong>social learning theory</strong>.</p>
-<p class="lc-fnd-lead">But a strategy sounding reasonable is not enough.</p>
-<p class="lc-fnd-lead">Psychologists still need evidence that behaviour actually changed.</p>
-<h3 class="lc-fnd-sec">How Do We Think?</h3>
-<p class="lc-fnd-lead">Learning explains only part of human behaviour.</p>
-<p class="lc-fnd-lead">Psychologists also investigate how people organise information, make judgements and reach decisions.</p>
-<div class="lc-fnd-trio">
-<div class="lc-fnd-card">
-<h4>Schemas</h4>
-<p>Previous experience can help form mental frameworks that influence how new information is interpreted, remembered and used.</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Different Modes of Thinking</h4>
-<p>Some thinking is fast and automatic, while other thinking is slower and more deliberate.</p>
-<p>Psychologists ask whether distinguishing these modes helps us understand thinking and decision-making.</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Cognitive Biases</h4>
-<p>Human judgement can show systematic patterns of error.</p>
-<p>Psychologists investigate how cognitive biases can influence the decisions people make.</p>
-</div>
-</div>
-<h3 class="lc-fnd-sec">These Ideas Can Connect</h3>
-<p class="lc-fnd-lead">A schema may influence what information comes to mind.</p>
-<p class="lc-fnd-lead">Fast processing may rely on readily available information.</p>
-<p class="lc-fnd-lead">A judgement may then become systematically biased.</p>
-<p class="lc-fnd-lead">The theories are not interchangeable, but different cognitive processes can contribute to the same decision.</p>
-<h3 class="lc-fnd-sec">Part 1 — What We Will Investigate</h3>
-<div class="lc-fnd-six">
-<div class="lc-fnd-card">
-<h4>Classical Conditioning</h4>
-<p class="lc-fnd-q">How can learning occur through associations between stimuli?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Operant Conditioning</h4>
-<p class="lc-fnd-q">How can consequences influence behaviour — and how can operant conditioning be applied to change behaviour?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Social Learning Theory</h4>
-<p class="lc-fnd-q">How can observing other people explain learning — and how can social learning be applied to explain and change behaviour?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Schema Theory</h4>
-<p class="lc-fnd-q">How can schemas influence cognition and behaviour?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Dual Processing Theory</h4>
-<p class="lc-fnd-q">How useful is dual processing theory for understanding thinking and decision-making?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Cognitive Biases</h4>
-<p class="lc-fnd-q">How can cognitive biases influence decision-making?</p>
-</div>
-</div>
-<h3 class="lc-fnd-sec">From Thinking &amp; Learning to a Cognitive Process</h3>
-<p class="lc-fnd-lead">Psychologists study several cognitive processes, including attention, memory, perception, thinking and language.</p>
-<p class="lc-fnd-lead">To investigate a cognitive process properly, however, psychologists need to do more than describe what it is.</p>
-<p class="lc-fnd-lead">They can ask what happens biologically, whether models help explain the process, how culture and environment may influence it, and whether the process can be improved.</p>
-<h3 class="lc-fnd-sec">Our Cognitive Process: Memory</h3>
-<p class="lc-fnd-lead">In this course, <strong>memory</strong> will be our main cognitive process.</p>
-<p class="lc-fnd-lead">We will use memory to investigate how one cognitive process can be understood from several different perspectives.</p>
-<h3 class="lc-fnd-sec">The Same Memory Can Raise Different Psychological Questions</h3>
-<p class="lc-fnd-lead">Imagine Maya attends a school event.</p>
-<p class="lc-fnd-lead">A week later, she tries to remember what happened.</p>
-<p class="lc-fnd-lead">Her memory is incomplete, some details are clearer than others, and parts of what she remembers may have been influenced by later information.</p>
-<div class="lc-fnd-quad">
-<div class="lc-fnd-card">
-<h4>Biological</h4>
-<p>What biological processes or structures might contribute to Maya’s ability to form or retrieve the memory?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Cognitive</h4>
-<p>Can a cognitive model help explain how information was processed, stored or retrieved?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Cultural</h4>
-<p>Could cultural experience influence what Maya notices, remembers or reconstructs?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Environmental</h4>
-<p>Could something in Maya’s environment influence how well information is remembered?</p>
-</div>
-</div>
-<p class="lc-fnd-lead">Notice that these questions do not compete to find one universal cause of memory.</p>
-<p class="lc-fnd-lead">They investigate <strong>different influences on the same cognitive process</strong>.</p>
-<h3 class="lc-fnd-sec">Biological Factors</h3>
-<p class="lc-fnd-lead"><strong>How can biological factors influence memory?</strong></p>
-<p class="lc-fnd-lead">Cognition depends on biological systems.</p>
-<p class="lc-fnd-lead">We will investigate the role of one or more biological factors in memory and consider what biological evidence can — and cannot — tell us about a cognitive process.</p>
-<h3 class="lc-fnd-sec">Cognitive Models</h3>
-<p class="lc-fnd-lead"><strong>How useful are cognitive models for understanding memory?</strong></p>
-<p class="lc-fnd-lead">A cognitive model is a simplified representation of how a cognitive process may work.</p>
-<p class="lc-fnd-lead">Models can help psychologists organise observations and generate predictions, but a useful model does not need to reproduce every detail of the real mind.</p>
-<p class="lc-fnd-lead">We will therefore ask not only what a model proposes, but also what the model helps explain and where its limitations appear.</p>
-<h3 class="lc-fnd-sec">Cultural Factors</h3>
-<p class="lc-fnd-lead"><strong>How can culture influence memory?</strong></p>
-<p class="lc-fnd-lead">People do not remember information in a cultural vacuum.</p>
-<p class="lc-fnd-lead">Experience, expectations and culturally shared knowledge may influence how information is interpreted and remembered.</p>
-<p class="lc-fnd-lead">We will investigate the role of one or more cultural factors in memory.</p>
-<h3 class="lc-fnd-sec">Environmental Influences</h3>
-<p class="lc-fnd-lead"><strong>How can the environment influence memory?</strong></p>
-<p class="lc-fnd-lead">Memory takes place under particular conditions.</p>
-<p class="lc-fnd-lead">Features of the environment may influence how information is encoded or retrieved.</p>
-<p class="lc-fnd-lead">We will investigate the potential influence of one or more environmental factors on memory.</p>
-<h3 class="lc-fnd-sec">Can a Cognitive Process Be Improved?</h3>
-<p class="lc-fnd-lead">Understanding memory also creates an applied question:</p>
-<p class="lc-fnd-lead">Can psychological knowledge help people remember more effectively?</p>
-<div class="lc-fnd-model">
-<p><strong>understand the cognitive process</strong><br>↓<br><strong>identify something that may influence it</strong><br>↓<br><strong>apply a strategy</strong><br>↓<br><strong>measure whether performance improves</strong></p>
-</div>
-<p class="lc-fnd-lead">We will investigate one or more strategies designed to improve memory.</p>
-<p class="lc-fnd-lead">The important question is not simply whether a strategy sounds useful.</p>
-<p class="lc-fnd-lead">Psychologists need evidence that the strategy actually improves the cognitive process being measured.</p>
-<h3 class="lc-fnd-sec">Part 2 — Memory: What We Will Investigate</h3>
-<div class="lc-fnd-six">
-<div class="lc-fnd-card">
-<h4>Biological Factors</h4>
-<p class="lc-fnd-q">What role can biological factors play in memory?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Cognitive Models</h4>
-<p class="lc-fnd-q">How valuable are cognitive models for understanding memory?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Cultural Factors</h4>
-<p class="lc-fnd-q">How can cultural factors influence memory?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Environmental Influences</h4>
-<p class="lc-fnd-q">How can environmental factors potentially influence memory?</p>
-</div>
-<div class="lc-fnd-card">
-<h4>Improving Memory</h4>
-<p class="lc-fnd-q">What strategies might improve memory, and what evidence would show that they work?</p>
-</div>
-</div>
-<h3 class="lc-fnd-sec">You Will Also Work Like a Psychologist</h3>
-<p class="lc-fnd-lead">Research in Learning &amp; Cognition often uses an <strong>experiment</strong>.</p>
-<p class="lc-fnd-lead">An experiment allows psychologists to manipulate an independent variable and measure its effect on a dependent variable while attempting to control other influences.</p>
-<p class="lc-fnd-lead">In this unit, this gives us a way to investigate a question about learning or cognition rather than simply discussing it.</p>
-<p class="lc-fnd-lead"><strong>If we change one factor, does it produce a measurable change in learning, thinking or memory?</strong></p>
-<h3 class="lc-fnd-sec">Think Like a Psychologist Studying Learning &amp; Cognition</h3>
-<p class="lc-fnd-lead">When you encounter a theory, study or scenario in this unit, do not stop at naming the topic.</p>
-<div class="lc-fnd-steps">
-<div class="lc-fnd-step">
-<h4>WHAT ARE WE TRYING TO EXPLAIN?</h4>
-<p>Identify the specific behaviour, learning process, thought, decision or memory outcome.</p>
-</div>
-<div class="lc-fnd-step">
-<h4>WHAT PROCESS COULD EXPLAIN IT?</h4>
-<p>Identify the relevant learning or cognitive process rather than simply naming a broad topic.</p>
-</div>
-<div class="lc-fnd-step">
-<h4>HOW WOULD THAT PROCESS PRODUCE THE OUTCOME?</h4>
-<p>Explain the mechanism connecting the psychology to the behaviour or cognition.</p>
-</div>
-<div class="lc-fnd-step">
-<h4>WHAT DOES THE EVIDENCE SUPPORT?</h4>
-<p>Consider what was measured, what the research found and whether the evidence supports causation, association or a more limited conclusion.</p>
-</div>
-<div class="lc-fnd-step">
-<h4>WHAT OTHER INFLUENCES MIGHT MATTER?</h4>
-<p>Consider whether biological, cognitive, cultural or environmental factors could also contribute.</p>
-</div>
-<div class="lc-fnd-step">
-<h4>IF WE WANT CHANGE OR IMPROVEMENT, WHAT SHOULD WE TARGET?</h4>
-<p>Identify the relevant process, apply a strategy and ask what evidence would demonstrate that it actually worked.</p>
-</div>
-</div>
-<h3 class="lc-fnd-sec lc-fnd-final-h">The Question Behind the Whole Unit</h3>
-<div class="lc-fnd-final">
-<p class="lc-fnd-final-q">How do experience and mental processes shape what we learn, think, remember and do — and how can psychology help us understand or change these processes?</p>
-<p>Every theory, study, activity and application in this unit helps us answer part of that question.</p>
+<h2>Welcome to Learning &amp; Cognition</h2>
+<div class="lc-welcome">
+<p>Why can you still recall a song you learned years ago, yet forget what you revised last night? Why does a phone buzz make you reach for it? <strong>Learning</strong> is a relatively lasting change in knowledge or behaviour that comes from experience. <strong>Cognition</strong> is the mental processing involved in acquiring, interpreting, remembering and using information. Both are at work every time you revise, decide or remember something.</p>
+<p>Across this unit you will investigate learning through association, consequence and observation; the schemas, fast and deliberate thinking and cognitive biases that shape how we interpret the world; and one chosen cognitive process &mdash; memory &mdash; including biological, cognitive, cultural and environmental influences and how memory can be improved. You will test claims against experiments, and Higher Level students extend these ideas to culture, motivation and technology.</p>
 </div>
 </div>
 
 <div class="slide activity-slide" data-slide="2" id="slide-2"><h2>Learning or Cognition?</h2>
-<p class="slide-intro">Classify each unfamiliar real-life example. Some cases are genuinely difficult &mdash; place them where you think they fit, then read the justification carefully.</p>
+<p class="slide-intro">The two are not exclusive &mdash; learning and cognition usually happen together &mdash; so place each case by the question a psychologist would mainly investigate: a lasting change produced by experience, mental processing in that moment, or both described together.</p>
 <div class="act-container" id="lc-p01-classify"></div>
 </div>
 
 <div class="slide" data-slide="3" id="slide-3">
+<style>
+#slide-3 .cc-h{font-size:1.05rem;font-weight:700;color:var(--text);margin:1.7rem 0 .5rem;line-height:1.35}
+#slide-3 .cc-h:first-of-type{margin-top:.9rem}
+#slide-3 .cc-body p{font-size:.95rem;line-height:1.68;color:var(--text);margin:0 0 .65rem;max-width:74ch}
+#slide-3 .cc-body p:last-child{margin-bottom:0}
+#slide-3 .cc-body strong{color:var(--text)}
+#slide-3 .cc-fig{margin:1rem 0 .2rem;padding:0}
+#slide-3 .cc-fig img{display:block;width:100%;max-width:525px;height:auto;margin:0 auto;border-radius:var(--radius)}
+#slide-3 .cc-cap{font-size:.85rem;line-height:1.55;color:var(--text-secondary);text-align:center;margin:.55rem auto 0;max-width:70ch}
+#slide-3 .cc-tw{overflow-x:auto;margin:.55rem 0 .8rem}
+#slide-3 .cc-table{width:100%;border-collapse:collapse;font-size:.87rem;line-height:1.5}
+#slide-3 .cc-table thead th{background:var(--bg-secondary);font-weight:700;color:var(--text)}
+#slide-3 .cc-table th,#slide-3 .cc-table td{border:1px solid var(--border);padding:.45rem .6rem;text-align:left;vertical-align:top}
+#slide-3 .cc-table tbody th{background:var(--bg);font-weight:700;width:26%;color:var(--text)}
+#slide-3 .cc-study{background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:.9rem 1.1rem;margin:.6rem 0 0}
+#slide-3 .cc-study h4{font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;color:var(--text)}
+#slide-3 .cc-study h4:first-child{margin-top:0}
+#slide-3 .cc-study p{font-size:.92rem;line-height:1.68;color:var(--text);margin:0 0 .55rem}
+#slide-3 .cc-study ul{margin:.1rem 0 .55rem;padding-left:1.2rem}
+#slide-3 .cc-study li{font-size:.92rem;line-height:1.62;color:var(--text);margin-bottom:.35rem}
+@media (max-width:700px){#slide-3 .cc-table{font-size:.84rem}#slide-3 .cc-table tbody th{width:32%}}
+</style>
 <h2>Classical Conditioning</h2>
-<p class="slide-intro">Learning through association: how a neutral stimulus comes to trigger a response it never triggered before.</p>
-<p style="text-align:center;margin:1rem 0;"><img src="../images/pavlov-classical-conditioning.jpg" alt="Pavlov's classical conditioning experiment showing food producing salivation, a neutral bell producing no salivation, repeated pairing of bell and food, and the bell alone producing conditioned salivation." style="width:100%;max-width:525px;height:auto;border-radius:var(--radius);"></p>
-<p style="font-size:.85rem;color:var(--text-secondary);text-align:center;margin:0 0 .75rem;"><em>Pavlov's classical conditioning: a previously neutral bell becomes associated with food and eventually triggers salivation on its own.</em></p>
-<div class="collapsible"><button class="collapsible-trigger">The Idea in an Everyday Example</button><div class="collapsible-body">
-<p>Your phone buzzes &mdash; and you feel a jolt of anticipation. The buzz itself is just a sound. It only excites you because it has been paired, hundreds of times, with messages from people you care about.</p>
-<p>Ivan Pavlov discovered the same mechanism by accident while studying digestion: dogs began salivating not just to food, but to signals that food was coming &mdash; the sight of the bowl, the footsteps of the technician, a tone. He called this <strong>classical conditioning</strong>: learning through association between two stimuli that occur together.</p>
-<p>The recipe is always the same: a stimulus that already produces a reflex response is paired with a neutral stimulus. After enough pairings, the neutral stimulus produces the response on its own.</p>
-</div></div>
+<p class="slide-intro">Learning through association: how a stimulus that at first says nothing about food comes to produce a response on its own.</p>
 
-<div class="collapsible"><button class="collapsible-trigger">The Five Terms You Must Distinguish</button><div class="collapsible-body">
-<p>Using the phone-buzz example:</p>
-<table style="width:100%;border-collapse:collapse;font-size:.86rem;">
-<tr style="background:var(--bg-secondary);"><th style="padding:.4rem .5rem;text-align:left;border-bottom:1px solid var(--border);">Term</th><th style="padding:.4rem .5rem;text-align:left;border-bottom:1px solid var(--border);">Definition</th><th style="padding:.4rem .5rem;text-align:left;border-bottom:1px solid var(--border);">Example</th></tr>
-<tr><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);"><strong>UCS</strong> &mdash; Unconditioned Stimulus</td><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);">Triggers a response naturally, with no learning</td><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);">The exciting message</td></tr>
-<tr><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);"><strong>UCR</strong> &mdash; Unconditioned Response</td><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);">The natural, unlearned reaction to the UCS</td><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);">Anticipation/excitement at the message</td></tr>
-<tr><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);"><strong>NS</strong> &mdash; Neutral Stimulus</td><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);">Produces no meaningful response until paired with the UCS</td><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);">The buzz before pairing</td></tr>
-<tr><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);"><strong>CS</strong> &mdash; Conditioned Stimulus</td><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);">The former NS, after pairings with the UCS</td><td style="padding:.35rem .5rem;border-bottom:1px solid var(--border);">The buzz after learning</td></tr>
-<tr><td style="padding:.35rem .5rem;"><strong>CR</strong> &mdash; Conditioned Response</td><td style="padding:.35rem .5rem;">Learned reaction to the CS alone</td><td style="padding:.35rem .5rem;">Jolt of anticipation at the buzz alone</td></tr>
-</table>
-<p style="margin-top:.75rem;">Sequence: NS + UCS &rarr; UCR (repeatedly) ... then ... CS alone &rarr; CR. The CR is usually similar to but weaker than the UCR.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">Predict before reading on: A child repeatedly hears a frightening loud noise while looking at a white rat. What should classical conditioning predict will happen the next time the child sees the rat alone &mdash; and what would this tell us about how fears develop?</div><div class="reveal-answer"><div>The rat (previously neutral) should now produce fear on its own: it has become a conditioned stimulus, and the fear is a conditioned response. If correct, this suggests some human fears may be learned by association rather than being innate &mdash; which is precisely what Watson and Rayner set out to demonstrate in the study below.</div></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Key Study: Watson &amp; Rayner (1920) &mdash; Little Albert</button><div class="collapsible-body">
-<h4 style="font-size:.95rem;font-weight:700;margin:.25rem 0 .35rem;color:var(--text);">Aim</h4>
-<p>To test whether emotional reactions such as fear could be conditionally learned in humans &mdash; specifically whether a child could be conditioned to fear a stimulus he did not originally fear.</p>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Who was studied</h4>
-<p>&ldquo;Little Albert B.&rdquo;, a baby of approximately nine months at baseline, recruited from a hospital where his mother worked as a nurse. Albert was described as unusually calm and showed no fear of white rats, rabbits, dogs, masks or burning newspaper at baseline.</p>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Procedure</h4>
-<ul>
-<li>Baseline testing confirmed the loud noise (a steel bar struck with a hammer behind Albert's head) produced fear-crying, while the white rat produced curiosity, no fear.</li>
-<li>In conditioning sessions, the rat was presented and, as Albert reached for it, the bar was struck. Pairings occurred across two sessions (seven joint presentations in total).</li>
-<li>After conditioning, Albert was tested with the rat alone, then with fur-like stimuli he had never been frightened of before.</li>
-</ul>
-<div class="reveal" style="margin:.75rem 0;"><div class="reveal-question">Before revealing the findings: how many pairings do you predict it took before the rat alone made Albert cry?</div><div class="reveal-answer"><div>Conditioning was rapid &mdash; fear appeared after only a handful of pairings. This speed matters: it suggests that strong fear associations can form very quickly, which helps explain why single traumatic encounters can leave lasting fears.</div></div></div>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Key findings</h4>
-<ul>
-<li>After conditioning, Albert cried, withdrew and crawled away when shown the rat alone &mdash; a conditioned fear response.</li>
-<li>The fear <strong>generalised</strong>: Albert also became distressed at a rabbit, a fur coat and a Santa mask &mdash; stimuli resembling the rat.</li>
-<li>Fear persisted over time; Albert left the hospital before Watson and Rayner could attempt to remove the conditioned fear.</li>
-</ul>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Conclusion</h4>
-<p>Emotional responses such as fear can be conditioned in humans through stimulus association. Phobias may therefore be learned in the same way as other behaviours &mdash; supporting a learning-based account of emotional problems.</p>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Strengths</h4>
-<ul>
-<li>Controlled experimental procedure: baseline tested first, the stimulus pairings were controlled, so cause and effect can be inferred.</li>
-<li>Systematic testing of generalisation gave evidence about how conditioned fears spread to similar objects.</li>
-</ul>
-<h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Limitations / ethical issues</h4>
-<ul>
-<li>Single participant: we cannot assume every child would respond identically; Albert's baseline temperament may have mattered.</li>
-<li>Serious ethical violations by modern standards: no informed consent, deliberate induction of distress, and no deconditioning because Albert was withdrawn from the study.</li>
-<li>Albert left the hospital, so long-term persistence of the fear could not be measured directly.</li>
-</ul>
-<p style="margin-top:.75rem;"><strong>Link:</strong> The study demonstrates exactly the mechanism taught above &mdash; a neutral stimulus became a conditioned stimulus producing a conditioned emotional response &mdash; showing that classical conditioning applies to human emotion, not just dog salivation.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">What can we conclude &mdash; and what can we NOT conclude &mdash; from Little Albert about how all phobias develop?</div><div class="reveal-answer"><div>We CAN conclude that a fear can be created in a human through pairing a neutral stimulus with an aversive one, and that it can generalise to similar stimuli. We CANNOT conclude that all phobias arise this way: many people with phobias were never bitten, crashed or trapped, and many people experience trauma without developing phobias. Preparedness, temperament and cognitive factors may also be involved. One case demonstrates possibility, not universality.</div></div></div>
-<div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:1rem;">
-  <h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check — Classical Conditioning</h4>
-  <p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Check your understanding of classical conditioning concepts.</p>
-  <div class="act-container" id="lc-inline-cc-check"></div>
+<h3 class="cc-h">A dog, some food and a sound</h3>
+<div class="cc-body">
+<p>Ivan Pavlov was studying digestion in dogs when he noticed that they began to salivate before food arrived, at the sound of a metronome or another signal that had come to announce it. He called this <strong>classical conditioning</strong>: learning through association between two stimuli that occur together (Pavlov, 1927).</p>
+<p>A <strong>stimulus</strong> is something in the environment the body can detect, such as food or a sound. A <strong>response</strong> is what the body or the person does in reaction. Some of these connections need no learning at all: food in a dog&rsquo;s mouth produces salivation the first time it happens. Food is then an <strong>unconditioned stimulus (UCS)</strong>, and the salivation it produces is an <strong>unconditioned response (UCR)</strong>.</p>
+<p>Now add a metronome. Before any pairings the sound is neutral for the response being studied: the dog may turn its head towards it, but it does not salivate as it does to food. It is a <strong>neutral stimulus (NS)</strong> &mdash; neutral for that particular response, not for behaviour in general.</p>
+<p>During conditioning the metronome sounds and food follows immediately, again and again: NS + UCS &rarr; UCR. After those pairings the metronome alone can produce salivation. The metronome is now a <strong>conditioned stimulus (CS)</strong>, and the salivation it produces is a <strong>conditioned response (CR)</strong>.</p>
+<p>Two cautions. A single pairing does not guarantee conditioning: whether it happens, and how strong the response is, depends on factors such as the order and timing of the two stimuli and how often they are paired. And the conditioned response usually resembles the unconditioned response without being identical to it &mdash; it may be weaker, or it may include behaviour the original response did not, such as approaching the signal.</p>
 </div>
+
+<figure class="cc-fig">
+<img src="../images/pavlov-classical-conditioning.jpg" alt="Schematic of classical conditioning: food produces salivation; a bell presented alone produces no salivation; after the bell is paired with food, the bell alone produces salivation.">
+<figcaption class="cc-cap">An illustration of the conditioning sequence, not a photograph of Pavlov&rsquo;s apparatus and not evidence about which device he used: in the published lectures the signals described include a metronome and an electric bell (Pavlov, 1927). &ldquo;No response&rdquo; here means no salivation to that signal.</figcaption>
+</figure>
+
+<h3 class="cc-h">The five terms in the dog example</h3>
+<div class="cc-tw">
+<table class="cc-table">
+<thead><tr><th>Term</th><th>What it means</th><th>In the dog example</th></tr></thead>
+<tbody>
+<tr><th>UCS &mdash; unconditioned stimulus</th><td>Produces the response without any learning</td><td>Food in the dog&rsquo;s mouth</td></tr>
+<tr><th>UCR &mdash; unconditioned response</th><td>The response that needs no learning</td><td>Salivation to food</td></tr>
+<tr><th>NS &mdash; neutral stimulus</th><td>Does not yet produce the response being studied</td><td>The metronome before any pairings (the dog may still react to it in other ways)</td></tr>
+<tr><th>CS &mdash; conditioned stimulus</th><td>The former NS, after pairing with the UCS</td><td>The metronome after the pairings</td></tr>
+<tr><th>CR &mdash; conditioned response</th><td>The response the CS now produces</td><td>Salivation to the metronome on its own</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 class="cc-h">Stimulus generalisation and discrimination</h3>
+<div class="cc-body">
+<p>Once a response has been conditioned, similar stimuli may produce it too. This is <strong>stimulus generalisation</strong>: a child who has been startled by one dog&rsquo;s bark may also flinch at another dog&rsquo;s bark, or at a loud engine that sounds like it. The more a stimulus resembles the original CS, the more likely the response is to appear.</p>
+<p><strong>Stimulus discrimination</strong> is the opposite outcome. If only one stimulus is followed by the unconditioned stimulus, the response can become more selective: a dog that is always fed after a fast metronome and never after a slow one may come to salivate to the fast beats and not to the slow ones.</p>
+</div>
+
+<div class="cc-body">
+<p><strong>An everyday case.</strong> A phone buzz is only a sound, but for many people it has often arrived just before messages from people they care about, so it may come to produce anticipation or the urge to check the phone. Treat this as a plausible example rather than something demonstrated here: the feelings that messages produce are themselves partly learned, and for some people a buzz produces no reaction at all.</p>
+</div>
+
+<div class="reveal"><div class="reveal-question">Predict before reading on: a child is playing with a white rat when a loud noise sounds behind them, several times. What should classical conditioning predict will happen the next time the child sees the rat alone &mdash; and what would that show about how some fears arise?</div><div class="reveal-answer"><div>The rat, previously neutral for fear, should now produce fear on its own: it has become a conditioned stimulus, and the fear is a conditioned response. If that happened, it would show that a fear response, not only salivation in dogs, can be built up by pairing &mdash; which is what Watson and Rayner (1920) set out to test.</div></div></div>
+
+<h3 class="cc-h">Key study: Watson and Rayner (1920)</h3>
+<div class="cc-body">
+<p>John B. Watson and Rosalie Rayner reported a single case study, &ldquo;Conditioned Emotional Reactions&rdquo; (1920), in which they tried to condition fear in one infant, referred to in the report as &ldquo;Albert B.&rdquo;</p>
+</div>
+
+<div class="cc-study">
+<h4>Aim</h4>
+<p>To find out whether an emotional reaction such as fear could be conditioned in a human infant: would a stimulus that produced no fear come to produce fear after being paired with a stimulus that already did?</p>
+<h4>Participant and baseline</h4>
+<p>Albert was an infant who had been cared for in a hospital almost from birth. At about nine months old he was tested with a white rat, a rabbit, a dog, masks, cotton wool and burning newspapers, and the researchers reported no fear responses. A loud sound &mdash; a steel bar struck with a hammer behind his head &mdash; did produce a fear reaction.</p>
+<h4>Procedure</h4>
+<p>Conditioning began when Albert was eleven months and three days old. Across two sessions the white rat was presented and, as Albert reached for it, the bar was struck behind him. There were seven rat-and-noise pairings in total.</p>
+<h4>Findings</h4>
+<ul>
+<li><strong>The rat alone after the pairings.</strong> The report describes distress, withdrawal and moving or crawling away when the rat was presented without the noise.</li>
+<li><strong>Responses to other objects.</strong> Some other furry objects and animals also produced responses. The report notes that the rabbit and the dog had not been paired directly with the noise when they were first tested, and that they were paired deliberately only later. The strength of the reactions varied: the dog produced a less violent response than the rabbit.</li>
+<li><strong>The testing conditions changed.</strong> In a large, unfamiliar, well-lit lecture room with four people present, the rat alone at first produced no sudden fear reaction, and the researchers then renewed the pairing on the rat before testing again. A reaction after a new pairing, or in a new setting, is not the same observation as how long the original learning lasted.</li>
+<li><strong>Final test.</strong> After 31 days without emotional testing, some responses remained: Albert withdrew from the rat and showed distress at a fur coat and a Santa Claus mask.</li>
+</ul>
+<h4>How the study ended</h4>
+<p>Albert was taken from the hospital on the day of the final tests. The authors noted that this meant they could not try out any method for removing the conditioned fear, and no later observation of Albert is reported.</p>
+<h4>Evaluation</h4>
+<ul>
+<li>The study shows that a fear response can be built up in an infant by pairing a neutral stimulus with a frightening one, and that responses to some similar objects were also reported.</li>
+<li>One case cannot show how commonly fears are learned this way: there was one participant, in one hospital setting, observed by the researchers themselves.</li>
+<li>There was no comparable group of infants who did not receive the pairings, so the procedure cannot be compared with ordinary development, and one infant&rsquo;s temperament may have mattered.</li>
+<li>Judgements of fear rest on the observers&rsquo; interpretation of crying, withdrawal and facial expression, not on a separate measure of fear.</li>
+<li>The procedure deliberately distressed an infant and the fear was not removed. Modern ethical standards would not permit this, and the report does not describe how Albert&rsquo;s family were consulted.</li>
+</ul>
+</div>
+
+<div class="act-container" id="lc-inline-cc-check"></div>
 
 <div style="background:var(--primary-light);border-left:4px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:1.25rem 1.5rem;margin-top:1rem;">
 <h3 style="font-size:1rem;font-weight:700;margin-bottom:.75rem;color:var(--text);">What Should I Remember?</h3>
 <ol style="font-size:.92rem;line-height:1.7;color:var(--text-secondary);margin:0;padding-left:1.25rem;">
-<li>Classical conditioning = learning through association between stimuli.</li>
-<li>Territory: UCS triggers UCR naturally; NS + UCS pairing turns NS into CS, which now produces the CR.</li>
-<li>Watson &amp; Rayner (1920): conditioned fear in Little Albert; fear generalised to similar stimuli.</li>
-<li>Evaluation: controlled design supports causation, but one participant and serious ethical problems limit conclusions.</li>
-<li>Application: explains acquisition of some fears and automatic emotional reactions to sounds, smells and places.</li>
+<li>Classical conditioning = learning through association between two stimuli that occur together.</li>
+<li>Terms: a UCS produces a UCR without learning; a neutral stimulus paired repeatedly with the UCS becomes a CS that produces a CR.</li>
+<li>Watson &amp; Rayner (1920): a fear response was conditioned in one infant, and responses to some similar objects were also reported.</li>
+<li>Evaluation: baseline testing and controlled pairings support a limited causal claim, but one participant, observer judgement and deliberate distress limit the conclusions.</li>
+<li>Application: a plausible explanation for some fears and for automatic emotional reactions to sounds, smells and places &mdash; but not evidence that all fears arise this way.</li>
 </ol></div>
 </div>
 
 <div class="slide activity-slide" data-slide="4" id="slide-4"><h2>Identify the Conditioning Process</h2>
-<p class="slide-intro">For each unfamiliar scenario, work out the elements of classical conditioning. Commit to an answer before checking &mdash; the feedback explains the learned association in each case.</p>
+<p class="slide-intro">For each case, name the NS, UCS, UCR, CS and CR, explain why the conditioned response now appears, and pick out the observation that would count as stimulus generalisation.</p>
 <div class="act-container" id="lc-p02-cond"></div>
 </div>
 
@@ -6762,31 +6523,47 @@ document.querySelectorAll('#slide-54 [data-corr]').forEach(function(b){b.addEven
 
   initActivity('lc-p01-classify', {
     type: 'classification',
-    title: 'Classify the Branches',
-    subtitle: 'Place each example into the correct branch of learning and cognition.',
+    title: 'Learning or Cognition?',
+    hints: [
+      'Ask what the psychologist wants to explain: what experience changed, or what the mind is doing in that moment.',
+      'Learning means a relatively lasting change produced by experience; cognition means mental processing such as perceiving, remembering, thinking or deciding.',
+      'Both means the case explicitly shows a learnt change and the mental processing that uses it.'
+    ],
     bins: [
       { label: 'Learning' },
       { label: 'Cognition' },
       { label: 'Both' }
     ],
     items: [
-      { id: 'i1', text: 'A child learns to fear dogs after being bitten.', bin: 0 },
-      { id: 'i2', text: 'Estimating how many people are in a crowded room.', bin: 1 },
-      { id: 'i3', text: 'Observing a teacher solve a maths problem and copying the method.', bin: 0 },
-      { id: 'i4', text: 'Using a mental shortcut to judge the risk of flying.', bin: 1 },
-      { id: 'i5', text: 'Remembering where you left your keys using contextual cues.', bin: 2 },
-      { id: 'i6', text: 'A student improves exam technique through practice feedback.', bin: 2 }
+      { id: 'i1', text: 'A child who showed no fear of dogs is now frightened of them after being bitten. The question is what experience produced this lasting change in behaviour.', bin: 0, explain: 'The focus is a lasting change produced by experience, which is what learning explains. Paying attention and remembering the bite are cognitive processes too, but this case asks what experience changed, not what the mind is doing now.' },
+      { id: 'i2', text: 'A student glances at a crowded hall and immediately estimates how many people are in it. The question is how that estimate is produced in the moment.', bin: 1, explain: 'Nothing here describes a lasting change produced by experience. The case asks about mental processing &mdash; perceiving the crowd and judging its size &mdash; which is what cognition investigates.' },
+      { id: 'i3', text: 'A student watches a teacher work through a calculation, then solves a similar problem the same way without being taught it directly. The question is how observing someone produced a new skill.', bin: 0, explain: 'The focus is how experience, here watching a model, produced a lasting change in what the student can do. That is learning. The student also has to attend, remember and apply the method, but those processes are not the change the case asks about.' },
+      { id: 'i4', text: 'A student has learned a rhyme for the order of the planets and now uses it to work out which planet comes next. The case describes both the learnt rhyme and the thinking used to apply it.', bin: 2, explain: 'Both are described on purpose: a lasting change produced by experience (learning the rhyme) and mental processing in use (retrieving and applying it). The question would need both ideas to answer it.' },
+      { id: 'i5', text: 'A student reading a map holds one turn in mind while working out the next, then decides which way to go. The question is how the information is held and used while the decision is made.', bin: 1, explain: 'No new learning is described: the student can already read maps. The case is about information being processed in the moment, which is cognition.' },
+      { id: 'i6', text: 'After a term of weekly practice a student can tie a new knot without checking, and now plans how to use it to secure a load. The case describes both the practised skill and the planning that uses it.', bin: 2, explain: 'Both are described: a lasting change produced by practice (learning) and the thinking that applies it to a new problem (cognition). Neither description rules the other out.' }
     ]
   });
 
   initActivity('lc-p02-cond', {
-    type: 'scenario-application',
-    title: 'Apply Conditioning to a Scenario',
-    subtitle: 'Identify which type of conditioning is operating in each situation.',
-    questions: [
-      { label: 'A student always feels anxious when entering the exam hall because they once failed badly in that room.', options: ['Operant conditioning', 'Classical conditioning', 'Social learning', 'Schema activation'], correct: 1, feedback: { correct: 'Correct. The exam hall (neutral stimulus) became associated with anxiety (unconditioned response) through pairing with a bad exam experience.', incorrect: 'This is classical conditioning: a neutral stimulus (the room) became associated with an emotional response through pairing with an aversive event.' } },
-      { label: 'A child stops running in the house after being told off several times.', options: ['Classical conditioning', 'Observational learning', 'Operant conditioning (punishment)', 'Schema-driven processing'], correct: 2, feedback: { correct: 'Correct. The running behaviour decreased because it was followed by an aversive consequence (being told off) - positive punishment.', incorrect: 'The behaviour (running) decreased because it was followed by an unpleasant consequence. This is operant conditioning through punishment.' } },
-      { label: 'A teacher praises students who put their hands up, and more students start raising their hands.', options: ['Classical conditioning', 'Operant conditioning (positive reinforcement)', 'Dual processing', 'Encoding failure'], correct: 1, feedback: { correct: 'Correct. Hand-raising increased because it was followed by praise (a rewarding consequence) - positive reinforcement.', incorrect: 'The behaviour (hand-raising) increased because it was followed by a reward (praise). This is positive reinforcement in operant conditioning.' } }
+    type: 'short-response',
+    title: 'Identify the Conditioning Process',
+    scenario: '<p><strong>Case A &mdash; the canteen tables.</strong> <em>Before:</em> Mika barely notices the white plastic tables the staff set out on the canteen floor; the smell of hot food in the canteen makes her mouth water. <em>Pairings:</em> all term the staff put out those tables and moments later carried in the hot food, so the smell arrived each time just after the tables appeared. <em>After:</em> now, when Mika walks in and sees the tables set out, her mouth waters before any food has arrived.</p><p><strong>Case B &mdash; the dentist&rsquo;s light.</strong> <em>Before:</em> Ravi never blinked when the dental chair light was switched on; a jet of cold air on his face made him blink. <em>Pairings:</em> at each visit the assistant switched the chair light on and then used the cold-air jet a moment later. <em>After:</em> now Ravi blinks when the light comes on, before any air is used. He also blinks when a different dentist switches on a similar light in another room, where the air jet has never been used.</p>',
+    prompt: 'For Case A and Case B: name the neutral stimulus, unconditioned stimulus, unconditioned response, conditioned stimulus and conditioned response. Then explain why the conditioned response now occurs when the conditioned stimulus is presented on its own, and say which observation in the cases is consistent with stimulus generalisation &mdash; and why a response to the same stimulus would not count as generalisation.',
+    scaffolding: 'Write one short paragraph for each case, keeping the order before &rarr; pairings &rarr; after. Use the terms NS, UCS, UCR, CS and CR, and keep your conclusion within what each case actually reports.',
+    placeholder: 'Write your answers here...',
+    hints: [
+      'The unconditioned stimulus works the first time it appears; the neutral stimulus does not produce the response being studied until it has been paired.',
+      'The neutral stimulus may still make the person look or listen - that is not the response being conditioned.',
+      'The conditioned and unconditioned responses often look alike; distinguish them by what triggers them.',
+      'Generalisation needs a response to a similar stimulus that was never paired directly.'
+    ],
+    modelAnswer: '<p><strong>Case A.</strong> The <strong>UCS</strong> is the smell of hot food and the <strong>UCR</strong> is salivation to that smell, which needs no learning. The <strong>NS</strong> is the sight of the white tables before any pairings: Mika saw them but did not salivate. During the pairings the tables appeared just before the food. The <strong>CS</strong> is the sight of the tables after those pairings and the <strong>CR</strong> is salivation to the tables on their own. The conditioned response now occurs because the tables have become a signal that reliably precedes the food smell, so the salivary response that the smell produces is appearing earlier, to the signal. That explanation rests on the order described (tables before the smell), the repeated pairings and the change afterwards; the case is consistent with conditioning but does not show that any single pairing would have been enough.</p><p><strong>Case B.</strong> The <strong>UCS</strong> is the jet of cold air and the <strong>UCR</strong> is blinking to the air. The <strong>NS</strong> is the chair light being switched on, which did not make Ravi blink before the pairings. The <strong>CS</strong> is the light, and the <strong>CR</strong> is blinking to the light alone. The response appears because the light now predicts the air jet. The blink to the similar light in the other room, where the air jet has never been used, is consistent with <strong>stimulus generalisation</strong>: a stimulus resembling the CS is producing the response without having been paired directly.</p><p><strong>What would not count.</strong> Blinking to the same chair light again is the conditioned response being repeated to the original CS, not generalisation, because no other similar stimulus is involved. The model also does not treat the cases as proof of a general rule: it identifies a plausible association from the reported sequence and keeps to what the cases describe.</p>',
+    rubric: [
+      'Correctly identifies the NS, UCS, UCR, CS and CR for Case A',
+      'Correctly identifies the NS, UCS, UCR, CS and CR for Case B',
+      'Explains the conditioned response as a response to a signal that now predicts the unconditioned stimulus',
+      'Identifies the blink to the similar light in the other room as stimulus generalisation and explains why the same chair light would not count',
+      'Keeps conclusions within what the cases report rather than treating one pairing as proof'
     ]
   });
 
@@ -7017,12 +6794,22 @@ document.querySelectorAll('#slide-54 [data-corr]').forEach(function(b){b.addEven
   });
 
 initActivity('lc-inline-cc-check', {
-    type: 'conclude',
-    title: 'Classical Conditioning Check',
-    subtitle: 'Select the best answer for each question.',
-    questions: [
-      { label: 'A student feels anxious entering the library because they failed an exam there. This is best explained by:', options: ['Operant conditioning', 'Classical conditioning', 'Social learning', 'Schema activation'], correct: 1, feedback: 'The library (neutral stimulus) became associated with anxiety (unconditioned response) through pairing with a negative exam experience. This is classical conditioning: a previously neutral context now triggers an emotional response.' },
-      { label: 'After one bad experience with a dentist, a child fears all medical appointments. This demonstrates:', options: ['Stimulus discrimination', 'Stimulus generalisation', 'Operant extinction', 'Proactive interference'], correct: 1, feedback: 'The fear response has spread from the specific conditioned stimulus (dentist) to similar stimuli (all medical appointments). This is stimulus generalisation: the conditioned response occurs to stimuli resembling the original CS.' }
+    type: 'short-response',
+    title: 'Explain a New Case',
+    prompt: 'In one school, the lights in the technology workshop flicker briefly whenever a particular machine is switched on, and the machine then starts with a sudden loud bang. After several weeks, students in the workshop jump as soon as the lights flicker, before the machine has started. A visitor who has never been in the workshop does not jump when the lights flicker.',
+    scaffolding: 'Name the CS and the CR, say what the UCS and UCR were, explain why the response now appears to the lights alone, and state what would have to be observed before you could say the response had generalised.',
+    placeholder: 'Write your answer here...',
+    hints: [
+      'Find the stimulus that worked before any learning, and the response it produced the first time.',
+      'The neutral stimulus is the one that came to predict the unconditioned stimulus.',
+      'Generalisation means a response to a similar stimulus that was never paired directly, so the case has to show that other stimulus.'
+    ],
+    modelAnswer: '<p>The <strong>UCS</strong> is the sudden loud bang of the machine and the <strong>UCR</strong> is the jump to that bang, which is a startle that needs no learning. The <strong>NS</strong> is the flicker of the lights before the weeks of pairing: it may have been noticed, but it did not make students jump. The <strong>CS</strong> is the flicker and the <strong>CR</strong> is jumping at the flicker before the machine starts. The jump now appears because the flicker has become a signal that predicts the bang, so the response the bang produces occurs earlier, as soon as the signal is seen, and the visitor who has no history of the pairing does not jump.</p><p>The case is consistent with conditioning, but it is not proof on its own: the conclusion rests on the order described (flicker, then bang), on repeated pairings, and on the change afterwards. It also does not show that the students would jump at every flicker of every light.</p><p>To say the response had <strong>generalised</strong>, you would need evidence that a stimulus similar to the lights but never paired with the bang also produced a jump &mdash; for example, if the students jumped when a similar flicker appeared in a different room where that machine is never switched on. Another jump to the same lights in the same workshop would be the conditioned response being repeated to the original CS, not generalisation.</p>',
+    rubric: [
+      'Identifies the flickering lights as the CS and the jump to the flicker as the CR',
+      'Identifies the loud bang as the UCS and the jump to the bang as the UCR',
+      'Explains the conditioned response as a response to a signal that predicts the bang, without claiming the pairing alone proves conditioning',
+      'States that generalisation needs a response to a similar stimulus that was never paired directly'
     ]
   });
 
