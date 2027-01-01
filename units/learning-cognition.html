@@ -13,8 +13,9 @@
     .slide.active { display: block; }
     .activity-slide { display: none; }
     .activity-slide.active { display: block; }
-    .progress-rail .rail-dot { width: 5px; height: 5px; }
-    .progress-rail .activity-dot { width: 3px; height: 3px; }
+    .progress-rail .rail-dot { width: 10px; height: 10px; }
+    .progress-rail .activity-dot { width: 10px; height: 10px; }
+    @media (max-width: 768px) { .progress-rail { display: none; } }
   
     /* ===== BLUEPRINT PROPAGATION: approved system, LC unit-wide ===== */
     /* Presentation only. Scoped to this file's slides; shared CSS/JS untouched.
@@ -287,7 +288,7 @@
         <div class="rail-dot activity-dot" data-slide="14"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">14. Predict What They Will Remember</span></div>
         <div class="rail-dot" data-slide="15"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">15. Schemas & Reconstructive Memory</span></div>
         <div class="rail-dot activity-dot" data-slide="16"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">16. Reconstruct the Memory</span></div>
-        <div class="rail-dot" data-slide="17"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">17. Scenario Application &mdash; Schemas &amp; Reconstructive Memory</span></div>
+        <div class="rail-dot" data-slide="17"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">17. Exam Practice &mdash; Schemas &amp; Reconstructive Memory</span></div>
 <div class="rail-dot" data-slide="18"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">18. Dual Processing Theory</span></div>
         <div class="rail-dot activity-dot" data-slide="19"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">19. Fast or Deliberate Thinking?</span></div>
         <div class="rail-dot" data-slide="20"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">20. Cognitive Biases in Decision-Making</span></div>
@@ -315,12 +316,12 @@
         <div class="rail-dot" data-slide="42"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">42. Motivation: Why We Learn</span></div>
         <div class="rail-dot activity-dot" data-slide="43"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">43. Classroom Motivation Design</span></div>
         <div class="rail-dot" data-slide="44"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">44. Technology & Learning</span></div>
-        <div class="rail-dot activity-dot" data-slide="45"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">45. Technology - Main Mechanism</span></div>
+        <div class="rail-dot activity-dot" data-slide="45"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">45. Technology &mdash; Classify the Main Mechanism</span></div>
         <div class="rail-dot" data-slide="46"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">46. Scenario Application &mdash; Improving Learning</span></div>
 <div class="rail-dot" data-slide="47"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">47. HL Extension: Culture, Bilingualism & Cognition</span></div>
         <div class="rail-dot activity-dot" data-slide="48"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">48. Culture & Cognition - What Can We Conclude?</span></div>
         <div class="rail-dot" data-slide="49"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">49. HL Extension: Motivation & Independent Learning</span></div>
-        <div class="rail-dot activity-dot" data-slide="50"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">50. Motivation & Learning - What Drives Improvement?</span></div>
+        <div class="rail-dot activity-dot" data-slide="50"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">50. Evidence Check &mdash; Motivation &amp; Independent Learning</span></div>
         <div class="rail-dot" data-slide="51"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">51. HL Extension: Technology & Cognition</span></div>
         <div class="rail-dot activity-dot" data-slide="52"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">52. Technology & Cognition - Help, Harm, or It Depends?</span></div>
         <div class="rail-dot" data-slide="53"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">53. Scenario Application &mdash; HL Culture, Motivation &amp; Technology</span></div>
@@ -427,7 +428,7 @@
 <li><strong>The rat alone after the pairings.</strong> The report describes distress, withdrawal and moving or crawling away when the rat was presented without the noise.</li>
 <li><strong>Responses to other objects.</strong> Some other furry objects and animals also produced responses. The report notes that the rabbit and the dog had not been paired directly with the noise when they were first tested, and that they were paired deliberately only later. The strength of the reactions varied: the dog produced a less violent response than the rabbit.</li>
 <li><strong>The testing conditions changed.</strong> In a large, unfamiliar, well-lit lecture room with four people present, the rat alone at first produced no sudden fear reaction, and the researchers then renewed the pairing on the rat before testing again. A reaction after a new pairing, or in a new setting, is not the same observation as how long the original learning lasted.</li>
-<li><strong>Final test.</strong> After 31 days without emotional testing, the response was weaker and more context-dependent than the immediate reactions at the start. Albert reached towards the rat without evident avoidance, and it was contact with the rat that then led to withdrawal and fretting rather than the instant crying seen in the first tests; distress at a fur coat and a Santa Claus mask was also reported.</li>
+<li><strong>Final test.</strong> After 31 days without emotional testing, the response was weaker than the immediate reactions at the start. Albert reached towards the rat without evident avoidance, and it was contact with the rat that then led to withdrawal and fretting rather than the immediate crying described earlier; distress at a fur coat and a Santa Claus mask was also reported. These are the researchers&rsquo; descriptions of one infant in single sessions, not a measured comparison across tests, so they do not show that every earlier test produced the same reaction.</li>
 </ul>
 <h4>How the study ended</h4>
 <p>Albert was taken from the hospital on the day of the final tests. The authors noted that this meant they could not try out any method for removing the conditioned fear, and no later observation of Albert is reported.</p>
@@ -985,7 +986,7 @@
 <li>Each child was taken individually to a room and settled at a table with potato prints and stickers. The adult model was in the opposite corner with construction toys, a mallet and a five-foot inflatable doll.</li>
 <li>In the aggressive condition the model assembled the toys for about a minute and then spent the rest of the ten minutes attacking the doll: laying it on its side and sitting on it, punching it in the nose, striking it with the mallet, throwing it in the air and kicking it, with phrases such as &ldquo;Pow!&rdquo;, &ldquo;Sock him in the nose&rdquo; and &ldquo;Kick him&rdquo;. In the non-aggressive condition the model assembled the toys and ignored the doll. Children were given no instruction to watch, and no consequence was given to the model.</li>
 <li>All the children were then mildly frustrated in the same way. They were taken to a room containing attractive toys, allowed to begin playing, and then told that these were the experimenter&rsquo;s best toys, kept for the other children. The frustration procedure was held constant across conditions and was intended to make aggressive behaviour more likely; it was not independently varied, so it cannot by itself demonstrate that frustration caused aggression. They moved to another room containing aggressive toys (including a smaller inflatable doll and a mallet) and non-aggressive toys.</li>
-<li>Each child was then observed for 20 minutes while the experimenter remained in the room at a desk doing paperwork and avoided interaction; two observers in an adjacent room scored behaviour through a one-way mirror in 5-second intervals using fixed categories.</li>
+<li>Each child was then observed for 20 minutes while the experimenter remained in the room at a desk doing paperwork and avoided interaction; two observers in an adjacent room scored behaviour through a one-way mirror in 5-second intervals using fixed categories. One male observer, who had also acted as a model, scored all 72 children&rsquo;s sessions; a second observer independently scored half of the sessions.</li>
 </ul>
 <h4 class="slt-h4">What was recorded</h4>
 <p>Three kinds of imitation were scored separately: imitative physical aggression (striking the doll with the mallet, sitting on it and punching it, kicking it, throwing it in the air), imitative verbal aggression (the model&rsquo;s aggressive phrases), and imitation of the model&rsquo;s two non-aggressive remarks. Partly imitative behaviour was scored separately again, for children who performed part of an act or aimed it at another object. Other aggression &mdash; punching the doll without the model&rsquo;s distinctive routine, aggressive gun play, and aggression directed at other objects &mdash; was recorded as non-imitative. The distinction matters: only the imitative categories show a child producing something resembling what the model did.</p>
@@ -1000,7 +1001,7 @@
 <p>The study showed that children reproduced distinctive, novel acts after watching an adult perform them, with no reinforcement contingent on imitation for the child or the model. That is evidence, not proof, that observation can produce learning which is then performed. The authors were careful about the sex findings: they suggested that behaviour that is stereotypically associated with one sex, such as physical aggression, may be imitated more from a male model, while behaviour that is less clearly associated with one sex may follow the sex of the child. They also noted that their design could not separate the sex of the model from other characteristics of the two particular adults who acted as models.</p>
 <h4 class="slt-h4">Evaluation</h4>
 <ul>
-<li><strong>Control.</strong> The conditions were matched on prior aggression, the setting was standardised, and coding used fixed categories with high agreement between the two observers. The male model was one of those observers, so the observers were not always blind to condition; these features still make a causal claim about exposure reasonable, within the limits below.</li>
+<li><strong>Control.</strong> The conditions were matched on prior aggression, the setting was standardised, and coding used fixed categories. A male observer who had also acted as a model scored all 72 sessions, and a second observer independently scored half of them, with high agreement reported; scoring was therefore not fully blind to condition. These features still make a causal claim about exposure reasonable, within the limits below.</li>
 <li><strong>Measurement.</strong> The main measure was imitation of specific acts, which is precise but narrow: it records whether children reproduced what they saw, not how aggressive they were in general.</li>
 <li><strong>Setting.</strong> A doll designed to be hit invites hitting. Twenty minutes of play in a laboratory room, recorded once and immediately after the demonstration, says nothing in itself about whether the behaviour would persist, generalise to people, or appear outside the laboratory.</li>
 <li><strong>Sample.</strong> Seventy-two children from one nursery school attached to a university. The published report does not describe the families&rsquo; backgrounds, so statements that the sample was middle-class cannot be checked against the source.</li>
@@ -1427,7 +1428,7 @@
 <h4>Findings</h4>
 <p>Present objects rated as more expected in an office were recalled and recognised more often, and more noticeable objects were remembered better too. Each rating was positively related to recall and recognition of present objects after controlling for the other. This is a correlational pattern across objects: it shows that expectedness and noticeability went with better memory, not that either caused a particular participant to report or omit something.</p>
 <p>Distinctive objects were also remembered, whether or not they fitted. The skull was unexpected and was still recalled by some participants, so unexpected objects are not simply filtered out.</p>
-<p>Written recall contained a mean of 13.5 present objects per participant, not counting the room frame, which was scored separately, against a mean of 1.13 objects that had not been in the room. The clearest intrusion &mdash; a reported item that had not been present &mdash; was books: 9 of the 30 written-recall participants reported them.</p>
+<p>Written recall contained a mean of 13.5 present objects per participant, not counting the room frame (a separate category for descriptions of the room itself rather than individual objects), which was scored separately, against a mean of 1.13 objects that had not been in the room. The clearest intrusion &mdash; a reported item that had not been present &mdash; was books: 9 of the 30 written-recall participants reported them.</p>
 <p>In recognition, expected objects that had not been present drew higher certainty that they had been seen. Highly noticeable absent objects were relatively well rejected, perhaps because they stood out enough to prompt a check.</p>
 <h4>What the study supports</h4>
 <p>Brewer and Treyens interpreted the pattern as schema-based inference: knowledge of what an office usually contains contributed to what participants reported, and expected but missing content was sometimes inferred during recall.</p>
@@ -1537,7 +1538,7 @@
 <p>Bartlett compared each reproduction with the original and with the previous version, and presented selected protocols to illustrate the changes. He used no statistics and no fixed coding scheme, and he knew what pattern he was looking for.</p>
 <h4>Findings</h4>
 <p>The story became shorter, and unfamiliar detail was dropped. Bartlett reports that the title was omitted by seven of the twenty participants and altered by ten, and that proper names usually disappeared.</p>
-<p>Unfamiliar content was often replaced by something more familiar. Bartlett reports that all twenty participants introduced &ldquo;boats&rdquo; for &ldquo;canoes&rdquo; at some point, although some kept &ldquo;canoes&rdquo; as well.</p>
+<p>Bartlett interpreted unfamiliar content as often being replaced by something more familiar. He reports that all twenty participants introduced &ldquo;boats&rdquo; for &ldquo;canoes&rdquo; at some point, although some kept &ldquo;canoes&rdquo; as well. Whether any participant actually found canoes less familiar than boats was not measured, so the familiarity explanation is an interpretation of the pattern rather than a finding.</p>
 <p>Puzzling details were omitted or explained. The &ldquo;something black&rdquo; that came from the young man&rsquo;s mouth was often understood as his breath leaving his body.</p>
 <p>The general shape of the story tended to survive, and Bartlett described the changes as moving towards a coherent account that fitted the participants&rsquo; own knowledge. He also noted that the first reproduction often set the form for later ones. These are tendencies in his protocols, not guarantees: not every participant made every change, and other detail was kept as it was.</p>
 <p>Later summaries describe the patterns as <strong>levelling</strong> (omission and simplification) and <strong>sharpening</strong> (emphasis on a detail), and Bartlett himself wrote about <strong>conventionalisation</strong> and <strong>rationalisation</strong>. Levelling and sharpening are labels from later work in this tradition, often linked to Allport and Postman&rsquo;s studies of rumour, and they are descriptive categories for changes in what was produced, not mechanisms Bartlett measured. Using &ldquo;assimilation&rdquo; for a change that fits existing knowledge is also a descriptive label; it is not Piaget&rsquo;s assimilation, which describes how new experience is taken into an existing schema during development.</p>
@@ -1551,7 +1552,7 @@
 <p><strong>Limitation &mdash; task interpretation.</strong> Participants may have thought a sensible, coherent retelling was wanted, so some changes could reflect what the task seemed to ask for rather than automatic reconstruction.</p>
 <p><strong>Limitation &mdash; inference.</strong> A change in output is not a direct measurement of a schema, and the study cannot locate a change at encoding, retention or retrieval.</p>
 <div class="s15-q">
-<div class="reveal"><div class="reveal-question" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">Bartlett reports that all twenty participants wrote &ldquo;boats&rdquo; for &ldquo;canoes&rdquo; at some point. What does this suggest, and why is it not proof that a schema caused the change?</div><div class="reveal-answer"><div><p>The change is consistent with reconstructive memory: canoes were unfamiliar to these participants, and boats were part of their everyday knowledge, so the word moved towards something they already had. That is the pattern schema-influenced reconstruction predicts.</p><p>It is not proof. A difference between the original and a later retelling does not show the process that produced it. Forgetting followed by a plausible guess, a misreading when the story was first met, or a decision about what a coherent retelling should sound like could all produce the same substitution. A pattern across participants also says nothing about any one person&rsquo;s schema, and some participants kept &ldquo;canoes&rdquo; as well as using &ldquo;boats&rdquo;.</p></div></div></div>
+<div class="reveal"><div class="reveal-question" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">Bartlett reports that all twenty participants wrote &ldquo;boats&rdquo; for &ldquo;canoes&rdquo; at some point. What does this suggest, and why is it not proof that a schema caused the change?</div><div class="reveal-answer"><div><p>The change is consistent with reconstructive memory: if canoes were less familiar to these participants than boats, and boats were part of their everyday knowledge, the word moved towards something they already had. That is the pattern schema-influenced reconstruction predicts, but Bartlett did not measure how familiar the words were to these participants, so the familiarity explanation is a hypothesis rather than an established finding.</p><p>It is not proof. A difference between the original and a later retelling does not show the process that produced it. Forgetting followed by a plausible guess, a misreading when the story was first met, or a decision about what a coherent retelling should sound like could all produce the same substitution. A pattern across participants also says nothing about any one person&rsquo;s schema, and some participants kept &ldquo;canoes&rdquo; as well as using &ldquo;boats&rdquo;.</p></div></div></div>
 </div>
 </div>
 <h3>Gauld &amp; Stephenson (1967): a test of the instructions explanation</h3>
@@ -1569,7 +1570,7 @@
 <h3>Bergman &amp; Roediger (1999): a later replication</h3>
 <div class="s15-study">
 <h4>What they did</h4>
-<p>Bergman and Roediger repeated the repeated-reproduction method with 30 undergraduates, who studied &ldquo;The War of the Ghosts&rdquo; and wrote it out 15 minutes later. Ten were given strict instructions at that first test and ten lenient ones; the other ten had no first test. All 30 wrote the story again one week later, and 13 returned at six months.</p>
+<p>Bergman and Roediger repeated the repeated-reproduction method with 30 undergraduates, who studied &ldquo;The War of the Ghosts&rdquo;. At the first test, 15 minutes later, 20 of the 30 wrote the story out: ten were given strict instructions at that first test and ten lenient ones. The other ten had no first test. All 30 wrote the story again one week later, and 13 returned at six months.</p>
 <h4>Findings</h4>
 <p>At the first test, strict instructions lowered the proportion of recalled propositions that were errors (57% against 69%), though not reliably the absolute number of distorted propositions. One week later the two instruction groups were similar, at about 75% of recalled propositions being errors, so the effect did not last.</p>
 <p>Delay showed up more clearly. Among the 8 participants who completed all three tests, the proportion of recalled propositions containing a major distortion rose from 29% at 15 minutes to 39% at one week and 58% at six months. That denominator is what each version recalled, not the original story. As accurate material dropped out, the absolute number of major distortions stayed fairly stable while they became a larger share of what was left, and the paper reports new distortions and intrusions too.</p>
@@ -2218,10 +2219,10 @@
 <div class="slide activity-slide" data-slide="23" id="slide-23"><h2>Experience the Anchoring Effect</h2>
 <p class="slide-intro"><strong>Test anchoring between groups.</strong> A single estimate cannot show an anchoring effect, so here you analyse invented data and consider how a between-group test in class would be designed.</p>
 <div style="background:#F3F5F7;border:1px solid #E2E8F0;border-radius:8px;padding:.9rem 1rem;margin:.85rem 0;">
-<p style="font-size:.88rem;line-height:1.6;color:var(--text-secondary);margin:0;"><strong>Invented data-analysis practice (not a classroom task):</strong> The values below are invented for practice, not measured in a real class, and the tree question has already appeared on the previous page. Group A (lower anchor, 8 metres) has a hypothetical median estimate of 62 metres; Group B (higher anchor, 366 metres) has a hypothetical median estimate of 148 metres; there are 12 students in each group. Use these values only to analyse how group medians are compared. Numerical estimates are not marked right or wrong.</p>
+<p style="font-size:.88rem;line-height:1.6;color:var(--text-secondary);margin:0;"><strong>Invented data-analysis practice (not a classroom task):</strong> The values below are invented for practice, not measured in a real class, and the tree question has already appeared earlier in the unit. Group A (lower anchor, 8 metres) has a hypothetical median estimate of 62 metres; Group B (higher anchor, 366 metres) has a hypothetical median estimate of 148 metres; there are 12 students in each group. Use these values only to analyse how group medians are compared. Numerical estimates are not marked right or wrong.</p>
 </div>
 <div style="background:#E5F0FF;border:1px solid #D6E4F7;border-radius:8px;padding:.9rem 1rem;margin:.85rem 0;">
-<p style="font-size:.88rem;line-height:1.6;color:var(--text-secondary);margin:0;"><strong>Designing a real class test:</strong> the teacher chooses a different unfamiliar quantity that the class has not already estimated. Prepare two private question slips whose wording is identical apart from a lower or a higher anchor chosen independently for each slip. Give each student only their own slip, with no reference answer given beforehand. Students record one estimate independently before any discussion; collect the slips, then compare group medians in a debrief. Where practical, assign students to groups by chance to reduce pre-existing differences, and keep the instructions and time the same for both groups. Assigning by chance helps, but this is still a classroom comparison, not a formal random assignment, and a difference between medians should not be described as statistically significant.</p>
+<p style="font-size:.88rem;line-height:1.6;color:var(--text-secondary);margin:0;"><strong>Designing a real class test:</strong> the teacher chooses a different unfamiliar quantity that the class has not already estimated. Prepare two private question slips whose wording is identical apart from a lower or a higher anchor chosen independently for each slip. Give each student only their own slip, with no reference answer given beforehand. Students record one estimate independently before any discussion; collect the slips, then compare group medians in a debrief. Where practical, assign students to groups by chance to reduce pre-existing differences, and keep the instructions and time the same for both groups. Assigning by chance helps make the groups more comparable, but a difference between group medians should only be described as statistically significant if a suitable statistical analysis of the data supports that claim.</p>
 </div>
 <div class="act-container" id="lc-p11-anchor"></div>
 <div class="reveal" style="margin-top:.9rem;"><div class="reveal-question">What would these hypothetical medians support?</div><div class="reveal-answer"><div>
@@ -2465,7 +2466,7 @@
 <h4 style="font-size:.95rem;font-weight:700;margin:1rem 0 .35rem;">Task</h4>
 <ul>
 <li>Twelve undergraduates each solved 32 verbal reasoning problems in each of four counterbalanced conditions.</li>
-<li>Each problem showed two letters, such as A B or B A, and asked for a true/false judgement about whether the first letter came before the second in the alphabet.</li>
+<li>Each problem showed two letters, such as A B or B A, and asked for a true/false judgement about a sentence describing the order in which those two letters had just been displayed &mdash; for example, whether A had appeared before B &mdash; not their order in the alphabet.</li>
 <li>In the four conditions, participants were: not speaking; repeating one word aloud; counting 1&ndash;6 aloud; or repeating aloud a new random six-digit sequence cyclically while solving.</li>
 <li>The speaking tasks were carried out at the same time as the letter task, not before it and not recalled afterwards.</li>
 <li>Timing and error rate were recorded.</li>
@@ -3164,11 +3165,11 @@
 </div>
 <div class="btx-research">
 <h4>Experiment II &mdash; a control for moving between environments</h4>
-<p>A separate experiment compared a standard land&ndash;land condition with a land&ndash;land condition in which divers entered the water during the delay. Mean recall was 8.44 in the standard condition and 8.69 in the disrupted condition; the difference was not statistically significant. Physically moving between environments therefore did not explain Experiment I&rsquo;s result.</p>
+<p>In a separate experiment, the same divers completed both conditions (a within-subjects design): a standard land&ndash;land condition, and a land&ndash;land condition in which they entered the water during the delay. Mean recall was 8.44 in the standard condition and 8.69 in the disrupted condition; the difference was not statistically significant. This makes the disruption of physically moving between environments a less plausible explanation for Experiment I&rsquo;s result, although a non-significant difference does not conclusively exclude it.</p>
 </div>
 <div class="reveal">
 <div class="reveal-question">What was Experiment II designed to check, and what did it find?</div>
-<div class="reveal-answer"><div><p>It checked whether the disruption of moving between land and water during the delay could account for Experiment I. Both groups learned and recalled on land; in one, divers entered the water during the delay. Mean recall was 8.44 and 8.69, a non-significant difference, so the disruption did not appear to explain the main result.</p></div></div>
+<div class="reveal-answer"><div><p>It checked whether the disruption of moving between land and water during the delay could account for Experiment I. The same divers completed both conditions, and in both they learned and recalled on land; in one condition they entered the water during the delay. Mean recall was 8.44 and 8.69, a non-significant difference, so the disruption appears unlikely to explain the main result &mdash; but a non-significant difference is not proof that it had no effect.</p></div></div>
 </div>
 
 <div class="btx-research">
@@ -5133,8 +5134,8 @@ buttons[i].addEventListener('click',function(){respond(this.getAttribute('data-k
 }
 document.addEventListener('keydown',function(e){
 if(!demo.offsetParent){return;}
-if(e.key==='ArrowLeft'){e.preventDefault();respond('left');}
-if(e.key==='ArrowRight'){e.preventDefault();respond('right');}
+if(e.key==='ArrowLeft'){e.preventDefault();e.stopImmediatePropagation();respond('left');}
+if(e.key==='ArrowRight'){e.preventDefault();e.stopImmediatePropagation();respond('right');}
 });
 next();
 })();
@@ -6273,19 +6274,18 @@ next();
 
 <h4 class="da-sub">Question 1 &mdash; Identifying an Issue [3 marks]</h4>
 <p>Explain one issue that limits the interpretation of the data presented in the graph.</p>
-<p class="da-disclaimer">Teacher-created practice in the Paper 3 format, not an official IB question or mark scheme. Student-friendly summary of the guide&rsquo;s markband: the issue is identified (1 mark), clearly described using details from the source (2 marks), and explained in terms of why it limits interpretation (3 marks).</p>
+<p class="da-disclaimer">Teacher-created practice in the Paper 3 format, not an official IB question or mark scheme. Classroom practice feedback for this exercise (not an official mark scheme): the issue is identified (1 mark), clearly described using details from the source (2 marks), and explained in terms of why it limits interpretation (3 marks).</p>
 <div class="reveal"><div class="reveal-question">Model answer: Question 1</div><div class="reveal-answer"><div><p>One issue is that the graph provides only the mean recall scores and no measure of variability. Although recall was higher for words at the beginning and end of the list, we cannot determine whether most participants demonstrated this pattern or whether individual recall scores varied considerably. This limits our understanding of how consistently the serial position pattern occurred across participants.</p></div></div></div>
 
 <h4 class="da-sub">Question 2 &mdash; Analysing Findings [6 marks]</h4>
 <p>Analyse the findings presented in the graph and state a conclusion about the relationship between word position and recall.</p>
-<p class="da-disclaimer">Teacher-created practice in the Paper 3 format, not an official IB question or mark scheme. Student-friendly summary of the guide&rsquo;s markband: 1&ndash;2 for limited or inaccurate analysis, 3&ndash;4 for accurate analysis lacking detail or development, and 5&ndash;6 for detailed analysis with a conclusion explicitly linked to the findings.</p>
+<p class="da-disclaimer">Teacher-created practice in the Paper 3 format, not an official IB question or mark scheme. Classroom practice feedback for this exercise (not an official mark scheme): 1&ndash;2 for limited or inaccurate analysis, 3&ndash;4 for accurate analysis lacking detail or development, and 5&ndash;6 for detailed analysis with a conclusion explicitly linked to the findings.</p>
 <div class="reveal"><div class="reveal-question">Model answer: Question 2</div><div class="reveal-answer"><div><p>In these illustrative group means, recall was highest for words at the end of the list (mean 3.6) and the beginning (mean 3.0), and lowest for words in the middle (mean 1.4). Recall at the end exceeded recall in the middle by 2.2 words, while recall at the beginning exceeded recall in the middle by 1.6 words.</p><p>This pattern is consistent with the primacy and recency effects. However, the graph reports only group means and no measure of variability or sample size, so it does not show that every participant followed this pattern. The values are illustrative and the design is not described here; the pattern alone does not establish the underlying mechanisms or prove that word position caused the differences.</p><p>The findings therefore support the expected serial position pattern at the group level in this example, with better recall for words at the beginning and end of the list than for words in the middle.</p></div></div></div>
 
 <h3 class="da-sec">Evidence Check</h3>
-<p>Each item gives a short scenario using unfamiliar numerical data and a claim about it. Decide whether each claim is justified by the evidence or goes beyond it, then check your placements and read the explanation for each item. Use Try Again to reset the activity.</p>
 <div style="background:var(--bg-secondary);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;margin-top:.8rem;">
 <h4 style="font-size:.95rem;font-weight:700;margin:0 0 .35rem;color:var(--text);">Evidence Check &mdash; Data Analysis</h4>
-<p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Sort each claim into the category that best fits the evidence. Explanations appear after you check.</p>
+<p style="font-size:.85rem;color:var(--text-secondary);margin:0 0 .75rem;">Each item gives a short scenario using unfamiliar numerical data and a claim about it. Sort each claim into whether it is justified by the evidence or goes beyond it, then check your placements and read the explanation for each item. Use Try Again to reset the activity.</p>
 <div class="act-container" id="lc-inline-data-check"></div>
 </div>
 
@@ -6414,7 +6414,7 @@ document.querySelectorAll('#slide-54 [data-corr]').forEach(function(b){b.addEven
 <div class="reveal">
 <div class="reveal-question">A teacher rewards a quiet student for contributing in class, and the student begins to speak more often. Explain how you would decide whether this is meaningful, lasting change rather than a temporary response to the reward.</div>
 <div class="reveal-answer"><div>
-<p>The teacher would need to observe whether the behaviour continues after the reward is reduced or removed, whether it occurs in other lessons and whether the student&rsquo;s participation reflects genuine engagement. An increase while rewards are present shows that the consequence can influence behaviour. To claim lasting or wider change, the teacher would need evidence of maintenance over time and generalisation to other settings; if the claim is only about a short-term change in this lesson, the observations may support that narrower conclusion. Other factors, such as increased confidence or a more supportive class, could also contribute.</p>
+<p>The teacher would need to observe whether the behaviour continues after the reward is reduced or removed, whether it occurs in other lessons and whether the student&rsquo;s participation reflects genuine engagement. An increase while rewards are present shows that the consequence can influence behaviour. For a claim that the change is lasting, the teacher would need evidence of maintenance over time; for a claim that it is wider, evidence of generalisation to other settings. These are separate claims and need not both be established: a behaviour might be maintained in this lesson without generalising elsewhere, or appear in other settings without lasting. If the claim is only about a short-term change in this lesson, the observations may support that narrower conclusion. Other factors, such as increased confidence or a more supportive class, could also contribute.</p>
 </div></div>
 </div>
 
@@ -6464,7 +6464,7 @@ document.querySelectorAll('#slide-54 [data-corr]').forEach(function(b){b.addEven
 <ul>
 <li><strong>Bias</strong> covers both cognitive biases in thinking and methodological threats to research conclusions.</li>
 <li><strong>Causality</strong> is supported by manipulation and control, not by association alone; random allocation and baseline measures can strengthen it where feasible.</li>
-<li><strong>Change</strong> can be immediate or lasting; claims about lasting or wider change require evidence of maintenance and generalisation.</li>
+<li><strong>Change</strong> can be immediate or lasting; claims about lasting change require evidence of maintenance over time, and claims about wider change require evidence of generalisation to other settings.</li>
 <li><strong>Measurement</strong> shapes what can be concluded, because timing and task format affect what a measure captures.</li>
 <li><strong>Perspective</strong> explains behaviour at different levels that can complement one another.</li>
 <li><strong>Responsibility</strong> asks whether applying psychological knowledge is ethical, respects autonomy and privacy, is fairly distributed and is honestly communicated.</li>
@@ -6499,6 +6499,32 @@ document.querySelectorAll('#slide-54 [data-corr]').forEach(function(b){b.addEven
 <script src="../js/activity.js"></script>
 <script>
 (function(){
+
+  // LC-specific keyboard guards: arrow keys adjust a focused control or move the caret
+  // instead of changing the slide.
+  document.addEventListener('keydown', function(e) {
+    var t = e.target;
+    if (!t) return;
+    var tag = (t.tagName || '').toLowerCase();
+    var editable = tag === 'input' || tag === 'textarea' || tag === 'select' || t.isContentEditable;
+    if (editable && (e.key === 'ArrowLeft' || e.key === 'ArrowRight' || e.key === 'ArrowUp' || e.key === 'ArrowDown')) {
+      e.stopPropagation();
+    }
+  }, true);
+
+  // LC-specific: an in-page hash change (for example a deep link from the unit index)
+  // should move to that slide, not leave the current slide showing.
+  window.addEventListener('hashchange', function() {
+    var h = window.location.hash;
+    if (!h || h.length < 2) return;
+    var target = null;
+    try { target = document.getElementById(decodeURIComponent(h.slice(1))); } catch (err) { target = null; }
+    if (!target) return;
+    var slide = target.classList.contains('slide') ? target : (target.closest ? target.closest('.slide') : null);
+    if (!slide || !slide.id) return;
+    var dot = document.querySelector('.rail-dot[data-slide="' + slide.id.replace('slide-', '') + '"]');
+    if (dot) dot.click();
+  });
 
   var DIGIT_SPAN_START = 3;
   var DIGIT_SPAN_MAX = 9;
@@ -7556,10 +7582,9 @@ initActivity('lc-inline-tech-check', {
 initActivity('lc-inline-data-check', {
     type: 'classification',
     title: 'Evidence Check &mdash; Data Analysis',
-    subtitle: 'Sort each claim into whether it is justified by the evidence or goes beyond it. The explanations appear after you check your placements.',
     hints: [
       'Keep the claim to what the data and design can support. A mean difference without spread or sample size is descriptive only; a correlation gives direction and strength, not causation; a p-value depends on sample size.',
-      'A small IQR means less variability in the middle 50%. A near-zero Pearson r rules out a linear pattern, not every kind of pattern.',
+      'A small IQR means less variability in the middle 50%. A near-zero Pearson r indicates little or no observed linear association in this sample; it does not prove there is no relationship in the population or no non-linear pattern.',
       'Check whether a display or summary changes how large a difference appears to be.'
     ],
     bins: [
