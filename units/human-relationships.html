@@ -248,6 +248,12 @@
     #slide-10 .slt10-step h4 { font-size: .92rem; font-weight: 700; margin: 0 0 .35rem; color: var(--primary); }
     #slide-10 .slt10-step p { font-size: .88rem; line-height: 1.6; color: var(--text-secondary); margin: 0; }
     @media (max-width: 768px) { #slide-10 .slt10-steps { grid-template-columns: 1fr; } }
+    /* ===== SLIDE 12 BOBO DOLL STUDY: scoped to #slide-12 ===== */
+    #slide-12 .slt12-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-12 .slt12-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    /* ===== SLIDE 14 SLT EVALUATION: scoped to #slide-14 ===== */
+    #slide-14 .slt14-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-14 .slt14-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
 
 </style>
 </head>
@@ -288,7 +294,7 @@
         <div class="rail-dot" data-slide="9"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">Paper 1 Application — Social Identity Theory</span></div>
         <div class="rail-dot" data-slide="10"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">11. Social Learning Theory &amp; Group Behaviour: Key Concepts</span></div>
         <div class="rail-dot activity-dot" data-slide="11"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">12. Activity: Check Your Understanding</span></div>
-        <div class="rail-dot" data-slide="12"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">13. Social Learning Theory &amp; Group Behaviour: Bandura et al. (1963) - Bobo Doll Study</span></div>
+        <div class="rail-dot" data-slide="12"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">13. Social Learning Theory &amp; Group Behaviour: Bandura et al. (1961) - Bobo Doll Study</span></div>
         <div class="rail-dot activity-dot" data-slide="13"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">14. Activity: Check Your Understanding</span></div>
         <div class="rail-dot" data-slide="14"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">15. Social Learning Theory &amp; Group Behaviour: Evaluation</span></div>
         <div class="rail-dot activity-dot" data-slide="15"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">16. Activity: Check Your Understanding</span></div>
@@ -869,73 +875,69 @@
 </div>
 
 <div class="slide" data-slide="12" id="slide-12"><h2>Social Learning Theory & Group Behaviour: Bandura, Ross & Ross (1961) — Bobo Doll Study</h2>
-<p class="slide-intro">Bandura and colleagues used the Bobo doll studies to investigate whether children could learn aggressive behaviour by observing a model, even without being directly rewarded for copying the behaviour.</p>
-<div class="collapsible"><button class="collapsible-trigger">Aim</button><div class="collapsible-body">
-<p>To investigate whether children would imitate aggressive behaviour after observing an adult model behave aggressively.</p>
-<p><strong>Example:</strong> Imagine a child watching an older student repeatedly hit a toy while shouting aggressive phrases. SLT predicts that the child may learn some of these behaviours simply by watching, even if nobody directly teaches or rewards the child.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Procedure</button><div class="collapsible-body">
-<p>Young children were exposed to different adult models. Some children observed an adult behaving aggressively toward a Bobo doll, including hitting and striking it and using aggressive verbal expressions. Other children were exposed to a non-aggressive model or comparison conditions.</p>
-<p>The children were later given an opportunity to play with toys, including the Bobo doll, while researchers observed their behaviour.</p>
-<p>Researchers were particularly interested in whether children would reproduce aggressive behaviours they had previously observed.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Findings</button><div class="collapsible-body">
-<p>Children who had observed an aggressive adult model showed more imitative aggressive behaviour than children who had not observed the aggressive model.</p>
-<p>Importantly, some children reproduced specific actions and expressions they had seen the adult model perform. This provided evidence that behaviour could be acquired through observation.</p>
-<p><strong>Example:</strong> If a child watches an adult hit the Bobo doll in a particular way and later performs the same unusual action, it is much easier to argue that the behaviour was learned through observation than if the child simply pushed the doll over.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Connection to Social Learning Theory</button><div class="collapsible-body">
-<p>The study supports a central idea of Social Learning Theory: people can learn behaviour by observing models rather than only through direct reinforcement.</p>
-<p>The children first observed the adult model, remembered aspects of the behaviour, and were later able to reproduce what they had seen.</p>
-<p>This challenged explanations based only on direct reinforcement because the children did not need to be personally rewarded for the aggressive behaviour before learning it.</p>
+<p class="slide-intro">Bandura, Ross and Ross (1961) investigated whether children would imitate aggressive behaviour after observing an adult model, even without being directly rewarded for copying it.</p>
+<div class="slt12-body">
+<h3 class="slt12-sec">Aim</h3>
+<p>To investigate whether children would imitate aggressive behaviour shown by an adult model, and whether the sex of the child and the sex of the model influenced imitation.</p>
+<p><strong>Example:</strong> Imagine a child watching an adult punch an inflatable doll and shout at it. The study asked whether the child would later copy those same actions.</p>
+<h3 class="slt12-sec">Method</h3>
+<p><strong>Participants:</strong> 72 children (36 boys and 36 girls) aged 37&ndash;69 months from a Stanford University nursery school. The children were matched on their existing levels of aggression before being allocated to conditions.</p>
+<p><strong>Design:</strong> There were three main conditions of 24 children each: an aggressive model, a non-aggressive model, and a no-model control. In the aggressive and non-aggressive conditions, the model was sometimes male and sometimes female, allowing the researchers to compare same-sex and opposite-sex modelling.</p>
+<p><strong>Procedure:</strong> Each child went individually to a playroom with an adult model. In the aggressive condition, the model attacked a large inflatable Bobo doll &mdash; for example by punching it, hitting it with a mallet and kicking it &mdash; and shouted aggressive phrases. In the non-aggressive condition, the model played quietly with other toys. Children in the control condition saw no model.</p>
+<p>The child was then taken to a room containing attractive toys but told that they were reserved for other children, which was intended to make the child slightly frustrated. Finally, the child was observed for 20 minutes in a room with aggressive and non-aggressive toys, including a Bobo doll, through a one-way mirror. Observers recorded imitative physical and verbal aggression as well as non-imitative aggression.</p>
+<h3 class="slt12-sec">Findings</h3>
+<p>Children who had observed the aggressive model showed more aggression than children in the non-aggressive and control groups. They imitated specific physical actions and verbal expressions that the model had performed.</p>
+<p>Boys were generally more physically aggressive than girls, and same-sex models had a stronger influence, especially for boys. Children who had seen the non-aggressive model showed relatively little aggression.</p>
+<p><strong>Example:</strong> If a child watched the model sit on the doll and punch it in a particular way, and later did the same, it is much easier to argue that the behaviour was learned through observation than if the child simply pushed the doll over.</p>
+<h3 class="slt12-sec">Connection to Social Learning Theory</h3>
+<p>The study supports a central idea of Social Learning Theory: people can learn behaviour by observing models rather than only through direct reinforcement. The children attended to the model, remembered aspects of the behaviour and were later able to reproduce what they had seen.</p>
+<p>The children were not rewarded or punished for their own aggression, and the model&rsquo;s consequences were not manipulated. This experiment therefore provides evidence for observational learning, but it does not directly test vicarious reinforcement. That question was examined in later research such as Bandura (1965).</p>
 <p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Observe model → Remember behaviour → Opportunity to reproduce behaviour → Imitation</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Application to Behaviour</button><div class="collapsible-body">
-<p>The same basic process can occur outside the laboratory.</p>
-<p><strong>Example:</strong> A younger student repeatedly watches an older sibling respond to disagreements by shouting. Later, the younger student begins shouting during disagreements with friends.</p>
-<p>SLT suggests that the younger student may have learned a behavioural response through observation. However, observing aggression does not mean that a person will automatically become aggressive. Whether behaviour is actually performed can also depend on factors such as consequences, motivation, identification with the model, social norms, and the situation.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">What Can We Conclude?</button><div class="collapsible-body">
-<p>Bandura's research provides evidence that observing a model can contribute to the acquisition of behaviour. It does not prove that observing aggressive behaviour will always cause someone to behave aggressively.</p>
-<p>The laboratory setting also raises an important question: children may have interpreted hitting an inflatable Bobo doll as play behaviour, so hitting a doll is not necessarily the same as aggression toward another person in everyday life.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">A child watches an older sibling shout and slam a door whenever they lose a video game. Several days later, the child begins doing the same thing when they lose. How could Bandura's research and Social Learning Theory explain this behaviour?</div><div class="reveal-answer"><div>The child may have learned the behaviour through observation. They observed and remembered the older sibling's response and were later able to reproduce it in a similar situation. This is consistent with Bandura's finding that people can acquire behaviours by observing models without first receiving direct reinforcement. However, the observation does not prove that modelling was the only cause of the child's behaviour.</div></div></div></div><div class="slide activity-slide" data-slide="13" id="slide-13"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">Bobo Doll showed children reproducing aggression without direct reinforcement. What can this evidence actually conclude?</p>
+<h3 class="slt12-sec">Limitations</h3>
+<p>The laboratory setting was artificial and the exposure was brief. Children were observed for 20 minutes straight afterwards, so the study does not show whether the aggression persisted, generalised or occurred outside the laboratory.</p>
+<p>The Bobo doll is designed to be hit, and children may have treated hitting it as play rather than as real aggression towards a person. The situation may also have signalled that imitation was expected (<strong>demand characteristics</strong>).</p>
+<p>The sample was young children from one American nursery school, which limits how far the findings can be generalised. The study also raised ethical concerns because it deliberately exposed young children to aggressive models.</p>
+<h3 class="slt12-sec">What Can We Conclude?</h3>
+<p>Bandura, Ross and Ross (1961) provide evidence that observing a model can contribute to the acquisition of behaviour. The study does not prove that observing aggressive behaviour will always cause someone to behave aggressively in everyday life. Observing aggression does not mean that a person will automatically become aggressive: whether a learned behaviour is performed can also depend on consequences, motivation, identification with the model, social norms and the situation.</p>
+<p>The same processes can also support positive behaviour. For example, a younger child who sees an older sibling praised for helping at home may begin to help too, even without direct reinforcement.</p>
+<h3 class="slt12-sec">A Separate Experiment: Bandura, Ross and Ross (1963)</h3>
+<p>A separate follow-up experiment, Bandura, Ross and Ross (1963), investigated whether children would imitate aggressive models presented on film and in cartoons. It found that they did, showing that observational learning does not require a model who is physically present in the room. This is a different experiment from the live-model study by Bandura, Ross and Ross (1961), and it does not show that media exposure inevitably produces aggression.</p>
+<div class="reveal"><div class="reveal-question">A child watches an older sibling shout and slam a door whenever they lose a video game. Several days later, the child begins doing the same. Explain this using Social Learning Theory.</div><div class="reveal-answer"><div>The child may have learned the behaviour through observation. They attended to and remembered the older sibling&rsquo;s response and were later able to reproduce it in a similar situation. This is consistent with the finding of Bandura, Ross and Ross (1961) that children can acquire behaviours by observing models without first receiving direct reinforcement. However, the observation does not prove that modelling was the only cause of the child&rsquo;s behaviour.</div></div></div>
+</div>
+</div><div class="slide activity-slide" data-slide="13" id="slide-13"><h2>Activity: Check Your Understanding</h2>
+<p class="slide-intro">Bandura, Ross and Ross (1961) showed children reproducing aggression without direct reinforcement. What can this evidence actually conclude?</p>
 <div class="act-container" id="hr-batch2-022"></div>
 </div>
 
 <div class="slide" data-slide="14" id="slide-14"><h2>Social Learning Theory & Group Behaviour: Evaluation</h2>
 <p class="slide-intro">Social Learning Theory is useful because it explains how people can learn behaviour by observing other people, without needing to experience reinforcement themselves. However, SLT does not explain every influence on human behaviour.</p>
-<div class="collapsible"><button class="collapsible-trigger">Strength 1 — Explains Learning Without Direct Reinforcement</button><div class="collapsible-body">
+<div class="slt14-body">
+<h3 class="slt14-sec">Strength 1 — Explains Learning Without Direct Reinforcement</h3>
 <p>A major strength of SLT is that it explains how people can learn simply by observing models and the consequences of their behaviour.</p>
 <p><strong>Example:</strong> A student sees another student being praised for helping clean the classroom. The observer later begins helping too, even though they were never personally rewarded for doing so.</p>
 <p>This is difficult to explain using direct reinforcement alone. SLT explains it through observational learning and vicarious reinforcement.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Strength 2 — Supported by Experimental Research</button><div class="collapsible-body">
-<p>Bandura, Ross & Ross (1961) provides experimental support for observational learning. Children who observed an aggressive adult model were more likely to reproduce aggressive behaviours than children who did not observe the aggressive model.</p>
-<p>Because researchers controlled important aspects of the situation, the study provides evidence supporting a relationship between observing a model and later imitation.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Limitation 1 — Laboratory Behaviour May Not Reflect Real Life</button><div class="collapsible-body">
+<h3 class="slt14-sec">Strength 2 — Supported by Experimental Research</h3>
+<p>Bandura, Ross &amp; Ross (1961) provide experimental support for observational learning. Children who observed an aggressive adult model were more likely to reproduce aggressive behaviours than children who did not observe the aggressive model.</p>
+<p>Because researchers controlled important aspects of the situation, the study provides evidence supporting a relationship between observing a model and later imitation. A separate experiment, Bandura, Ross &amp; Ross (1963), found that children also imitated aggressive models shown on film and in cartoons.</p>
+<h3 class="slt14-sec">Limitation 1 — Laboratory Behaviour May Not Reflect Real Life</h3>
 <p>Much of the classic evidence for SLT comes from controlled laboratory research such as the Bobo doll study.</p>
 <p><strong>Example:</strong> Hitting an inflatable Bobo doll after watching an adult hit it is not necessarily the same as attacking another child at school. Children may have understood hitting the doll as part of a game.</p>
-<p>This raises questions about <strong>ecological validity</strong>: behaviour observed in an artificial laboratory may not completely represent behaviour in everyday situations.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Limitation 2 — Behaviour Has Multiple Influences</button><div class="collapsible-body">
+<p>This raises questions about <strong>ecological validity</strong>: behaviour observed in an artificial laboratory may not completely represent behaviour in everyday situations. Children may also have guessed what was expected of them (<strong>demand characteristics</strong>), and the study did not show whether the behaviour lasted.</p>
+<h3 class="slt14-sec">Limitation 2 — Behaviour Has Multiple Influences</h3>
 <p>SLT can sometimes place strong emphasis on models and the social environment. Human behaviour can also be influenced by biological factors, cognitive processes, personality, previous experiences, cultural norms, and the situation.</p>
 <p><strong>Example:</strong> Two children might observe exactly the same aggressive model but respond differently. One may imitate the behaviour while the other does not. Differences in identification, motivation, previous experiences, consequences, and other individual factors may influence their responses.</p>
 <p>Therefore, observing a behaviour does not automatically mean it will be performed.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Application to Behaviour</button><div class="collapsible-body">
+<h3 class="slt14-sec">Application to Behaviour</h3>
 <p>Imagine several popular students regularly exclude another student from their friendship group. A new member observes that this behaviour receives approval and laughter.</p>
 <p>SLT can explain why the new member may begin copying the exclusion through observational learning, identification and vicarious reinforcement.</p>
 <p>However, SLT does not predict that imitation must occur. The student may have different values, may fear punishment, or may belong to another group where exclusion is strongly discouraged.</p>
 <p>This shows why SLT is a useful but not deterministic explanation of group behaviour.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Overall Evaluation</button><div class="collapsible-body">
-<p>Social Learning Theory provides a strong explanation of how behaviour can be acquired through observation and how behaviours may spread through groups. Research such as Bandura, Ross & Ross (1961) provides experimental support for observational learning. However, behaviour is influenced by more than observation alone, and laboratory demonstrations of imitation may not fully represent complex behaviour in everyday life.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">A psychologist says that if children watch aggressive behaviour, they will become aggressive themselves. Why is this conclusion too strong?</div><div class="reveal-answer"><div>Social Learning Theory suggests that observing aggression can allow children to learn aggressive behaviour, but learning a behaviour does not mean that it will automatically be performed. Whether imitation occurs can depend on factors such as motivation, identification with the model, observed consequences, social norms, previous experiences, and the situation. The claim is therefore too <strong>deterministic</strong>.</div></div></div></div><div class="slide activity-slide" data-slide="15" id="slide-15"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">SLT Evaluation distinguished strengths from limitations. Identify each as a strength or limitation.</p>
+<h3 class="slt14-sec">Overall Evaluation</h3>
+<p>Social Learning Theory provides a strong explanation of how behaviour can be acquired through observation and how behaviours may spread through groups. Research such as Bandura, Ross &amp; Ross (1961) provides experimental support for observational learning. However, behaviour is influenced by more than observation alone, and laboratory demonstrations of imitation may not fully represent complex behaviour in everyday life.</p>
+<div class="reveal"><div class="reveal-question">A psychologist says that if children watch aggressive behaviour, they will become aggressive themselves. Why is this conclusion too strong?</div><div class="reveal-answer"><div>Social Learning Theory suggests that observing aggression can allow children to learn aggressive behaviour, but learning a behaviour does not mean that it will automatically be performed. Whether imitation occurs can depend on factors such as motivation, identification with the model, observed consequences, social norms, previous experiences, and the situation. The claim is therefore too <strong>deterministic</strong>.</div></div></div>
+</div>
+</div><div class="slide activity-slide" data-slide="15" id="slide-15"><h2>Activity: Check Your Understanding</h2>
+<p class="slide-intro">The SLT Evaluation distinguishes strengths from limitations. Identify each item as a strength or a limitation.</p>
 <div class="act-container" id="hr-batch2-024"></div>
 </div>
 
@@ -4246,25 +4248,29 @@
     title: 'Bobo Doll — What Can We Conclude?',
     subtitle: 'Think first, then reveal the reasoning.',
     questions: [
-      { label: 'Children who observed the aggressive adult later reproduced specific aggressive actions and expressions they had seen the model perform. What does this provide evidence for?', options: ['Behaviour can only be learned through direct reinforcement', 'Behaviour can be learned through observing a model', 'Aggressive behaviour is entirely innate', 'Children will always imitate any behaviour they observe'], correct: 1, feedback: { correct: 'Correct — reproducing specific behaviours they had previously observed provides evidence for observational learning. The children did not need to be directly reinforced before acquiring the behaviour.', incorrect: 'The important evidence is that children later reproduced specific behaviours they had observed. This supports observational learning without requiring direct reinforcement for acquisition.' } },
-      { label: 'What can we NOT conclude from the Bobo doll study alone?', options: ['Observing a model can contribute to learning behaviour', 'Children can reproduce behaviours they have previously observed', 'Observational learning can occur without direct reinforcement', 'Watching aggression will always cause children to become aggressive in everyday life'], correct: 3, feedback: { correct: 'Correct — that conclusion is too deterministic. The study provides evidence that aggressive behaviour can be learned through observation, but whether a learned behaviour is actually performed depends on other factors and situations.', incorrect: 'Bandura\'s study supports observational learning, but it does not show that observing aggression inevitably causes aggressive behaviour in everyday life.' } }
+      { label: 'In the study by Bandura, Ross and Ross (1961), children who observed the aggressive adult later reproduced specific aggressive actions and expressions they had seen the model perform. What does this provide evidence for?', options: ['Behaviour can only be learned through direct reinforcement', 'Behaviour can be learned through observing a model', 'Aggressive behaviour is entirely innate', 'Children will always imitate any behaviour they observe'], correct: 1, feedback: { correct: 'Correct — reproducing specific behaviours they had previously observed provides evidence for observational learning. The children did not need to be directly reinforced before acquiring the behaviour.', incorrect: 'The important evidence is that children later reproduced specific behaviours they had observed. This supports observational learning without requiring direct reinforcement for acquisition.' } },
+      { label: 'What can we NOT conclude from the Bobo doll study by Bandura, Ross and Ross (1961) alone?', options: ['Observing a model can contribute to learning behaviour', 'Children can reproduce behaviours they have previously observed', 'Observational learning can occur without direct reinforcement', 'Watching aggression will always cause children to become aggressive in everyday life'], correct: 3, feedback: { correct: 'Correct — that conclusion is too deterministic. The study provides evidence that aggressive behaviour can be learned through observation, but whether a learned behaviour is actually performed depends on other factors and situations.', incorrect: 'Bandura, Ross and Ross (1961) support observational learning, but the study does not show that observing aggression inevitably causes aggressive behaviour in everyday life.' } }
     ]
   });
   initActivity('hr-batch2-024', {
     type: 'classification',
     title: 'SLT — Strength or Limitation?',
-    subtitle: 'Sort each evaluation point.',
+    subtitle: 'Sort each evaluation point into a strength of SLT or its evidence, or a limitation.',
+    hints: [
+      'A strength supports SLT or the evidence for it. A limitation identifies something the study or theory does not fully explain.',
+      'Separate limitations of the evidence (the laboratory, the doll, demand characteristics) from limitations of the explanation (other influences on behaviour).'
+    ],
     bins: [
       { label: 'Strength' },
       { label: 'Limitation' }
     ],
     items: [
-      { id: 'i1', text: 'Demonstrated learning without direct reinforcement, challenging behaviourism.', bin: 0 },
-      { id: 'i2', text: 'Artificial lab with Bobo doll may not reflect how children learn aggression at home or school.', bin: 1 },
-      { id: 'i3', text: 'Controlled experimental research provides evidence that observing a model can influence later imitation.', bin: 0 },
-      { id: 'i4', text: 'Aggression toward an inflatable doll may be play rather than real aggression.', bin: 1 },
-      { id: 'i5', text: 'Children imitated novel acts they had not seen before — evidence for cognitive representation.', bin: 0 },
-      { id: 'i6', text: 'Demand characteristics: children may have guessed they were expected to hit the doll.', bin: 1 }
+      { id: 'i1', text: 'Demonstrated learning without direct reinforcement, challenging behaviourism.', bin: 0, explain: 'Strength: Bandura, Ross and Ross (1961) found that children reproduced acts they had observed without being directly reinforced for those acts. This challenges behaviourist accounts that rely only on direct reinforcement.' },
+      { id: 'i2', text: 'Artificial lab with Bobo doll may not reflect how children learn aggression at home or school.', bin: 1, explain: 'Limitation: this is a problem of ecological validity. The laboratory setting and a toy designed to be hit may not represent how children learn aggression at home or school.' },
+      { id: 'i3', text: 'Controlled experimental research provides evidence that observing a model can influence later imitation.', bin: 0, explain: 'Strength: the study used controlled conditions and systematic observation, providing evidence that observing a model can influence later imitation.' },
+      { id: 'i4', text: 'Aggression toward an inflatable doll may be play rather than real aggression.', bin: 1, explain: 'Limitation: a Bobo doll is designed to be hit, so hitting it may reflect play or imitation rather than real aggression toward people.' },
+      { id: 'i5', text: 'Children reproduced specific acts they had seen the model perform, consistent with forming a mental representation of what they observed.', bin: 0, explain: 'Strength: children reproduced specific acts they had seen the model perform, which is consistent with storing and using a mental representation of the observed behaviour.' },
+      { id: 'i6', text: 'Demand characteristics: children may have guessed they were expected to hit the doll.', bin: 1, explain: 'Limitation: demand characteristics. The adult model and the Bobo doll may have signalled to the children that hitting the doll was expected.' }
     ]
   });
   initActivity('hr-batch2-026', {
