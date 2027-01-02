@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/activity.css">
   <style>
+    /* Keep deep-linked slides below the fixed navigation bar. */
+    html { scroll-padding-top: calc(var(--nav-height, 56px) + 12px); }
     .slide { display: none; }
     .slide.active { display: block; }
     .activity-slide { display: none; }
