@@ -205,6 +205,36 @@
   #slide-1 .hr-fnd-quad, #slide-1 .hr-fnd-steps { grid-template-columns: 1fr; }
 }
 
+    /* ===== SLIDE 3 SIT CORE PROCESS: scoped to #slide-3 ===== */
+    #slide-3 .sit3-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-3 .sit3-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-3 .sit3-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; margin: .7rem 0 .9rem; }
+    #slide-3 .sit3-step { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .8rem .9rem; }
+    #slide-3 .sit3-step h4 { font-size: .92rem; font-weight: 700; margin: 0 0 .35rem; color: var(--primary); }
+    #slide-3 .sit3-step p { font-size: .88rem; line-height: 1.6; color: var(--text-secondary); margin: 0 0 .45rem; }
+    #slide-3 .sit3-step p:last-child { margin-bottom: 0; }
+    #slide-3 .sit3-flow { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; line-height: 1.6; font-weight: 600; color: var(--text); }
+    #slide-3 .sit3-example { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem 1rem; margin: .6rem 0 .8rem; }
+    #slide-3 .sit3-example p { margin: 0; font-size: .92rem; line-height: 1.65; }
+    @media (max-width: 768px) { #slide-3 .sit3-steps { grid-template-columns: 1fr; } }
+    /* ===== SLIDE 5 TAJFEL 1971: scoped to #slide-5 ===== */
+    #slide-5 .taj5-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-5 .taj5-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-5 .taj5-list { margin: .35rem 0 .75rem 1.2rem; padding: 0; }
+    #slide-5 .taj5-list li { font-size: .93rem; line-height: 1.65; color: var(--text); margin-bottom: .35rem; }
+    #slide-5 .taj5-tablewrap { overflow-x: auto; margin: .5rem 0 .25rem; }
+    #slide-5 .taj5-table { width: 100%; border-collapse: collapse; font-size: .9rem; line-height: 1.5; min-width: 480px; }
+    #slide-5 .taj5-table th, #slide-5 .taj5-table td { border: 1px solid var(--border); padding: .45rem .55rem; text-align: left; vertical-align: top; }
+    #slide-5 .taj5-table th { background: var(--primary-light); font-weight: 600; }
+    #slide-5 .taj5-table td:nth-child(2), #slide-5 .taj5-table td:nth-child(3) { white-space: nowrap; }
+    #slide-5 .taj5-caption { font-size: .82rem; line-height: 1.5; color: var(--text-secondary); margin: .1rem 0 .8rem; }
+    #slide-5 .taj5-flow { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; line-height: 1.6; font-weight: 600; color: var(--text); }
+    /* ===== SLIDE 7 SIT EVALUATION: scoped to #slide-7 ===== */
+    #slide-7 .sit7-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-7 .sit7-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-7 .sit7-flow { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; line-height: 1.6; font-weight: 600; color: var(--text); }
+    #slide-7 .sit7-body .collapsible { margin-top: 1.2rem; }
+
 </style>
 </head>
 <body>
@@ -240,7 +270,7 @@
         <div class="rail-dot" data-slide="5"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">5. Social Identity Theory: Tajfel et al. (1971) - Minimal Group Paradigm</span></div>
         <div class="rail-dot activity-dot" data-slide="6"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">6. Activity: Check Your Understanding</span></div>
         <div class="rail-dot" data-slide="7"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">9. Social Identity Theory: Evaluation</span></div>
-        <div class="rail-dot activity-dot" data-slide="8"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">10. In-Group or Out-Group?</span></div>
+        <div class="rail-dot activity-dot" data-slide="8"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">10. SIT - Strength, Limitation, or Overclaim</span></div>
         <div class="rail-dot" data-slide="9"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">Paper 1 Application — Social Identity Theory</span></div>
         <div class="rail-dot" data-slide="10"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">11. Social Learning Theory &amp; Group Behaviour: Key Concepts</span></div>
         <div class="rail-dot activity-dot" data-slide="11"><span class="rail-marker">&#128154;</span><span class="rail-dot-empty">&#9675;</span><span class="rail-label">12. Activity: Check Your Understanding</span></div>
@@ -340,7 +370,7 @@
 <h4>With Another Group</h4>
 <p>Maya strongly identifies with her school house.</p>
 <p>During a competition, she becomes much more supportive of students from her own house and increasingly critical of students from the rival house.</p>
-<p>Why might simply thinking in terms of ‘us’ and ’them’ influence behaviour?</p>
+<p>Why might simply thinking in terms of ‘us’ and ‘them’ influence behaviour?</p>
 </div>
 <div class="hr-fnd-card">
 <h4>With a Close Friend</h4>
@@ -356,9 +386,9 @@
 <p class="hr-fnd-lead">In every situation, other people are part of the psychological explanation.</p>
 <p class="hr-fnd-lead">But they influence behaviour in different ways.</p>
 <p class="hr-fnd-lead">This unit investigates those different processes.</p>
-<h3 class="hr-fnd-sec">Human Relationships Are Interdependent</h3>
-<p class="hr-fnd-lead">People are social and interdependent.</p>
-<p class="hr-fnd-lead">This means our behaviour can influence other people, while their behaviour can influence us.</p>
+<h3 class="hr-fnd-sec">People Depend on One Another</h3>
+<p class="hr-fnd-lead">People are social: our behaviour can influence other people, while their behaviour can influence us.</p>
+<p class="hr-fnd-lead">Psychologists describe this as being <strong>interdependent</strong>.</p>
 <p class="hr-fnd-lead">Human relationships include interactions within friendships, families, romantic partnerships, workplaces and other social settings.</p>
 <p class="hr-fnd-lead">Psychologists therefore investigate not only what individuals think and do, but also what happens <strong>between people</strong> and <strong>within groups</strong>.</p>
 <div class="hr-fnd-take">
@@ -366,7 +396,7 @@
 <p>The relationship or group can itself become part of the explanation for behaviour.</p>
 </div>
 <h3 class="hr-fnd-sec">Two Ways of Studying Human Relationships</h3>
-<p class="hr-fnd-lead">In this unit, we will investigate human relationships through two connected areas.</p>
+<p class="hr-fnd-lead">In this unit we will investigate Human Relationships through two connected parts.</p>
 <div class="hr-fnd-duo">
 <div class="hr-fnd-card">
 <h4>Part 1 — Group Behaviour</h4>
@@ -393,7 +423,7 @@
 <div class="hr-fnd-card">
 <h4>Identity</h4>
 <p>People can define themselves partly through the groups they belong to.</p>
-<p>When a group becomes psychologically important, distinctions between <strong>‘us’</strong> and <strong>’them’</strong> can influence judgement and behaviour.</p>
+<p>When a group becomes psychologically important, distinctions between <strong>‘us’</strong> and <strong>‘them’</strong> can influence judgement and behaviour.</p>
 </div>
 <div class="hr-fnd-card">
 <h4>Learning From Others</h4>
@@ -447,15 +477,16 @@
 </div>
 </div>
 <h3 class="hr-fnd-sec">What Kinds of Relationships Will We Examine?</h3>
-<p class="hr-fnd-lead">In this unit, we will use <strong>social relationships and interpersonal conflict</strong> to investigate how chemical messengers, cognition and communication can influence relationships — and how psychological knowledge can be applied in attempts to improve them.</p>
+<p class="hr-fnd-lead">We will look at two kinds of relationship situation: <strong>social relationships</strong> between people &mdash; which include close ties such as friendships as well as wider interpersonal ties such as family, classmates and colleagues &mdash; and disagreements between people, which psychologists call <strong>interpersonal conflict</strong>.</p>
+<p class="hr-fnd-lead">These situations allow us to investigate how chemical messengers, cognition and communication can influence relationships &mdash; and how psychological knowledge can be applied in attempts to improve them.</p>
 <div class="hr-fnd-duo">
 <div class="hr-fnd-card">
 <h4>Social Relationships</h4>
-<p>Friendships and other close relationships allow psychologists to investigate processes involved in trust, closeness, interpretation, communication and interaction.</p>
+<p>Social relationships include close relationships such as friendships, as well as wider interpersonal ties such as family, classmates, colleagues and community contacts. They allow psychologists to investigate processes involved in trust, closeness, interpretation, communication and interaction.</p>
 </div>
 <div class="hr-fnd-card">
-<h4>Interpersonal Conflict</h4>
-<p>Conflict allows psychologists to investigate how communication, interpretation, emotion and other psychological processes can contribute to disagreement or escalation between people.</p>
+<h4>Disagreements Between People</h4>
+<p>Disagreements between people &mdash; what psychologists call <strong>interpersonal conflict</strong> &mdash; allow psychologists to investigate how communication, interpretation, emotion and other psychological processes can contribute to conflict or escalation.</p>
 </div>
 </div>
 <p class="hr-fnd-lead">These are not completely separate topics.</p>
@@ -567,149 +598,196 @@
 <p>Every theory, study, activity and application in this unit helps us answer part of that question.</p>
 </div>
 </div><div class="slide activity-slide" data-slide="2" id="slide-2"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">Two branches were just introduced. Classify each real-life situation into the correct branch.</p>
+<p class="slide-intro">Human Relationships has two connected branches: group behaviour and interpersonal relationships. Decide which branch each situation mainly illustrates.</p>
 <div class="act-container" id="hr-batch1-002"></div>
 </div>
 
-<div class="slide" data-slide="3" id="slide-3"><h2>02. Social Identity Theory: Core Process.</h2>
-<p class="slide-intro">Social Identity Theory (SIT), developed by Tajfel and Turner (1979), proposes that part of our self-concept comes from the social groups to which we belong.</p>
-<div class="collapsible"><button class="collapsible-trigger">The Three-Stage Process</button><div class="collapsible-body">
-<p><strong>Social Categorisation</strong> — we mentally organise ourselves and other people into groups such as “us” and “them”, such as a student seeing themselves as part of the school football team and others as members of rival teams.</p>
-<p><strong>Social Identification</strong> — we adopt a group as part of our identity, so its values, successes and failures can become personally meaningful, such as a football fan feeling personally proud when their team wins.</p>
-<p><strong>Social Comparison</strong> — we compare our ingroup with relevant outgroups, often seeking a positive social identity, which can contribute to ingroup favouritism, such as students believing their own school is better than a rival school and favouring students from their own school.</p>
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Social Categorisation → Social Identification → Social Comparison → possible ingroup favouritism</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Application to Behaviour</button><div class="collapsible-body">
-<p>Two school houses are competing for a sports trophy. Students begin strongly identifying with their own house, cheering more loudly for house members and giving them more support. Some students also start describing the rival house as ‘annoying’ or ‘bad at sports,’ even though they barely know the students in it.</p>
-<p>SIT suggests that identifying with an ingroup and comparing it with an outgroup can contribute to ingroup favouritism and more negative evaluations of the outgroup. However, group membership does not automatically cause discrimination. The situation and the norms of the group can influence what happens next. If students see the rivalry as friendly and their house values respect for competitors, they may strongly favour their own house without treating the other house badly. But if insulting or excluding the rival house becomes accepted or encouraged within the group, the same ingroup–outgroup distinction may be more likely to lead to discriminatory behaviour.</p>
-<p>This is an important limitation of SIT: identifying groups can help explain why bias may develop, but group membership alone does not tell us exactly how a person will behave.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Sports Fans Example</button><div class="collapsible-body">
-<p>Someone begins thinking of themselves as a supporter of a particular team and referring to the team and its fans as “we” (Social Categorisation). They start wearing the team’s colours, celebrating its victories and feeling personally proud when it succeeds (Social Identification). They then compare their team with rival teams, saying things such as “we’re better than them” and judging their own team or its supporters more favourably (Social Comparison and possible ingroup favouritism).</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Ingroup and Outgroup</button><div class="collapsible-body">
-<p><strong>Ingroup</strong> — a group a person identifies as belonging to.</p>
-<p><strong>Outgroup</strong> — a group they perceive themselves as not belonging to.</p>
-<p>SIT does not mean group membership automatically causes discrimination; rather, categorisation and comparison can create conditions for ingroup favouritism, while behaviour is also affected by context and other factors.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">Q1: A student says, “We are the Year 12s; they're only Year 11s.” Which SIT process is most clearly occurring?</div><div class="reveal-answer"><div>Social categorisation — the student is organising people into an ingroup (“we”) and an outgroup (“they”).</div></div></div>
-<div class="reveal"><div class="reveal-question">Q2: After joining a school house, a student becomes genuinely proud when the house wins even though they did not compete. Which process does this illustrate?</div><div class="reveal-answer"><div>Social identification — membership in the group has become part of the student's self-concept, so the group's success feels personally meaningful.</div></div></div>
-<div class="reveal"><div class="reveal-question">Q3: Why can social comparison lead to ingroup favouritism?</div><div class="reveal-answer"><div>People may evaluate their own group positively relative to an outgroup because a positively valued group membership can contribute to positive social identity.</div></div></div>
+<div class="slide" data-slide="3" id="slide-3"><h2>Social Identity Theory: Core Process</h2>
+<p class="slide-intro">The groups we belong to can become part of how we see ourselves. Social Identity Theory explains how that happens and how group membership can shape behaviour towards other groups.</p>
+<div class="sit3-body">
+<h3 class="sit3-sec">The idea in plain English</h3>
+<p>Think about how you would describe yourself. You might mention being a student, a friend, a member of a sports team or a fan of a particular band. Alongside the qualities that make you an individual, some of your sense of who you are comes from the groups you belong to.</p>
+<p>Tajfel and Turner (1979) proposed that this can influence how people behave. Their <strong>social identity theory</strong> (SIT) suggests that part of how we see ourselves &mdash; our self-concept &mdash; comes from the social groups we belong to. When a group becomes important in a situation, people tend to favour it and compare it with other groups.</p>
+<p>Social identity theory is a sociocultural explanation that can be applied to explain and change group behaviour.</p>
+<h3 class="sit3-sec">In-group, out-group and three related processes</h3>
+<p>The group you see yourself as belonging to is called your <strong>in-group</strong>. A group you see yourself as not belonging to is called your <strong>out-group</strong>. These terms describe how someone perceives the groups in a situation; they are not fixed facts about people.</p>
+<p>SIT describes three related processes that can contribute to in-group favouritism. They often occur together and can influence one another, so they are not a fixed sequence.</p>
+<div class="sit3-steps">
+<div class="sit3-step">
+<h4>Social categorisation</h4>
+<p>People mentally sort themselves and other people into groups such as &lsquo;us&rsquo; and &lsquo;them&rsquo;. For example, a student may see themselves as part of the school football team and see pupils from a rival school as members of another team.</p>
+<p>Tajfel and Turner called this <strong>social categorisation</strong>.</p>
+</div>
+<div class="sit3-step">
+<h4>Social identification</h4>
+<p>A group can become part of how you see yourself. When you adopt a group as part of your identity, its values, successes and failures can start to feel personal. For example, a football fan may feel proud when their team wins even though they did not play.</p>
+<p>This is called <strong>social identification</strong>, and the part of the self that comes from group membership is called <strong>social identity</strong>.</p>
+</div>
+<div class="sit3-step">
+<h4>Social comparison</h4>
+<p>People often compare their own group with other groups. Because belonging to a group can contribute to a positive sense of self, people tend to look for ways their own group compares favourably. For example, students may believe their school is better than a rival school and favour students from their own school.</p>
+<p>This is <strong>social comparison</strong>. Treating members of your own group more favourably is called <strong>in-group favouritism</strong>.</p>
+</div>
+</div>
+<div class="sit3-flow">categorisation, identification and comparison can work together &rarr; possible in-group favouritism</div>
+<h3 class="sit3-sec">What this might look like in a school</h3>
+<p>These school examples are illustrations of how the theory can be applied, not research evidence.</p>
+<div class="sit3-example">
+<p>Two school houses are competing for a sports trophy. Students begin strongly identifying with their own house, cheering more loudly for house members and giving them more support. Some students also start describing the rival house as &lsquo;annoying&rsquo; or &lsquo;bad at sports&rsquo;, even though they barely know the students in it.</p>
+</div>
+<p>SIT suggests that identifying with an in-group and comparing it with an out-group can contribute to in-group favouritism and more negative evaluations of the out-group. However, group membership does not automatically cause discrimination. If students see the rivalry as friendly and their house values respect for competitors, they may strongly favour their own house without treating the other house badly. But if insulting or excluding the rival house becomes accepted or encouraged within the group, the same in-group&ndash;out-group distinction may be more likely to lead to discriminatory behaviour. Identifying groups can help explain why bias may develop, but group membership alone does not tell us exactly how a person will behave.</p>
+<div class="reveal"><div class="reveal-question">A student says, &ldquo;We are the Year 12s; they are the Year 11s.&rdquo; Which SIT process is most clearly occurring?</div><div class="reveal-answer"><div>Social categorisation &mdash; the student is sorting people into an in-group (&lsquo;we&rsquo;) and an out-group (&lsquo;they&rsquo;). The statement does not by itself show identification with the group or a comparison of its qualities with another group.</div></div></div>
+<div class="reveal"><div class="reveal-question">After joining a school house, a student becomes genuinely proud when the house wins even though they did not compete. Which process does this illustrate?</div><div class="reveal-answer"><div>Social identification &mdash; membership of the group has become part of how the student sees themselves, so the group&rsquo;s success feels personally meaningful.</div></div></div>
+<div class="reveal"><div class="reveal-question">Why can social comparison lead to in-group favouritism?</div><div class="reveal-answer"><div>People may evaluate their own group positively relative to an out-group because a positively valued group membership can contribute to a positive social identity &mdash; feeling good about the groups we belong to and, through them, about ourselves.</div></div></div>
+</div>
 </div>
 
 <div class="slide activity-slide" data-slide="4" id="slide-4"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">Core Process introduced the three SIT stages. Sequence them in the order they occur.</p>
+<p class="slide-intro">Decide which Social Identity Theory process each situation best illustrates.</p>
 <div class="act-container" id="hr-batch1-008"></div>
 </div>
 
 <div class="slide" data-slide="5" id="slide-5"><h2>Social Identity Theory: Tajfel et al. (1971) &mdash; Minimal Group Paradigm</h2>
-<p class="slide-intro">Tajfel wanted to strip group membership down to almost nothing. If people still favoured &ldquo;their&rdquo; group when the groups were meaningless, then simply being categorised as &ldquo;us&rdquo; and &ldquo;them&rdquo; might be enough to influence behaviour.</p>
-<div class="collapsible"><button class="collapsible-trigger">What Was Tajfel Trying to Find Out?</button><div class="collapsible-body">
-<p>Real groups usually have a history. Football teams have rivalry. National groups have culture and history. Friendship groups have relationships. Political groups have beliefs and competition.</p>
-<p>So if those groups favour their own members, it is hard to know <strong>why</strong>. Was it the rivalry? The history? The personal relationships? Or something else?</p>
+<p class="slide-intro">If simply being placed in a group can change how people treat others, then group membership matters even when the groups are meaningless. Tajfel et al. (1971) tested this idea in two experiments. This page focuses on Experiment 2, which systematically compared different allocation strategies.</p>
+<div class="taj5-body">
+<h3 class="taj5-sec">Why did Tajfel et al. carry out the study?</h3>
+<p>Real groups usually have a history. Football teams have rivalries. National groups have culture and history. Friendship groups have relationships. Political groups have beliefs and competition.</p>
+<p>So if members of real groups favour their own group, it is hard to know <strong>why</strong>. Was it the rivalry? The history? The personal relationships? Or something else?</p>
 <p>Tajfel therefore asked a more basic question: <em>&ldquo;What happens if we create groups that have almost no meaning at all?&rdquo;</em></p>
-<p>If favouritism still appears, then previous conflict, friendship, competition and personal relationships cannot easily explain it.</p>
-<p><strong>Aim:</strong> To investigate whether simply placing people into an in-group and an out-group could be enough to produce in-group favouritism.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Who Took Part?</button><div class="collapsible-body">
-<p>The original minimal-group research involved adolescent boys.</p>
-<p>They did not begin the experiment as members of meaningful rival groups. They were used to create temporary experimental groups that had no real history.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Creating Meaningless Groups</button><div class="collapsible-body">
-<p>First, the boys completed a trivial task &mdash; for example, saying which paintings they preferred, or making simple perceptual judgements about things such as the number of dots they saw.</p>
-<p>They were then told that, based on this task, they belonged to one of two groups. For example, the &ldquo;Klee&rdquo; group or the &ldquo;Kandinsky&rdquo; group (named after two painters).</p>
-<p>The groups were deliberately trivial and had no meaningful history. Members did not know one another as group members, had no previous rivalry, shared no history, and could not personally benefit from the later allocation decisions.</p>
-<p><strong>Why does this matter?</strong> Tajfel was trying to create the <em>minimum</em> amount of &ldquo;groupness&rdquo; possible &mdash; a situation where the only thing two people had in common was sharing a label.</p>
-<p>Because the groups were stripped down to almost nothing, this approach became known as the <strong>minimal group paradigm</strong>.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">What Did the Boys Actually Have to Do?</button><div class="collapsible-body">
-<p>The boys were shown tables containing different combinations of points. Each choice distributed points between <strong>one anonymous member of their own group</strong> and <strong>one anonymous member of the other group</strong>.</p>
-<p>The boys were <strong>not</strong> choosing money for themselves. They were deciding how rewards should be distributed to other anonymous participants. The points had monetary value and could be converted into rewards, so the choices had a real consequence.</p>
-<p>Here is a simplified example of the kind of choice they faced:</p>
-<table style="width:100%; border-collapse:collapse; margin-top:.75rem; font-size:.95rem;">
-<tr style="background:var(--primary-light);"><th style="padding:.5rem; border:1px solid var(--border); text-align:left;">Option</th><th style="padding:.5rem; border:1px solid var(--border); text-align:center;">In-group member</th><th style="padding:.5rem; border:1px solid var(--border); text-align:center;">Out-group member</th></tr>
-<tr><td style="padding:.5rem; border:1px solid var(--border);"><strong>Option A</strong></td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">10 points</td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">10 points</td></tr>
-<tr><td style="padding:.5rem; border:1px solid var(--border);"><strong>Option B</strong></td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">12 points</td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">11 points</td></tr>
-<tr><td style="padding:.5rem; border:1px solid var(--border);"><strong>Option C</strong></td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">7 points</td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">1 point</td></tr>
+<p>If favouritism still appears in groups like that, then previous conflict, friendship, competition and personal relationships cannot easily explain it. The aim of Tajfel et al. (1971) was to test whether simply being categorised into an in-group and an out-group would be enough to produce in-group favouritism.</p>
+
+<h3 class="taj5-sec">Who took part?</h3>
+<p>The participants were boys aged 14&ndash;15 from a comprehensive school in Bristol, England.</p>
+<p><strong>Experiment 2</strong> used 48 boys from that school. They were tested in three groups of 16.</p>
+<p><strong>Experiment 1</strong> used a different task and a larger sample: 64 boys from the same school, tested in eight groups of eight. The boys in each group already knew one another as classmates.</p>
+<p>In both experiments, none of the boys began as a member of a meaningful rival group. The groups were created for the study and had no real history, and a boy was not told who else shared his group label.</p>
+
+<h3 class="taj5-sec">What did they do?</h3>
+<p><strong>Experiment 2</strong> used 12 slides: six reproductions of paintings by Paul Klee and six by Wassily Kandinsky. The painters&rsquo; signatures were removed. The slides were shown as 12 successive pairs, and each boy recorded which painting in each pair he preferred; he was not told which painter had produced which painting.</p>
+<p>In each group of 16, half of the boys were then assigned at random to the &lsquo;Klee group&rsquo; and half to the &lsquo;Kandinsky group&rsquo;. Although the boys were told that the grouping followed their preferences, the assignment was actually random and independent of their choices.</p>
+<p>Each boy then worked alone in a cubicle through a 44-page booklet of matrices. The four new Experiment 2 matrices appeared eight times each in different versions, with the order of the in-group and out-group rows varied. In the intergroup choices, each column gave one amount of points to a member of the boy&rsquo;s own group and one amount to a member of the other group. These tables are called <strong>point-allocation matrices</strong>. The two recipients were anonymous, identified only by a code number and by which group they belonged to. Some choices involved two boys from the same group as the participant, some involved two boys from the other group, and some involved one boy from each group.</p>
+<p>The boys were not giving points to themselves. The points were worth money &mdash; each point was worth one-tenth of a penny &mdash; so the choices had real consequences, but the amounts were small.</p>
+<p>For comparison, <strong>Experiment 1</strong> had used a dot-estimation task: the boys estimated the number of dots in 40 clusters shown on a screen, then were assigned at random to groups described as &lsquo;overestimators&rsquo; and &lsquo;underestimators&rsquo; (or, in another condition, &lsquo;better&rsquo; and &lsquo;worse&rsquo; at accuracy). Its matrices could include penalties as well as rewards. Experiment 2 kept the minimal-group logic but used the painting-preference task and four new matrices designed to separate the allocation strategies.</p>
+<p>The groups used in this research are called <strong>minimal groups</strong>: groups created for a study that have no meaningful history, personal relationship or shared rivalry. This research design is called the <strong>minimal group paradigm</strong>.</p>
+
+<h3 class="taj5-sec">What choices did the boys face?</h3>
+<p>Each matrix offered a row of paired amounts. Choosing a column decided how many points went to the in-group member and how many went to the out-group member. In Experiment 2 the new matrices were designed so that three possible strategies pulled in different directions:</p>
+<ul class="taj5-list">
+<li>Giving the in-group member as many points as possible, whatever the other boy receives &mdash; <strong>maximum in-group profit (MIP)</strong>.</li>
+<li>Giving the most points to the two boys together &mdash; <strong>maximum joint profit (MJP)</strong>.</li>
+<li>Making the in-group member&rsquo;s lead over the out-group member as large as possible &mdash; <strong>maximum difference (MD)</strong>.</li>
+</ul>
+<p>Here is a <strong>simplified teaching illustration</strong> of the kind of choice the boys faced. It is not taken from the study:</p>
+<div class="taj5-tablewrap">
+<table class="taj5-table">
+<tr><th>Option</th><th>In-group member</th><th>Out-group member</th><th>What it shows</th></tr>
+<tr><td><strong>Option A</strong></td><td>10 points</td><td>10 points</td><td>Fairness: both receive the same.</td></tr>
+<tr><td><strong>Option B</strong></td><td>12 points</td><td>11 points</td><td>Higher total reward: both do fairly well and together receive more.</td></tr>
+<tr><td><strong>Option C</strong></td><td>7 points</td><td>1 point</td><td>The in-group member gets fewer points than in some other options, but is much further ahead of the out-group member.</td></tr>
 </table>
-<p><strong>Option A</strong> = <em>fairness</em>. Both receive the same.</p>
-<p><strong>Option B</strong> = <em>higher total reward</em>. Both do fairly well, and together the two members would receive more overall.</p>
-<p><strong>Option C</strong> = the in-group member receives fewer points than in some other options (7 is less than 10 or 12), <strong>but</strong> gets a much bigger advantage over the out-group member (6 points ahead, rather than level or 1 point ahead).</p>
-<p>To be clear: the real study used systematic point-allocation matrices with many different combinations &mdash; these three are simplified examples to show the kinds of choices available.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Why Would They Care?</button><div class="collapsible-body">
-<p>The boys were not trying to earn points for themselves. The task gave them a choice about how real rewards should be divided between members of &ldquo;their&rdquo; group and the &ldquo;other&rdquo; group.</p>
-<p>The psychologically interesting question was this: would they simply maximise the total amount of reward? Would they divide it fairly? Or would being labelled as part of a group make them prefer outcomes that advantaged their own group?</p>
-<p>Their decision therefore revealed how they treated anonymous people once those people had been labelled as &ldquo;one of us&rdquo; or &ldquo;one of them.&rdquo;</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">The Surprising Pattern</button><div class="collapsible-body">
-<p>The finding was not simply &ldquo;participants gave more money to their own group.&rdquo; The more interesting result was this: participants often showed in-group favouritism, and they sometimes preferred an allocation that gave their own group a <strong>greater advantage</strong> over the out-group rather than an allocation that would have produced the largest possible total reward.</p>
-<p>Consider two possible choices:</p>
-<table style="width:100%; border-collapse:collapse; margin-top:.75rem; font-size:.95rem;">
-<tr style="background:var(--primary-light);"><th style="padding:.5rem; border:1px solid var(--border); text-align:left;">Choice</th><th style="padding:.5rem; border:1px solid var(--border); text-align:center;">In-group</th><th style="padding:.5rem; border:1px solid var(--border); text-align:center;">Out-group</th><th style="padding:.5rem; border:1px solid var(--border); text-align:center;">Meaning</th></tr>
-<tr><td style="padding:.5rem; border:1px solid var(--border);"><strong>Choice 1</strong></td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">19</td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">25</td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">Total 44 &mdash; but the out-group gets more</td></tr>
-<tr><td style="padding:.5rem; border:1px solid var(--border);"><strong>Choice 2</strong></td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">7</td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">1</td><td style="padding:.5rem; border:1px solid var(--border); text-align:center;">Total only 8 &mdash; but the in-group is ahead by 6</td></tr>
+</div>
+<p class="taj5-caption">Teaching illustration only. The real study used its own systematic matrices.</p>
+<p>Here is an actual excerpt from <strong>one of the new Experiment 2 matrices</strong> (Matrix 3), shown with the in-group member in the top row. This is the task material the boys actually saw, not a result. The full matrix had 13 columns; three are shown here:</p>
+<div class="taj5-tablewrap">
+<table class="taj5-table">
+<tr><th>Choice</th><th>In-group</th><th>Out-group</th><th>Meaning</th></tr>
+<tr><td><strong>One end</strong></td><td>19</td><td>25</td><td>More points overall, but the in-group is 6 points behind.</td></tr>
+<tr><td><strong>Middle</strong></td><td>13</td><td>13</td><td>Fair: both receive the same.</td></tr>
+<tr><td><strong>Other end</strong></td><td>7</td><td>1</td><td>Only 8 points shared, but the in-group is 6 points ahead.</td></tr>
 </table>
-<p>A participant choosing the second type of outcome is effectively saying: <em>&ldquo;I would rather my group receive less overall if it means we come out ahead of them.&rdquo;</em></p>
-<p>This does not mean every participant always chose the most discriminatory option. Participants showed a <strong>reliable tendency</strong> toward in-group favouritism and relative in-group advantage.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">What Does This Show?</button><div class="collapsible-body">
-<p>Nothing meaningful separated the groups. There was no long-standing rivalry, no competition over scarce resources before the task, no personal friendship with the anonymous recipients, and no personal financial gain for the allocator.</p>
-<p>Yet simply knowing &ldquo;I am in this group&rdquo; and &ldquo;that person is in the other group&rdquo; was enough to influence allocation behaviour.</p>
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Social Categorisation (&ldquo;us&rdquo; vs &ldquo;them&rdquo;) &rarr; In-group / Out-group Distinction &rarr; Possible In-group Favouritism</p>
-<p>This provides evidence for a key idea behind Social Identity Theory: <strong>social categorisation alone can influence how people treat members of their own group relative to another group</strong>.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Important Caution</button><div class="collapsible-body">
-<p>The study demonstrates that very minimal social categorisation <strong>can be sufficient</strong> to produce in-group favouritism under controlled conditions.</p>
-<p>It does <strong>not</strong> show that every group produces hostility, that people always discriminate, that categorisation alone explains complex prejudice, or that minimal laboratory groups are identical to ethnic, national, religious or political groups.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Key Terms That Now Make Sense</button><div class="collapsible-body">
-<p><strong>Minimal group</strong> &mdash; a group deliberately created with almost no meaningful history, relationship or competition.</p>
-<p><strong>In-group</strong> &mdash; the group a person believes they belong to.</p>
-<p><strong>Out-group</strong> &mdash; a group they do not belong to.</p>
-<p><strong>In-group favouritism</strong> &mdash; giving more favourable treatment or outcomes to members of one&rsquo;s own group.</p>
-<p><strong>Social categorisation</strong> &mdash; mentally sorting people into groups such as &ldquo;us&rdquo; and &ldquo;them.&rdquo;</p>
-<p><strong>Point-allocation matrix</strong> &mdash; a table presenting different possible ways of distributing rewards between an anonymous in-group member and an anonymous out-group member.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Extension: The Allocation Strategies</button><div class="collapsible-body">
-<p>Once the matrix task makes sense, researchers describe the strategies participants could use:</p>
-<p><strong>Maximum In-group Profit (MIP)</strong> &mdash; choose the option giving the in-group member the largest absolute amount.</p>
-<p><strong>Maximum Joint Profit (MJP)</strong> &mdash; choose the option producing the largest combined reward for both people.</p>
-<p><strong>Maximum Difference (MD)</strong> &mdash; choose the option creating the largest advantage for the in-group over the out-group.</p>
-<p>The important finding is that participants sometimes chose <strong>Maximum Difference</strong> &mdash; sacrificing total reward in order to make the in-group come out ahead.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">A participant sees two possible allocations: Option A gives the in-group member 15 points and the out-group member 15 points. Option B gives the in-group member 12 points and the out-group member 5 points. The participant chooses Option B. What does this choice suggest?</div><div class="reveal-answer"><div>The participant sacrificed some possible reward for the in-group member &mdash; 15 could have been awarded &mdash; in order to create a much larger advantage over the out-group member (only 5, so the in-group is 7 points ahead). This is evidence of relative in-group favouritism.</div></div></div>
-<div class="reveal"><div class="reveal-question">Does choosing Option B prove the participant hates the out-group?</div><div class="reveal-answer"><div>No. It shows preferential treatment of the in-group in this allocation task. In-group favouritism is not automatically the same as hostility toward the out-group.</div></div></div>
-</div><div class="slide activity-slide" data-slide="6" id="slide-6"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">Tajfel et al. (1971) used the minimal group paradigm. Predict, then interpret what can be concluded.</p>
+</div>
+<p class="taj5-caption">Actual task material from an Experiment 2 matrix: these are the available choices, not observed results. The top and bottom rows were sometimes reversed across matrices.</p>
+<p>Choosing the 7/1 end gives the in-group member fewer points than the 19/25 end while placing the in-group ahead by six. Tajfel described a pattern of discrimination that nothing in the task required as <strong>gratuitous discrimination</strong>. A single choice does not, by itself, show a boy&rsquo;s motive; the interpretation depends on the aggregate pattern across many choices.</p>
+
+<h3 class="taj5-sec">What did they find?</h3>
+<p>Experiment 1 had already found that boys tended to favour their own group in the intergroup allocation choices in both its conditions. Experiment 2 was designed to separate the allocation strategies more systematically.</p>
+<p>In Experiment 2, the results were not simply that participants gave more points to their own group. Three patterns mattered:</p>
+<ul class="taj5-list">
+<li><strong>Maximum joint profit had little effect.</strong> The boys did not mainly choose the option that gave the most points to the two recipients together.</li>
+<li><strong>Maximum in-group profit did affect choices.</strong> The boys tended to favour the member of their own group, although in Experiment 2 this strategy was not varied independently of the others.</li>
+<li><strong>Maximum difference had the clearest effect.</strong> When widening the gap conflicted with the total reward, many boys still chose the larger lead for their own group, even when this gave their own group fewer points.</li>
+</ul>
+<p>Across the 16 intergroup presentations of the new matrices, 34 of the 47 usable boys made a majority of choices favouring their own group, four showed equal numbers of in-group and out-group choices, and nine showed a majority favouring the other group. One boy&rsquo;s data were excluded because he misunderstood the instructions. Many boys also chose the equal allocation when it was available, and not every participant chose the most discriminatory option on every trial. The finding was a reliable tendency towards in-group favouritism, not a rule that every boy followed every time.</p>
+
+<h3 class="taj5-sec">What does the study show?</h3>
+<p>Nothing meaningful separated the groups. There was no long-standing rivalry, no competition over scarce resources before the task, no personal friendship with the anonymous recipients and no personal financial gain for the boy allocating the points. Yet simply knowing &lsquo;I am in this group&rsquo; and &lsquo;that person is in the other group&rsquo; was enough to influence how the boys allocated points.</p>
+<div class="taj5-flow">Social categorisation (&lsquo;us&rsquo; vs &lsquo;them&rsquo;) &rarr; in-group / out-group distinction &rarr; possible in-group favouritism</div>
+<p>The experiments therefore provide evidence for a key idea behind Social Identity Theory: <strong>social categorisation alone can influence how people treat members of their own group relative to another group</strong>, at least in this controlled allocation task.</p>
+
+<h3 class="taj5-sec">What are the limitations?</h3>
+<ul class="taj5-list">
+<li><strong>The task was artificial and used minimal groups.</strong> The boys allocated points anonymously in cubicles, with no face-to-face contact, no real history or conflict and groups deliberately stripped of other meaning. This gives the study strong control, but it does not resemble real intergroup situations such as rival schools, ethnic or national groups, or political conflict, which have their own histories, power differences and emotional importance.</li>
+<li><strong>The participants were a narrow sample.</strong> Both experiments used boys aged 14&ndash;15 from one Bristol school. The findings may not generalise to adults, to girls, to other cultures or to other historical periods.</li>
+<li><strong>The stakes were small and the task was brief.</strong> Each point was worth one-tenth of a penny, and the choices were made in a single booklet. This makes the finding striking, but it does not show how people would behave when real resources, identity or safety are at stake.</li>
+<li><strong>It measured allocation, not prejudice or hostility.</strong> Choosing fewer points for the in-group member while placing the in-group ahead is in-group favouritism. It does not show that the boys disliked, hated or wanted to harm members of the out-group.</li>
+<li><strong>Demand characteristics are possible.</strong> The boys may have worked out what the task was about and guessed what the experimenters expected; the design cannot rule this out.</li>
+</ul>
+
+<h3 class="taj5-sec">Apply Your Understanding</h3>
+<p>Try to answer before revealing the model answer.</p>
+<div class="reveal"><div class="reveal-question">A teacher divides a class into two groups by flipping a coin and asks each student to decide how house points should be shared between an anonymous pupil in their own group and an anonymous pupil in the other group. Most students choose the option that gives their own group more points. A colleague says, &ldquo;This proves that splitting classes into groups causes bullying.&rdquo; Using Tajfel et al. (1971), explain what the demonstration shows and why your colleague&rsquo;s conclusion goes too far.</div><div class="reveal-answer"><div><p>The demonstration is consistent with Tajfel et al. (1971): even a trivial, arbitrary group label was enough to produce in-group favouritism when the boys allocated points between anonymous members of their own group and another group. The boys tended to favour their own group, and many chose a larger lead for their own group even when this gave their own group fewer points than they could have received. Because there was no previous conflict, friendship or personal gain, the study supports Social Identity Theory&rsquo;s claim that social categorisation alone can influence how people treat group members.</p><p>However, the conclusion about bullying goes beyond the evidence. The study measured point allocations, not bullying or harm; in-group favouritism is not the same as out-group hostility. The participants were boys aged 14&ndash;15 from one Bristol school, the task was artificial and the points were worth very little. Real-world bullying and prejudice involve other influences, such as group norms, competition, culture and the situation. The teacher&rsquo;s demonstration is also an illustration rather than an exact replication, because it used a coin toss and a different task.</p></div></div></div>
+</div>
+</div>
+<div class="slide activity-slide" data-slide="6" id="slide-6"><h2>Activity: Check Your Understanding</h2>
+<p class="slide-intro">Tajfel et al. (1971) used the minimal group paradigm. Decide which claims the study supports, which overstate it, and which it did not measure.</p>
 <div class="act-container" id="hr-batch1-012"></div>
 </div>
 
 <div class="slide" data-slide="7" id="slide-7"><h2>Social Identity Theory: Evaluation</h2>
-<div class="collapsible"><button class="collapsible-trigger">Strength 1 — Experimental Support</button><div class="collapsible-body">
-<p>Research using the minimal group paradigm, including Tajfel et al. (1971), found that people can show <strong>ingroup favouritism</strong> even when groups are created using trivial and meaningless distinctions. This supports a central prediction of SIT: <strong>social categorisation</strong> alone can be sufficient to influence how people allocate resources to ingroup and outgroup members under minimal-group conditions.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Strength 2 — Explains Behaviour Across Different Groups</button><div class="collapsible-body">
+<p class="slide-intro">Evaluation means weighing what SIT explains well against what it leaves out or overstates. A strong evaluation uses evidence and avoids claiming that SIT proves more than the research shows.</p>
+<div class="sit7-body">
+<h3 class="sit7-sec">Strength 1 — Experimental Support</h3>
+<p>Research using the minimal group paradigm, including Tajfel et al. (1971), found that people can show <strong>in-group favouritism</strong> (giving more to members of your own group) even when groups are created using trivial and meaningless distinctions.</p>
+<p><strong>Example:</strong> In Tajfel et al. (1971), the boys were randomly assigned to groups, did not know who the recipients were and allocated points in private. Many still chose allocations that gave their own group an advantage, even when this gave their own group fewer points than another option would have.</p>
+<p>This supports a central prediction of SIT: <strong>social categorisation</strong> alone can be sufficient to influence how people allocate resources to in-group and out-group members under minimal-group conditions. The controlled design makes this strong evidence that categorisation itself influenced the boys&rsquo; allocations in that task.</p>
+<h3 class="sit7-sec">Strength 2 — Explains Behaviour Across Different Groups</h3>
 <p>SIT can be applied to many forms of group behaviour, including school groups, sports supporters, national identity and workplace teams. It provides a useful psychological explanation for why people may favour members of groups with which they identify even when they have little personal knowledge of individual members.</p>
+<p><strong>Example:</strong> After two companies merge, employees may still prefer to work with former colleagues from their own office and describe the other office as different. SIT explains this through the continuing importance of the original social category.</p>
+<h3 class="sit7-sec">Limitation 1 — Group Behaviour Is More Complex</h3>
+<p>SIT can place strong emphasis on <strong>social categorisation</strong> and group identity, but real-world intergroup behaviour can also be influenced by competition for resources, group norms, culture, previous experiences, personality and situational factors.</p>
+<p><strong>Example:</strong> Supporters of two football clubs may show in-group favouritism for years without their rivalry becoming violent. Whether it does can depend on the clubs&rsquo; history, competition for trophies and money, group norms about how rival supporters should be treated, and the situation on the day.</p>
+<p>Group membership therefore does not automatically produce prejudice or discrimination.</p>
+<h3 class="sit7-sec">Limitation 2 — Artificial Research</h3>
+<p>Much of the classic experimental evidence for SIT comes from minimal-group studies in which researchers deliberately create artificial groups. This provides strong experimental control, but these groups lack the history, emotional importance and real conflict found in many natural social groups.</p>
+<p><strong>Example:</strong> The boys in Tajfel et al. (1971) were aged 14&ndash;15, came from one Bristol school and allocated points worth a tenth of a penny to anonymous group members. That situation is very different from a long-standing rivalry between two communities.</p>
+<p>This can limit <strong>ecological validity</strong> &mdash; the extent to which the task and setting resemble everyday, real-world situations. It can also limit <strong>generalisability</strong> &mdash; how far the findings can be applied beyond the study&rsquo;s participants and setting, for example to other ages, cultures or communities. These are related but distinct: ecological validity concerns the realism of the study itself, whereas generalisability concerns how widely its findings apply.</p>
+<h3 class="sit7-sec">Limitation 3 — The Self-Esteem Explanation Has Mixed Support</h3>
+<p>SIT proposes that people compare groups and favour their own partly to maintain a positive social identity and self-esteem. This self-esteem hypothesis makes two claims: that discrimination can raise self-esteem (direction 1), and that low self-esteem motivates discrimination (direction 2). The evidence for each direction should be judged separately.</p>
+<p><strong>Oakes and Turner (1980)</strong> tested direction 1. Participants were placed in minimal groups; participants in one condition were given the opportunity to allocate points and used it to favour their own group, while a comparison condition was not given the allocation task. Afterwards, self-esteem was measured by questionnaire. Those who had favoured their own group reported higher self-esteem than the comparison condition. Because self-esteem was measured after the allocation task, the result is consistent with discrimination raising self-esteem; it does not show that low self-esteem caused the discrimination. The conditions also differed in whether participants did the allocation task, so the task itself could have contributed.</p>
+<p><strong>Hogg and Sunderland (1991)</strong> tested both directions in a minimal-group experiment that manipulated social categorisation and temporary self-esteem. They found some support for direction 2: lower self-esteem participants who were explicitly categorised discriminated more than those in other conditions. They did not support direction 1: greater discrimination was not associated with higher post-test self-esteem or a greater increase in self-esteem.</p>
+<p><strong>Rubin and Hewstone (1998)</strong> reviewed more than 40 studies and found no convincing evidence for the self-esteem hypothesis in its full, unqualified form. They argued that researchers had often measured broad, global self-esteem, whereas SIT concerns specific social self-esteem tied to group membership, and suggested a more qualified version of the hypothesis.</p>
+<p>Overall, the evidence for SIT&rsquo;s self-esteem mechanism is mixed and inconsistent. This is a limitation because the self-esteem claim is less consistently supported than the core finding that categorisation can produce in-group favouritism.</p>
+<h3 class="sit7-sec">Application to Behaviour</h3>
+<p>Imagine a company where two departments compete for the same budget. SIT can help explain why employees favour colleagues from their own department and describe the other department negatively. However, SIT alone may not explain why the conflict becomes particularly hostile. The company&rsquo;s history, financial pressure, managers&rsquo; behaviour and group norms could also affect behaviour. This demonstrates why SIT is useful but not a complete explanation of group behaviour.</p>
+<h3 class="sit7-sec">Overall Evaluation</h3>
+<p>SIT is valuable because it identifies a clear psychological mechanism linking <strong>social categorisation</strong>, group identification and social comparison to group behaviour, and this mechanism has experimental support. However, it should not be treated as a complete or <strong>deterministic</strong> explanation &mdash; one that claims behaviour is fixed and inevitable. Intergroup behaviour is usually produced by an interaction between social identity and other individual, cultural and situational influences.</p>
+<div class="reveal"><div class="reveal-question">A psychologist argues that Tajfel et al.'s (1971) minimal-group research proves that simply belonging to different groups will always cause prejudice and discrimination. What is wrong with this conclusion?</div><div class="reveal-answer"><div>The conclusion is too <strong>deterministic</strong>. Tajfel et al. (1971) show that <strong>social categorisation</strong> can be sufficient to produce <strong>in-group favouritism</strong> under minimal-group conditions, but the study does not show that group membership always causes prejudice or discrimination. Real-world behaviour is also influenced by factors such as group norms, culture, competition, previous experiences and the social situation.</div></div></div>
+<h3 class="sit7-sec">Using Social Identity Theory to Change Group Behaviour</h3>
+<p>Social Identity Theory can be used not only to explain group behaviour, but also to think about how group behaviour might be changed.</p>
+<p>If behaviour is partly influenced by how people categorise themselves and others, one possible strategy is to change which group identity becomes most important in the situation.</p>
+<p>An identity is <strong>salient</strong> when it is prominent or uppermost in someone&rsquo;s mind in that situation. A <strong>superordinate identity</strong> is a broader identity that includes both original groups, such as &lsquo;we are all members of the same club&rsquo; rather than &lsquo;our old club versus their old club&rsquo;.</p>
+<p><strong>Example:</strong> Suppose two youth clubs have merged. If members mainly think in terms of &lsquo;our old club&rsquo; and &lsquo;the other lot&rsquo;, the original in-group&ndash;out-group distinction stays salient and may continue to shape who they favour.</p>
+<p>The merged club could instead create meaningful shared goals and experiences that emphasise a broader identity: <strong>&lsquo;we are all members of the same club working towards the same goal.&rsquo;</strong></p>
+<div class="sit7-flow">The proposed mechanism is: <strong>make a shared superordinate identity more salient &rarr; reduce the importance of the original in-group&ndash;out-group division &rarr; potentially change intergroup behaviour.</strong> The psychological idea is not simply &lsquo;make everyone cooperate&rsquo;.</div>
+<h3 class="sit7-sec">Does This Guarantee Behaviour Will Change?</h3>
+<p>No. Changing the situation does not guarantee that people will abandon an existing group identity.</p>
+<p>People can hold several social identities at the same time, and the original group distinction may remain important. A shared project that members see as unfair or unequal may even increase competition between the original groups.</p>
+<p>SIT can therefore help psychologists design and explain a possible strategy for changing group behaviour without allowing us to predict that the strategy must succeed.</p>
+<div class="collapsible"><button class="collapsible-trigger">Optional Extension — Apply SIT: Changing Group Behaviour</button><div class="collapsible-body">
+<p>A university&rsquo;s drama society and music society have a history of rivalry. When the two societies are asked to stage one joint show, students still talk about &lsquo;drama people&rsquo; and &lsquo;music people&rsquo;, and directors tend to cast performers from their own society for the main roles. The joint production introduces mixed rehearsal groups, a single production team and a joint charity performance.</p>
+<p>Use Social Identity Theory to explain <strong>how this strategy could help change group behaviour</strong>. Plan your answer before revealing the model answer. A strong answer:</p>
+<p>&square; identifies the existing drama/music categorisation</p>
+<p>&square; explains how identification with the original society can create an in-group&ndash;out-group distinction</p>
+<p>&square; explains how mixed rehearsal groups, shared production planning and the joint charity performance could make a broader identity more salient</p>
+<p>&square; explains how reducing the salience of the original division could potentially change intergroup behaviour</p>
+<p>&square; avoids claiming that the intervention is guaranteed to work</p>
+<p>&square; avoids treating equal selection rates as necessarily fair without considering the relevant selection criteria</p>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div><p>Staging one joint show creates a choice between two identities. The old Drama and Music society labels remain available, and some students still categorise people as &lsquo;drama people&rsquo; or &lsquo;music people&rsquo; and favour their own society when casting. If that categorisation stays salient, in-group favouritism may continue.</p><p>Mixed rehearsal groups, a single production team and a joint charity performance give students shared goals and experiences. These could make the broader identity &lsquo;we are all part of the same production&rsquo; more salient. If the shared identity becomes more important than the old society identities, the original in-group&ndash;out-group division may matter less, and cooperation and fairer casting could become more likely.</p><p>However, this is a possibility rather than a guarantee. Students can hold several identities at once, old loyalties may remain important, and a joint project seen as unfair could increase competition. Whether behaviour changes would need to be checked. Looking only at whether each society gets equal numbers of roles could be misleading: if one society had more applicants or more experienced performers, equal numbers would not by itself show fairness. A better check would be whether auditions use the same transparent criteria for everyone, whether students from each society are selected at similar rates when they meet those criteria, and whether students report cooperating more.</p></div></div></div>
 </div></div>
-<div class="collapsible"><button class="collapsible-trigger">Limitation 1 — Group Behaviour Is More Complex</button><div class="collapsible-body">
-<p>SIT can place strong emphasis on <strong>social categorisation</strong> and group identity, but real-world intergroup behaviour can also be influenced by competition for resources, group norms, culture, previous experiences, personality and situational factors. Group membership therefore does not automatically produce prejudice or discrimination.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Limitation 2 — Artificial Research</button><div class="collapsible-body">
-<p>Much of the classic experimental evidence for SIT comes from minimal-group studies in which researchers deliberately create artificial groups. This provides strong experimental control, but these groups lack the history, emotional importance and real conflict found in many natural social groups. This can limit <strong>ecological validity</strong> when generalising the findings to complex real-world relationships.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Application to Behaviour</button><div class="collapsible-body">
-<p>Imagine two school houses with a long history of rivalry. SIT can help explain why students favour their own house and compare it positively with the rival house. However, SIT alone may not explain why the rivalry becomes particularly hostile. School norms, previous conflicts, competition for awards and influential group members could also affect behaviour. This demonstrates why SIT is useful but not a complete explanation of group behaviour.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Overall Evaluation</button><div class="collapsible-body">
-<p>SIT is valuable because it identifies a clear psychological mechanism linking <strong>social categorisation</strong>, group identification and social comparison to group behaviour, and this mechanism has experimental support. However, it should not be treated as a complete or <strong>deterministic</strong> explanation. Intergroup behaviour is usually produced by an interaction between social identity and other individual, cultural and situational influences.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">A psychologist argues that Tajfel's minimal-group research proves that simply belonging to different groups will always cause prejudice and discrimination. What is wrong with this conclusion?</div><div class="reveal-answer"><div>The conclusion is too <strong>deterministic</strong>. Tajfel's research shows that <strong>social categorisation</strong> can be sufficient to produce <strong>ingroup favouritism</strong> under minimal-group conditions, but it does not show that group membership always causes prejudice or discrimination. Real-world behaviour is also influenced by factors such as group norms, culture, competition, previous experiences and the social situation.</div></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Using Social Identity Theory to Change Group Behaviour</button><div class="collapsible-body"><p>Social Identity Theory can be used not only to explain group behaviour, but also to think about how group behaviour might be changed.</p><p>If behaviour is partly influenced by how people categorise themselves and others, one possible strategy is to change which group identity becomes most important in the situation.</p><p>For example, imagine two school houses have developed a strong rivalry.</p><p>If students mainly think in terms of:</p><p><strong>‘our house’ vs ’their house’</strong></p><p>the original ingroup–outgroup distinction may remain highly salient.</p><p>A school could instead create meaningful shared goals and experiences that emphasise a broader identity:</p><p><strong>‘we are students from the same school working towards the same goal.’</strong></p><p>The psychological idea is not simply ‘make everyone cooperate’.</p><p>The proposed mechanism is:</p><p><strong>make a shared superordinate identity more salient → reduce the importance of the original ingroup–outgroup division → potentially change intergroup behaviour.</strong></p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Does This Guarantee Behaviour Will Change?</button><div class="collapsible-body"><p>No.</p><p>Changing the situation does not guarantee that people will abandon an existing group identity.</p><p>People can hold several social identities at the same time, and the original group distinction may remain important.</p><p>SIT can therefore help psychologists design and explain a possible strategy for changing group behaviour without allowing us to predict that the strategy must succeed.</p></div></div>
-<div class="collapsible"><button class="collapsible-trigger">Apply SIT: Changing Group Behaviour</button><div class="collapsible-body"><p>A school has two house groups, Falcons and Tigers. Rivalry has become increasingly hostile. Students avoid members of the other house and regularly make negative comments about them.</p><p>The school introduces a community project in which mixed Falcons–Tigers teams work together towards one shared school goal.</p><p>Use Social Identity Theory to explain <strong>how this strategy could help change group behaviour</strong>.</p><p>&square; identify the existing Falcons/Tigers categorisation</p><p>&square; explain how identification with the house can create an ingroup–outgroup distinction</p><p>&square; explain how the shared project could make a broader school identity more salient</p><p>&square; explain how reducing the salience of the original division could potentially change intergroup behaviour</p><p>&square; avoid claiming that the intervention is guaranteed to work</p></div></div>
-</div><div class="slide activity-slide" data-slide="8" id="slide-8"><h2>In-Group or Out-Group?</h2>
-<p class="slide-intro">Sort each description into the correct SIT concept — practising the three-stage process you just evaluated.</p>
+</div>
+</div>
+<div class="slide activity-slide" data-slide="8" id="slide-8"><h2>Activity: Check Your Understanding</h2>
+<p class="slide-intro">Use the evaluation on the previous page. Classify each claim as a strength of SIT, a limitation of SIT, or an overclaim.</p>
 <div class="act-container" id="hr-act-002-batch1"></div>
 </div>
 
@@ -4053,59 +4131,96 @@
   initActivity('hr-batch1-002', {
     type: 'classification',
     title: 'Classify the Branches',
-    subtitle: 'Sort each situation into Group Behaviour or Interpersonal Relationships.',
+    subtitle: 'Decide whether each situation mainly illustrates group behaviour or an interpersonal relationship.',
+    hints: [
+      'Ask whether the situation is mainly about how a group influences its members, or mainly about an interaction between two individuals.',
+      'A situation can involve other people, but choose the branch that best fits its main focus.'
+    ],
     bins: [
       { label: 'Group Behaviour' },
       { label: 'Interpersonal Relationships' }
     ],
     items: [
-      { id: 'i1', text: 'A student copies the slang used by members of an online gaming community.', bin: 0 },
-      { id: 'i2', text: 'Two friends misinterpret the same text message and argue about its tone.', bin: 1 },
-      { id: 'i3', text: 'Members of two departments compete for the same budget and derogate each other.', bin: 0 },
-      { id: 'i4', text: 'A couple argues because one partner interprets silence as hostility.', bin: 1 },
-      { id: 'i5', text: 'A teenager conforms to friends who all wear the same brand.', bin: 0 },
-      { id: 'i6', text: 'A student feels lonely after moving to a new country and struggles to make friends.', bin: 1 }
+      { id: 'i1', text: 'A student copies the slang used by members of an online gaming community.', bin: 0, explain: 'Group behaviour: the student is being influenced by a group they belong to &mdash; an online gaming community &mdash; and is copying its shared language.' },
+      { id: 'i2', text: 'Two friends misinterpret the same text message and argue about its tone.', bin: 1, explain: 'Interpersonal relationships: the situation focuses on how two individuals interpret each other&rsquo;s communication and how that affects their friendship.' },
+      { id: 'i3', text: 'Members of two departments compete for the same budget and speak negatively about each other.', bin: 0, explain: 'Group behaviour: the competition is between groups, and members are treating people differently because of which department they belong to.' },
+      { id: 'i4', text: 'A couple argues because one partner interprets silence as hostility.', bin: 1, explain: 'Interpersonal relationships: one partner&rsquo;s interpretation of the other&rsquo;s behaviour is affecting an interaction between two people.' },
+      { id: 'i5', text: 'A teenager conforms to friends who all wear the same brand.', bin: 0, explain: 'Group behaviour: the teenager is changing behaviour in response to group norms and the influence of peers.' },
+      { id: 'i6', text: 'A student and their teacher misunderstand each other&rsquo;s tone during a one-to-one conversation.', bin: 1, explain: 'Interpersonal relationships: the misunderstanding happens in communication between two individuals, even though it takes place at school.' }
     ]
   });
 
   initActivity('hr-batch1-008', {
-    type: 'sequencing',
-    title: 'Sequence the SIT Process',
-    subtitle: 'Put the three stages of Social Identity Theory in correct order.',
+    type: 'classification',
+    title: 'Classify the SIT Processes',
+    subtitle: 'Decide which Social Identity Theory process each situation best illustrates.',
+    hints: [
+      'Social categorisation is about sorting people into groups such as &ldquo;us&rdquo; and &ldquo;them&rdquo;.',
+      'Social identification is about a group becoming part of how someone sees themselves.',
+      'Social comparison is about comparing one group with another group.'
+    ],
+    bins: [
+      { label: 'Social categorisation' },
+      { label: 'Social identification' },
+      { label: 'Social comparison' }
+    ],
     items: [
-      { id: 's1', text: 'Categorise self and others into groups (Social Categorisation)', order: 0 },
-      { id: 's2', text: 'Adopt the group identity as part of self (Social Identification)', order: 1 },
-      { id: 's3', text: 'Compare your group favourably against outgroups (Social Comparison)', order: 2 }
+      { id: 'i1', text: 'A student mentally sorts classmates into &ldquo;my tutor group&rdquo; and &ldquo;other tutor groups&rdquo;.', bin: 0, explain: 'Social categorisation: the student is sorting people into groups.' },
+      { id: 'i2', text: 'After joining the school choir, a student begins to describe themselves as &ldquo;a choir member&rdquo;.', bin: 1, explain: 'Social identification: choir membership has become part of how the student sees themselves.' },
+      { id: 'i3', text: 'Students argue that their school&rsquo;s debating team is stronger than the rival school&rsquo;s team.', bin: 2, explain: 'Social comparison: the students are evaluating their own group against another group.' },
+      { id: 'i4', text: 'A new pupil mentally divides the year group into &ldquo;people in my class&rdquo; and &ldquo;everyone else&rdquo;.', bin: 0, explain: 'Social categorisation: the pupil is sorting people into groups.' },
+      { id: 'i5', text: 'A student feels personally proud when their tutor group wins a quiz, even though they did not take part.', bin: 1, explain: 'Social identification: the group&rsquo;s success feels personal because the student sees the group as part of themselves.' },
+      { id: 'i6', text: 'A fan points out that their team has won more trophies than a rival team.', bin: 2, explain: 'Social comparison: the fan is comparing their own group favourably with another group.' }
     ]
   });
 
   initActivity('hr-batch1-012', {
-    type: 'scenario-application',
-    title: 'Minimal Group Paradigm — What Can We Conclude?',
-    subtitle: 'Predict first, then decide what the evidence actually shows.',
-    questions: [
-      { label: 'Before seeing the results: If boys are placed into groups based on a trivial distinction, will they still favour their own group when allocating rewards?', options: ['No — no reason to prefer either group', 'Yes — categorisation alone is enough to create favouritism', 'Only if they know each other', 'Only if there is competition'], correct: 1, feedback: { correct: 'Correct — Tajfel found that even trivial and largely meaningless group distinctions could produce ingroup favouritism without previous competition or group history.', incorrect: 'Even a trivial group distinction was enough to produce ingroup favouritism under these minimal-group conditions — a key finding supporting the role of social categorisation.' } },
-      { label: 'What can we NOT conclude from this study alone?', options: ['That categorisation can create bias', 'That real-world prejudice is fully explained by this task', 'That ingroup favouritism can occur without prior conflict', 'That artificial groups show the basic process'], correct: 1, feedback: { correct: 'Correct — the study shows the basic process in an artificial, all-boys, lab setting. It cannot fully explain real-world prejudice where history, competition and culture also matter.', incorrect: 'Real-world prejudice involves history and stakes beyond coin-toss groups. The study demonstrates the mechanism, not the whole explanation.' } }
+    type: 'classification',
+    title: 'Minimal Group Paradigm &mdash; What Can We Conclude?',
+    subtitle: 'Decide whether each claim is supported by Tajfel et al. (1971), overstates or misreads the study, or asks something the study did not measure.',
+    hints: [
+      'The study measured how boys allocated points to anonymous in-group and out-group members. It did not measure liking, hatred or real-world prejudice.',
+      'Look at what the procedure actually did: random assignment, anonymous recipients, and points worth a tenth of a penny each.',
+      'In-group favouritism means giving more to your own group. It is not the same as wanting to harm the other group.'
+    ],
+    bins: [
+      { label: 'Supported by the study' },
+      { label: 'Overstates or misreads the study' },
+      { label: 'Not measured or answered by the study' }
+    ],
+    items: [
+      { id: 't1', text: 'Boys placed into minimal groups tended to allocate more points to members of their own group than to members of the other group.', bin: 0, explain: 'Supported: across the intergroup choices, the boys showed a tendency towards in-group favouritism. It was a tendency, not a choice made on every trial.' },
+      { id: 't2', text: 'Many boys chose to widen the gap between their own group and the other group even when that meant their own group received fewer points than it could have received.', bin: 0, explain: 'Supported: in the Experiment 2 matrices, maximum difference had the clearest effect. Many boys accepted fewer points for the in-group member in order to put the in-group further ahead.' },
+      { id: 't3', text: 'The study shows that the boys hated the out-group and wanted to harm its members.', bin: 1, explain: 'Overstates: the boys allocated points to anonymous others. Choosing an allocation that puts the in-group ahead is in-group favouritism; it is not evidence of hatred or intent to harm.' },
+      { id: 't4', text: 'The study shows that dividing people into groups will always cause prejudice and discrimination in real life.', bin: 1, explain: 'Overstates: the study shows that minimal categorisation can be enough to produce in-group favouritism under controlled, artificial conditions. It does not show that real-world prejudice is inevitable or that group membership always causes discrimination.' },
+      { id: 't5', text: 'The boys were not told who else belonged to their group, and they allocated points to recipients identified only by a number and group label.', bin: 0, explain: 'Supported by the method: the groups and recipients were anonymous. This is part of what makes the groups &ldquo;minimal&rdquo;: no personal relationships or face-to-face contact could explain the allocations.' },
+      { id: 't6', text: 'The boys were allowed to award points to themselves, so the study measured selfishness.', bin: 1, explain: 'Misreads the method: the boys allocated points to other anonymous boys, not to themselves. Personal financial gain does not explain the pattern of in-group favouritism.' },
+      { id: 't7', text: 'The study measured how strongly the boys liked individual classmates and how much they wanted to bully a rival group.', bin: 2, explain: 'Not measured: the study recorded point allocations between anonymous group members. Liking, bullying and real-world rivalry were not measured, so the study cannot tell us about them directly.' },
+      { id: 't8', text: 'The participants in both experiments were boys aged 14&ndash;15 from one Bristol school.', bin: 0, explain: 'Supported by the method: this was the sample. It is also a limitation on generalisation, because the pattern may differ in other age groups, genders, cultures or settings.' }
     ]
   });
   initActivity('hr-act-002-batch1', {
-type: 'classification',
-title: 'SIT — Strength, Limitation, or Overclaim?',
-subtitle: 'Classify each statement as a strength of SIT, a limitation of SIT, or an overclaim that goes beyond the evidence. Strength: this supports SIT or shows why the theory is useful. Limitation: this identifies something SIT or its supporting evidence may not fully explain or represent. Overclaim: this conclusion goes beyond the evidence. SIT does not predict that group membership automatically produces prejudice, discrimination or hostility.',
-bins: [
-{ label: 'Strength' },
-{ label: 'Limitation' },
-{ label: 'Overclaim' }
-],
-items: [
-{ id: 'i1', text: 'Minimal-group research shows that even trivial social categorisation can influence how people allocate rewards.', bin: 0 },
-{ id: 'i2', text: 'Artificial minimal groups lack the history, emotional importance and real conflict found in many real-world groups.', bin: 1 },
-{ id: 'i3', text: 'SIT proves that putting people into different groups will always cause prejudice and discrimination.', bin: 2 },
-{ id: 'i4', text: 'SIT can help explain ingroup favouritism across settings such as school groups, sports supporters and workplace teams.', bin: 0 },
-{ id: 'i5', text: 'Real-world group behaviour can also be influenced by competition, culture, group norms, previous experiences and situational factors.', bin: 1 },
-{ id: 'i6', text: 'Tajfel\'s findings show that people naturally hate anyone who belongs to an outgroup.', bin: 2 }
-]
-});
+    type: 'classification',
+    title: 'SIT — Strength, Limitation, or Overclaim?',
+    subtitle: 'Strength: supports SIT or shows why it is useful. Limitation: identifies something SIT or its evidence does not fully explain. Overclaim: claims more than the evidence shows.',
+    hints: [
+      'Tajfel et al. (1971) used artificial minimal groups: ask what those studies can and cannot predict about real-world groups and individuals.',
+      'SIT explains in-group favouritism, not automatic prejudice or hostility, and it does not guarantee that a change strategy will work.'
+    ],
+    bins: [
+      { label: 'Strength' },
+      { label: 'Limitation' },
+      { label: 'Overclaim' }
+    ],
+    items: [
+      { id: 'i1', text: 'Tajfel et al. (1971) found that even trivial social categorisation influenced how boys allocated points.', bin: 0, explain: 'The minimal group experiments controlled the situation and showed that categorisation alone could influence allocation, supporting SIT\'s central claim.' },
+      { id: 'i2', text: 'Minimal groups created in the laboratory lack the history, emotional importance and real conflict found in many real-world groups.', bin: 1, explain: 'This is a problem of ecological validity: the artificial task and setting do not closely resemble long-standing real-world groups. Ecological validity concerns how realistic the study is; generalisability concerns how far its findings apply beyond the study\'s participants and setting. Here both are limited, but they are distinct: generalisability also depends on the sample, so findings from one age group, school and culture may not apply to other groups.' },
+      { id: 'i3', text: 'Because Tajfel et al. (1971) used controlled experiments, SIT can predict which individual students in a school will discriminate against a rival group.', bin: 2, explain: 'The experiments show that categorisation can increase in-group favouritism under minimal-group conditions. They cannot identify which individuals will discriminate, and real behaviour also depends on norms, culture, competition and the situation.' },
+      { id: 'i4', text: 'SIT can help explain in-group favouritism across settings such as school groups, sports supporters and workplace teams.', bin: 0, explain: 'SIT applies to many group contexts and helps explain favouritism even when members have little personal knowledge of one another.' },
+      { id: 'i5', text: 'Real-world group behaviour can also be influenced by competition for resources, culture, group norms, previous experiences and situational factors.', bin: 1, explain: 'SIT emphasises social categorisation and identity, but it is not a complete explanation. Other individual, cultural and situational factors also shape intergroup behaviour.' },
+      { id: 'i6', text: 'Giving two rival groups a shared superordinate identity will always remove their original group distinctions.', bin: 2, explain: 'A shared superordinate identity is proposed to make the original division less salient, not to erase it. People can hold several identities at once, and the change is not guaranteed.' }
+    ]
+  });
   initActivity('hr-act-008-batch1', {
     type: 'sequencing',
     title: 'Sequence the SLT Processes',
