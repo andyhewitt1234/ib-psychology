@@ -272,6 +272,29 @@
     #slide-19 .asch19-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
     #slide-19 .asch19-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
     #slide-19 .asch19-body p.asch19-note { background: var(--bg-secondary); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .85rem; font-size: .86rem; line-height: 1.55; color: var(--text-secondary); margin: .6rem 0 .8rem; }
+    /* ===== SLIDE 21 CONFORMITY EVALUATION: scoped to #slide-21 ===== */
+    #slide-21 .conf21-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-21 .conf21-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-21 .conf21-body p.conf21-note { background: var(--bg-secondary); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .85rem; font-size: .88rem; line-height: 1.6; color: var(--text-secondary); margin: .6rem 0 .8rem; }
+    /* ===== SLIDE 22 CONFORMITY APPLICATION: scoped to #slide-22 ===== */
+    #slide-22 .conf22-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-22 .conf22-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-22 .conf22-map { margin: .35rem 0 .75rem 1.2rem; padding: 0; }
+    #slide-22 .conf22-map li { font-size: .93rem; line-height: 1.65; color: var(--text); margin-bottom: .35rem; }
+    /* ===== SLIDE 23 COMPLIANCE: scoped to #slide-23 ===== */
+    #slide-23 .comp23-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-23 .comp23-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-23 .comp23-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin: .7rem 0 .9rem; }
+    #slide-23 .comp23-card { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .8rem .9rem; }
+    #slide-23 .comp23-card h4 { font-size: .92rem; font-weight: 700; margin: 0 0 .35rem; color: var(--primary); }
+    #slide-23 .comp23-card p { font-size: .88rem; line-height: 1.6; color: var(--text-secondary); margin: 0 0 .45rem; }
+    #slide-23 .comp23-card p:last-child { margin-bottom: 0; }
+    #slide-23 .comp23-flow { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; line-height: 1.6; font-weight: 600; color: var(--text); }
+    @media (max-width: 768px) { #slide-23 .comp23-grid { grid-template-columns: 1fr; } }
+    /* ===== SLIDE 25 FOOT-IN-THE-DOOR: scoped to #slide-25 ===== */
+    #slide-25 .fitd25-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-25 .fitd25-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-25 .fitd25-flow { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; line-height: 1.6; font-weight: 600; color: var(--text); }
 
 </style>
 </head>
@@ -1059,77 +1082,74 @@
 
 <div class="slide" data-slide="21" id="slide-21"><h2>Conformity: Evaluation</h2>
 <p class="slide-intro">Research such as Asch (1951) provides important evidence that group pressure can influence behaviour. However, psychologists must consider both the strengths and limitations of this evidence before applying it to everyday conformity.</p>
-<div class="collapsible"><button class="collapsible-trigger">Strength — High Experimental Control</button><div class="collapsible-body">
-<p>Asch used a highly controlled procedure. Participants completed the same line-judgement task while the researcher controlled when the confederates gave incorrect answers.</p>
+<div class="conf21-body">
+<h3 class="conf21-sec">Strength — High Experimental Control</h3>
+<p>Asch used a highly controlled procedure. Participants completed the same line-judgement task while the researcher controlled when the confederates gave correct or incorrect answers.</p>
 <p>This made it easier to investigate the effect of majority group pressure on conformity.</p>
-<p><strong>Example:</strong> If the researcher changes only whether the other group members give correct or incorrect answers while keeping the line task the same, differences in participants' responses can be more confidently linked to the group situation.</p>
+<p><strong>Example:</strong> If the researcher changes only whether the other group members give correct or incorrect answers while keeping the line task the same, differences in participants&rsquo; responses can be more confidently linked to the group situation.</p>
 <p>This gives the research strong internal validity compared with simply observing conformity in everyday life, where many factors may be changing at once.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Limitation 1 — Artificial Situation</button><div class="collapsible-body">
+<h3 class="conf21-sec">Limitation 1 — Artificial Situation</h3>
 <p>Matching the lengths of lines in a laboratory is very different from many situations where people experience conformity in everyday life.</p>
 <p><strong>Example:</strong> Choosing the wrong line because several strangers chose it is very different from agreeing with close friends about whether to exclude someone from the friendship group. The real-life situation has relationships, emotions and possible social consequences.</p>
 <p>This raises concerns about <strong>ecological validity</strong>. Behaviour in an artificial laboratory task may not completely represent conformity in more meaningful real-world situations.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Limitation 2 — Limited Sample</button><div class="collapsible-body">
-<p>Asch's original research used male college students in the United States.</p>
+<h3 class="conf21-sec">Limitation 2 — Limited Sample</h3>
+<p>The main series reported by Asch (1955, 1956) used 123 male university students from three institutions in the United States.</p>
 <p>This makes it difficult to assume that everyone would respond to group pressure in exactly the same way.</p>
-<p><strong>Example:</strong> A group of American male college students from the 1950s may respond differently from younger students, older adults, women, or people living in different cultural environments.</p>
+<p><strong>Example:</strong> A group of American male university students from the 1950s may respond differently from younger students, older adults, women, or people living in different cultural environments and at different times.</p>
 <p>This limits the generalisability of the findings.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Limitation 3 — Culture and Situation Matter</button><div class="collapsible-body">
+<h3 class="conf21-sec">Limitation 3 — Culture and Situation Matter</h3>
 <p>Conformity does not occur at the same level in every group or situation. Cultural norms, group relationships, the importance of the decision, and whether the group is unanimous can all influence conformity.</p>
+<p class="conf21-note"><strong>Research evidence:</strong> Bond and Smith (1996) conducted a meta-analysis of conformity studies using Asch&rsquo;s line-judgement procedure. Across studies from different countries, conformity tended on average to be higher in more collectivistic cultural contexts than in more individualistic ones. Asch&rsquo;s own variations also showed that a unanimous majority was especially influential.</p>
 <p><strong>Example:</strong> A student may easily conform to friends about where to eat lunch but refuse to conform when the group suggests doing something the student believes is seriously wrong.</p>
-<p>Therefore, Asch's findings should not be interpreted as showing that people will automatically follow a majority.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Application to Behaviour</button><div class="collapsible-body">
-<p>Imagine a student disagrees with their friendship group's opinion about a new classmate. Everyone else says the classmate is annoying, so the student publicly agrees even though they privately think the classmate seems friendly.</p>
-<p>Asch's research can help explain how majority pressure may contribute to the student's conformity.</p>
-<p>However, we cannot predict the student's behaviour from Asch's research alone. Their relationship with the group, confidence, cultural background, personal values and consequences of disagreeing may also influence whether they conform.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Overall Evaluation</button><div class="collapsible-body">
-<p>Conformity research is valuable because controlled experiments such as Asch (1951) demonstrate that majority group pressure can influence behaviour. However, artificial tasks and restricted samples limit how confidently the findings can be generalised to complex real-world groups. Conformity should therefore be understood as being influenced by both group pressure and the wider social and cultural situation.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">A student says, ‘Asch proved that people will follow a group even when they know the group is wrong.’ What is wrong with this conclusion?</div><div class="reveal-answer"><div>The conclusion is too strong. Asch demonstrated that majority pressure can increase conformity, but participants did not conform on every trial and some resisted the majority. The study also used an artificial line-judgement task and a limited sample. Therefore, the research shows that group pressure can influence behaviour, not that people will always follow a group.</div></div></div></div>
+<p>Therefore, Asch&rsquo;s findings should not be interpreted as showing that people will automatically follow a majority. Cultural and situational patterns describe group-level tendencies, not fixed rules for every individual.</p>
+<h3 class="conf21-sec">Application to Behaviour</h3>
+<p>Imagine a student disagrees with their friendship group&rsquo;s opinion about a new classmate. Everyone else says the classmate is annoying, so the student publicly agrees even though they privately think the classmate seems friendly.</p>
+<p>This pattern may reflect <strong>normative social influence</strong>: the student goes along publicly to avoid standing out rather than changing their private view.</p>
+<p>Asch&rsquo;s research can help explain how majority pressure may contribute to the student&rsquo;s conformity.</p>
+<p>However, we cannot predict the student&rsquo;s behaviour from Asch&rsquo;s research alone. Their relationship with the group, confidence, cultural background, personal values and consequences of disagreeing may also influence whether they conform.</p>
+<h3 class="conf21-sec">Overall Evaluation</h3>
+<p>Conformity research is valuable because controlled experiments such as Asch (1951) demonstrate that majority group pressure can influence behaviour. However, artificial tasks and restricted samples limit how confidently the findings can be generalised to complex real-world groups, and later research shows that culture and situation affect conformity. Conformity should therefore be understood as being influenced by both group pressure and the wider social and cultural situation.</p>
+</div>
+<div class="reveal"><div class="reveal-question">A student says, &lsquo;Asch proved that people will follow a group even when they know the group is wrong.&rsquo; What is wrong with this conclusion?</div><div class="reveal-answer"><div>The conclusion is too strong. Asch demonstrated that majority pressure can increase conformity, but participants did not conform on every trial and some resisted the majority. The study also used an artificial line-judgement task and a limited sample. Later research, such as Bond and Smith&rsquo;s (1996) meta-analysis, shows that conformity varies with cultural context. Therefore, the research shows that group pressure can influence behaviour, not that people will always follow a group.</div></div></div></div>
 
 <div class="slide" data-slide="22" id="slide-22">
 <h2>Paper 1 Application — Conformity</h2>
-<p class="slide-intro">Apply conformity to an unfamiliar study-group situation and explain Maya&rsquo;s behaviour.</p>
+<p class="slide-intro">Apply conformity to an unfamiliar school-club situation and explain Maya&rsquo;s behaviour.</p>
 <div style="background:var(--primary-light);border-left:3px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:.85rem 1rem;margin:.75rem 0;">
 <p style="font-size:.88rem;font-weight:600;color:var(--primary);margin-bottom:.25rem;">SCENARIO</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;">Maya joins a new study group.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">During a maths problem, she privately believes the answer is 42.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Every other student confidently says the answer is 36.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Maya hesitates and then writes 36 on her answer sheet.</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">After class she tells a friend:</p>
-<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;font-style:italic;">&ldquo;I still thought it was 42, but I didn&rsquo;t want to be the only person disagreeing.&rdquo;</p>
+<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:0;">Maya has just joined the school robotics club.</p>
+<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Members are deciding how to spend the club&rsquo;s budget.</p>
+<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Maya privately thinks the money should go on new building materials.</p>
+<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Every other member wants to spend it on competition T-shirts.</p>
+<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">At the meeting, Maya hesitates and then says she agrees with buying the T-shirts.</p>
+<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Afterwards she tells a friend:</p>
+<p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;font-style:italic;">&ldquo;I still think we should buy the building materials, but I didn&rsquo;t want to be the only new member disagreeing.&rdquo;</p>
 </div>
 <p style="font-size:.95rem;font-weight:600;margin:1rem 0 .5rem;color:var(--text);">Using your knowledge of conformity, explain Maya&rsquo;s behaviour.</p>
-<div class="collapsible"><button class="collapsible-trigger">1. What Is the Prompt Asking?</button><div class="collapsible-body">
-<p>Explain WHY Maya wrote 36 while believing 42 &mdash; using conformity, not just describing the theory.</p>
+<div class="conf22-body">
+<h3 class="conf22-sec">1. What Is the Prompt Asking?</h3>
+<p>Explain WHY Maya said she agreed with buying T-shirts while privately preferring building materials &mdash; using conformity, not just describing the theory.</p>
 <p>The central distinction is public conformity versus private belief.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">2. What Details Matter?</button><div class="collapsible-body">
-<p>privately believes 42<br>&rarr; unchanged private belief</p>
-<p>every other student confidently says 36<br>&rarr; unanimous majority pressure</p>
-<p>writes 36<br>&rarr; public conformity</p>
-<p>&ldquo;I didn&rsquo;t want to be the only person disagreeing&rdquo;<br>&rarr; stated social motive</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">3. Apply Conformity</button><div class="collapsible-body">
-<p>Maya faces a unanimous majority giving an answer that contradicts her own judgment. She publicly goes along with the group while privately keeping her original answer.</p>
-<p>This is conformity: a change in public response under group pressure without a change in private belief. Asch&rsquo;s research can be mentioned as optional support, but it is NOT required.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">4. Explain Why Maya Conformed</button><div class="collapsible-body">
-<p>The likely process is normative social influence: Maya changes her answer to avoid standing out and risking disapproval as the newcomer.</p>
-<p>WEAK:<br>&ldquo;Normative social influence occurs when people conform because they want to be accepted.&rdquo;</p>
-<p>STRONGER:<br>&ldquo;Maya still believed the answer was 42 but changed her public response after every other group member said 36. This suggests normative social influence because she changed her answer to avoid being the only person openly disagreeing with the group.&rdquo;</p>
+<h3 class="conf22-sec">2. What Details Matter?</h3>
+<ul class="conf22-map">
+<li><strong>Privately thinks the budget should go on building materials</strong> &rarr; her private belief has not changed.</li>
+<li><strong>Every other member wants T-shirts</strong> &rarr; a unanimous group preference.</li>
+<li><strong>Says she agrees with the T-shirts</strong> &rarr; public conformity.</li>
+<li><strong>&ldquo;I didn&rsquo;t want to be the only new member disagreeing&rdquo;</strong> &rarr; a stated social motive: avoiding standing out.</li>
+</ul>
+<h3 class="conf22-sec">3. Apply Conformity</h3>
+<p>Maya faces a unanimous group preference that contradicts her own judgement. She publicly goes along with the group while privately keeping her original view.</p>
+<p>This is conformity: a change in public response under group pressure without a change in private belief. Asch (1951) can be mentioned as optional supporting evidence, but it is not required.</p>
+<h3 class="conf22-sec">4. Explain Why Maya Conformed</h3>
+<p>The likely process is normative social influence: Maya changes her public answer to avoid standing out and risking disapproval as the new member of the club.</p>
+<p><strong>WEAK:</strong><br>&ldquo;Normative social influence occurs when people conform because they want to be accepted.&rdquo;</p>
+<p><strong>STRONGER:</strong><br>&ldquo;Maya still prefers to spend the budget on building materials, but she changes her public answer after every other club member says T-shirts. This suggests normative social influence because she agrees to avoid being the only new member openly disagreeing with the group.&rdquo;</p>
 <p>Her own words confirm the motive: she acted to avoid disagreement, not because she was persuaded.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">5. Develop the Answer</button><div class="collapsible-body">
-<p>Develop WHAT this explains: the gap between Maya&rsquo;s private belief and public behaviour shows conformity as social adjustment rather than learning. In a new group where acceptance matters, the cost of disagreeing can outweigh the benefit of answering honestly.</p>
+<h3 class="conf22-sec">5. Develop the Answer</h3>
+<p>Develop WHAT this explains: the gap between Maya&rsquo;s private preference and public statement shows conformity as a public adjustment rather than a change in what she believes is the best choice. In a new group where acceptance matters, the cost of disagreeing can outweigh the benefit of stating her own view.</p>
 <p>Qualify the conclusion: this explains one public response in one situation &mdash; not that Maya always conforms, and informational influence cannot be fully ruled out.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">6. Build Your Answer</button><div class="collapsible-body">
-<p>Before writing, check that your answer:</p>
+<h3 class="conf22-sec">6. Build Your Answer</h3>
+<p><strong>Before writing, check that your answer:</strong></p>
 <p>&square; identifies what the prompt requires</p>
 <p>&square; selects the details that matter</p>
 <p>&square; distinguishes public conformity from private belief</p>
@@ -1137,94 +1157,92 @@
 <p>&square; uses Maya&rsquo;s stated motive as evidence</p>
 <p>&square; develops the explanation rather than labelling it</p>
 <p>&square; reaches a qualified conclusion</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div>Maya&rsquo;s behaviour shows conformity. She privately believes the answer is 42, yet publicly writes 36 after every other group member confidently says 36. The key point is the gap between her private belief and her public response: she has not been persuaded that 36 is correct. This suggests normative social influence &mdash; as a newcomer, she changes her answer to avoid being the only person openly disagreeing and risking disapproval. Her own explanation confirms this motive: she acted to avoid disagreement, not from conviction. Research on unanimous majorities shifting public responses offers optional support. Maya&rsquo;s conformity is therefore best understood as a public adjustment to group pressure in one situation, not evidence that she always conforms or that her underlying belief changed.</div></div></div>
 </div>
-<div class="slide" data-slide="23" id="slide-23"><h2>Compliance Techniques: Overview</h2>
-<p class="slide-intro">Compliance occurs when a person changes their behaviour in response to a direct request from another person, such as agreeing to donate money after someone asks you directly to contribute to a charity.</p>
-<p>Unlike conformity, where people may respond to group pressure without anyone directly asking them to do something, compliance involves an explicit request.</p>
-<p><strong>Example:</strong> A friend asks, "Can you help me move these boxes?" You agree and help them. This is compliance because your behaviour changed in response to a direct request.</p>
-<div class="collapsible"><button class="collapsible-trigger">Compliance Techniques</button><div class="collapsible-body">
-<p>Psychologists have identified techniques that can make people more likely to agree to a request.</p>
-<p>In this unit, you will focus on two:</p>
-<p><strong>Foot-in-the-Door (FITD)</strong></p>
-<p>Start with a small request that the person is likely to accept. After they agree, make a larger related request.</p>
-<p>Small request → agreement → larger request</p>
-<p><strong>Example:</strong></p>
-<p>"Can you answer two questions for my survey?"</p>
-<p>Later: "Would you complete the full 15-minute survey?"</p>
-<p><strong>Door-in-the-Face (DITF)</strong></p>
-<p>Start with a very large request that the person is likely to refuse. After they refuse, make a smaller, more reasonable request.</p>
-<p>Large request → refusal → smaller request</p>
-<p><strong>Example:</strong></p>
-<p>"Can you volunteer every Saturday for the next six months?"</p>
-<p>After the person refuses: "Could you volunteer for just one Saturday?"</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">The Crucial Difference</button><div class="collapsible-body">
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Foot-in-the-Door: SMALL first → LARGE second</p>
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Door-in-the-Face: LARGE first → SMALLER second</p>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div>Maya&rsquo;s behaviour shows conformity. She privately thinks the club budget should go on building materials, yet publicly says she agrees with buying T-shirts after every other member says T-shirts. The key point is the gap between her private preference and her public response: she has not been persuaded that T-shirts are better. This suggests normative social influence &mdash; as a new member, she changes her public answer to avoid being the only person openly disagreeing and risking disapproval. Her own explanation confirms this motive: she acted to avoid disagreement, not from conviction. Asch&rsquo;s (1951) research on unanimous majorities offers optional supporting evidence. Maya&rsquo;s conformity is therefore best understood as a public adjustment to group pressure in one situation, not evidence that she always conforms or that her private belief changed.</div></div></div>
+</div>
+<div class="slide" data-slide="23" id="slide-23"><h2>Compliance Techniques: What Is Compliance?</h2>
+<p class="slide-intro">Compliance occurs when a person changes their behaviour in response to a direct request from another person, such as agreeing to lend a classmate a pen after they ask you directly.</p>
+<div class="comp23-body">
+<h3 class="comp23-sec">What Is Compliance?</h3>
+<p>Compliance is a change in behaviour in response to an explicit request. The request may be small or large, and it may come from a friend, a classmate, a colleague or a stranger.</p>
+<p>Unlike conformity, where people may respond to real or perceived group pressure without anyone directly asking them to do something, compliance involves an explicit request. The change is in behaviour; the person does not necessarily change their private attitude or belief.</p>
+<p><strong>Example:</strong> A classmate asks, &ldquo;Could you lend me a pen?&rdquo; You hand one over. This is compliance because your behaviour changes in response to a direct request.</p>
+<h3 class="comp23-sec">Compliance Techniques</h3>
+<p>Psychologists have identified techniques that can make people more likely to agree to a request. In this unit, you will focus on two:</p>
+<div class="comp23-grid">
+<div class="comp23-card">
+<h4>Foot-in-the-Door (FITD)</h4>
+<p><strong>Sequence:</strong> small request &rarr; agreement &rarr; larger related request.</p>
+<p><strong>Example:</strong> &ldquo;Could you read my one-paragraph introduction?&rdquo; After the classmate agrees: &ldquo;Could you give me feedback on my whole essay?&rdquo;</p>
+</div>
+<div class="comp23-card">
+<h4>Door-in-the-Face (DITF)</h4>
+<p><strong>Sequence:</strong> very large request &rarr; refusal &rarr; smaller, more reasonable request.</p>
+<p><strong>Example:</strong> &ldquo;Could you organise the whole school charity week?&rdquo; After the classmate refuses: &ldquo;Could you help on one stall for an hour?&rdquo;</p>
+</div>
+</div>
+<h3 class="comp23-sec">The Crucial Difference</h3>
+<p>The two techniques are easy to confuse because both involve two requests. The order and the first response are different:</p>
+<div class="comp23-flow">Foot-in-the-Door: SMALL first &rarr; LARGE second<br>Door-in-the-Face: LARGE first &rarr; SMALLER second</div>
 <p>A useful way to remember them:</p>
-<p>FITD = get your foot in with something small.</p>
+<p>FITD = get your foot in the door with something small.</p>
 <p>DITF = make such a large first request that the door is metaphorically slammed in your face.</p>
-</div></div>
+<p>The mechanisms also differ. Foot-in-the-door is linked to commitment and consistency, while door-in-the-face is linked to reciprocal concession. Later pages examine each mechanism in more detail.</p>
+<h3 class="comp23-sec">Application to Behaviour</h3>
+<p>Suppose a shop assistant asks you directly whether you want to join the shop&rsquo;s loyalty scheme, and you say yes. That is compliance because there is a direct request. If, instead, you join the scheme because you see a group of other shoppers signing up and you do not want to be left out, that is closer to conformity because there is no direct request.</p>
 </div>
+<div class="reveal"><div class="reveal-question">One classmate asks, &ldquo;Will you swap seats with me?&rdquo; and the student moves. Later, the whole group moves to another table and the student follows without being asked. Which behaviour is compliance and which is conformity? Explain.</div><div class="reveal-answer"><div>Swapping seats after a direct request is <strong>compliance</strong>: the behaviour changes in response to an explicit request. Following the group to another table without being asked is <strong>conformity</strong>: the behaviour changes in response to real or perceived group pressure. The outward behaviour looks similar &mdash; the student goes along with others &mdash; but the presence of a direct request is the key difference.</div></div></div></div>
 
 <div class="slide activity-slide" data-slide="24" id="slide-24"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">Compliance is agreeing to an explicit request without pressure from a group norm. Identify which strategy — if any — is used.</p>
+<p class="slide-intro">Compliance is changing behaviour in response to a direct request. Conformity involves responding to group pressure without an explicit request. Decide which best describes each new situation.</p>
 <div class="act-container" id="hr-batch2-035"></div>
 </div>
 
-<div class="slide" data-slide="25" id="slide-25"><h2>Compliance Techniques: Foot-in-the-Door (FITD)</h2>
+<div class="slide" data-slide="25" id="slide-25"><h2>Compliance Techniques: Foot-in-the-Door (Freedman &amp; Fraser, 1966)</h2>
 <p class="slide-intro">The Foot-in-the-Door technique is a compliance strategy in which someone first makes a small request that is likely to be accepted and then follows it with a larger related request.</p>
-<div class="collapsible"><button class="collapsible-trigger">Foot-in-the-Door (FITD)</button><div class="collapsible-body">
-
-<p>Small request → Agreement → Larger related request</p>
-<p>The idea is that agreeing to the first request can make agreement to the second request more likely.</p>
+<div class="fitd25-body">
+<h3 class="fitd25-sec">What Is Foot-in-the-Door?</h3>
+<div class="fitd25-flow">Small request &rarr; Agreement &rarr; Larger related request</div>
+<p>The technique is the request strategy; the <strong>foot-in-the-door effect</strong> is the increase in the likelihood of agreeing to the larger request after agreeing to the small one.</p>
+<p>The idea is that agreeing to the first request can make agreement to the second request more likely. The second request should be related to the first so that the two actions can be seen as consistent.</p>
 <p><strong>Example:</strong> A charity first asks you to wear a small badge supporting its campaign. After you agree, it later asks you to make a donation.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Why Might FITD Work?</button><div class="collapsible-body">
-<p>One explanation involves commitment and consistency.</p>
+<h3 class="fitd25-sec">Why Might FITD Work?</h3>
+<p>One explanation involves <strong>commitment and consistency</strong>.</p>
 <p>After agreeing to the first request, people may become more likely to behave consistently with their previous action.</p>
-<p>The first behaviour may also influence how the person sees themselves.</p>
-<p><strong>Example:</strong> After agreeing to sign a petition supporting environmental protection, a person may begin to think, "I'm someone who cares about environmental issues." A later request to donate to the same environmental campaign may therefore feel consistent with their previous behaviour and self-perception.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Freedman & Fraser (1966)</button><div class="collapsible-body">
-<p>A classic study by Freedman and Fraser (1966) demonstrated the Foot-in-the-Door effect.</p>
-<p>Researchers contacted householders and asked them to agree to requests related to road safety.</p>
-<p>In one condition, participants were first asked to agree to a small request, such as displaying a small sign supporting safe driving.</p>
+<p>The first behaviour may also influence how the person sees themselves. After agreeing to a small request, someone may begin to see themselves as a person who supports that cause, making a larger related request feel consistent with their self-image.</p>
+<p><strong>Example:</strong> After agreeing to sign a petition supporting environmental protection, a person may begin to think, &ldquo;I&rsquo;m someone who cares about environmental issues.&rdquo; A later request to donate to the same environmental campaign may therefore feel consistent with their previous behaviour and self-perception.</p>
+<h3 class="fitd25-sec">Freedman and Fraser (1966)</h3>
+<p>Freedman and Fraser (1966) carried out a field experiment in the United States to test whether agreeing to a small request would increase later compliance with a larger request. The requests were made in a natural setting, at participants&rsquo; homes, rather than in a laboratory.</p>
+<p>The researchers contacted homeowners about road safety. In one condition, participants were first asked to agree to a small request, such as displaying a small sign supporting safe driving.</p>
 <p>Later, they were asked to agree to a much larger request: allowing a large, unattractive road-safety sign to be placed in their front yard.</p>
-<p>Other participants received the large request without first completing the smaller request.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Findings</button><div class="collapsible-body">
-<p>Participants who had previously agreed to a small request were more likely to agree to the larger request than participants who received the large request immediately.</p>
-<p>This provides evidence for the Foot-in-the-Door effect: initial agreement to a small request can increase the likelihood of later compliance with a larger request.</p>
-<p>However, the study does not show that agreeing to a small request guarantees later compliance.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Connecting the Study to the Mechanism</button><div class="collapsible-body">
+<p>Participants in a comparison condition received the large request without first being asked the smaller request.</p>
+<h3 class="fitd25-sec">Findings</h3>
+<p>Participants who had previously agreed to the small request were more likely to agree to the larger request than participants who received the large request immediately.</p>
+<p>This provides evidence for the foot-in-the-door effect: initial agreement to a small request can increase the likelihood of later compliance with a larger request.</p>
+<p>However, the study does not show that agreeing to a small request guarantees later compliance, or that the effect will be the same size for every person, request or situation.</p>
+<h3 class="fitd25-sec">Connecting the Study to the Mechanism</h3>
 <p>The important part is not simply remembering:</p>
-<p>"Small request, then big request."</p>
+<p>&ldquo;Small request, then big request.&rdquo;</p>
 <p>You should also understand why the first request might influence the second decision.</p>
 <p>Agreeing to the small road-safety request may have encouraged participants to see themselves as people who support road safety or cooperate with worthwhile causes. Agreeing to the larger request could then appear consistent with this earlier behaviour.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Application to Behaviour</button><div class="collapsible-body">
+<h3 class="fitd25-sec">Application to Behaviour</h3>
 <p>A student asks a classmate:</p>
-<p>"Could you help me revise these five psychology terms?"</p>
+<p>&ldquo;Could you help me revise these five psychology terms?&rdquo;</p>
 <p>The classmate agrees.</p>
 <p>Later, the student asks:</p>
-<p>"Could you help me revise the whole unit tonight?"</p>
+<p>&ldquo;Could you help me revise the whole unit tonight?&rdquo;</p>
 <p>This follows the Foot-in-the-Door technique because agreement is first gained for a small request before a larger related request is introduced.</p>
 <p>The classmate may be more likely to agree because continuing to help is consistent with their previous behaviour and commitment.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">What Can We Conclude?</button><div class="collapsible-body">
-<p>Freedman and Fraser's research supports the idea that a small initial commitment can increase the likelihood of later compliance with a larger request.</p>
+<h3 class="fitd25-sec">What Can We Conclude?</h3>
+<p>Freedman and Fraser&rsquo;s research supports the idea that a small initial commitment can increase the likelihood of later compliance with a larger request.</p>
 <p>However, FITD is not guaranteed to work. Compliance can also depend on factors such as the relationship between the people, how large the second request is, the situation, motivation and cultural expectations.</p>
 <p>Therefore, avoid saying:</p>
-<p>"Foot-in-the-Door makes people comply."</p>
+<p>&ldquo;Foot-in-the-Door makes people comply.&rdquo;</p>
 <p>A better conclusion is:</p>
-<p>"Foot-in-the-Door can increase the likelihood of compliance under certain conditions."</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">A school first asks parents to sign an online pledge supporting a new recycling programme. One week later, the school asks those parents to volunteer for a two-hour recycling event. Explain how the Foot-in-the-Door technique could increase compliance.</div><div class="reveal-answer"><div>Signing the pledge is the small initial request, while volunteering is the larger related request. Agreeing to the first request may create a sense of commitment and encourage parents to see themselves as supporters of the recycling programme. Agreeing to volunteer may then feel consistent with their earlier behaviour. However, FITD only increases the likelihood of compliance; it does not guarantee that parents will agree.</div></div></div></div><div class="slide activity-slide" data-slide="26" id="slide-26"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">Freedman & Fraser (1966) showed agreeing to a small request increases likelihood of agreeing to a larger one. Interpret the mechanism.</p>
+<p>&ldquo;Foot-in-the-Door can increase the likelihood of compliance under certain conditions.&rdquo;</p>
+</div>
+<div class="reveal"><div class="reveal-question">A school library first asks students to add their name to a one-question reading survey. A week later, the library asks those students to volunteer for two hours at a book sale. Explain how the Foot-in-the-Door technique could increase compliance.</div><div class="reveal-answer"><div>Adding a name to the survey is the small initial request, while volunteering is the larger related request. Agreeing to the first request may create a sense of commitment and encourage students to see themselves as supporters of the library. Agreeing to volunteer may then feel consistent with their earlier behaviour. However, FITD only increases the likelihood of compliance; it does not guarantee that students will agree.</div></div></div></div><div class="slide activity-slide" data-slide="26" id="slide-26"><h2>Activity: Check Your Understanding</h2>
+<p class="slide-intro">Each statement fits in exactly one category. Choose <strong>Accurately describes foot-in-the-door</strong> if it correctly explains the technique, its mechanism or Freedman and Fraser&rsquo;s (1966) findings; <strong>Overstates or misreads foot-in-the-door</strong> if it claims more than the evidence shows or gives the wrong mechanism; <strong>Describes another process or technique</strong> if it is really about door-in-the-face, conformity or something else.</p>
 <div class="act-container" id="hr-batch2-037"></div>
 </div>
 
@@ -4343,28 +4361,51 @@
   initActivity('hr-batch2-035', {
     type: 'classification',
     title: 'Is This Compliance?',
-    subtitle: 'Decide for each situation.',
+    subtitle: 'Decide whether each situation best illustrates compliance (a direct request), conformity (group pressure without an explicit request), or neither.',
+    hints: [
+      'Ask whether someone made a direct request. If nobody asked, the behaviour is unlikely to be compliance.',
+      'Conformity involves changing behaviour, attitudes or beliefs in response to real or perceived group pressure; no one needs to ask directly.',
+      'If there is no direct request and no group pressure — for example, an emotional reaction or a personal choice — the situation is neither.'
+    ],
     bins: [
       { label: 'Compliance — explicit request' },
       { label: 'Conformity — group norm' },
       { label: 'Neither' }
     ],
     items: [
-      { id: 'i1', text: 'A classmate asks you directly to lend your notes and you agree.', bin: 0 },
-      { id: 'i2', text: 'You change your music taste because everyone in your year likes the same artist.', bin: 1 },
-      { id: 'i3', text: 'You receive a good grade and feel happy.', bin: 2 },
-      { id: 'i4', text: 'A charity worker asks you to donate and you sign up.', bin: 0 },
-      { id: 'i5', text: 'You start using the same slang as your online group without being asked.', bin: 1 },
-      { id: 'i6', text: 'You help a family member because you want to, without any request.', bin: 2 }
+      { id: 'i1', text: 'A friend asks you to lend them your charger, and you do.', bin: 0, explain: 'Compliance: your friend made a direct request, and you changed your behaviour in response. This does not require a group norm or a change in private belief.' },
+      { id: 'i2', text: 'You start going to the new canteen because everyone in your year group goes there and you do not want to be left out.', bin: 1, explain: 'Conformity: you follow the group&rsquo;s behaviour to fit in. There is no direct request, and the change is driven by group pressure.' },
+      { id: 'i3', text: 'You feel tired after a long walk home.', bin: 2, explain: 'Neither: this is a physical feeling, not a response to a direct request or group pressure.' },
+      { id: 'i4', text: 'A classmate asks you to take a photo of the board for them, and you do it.', bin: 0, explain: 'Compliance: a classmate made an explicit request, and you responded by changing your behaviour.' },
+      { id: 'i5', text: 'You start using the warm-up routine that everyone else in your drama group uses, even though you preferred the old one and nobody asked you to change.', bin: 1, explain: 'Conformity: the group&rsquo;s behaviour influences what you do, even though there is no direct request. Your preference has not necessarily changed.' },
+      { id: 'i6', text: 'You choose a blue notebook rather than a red one because blue is your favourite colour.', bin: 2, explain: 'Neither: this is a personal choice based on your own preference, with no direct request and no group pressure.' },
+      { id: 'i7', text: 'A neighbour first asks you to water one plant, then asks you to look after their whole garden for a week, and you agree to both.', bin: 0, explain: 'Compliance: each step involves an explicit request. The two-request sequence resembles the foot-in-the-door technique, which is a way of gaining compliance.' },
+      { id: 'i8', text: 'At a concert, you stand up because everyone around you is standing, even though you would rather stay seated.', bin: 1, explain: 'Conformity: you follow the crowd&rsquo;s behaviour even though nobody asks you to stand. The pressure comes from what others are doing.' }
     ]
   });
   initActivity('hr-batch2-037', {
-    type: 'scenario-application',
+    type: 'classification',
     title: 'Foot-in-the-Door — Interpret the Effect',
-    subtitle: 'Think first, then reveal why it works.',
-    questions: [
-      { label: 'A charity first asks you to sign a petition (small request), then a week later asks for a donation. You donate. Which mechanism best explains?', options: ['Reciprocity — you feel indebted', 'Commitment and consistency — you maintain a helpful self-image created by the first agreement', 'Authority', 'Social proof'], correct: 1, feedback: { correct: 'Correct — initial agreement creates commitment; you act consistently with the helpful self-image to avoid inconsistency.', incorrect: 'Foot-in-the-door works via commitment and consistency in self-perception, not reciprocity.' } },
-      { label: 'What would be the strongest conclusion from Freedman and Fraser\'s findings?', options: ['Agreeing to a small initial request can increase the likelihood of later compliance with a larger related request.', 'Agreeing to any small request will make every person accept a larger request later.', 'Foot-in-the-Door works equally well for every person and in every cultural context.', 'Once people agree to a small request, they lose the ability to refuse later requests.'], correct: 0, feedback: { correct: 'Correct — the study supports a probabilistic conclusion: an initial small agreement can increase the likelihood of later compliance. It does not show that FITD guarantees compliance.', incorrect: 'Freedman and Fraser provide evidence that a small initial agreement can increase later compliance, but the effect is not automatic or universal.' } },
+    subtitle: 'Sort each statement into exactly one category: accurately describes foot-in-the-door, overstates or misreads it, or describes another process or technique.',
+    hints: [
+      'Foot-in-the-door starts with a small request that is likely to be accepted, then makes a larger related request. If the first request is large and refused, that is door-in-the-face.',
+      'The main explanation is commitment and consistency: after agreeing, people may act consistently with that behaviour and with how they now see themselves.',
+      'Separate what Freedman and Fraser (1966) found (a small request can increase the likelihood of later compliance) from claims that it always works, and from other processes such as conformity or reciprocal concession.'
+    ],
+    bins: [
+      { label: 'Accurately describes foot-in-the-door' },
+      { label: 'Overstates or misreads foot-in-the-door' },
+      { label: 'Describes another process or technique' }
+    ],
+    items: [
+      { id: 'i1', text: 'A small initial request is accepted, then a larger related request is made.', bin: 0, explain: 'Accurate: this is the defining sequence of the foot-in-the-door technique.' },
+      { id: 'i2', text: 'Freedman and Fraser (1966) found that homeowners who first agreed to a small safe-driving request were more likely to agree to a large road-safety sign than those asked directly.', bin: 0, explain: 'Accurate: this summarises the key comparison in Freedman and Fraser&rsquo;s field experiment.' },
+      { id: 'i3', text: 'Agreeing to the first request may make people act consistently with that earlier behaviour and see themselves as supporters of the cause.', bin: 0, explain: 'Accurate: commitment and consistency, including self-perception, are the standard explanations for why foot-in-the-door can work.' },
+      { id: 'i4', text: 'Foot-in-the-door means asking for a very large request first and then making a smaller request after the person refuses.', bin: 2, explain: 'This describes door-in-the-face, not foot-in-the-door. Foot-in-the-door goes from a small request to a larger one.' },
+      { id: 'i5', text: 'If someone agrees to one small request, they will always agree to any larger request made later.', bin: 1, explain: 'Overstates the evidence: foot-in-the-door can increase the likelihood of later compliance, but it does not guarantee agreement for everyone or every request.' },
+      { id: 'i6', text: 'Foot-in-the-door works mainly because the requester appears to make a concession, so the person feels pressure to make a concession in return.', bin: 1, explain: 'Misreads the mechanism: reciprocal concession is the explanation usually given for door-in-the-face. Foot-in-the-door is explained mainly by commitment and consistency.' },
+      { id: 'i7', text: 'A student changes their public answer to match a unanimous group even though nobody asked them to.', bin: 2, explain: 'This is conformity, not foot-in-the-door: the student responds to group pressure without a direct request.' },
+      { id: 'i8', text: 'Agreeing to a small request can make a later larger related request more likely to be accepted, but other factors also affect compliance.', bin: 0, explain: 'Accurate: this is a qualified conclusion consistent with Freedman and Fraser&rsquo;s findings and with later evidence.' }
     ]
   });
   initActivity('hr-batch2-039', {
