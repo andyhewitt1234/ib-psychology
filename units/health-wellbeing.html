@@ -990,12 +990,14 @@
 #slide-10 .sx-steps li{font-size:.92rem;line-height:1.65;color:var(--text-secondary);margin:0 0 .3rem}
 #slide-10 .sx-steps strong{color:var(--text)}
 #slide-10 .sx-panels{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.1rem 0 .3rem}
-#slide-10 .sx-panel{background:#FFFFFF;border:1px solid var(--border);border-radius:var(--radius);padding:.7rem .75rem .65rem}
+#slide-10 .sx-panel{background:#FFFFFF;border:1px solid var(--border);border-radius:var(--radius);padding:.7rem .75rem .65rem;min-width:0}
 #slide-10 .sx-panel h4{font-size:.9rem;font-weight:700;margin:0 0 .3rem;color:var(--text)}
 #slide-10 .sx-panel svg{display:block;width:100%;height:auto;font-family:inherit}
+#slide-10 .sx-panelscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 #slide-10 .sx-panel p{font-size:.8rem;line-height:1.5;color:var(--text-secondary);margin:.3rem 0 0}
 @media (max-width:640px){
 #slide-10 .sx-panels{grid-template-columns:1fr}
+#slide-10 .sx-panelscroll svg{min-width:500px}
 #slide-10 .sx-swipe{display:block;font-size:.8rem;color:var(--text-secondary);text-align:center;margin:.35rem 0 0}
 }
 </style>
@@ -1011,10 +1013,11 @@
 <div class="sx-svgwrap">
 <svg viewBox="0 0 560 392" role="img" aria-labelledby="sx1-title sx1-desc">
 <title id="sx1-title">Labelled diagram of a synapse</title>
-<desc id="sx1-desc">Labelled diagram of a synapse. On the left is a blue sending terminal (presynaptic) with an arrow entering from above to show an electrical signal arriving. Inside the terminal are purple vesicles containing purple neurotransmitter molecules. One vesicle is fused with the sending membrane and is releasing transmitter into the synaptic cleft, shown by the label release and purple molecules in the gap. The synaptic cleft is labelled as the gap between the sending and receiving neurons. A labelled free transmitter molecule is in the cleft; another is visibly bound in one of the two blue receptors drawn on the receiving neuron&rsquo;s membrane, which is labelled as the receiving membrane. A label says the receiving cell&rsquo;s activity may change. A pink transporter is drawn on the sending membrane. A pink arrow labelled reuptake passes through the transporter and points into the sending terminal, showing free transmitter being carried back into the sending cell. The sending membrane is labelled. A bracket below labels the synapse as the whole junction, including the sending terminal, cleft and receiving neuron. A note at the bottom says other transmitter is also cleared by breakdown or diffusion, depending on the transmitter. The diagram is schematic and not to scale.</desc>
+<desc id="sx1-desc">Labelled diagram of a synapse. On the left is a blue sending terminal (presynaptic) with an arrow entering from above to show an electrical signal arriving. Inside the terminal are purple vesicles containing purple neurotransmitter molecules. One vesicle is drawn fused open with the sending membrane, with a purple arrow pointing outward from the opening into the synaptic cleft to show release; the label release points to this opening and purple molecules are shown in the gap. The synaptic cleft is labelled as the gap between the sending and receiving neurons. A labelled free transmitter molecule is in the cleft; another is visibly bound in one of the two blue receptors drawn on the receiving neuron&rsquo;s membrane, which is labelled as the receiving membrane. A label says the receiving cell&rsquo;s activity may change. A pink transporter is drawn on the sending membrane. A pink arrow labelled reuptake passes through the transporter and points into the sending terminal, showing free transmitter being carried back into the sending cell. The sending membrane is labelled. A bracket below labels the synapse as the whole junction, including the sending terminal, cleft and receiving neuron. A note at the bottom says other transmitter is also cleared by breakdown or diffusion, depending on the transmitter. The diagram is schematic and not to scale.</desc>
 <defs>
 <marker id="sx1-signal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1D4ED8"/></marker>
 <marker id="sx1-reuptake" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#BE185D"/></marker>
+<marker id="sx1-release" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6D28D9"/></marker>
 </defs>
 <text x="280" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2937">Synaptic cleft (gap)</text>
 <path d="M218 28 V36 H342 V28" fill="none" stroke="#64748B" stroke-width="1.4"/>
@@ -1022,8 +1025,8 @@
 <text x="42" y="56" font-size="13" font-weight="700" fill="#1D4ED8">Electrical signal arrives</text>
 <path d="M98 62 V84" fill="none" stroke="#1D4ED8" stroke-width="2.6" marker-end="url(#sx1-signal)"/>
 <text x="280" y="60" text-anchor="middle" font-size="12.5" font-weight="600" fill="#5B21B6">free transmitter</text>
-<line x1="304" y1="66" x2="314.5" y2="87.5" stroke="#5B21B6" stroke-width="1"/>
-<rect x="20" y="88" width="190" height="232" rx="40" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2.4"/>
+<line x1="304" y1="66" x2="313" y2="86.3" stroke="#5B21B6" stroke-width="1"/>
+<path d="M210 182 V280 A40 40 0 0 1 170 320 H60 A40 40 0 0 1 20 280 V128 A40 40 0 0 1 60 88 H170 A40 40 0 0 1 210 128 V146" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2.4"/>
 <rect x="350" y="88" width="190" height="232" rx="40" fill="#F0EAFF" stroke="#6D4FC4" stroke-width="2.4"/>
 <text x="115" y="110" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">Sending terminal</text>
 <text x="115" y="126" text-anchor="middle" font-size="11" fill="#334155">(presynaptic)</text>
@@ -1040,15 +1043,15 @@
 <circle cx="114" cy="208" r="3.2" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="126" cy="208" r="3.2" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="120" cy="218" r="3.2" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
-<circle cx="193" cy="164" r="17" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.4"/>
-<circle cx="187" cy="158" r="3.2" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
-<circle cx="199" cy="160" r="3.2" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
-<circle cx="192" cy="171" r="3.2" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
-<circle cx="220" cy="154" r="4.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
-<circle cx="232" cy="164" r="4.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
-<circle cx="220" cy="174" r="4.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
-<text x="238" y="140" font-size="12" font-weight="600" fill="#6D28D9">release</text>
-<line x1="236" y1="144" x2="225" y2="153" stroke="#6D28D9" stroke-width="1"/>
+<path d="M210 146 C180 142 160 152 160 164 C160 176 180 186 210 182" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.4"/>
+<circle cx="180" cy="159" r="3.2" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
+<circle cx="184" cy="171" r="3.2" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
+<circle cx="226" cy="146" r="4.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
+<circle cx="244" cy="146" r="4.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
+<circle cx="230" cy="182" r="4.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
+<path d="M196 164 H242" fill="none" stroke="#6D28D9" stroke-width="2" marker-end="url(#sx1-release)"/>
+<text x="238" y="136" font-size="12" font-weight="600" fill="#6D28D9">release</text>
+<line x1="240" y1="141" x2="224" y2="162" stroke="#6D28D9" stroke-width="1"/>
 <circle cx="256" cy="80" r="4.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
 <circle cx="232" cy="100" r="4.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
 <circle cx="318" cy="90" r="4.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.9"/>
@@ -1080,11 +1083,11 @@
 <text x="362" y="152" font-size="12" font-weight="600" fill="#1D4ED8">receptor</text>
 <line x1="360" y1="156" x2="350" y2="163" stroke="#1D4ED8" stroke-width="1"/>
 <text x="316" y="120" text-anchor="end" font-size="11.5" font-weight="600" fill="#5B21B6">bound transmitter</text>
-<line x1="318" y1="124" x2="327.5" y2="159" stroke="#5B21B6" stroke-width="1"/>
+<line x1="318" y1="124" x2="327.2" y2="157.5" stroke="#5B21B6" stroke-width="1"/>
 <text x="445" y="224" text-anchor="middle" font-size="12" fill="#1F2937">activity may change</text>
 <text x="115" y="312" text-anchor="middle" font-size="12" fill="#2F6FD6">sending membrane</text>
 <line x1="170" y1="308" x2="207.5" y2="294" stroke="#2F6FD6" stroke-width="1"/>
-<text x="445" y="312" text-anchor="middle" font-size="12" fill="#6D4FC4">receiving membrane</text>
+<text x="449" y="312" text-anchor="middle" font-size="12" fill="#6D4FC4">receiving membrane</text>
 <line x1="388" y1="308" x2="352.5" y2="294" stroke="#6D4FC4" stroke-width="1"/>
 <path d="M20 332 V340 H540 V332" fill="none" stroke="#64748B" stroke-width="1.4"/>
 <text x="280" y="360" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1F2937">Synapse (whole junction)</text>
@@ -1114,31 +1117,33 @@
 <div class="sx-panels">
 <div class="sx-panel">
 <h4>Without an SSRI: normal reuptake</h4>
+<div class="sx-panelscroll">
 <svg viewBox="0 0 360 288" role="img" aria-labelledby="sx2-title sx2-desc">
 <title id="sx2-title">Normal serotonin signalling at a synapse</title>
-<desc id="sx2-desc">Labelled diagram of normal serotonin signalling. A blue sending neuron on the left and a purple receiving neuron on the right form the synapse, the whole junction; the narrow gap between them is the synaptic cleft. Purple serotonin molecules are stored in vesicles in the sending neuron and released into the cleft. One of the two blue receptors on the receiving membrane is shown bound to a purple serotonin molecule; the other receptor is empty. A pink SERT transporter on the sending membrane carries free serotonin back into the sending neuron, shown by a solid pink arrow that starts near the transporter and points into the sending neuron; this return is reuptake. The receiving cell&rsquo;s activity may change. The diagram is illustrative and not to scale.</desc>
+<desc id="sx2-desc">Labelled diagram of normal serotonin signalling. A blue sending neuron on the left and a purple receiving neuron on the right form the synapse, the whole junction; the narrow gap between them is the synaptic cleft. Purple serotonin molecules are stored in vesicles in the sending neuron and released into the cleft; one vesicle is drawn fused open with the sending membrane, with a purple arrow pointing outward from the opening into the cleft to show release. One of the two blue receptors on the receiving membrane is shown bound to a purple serotonin molecule; the other receptor is empty. A pink SERT transporter on the sending membrane carries free serotonin back into the sending neuron, shown by a solid pink arrow that starts near the transporter and points into the sending neuron; this return is reuptake. The receiving cell&rsquo;s activity may change. The diagram is illustrative and not to scale.</desc>
 <defs>
 <marker id="sx2-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#BE185D"/></marker>
+<marker id="sx2-rel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6D28D9"/></marker>
 </defs>
 <text x="180" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2937">Synaptic cleft (gap)</text>
 <path d="M126 22 V29 H234 V22" fill="none" stroke="#64748B" stroke-width="1.2"/>
-<text x="180" y="56" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">free serotonin</text>
-<line x1="172" y1="60" x2="160" y2="82" stroke="#5B21B6" stroke-width="1"/>
-<rect x="8" y="40" width="112" height="204" rx="24" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2"/>
+<text x="186" y="54" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">free serotonin</text>
+<line x1="186" y1="58" x2="186" y2="74" stroke="#5B21B6" stroke-width="1"/>
+<path d="M120 118 V220 A24 24 0 0 1 96 244 H32 A24 24 0 0 1 8 220 V64 A24 24 0 0 1 32 40 H96 A24 24 0 0 1 120 64 V90" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2"/>
 <rect x="240" y="40" width="112" height="204" rx="24" fill="#F0EAFF" stroke="#6D4FC4" stroke-width="2"/>
 <text x="64" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Sending neuron</text>
 <text x="64" y="72" text-anchor="middle" font-size="9.8" fill="#334155">(presynaptic)</text>
 <text x="296" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Receiving neuron</text>
 <text x="296" y="72" text-anchor="middle" font-size="9.8" fill="#334155">(postsynaptic)</text>
-<circle cx="108" cy="100" r="12" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
-<circle cx="104" cy="96" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="112" cy="97" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="105" cy="105" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="126" cy="92" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="134" cy="101" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="126" cy="110" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<text x="138" y="86" font-size="10.2" font-weight="600" fill="#6D28D9">release</text>
-<line x1="136" y1="90" x2="129" y2="95" stroke="#6D28D9" stroke-width="0.9"/>
+<path d="M120 90 C100 88 88 95 88 104 C88 113 100 120 120 118" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
+<circle cx="104" cy="99" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="107" cy="109" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="134" cy="88" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="146" cy="95" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="138" cy="117" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<path d="M114 104 H140" fill="none" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#sx2-rel)"/>
+<text x="126" y="77" font-size="10.2" font-weight="600" fill="#6D28D9">release</text>
+<line x1="128" y1="80" x2="119" y2="100" stroke="#6D28D9" stroke-width="0.9"/>
 <circle cx="48" cy="116" r="14" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
 <circle cx="43" cy="111" r="2.7" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
 <circle cx="53" cy="112" r="2.7" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
@@ -1156,7 +1161,7 @@
 <text x="104" y="160" text-anchor="end" font-size="10.8" font-weight="700" fill="#BE185D">SERT</text>
 <text x="104" y="172" text-anchor="end" font-size="9.4" fill="#BE185D">(transporter)</text>
 <line x1="105" y1="164" x2="112" y2="176" stroke="#BE185D" stroke-width="1"/>
-<circle cx="158" cy="86" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
+<circle cx="152" cy="124" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="186" cy="80" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="204" cy="96" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="168" cy="112" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
@@ -1181,42 +1186,46 @@
 <text x="250" y="128" font-size="10.4" font-weight="600" fill="#1D4ED8">receptor</text>
 <line x1="248" y1="126" x2="241" y2="117" stroke="#1D4ED8" stroke-width="0.9"/>
 <text x="296" y="208" text-anchor="middle" font-size="10.2" fill="#1F2937">activity may change</text>
-<text x="294" y="236" text-anchor="middle" font-size="10.2" fill="#6D4FC4">receiving membrane</text>
-<line x1="248" y1="232" x2="241.4" y2="228" stroke="#6D4FC4" stroke-width="0.9"/>
+<text x="298" y="236" text-anchor="middle" font-size="10.2" fill="#6D4FC4">receiving membrane</text>
+<line x1="246" y1="232" x2="241.4" y2="228" stroke="#6D4FC4" stroke-width="0.9"/>
 <text x="64" y="236" text-anchor="middle" font-size="10.2" fill="#2F6FD6">sending membrane</text>
-<line x1="106" y1="232" x2="118.6" y2="228" stroke="#2F6FD6" stroke-width="0.9"/>
+<line x1="112" y1="232" x2="118.6" y2="228" stroke="#2F6FD6" stroke-width="0.9"/>
 <path d="M8 252 V260 H352 V252" fill="none" stroke="#64748B" stroke-width="1.2"/>
 <text x="180" y="280" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2937">Synapse (whole junction)</text>
 </svg>
+</div>
+<p class="sx-swipe">Scroll sideways to view this panel at full size.</p>
 <p>The pink SERT transporter on the sending membrane carries serotonin back into the sending terminal, limiting how long it remains in the cleft.</p>
 </div>
 <div class="sx-panel">
 <h4>With an SSRI: reduced reuptake</h4>
+<div class="sx-panelscroll">
 <svg viewBox="0 0 360 288" role="img" aria-labelledby="sx3-title sx3-desc">
 <title id="sx3-title">Serotonin signalling with an SSRI</title>
-<desc id="sx3-desc">Labelled diagram of serotonin signalling with an SSRI. The same sending and receiving neurons form the synapse, with the synaptic cleft, the narrow gap, between them. Purple serotonin molecules are shown in vesicles and free in the cleft. A pink SERT transporter on the sending membrane is bound by an orange diamond-shaped SSRI molecule. A dashed pink arrow labelled less reuptake starts near SERT and points into the sending neuron, showing that the return path is reduced rather than stopped completely; the arrow does not start near the receiving receptors. More purple serotonin molecules remain free in the synaptic cleft, and both of the two blue receptors shown on the receiving membrane are bound to serotonin. This is illustrative: only two receptors are drawn and not every receptor is occupied. The SSRI does not produce serotonin and does not bind directly to receptors. The diagram shows the immediate cellular mechanism only, not symptom change.</desc>
+<desc id="sx3-desc">Labelled diagram of serotonin signalling with an SSRI. The same sending and receiving neurons form the synapse, with the synaptic cleft, the narrow gap, between them. Purple serotonin molecules are shown in vesicles and free in the cleft; one vesicle is drawn fused open with the sending membrane, with a purple arrow pointing outward from the opening into the cleft to show release. A pink SERT transporter on the sending membrane is bound by an orange diamond-shaped SSRI molecule. A dashed pink arrow labelled less reuptake starts near SERT and points into the sending neuron, showing that the return path is reduced rather than stopped completely; the arrow does not start near the receiving receptors. More purple serotonin molecules remain free in the synaptic cleft, and both of the two blue receptors shown on the receiving membrane are bound to serotonin. This is illustrative: only two receptors are drawn and not every receptor is occupied. The SSRI does not produce serotonin and does not bind directly to receptors. The diagram shows the immediate cellular mechanism only, not symptom change.</desc>
 <defs>
 <marker id="sx3-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#BE185D"/></marker>
+<marker id="sx3-rel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6D28D9"/></marker>
 </defs>
 <text x="180" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2937">Synaptic cleft (gap)</text>
 <path d="M126 22 V29 H234 V22" fill="none" stroke="#64748B" stroke-width="1.2"/>
-<text x="180" y="56" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">free serotonin</text>
-<line x1="172" y1="60" x2="160" y2="82" stroke="#5B21B6" stroke-width="1"/>
-<rect x="8" y="40" width="112" height="204" rx="24" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2"/>
+<text x="186" y="54" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">free serotonin</text>
+<line x1="186" y1="58" x2="186" y2="74" stroke="#5B21B6" stroke-width="1"/>
+<path d="M120 118 V220 A24 24 0 0 1 96 244 H32 A24 24 0 0 1 8 220 V64 A24 24 0 0 1 32 40 H96 A24 24 0 0 1 120 64 V90" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2"/>
 <rect x="240" y="40" width="112" height="204" rx="24" fill="#F0EAFF" stroke="#6D4FC4" stroke-width="2"/>
 <text x="64" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Sending neuron</text>
 <text x="64" y="72" text-anchor="middle" font-size="9.8" fill="#334155">(presynaptic)</text>
 <text x="296" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Receiving neuron</text>
 <text x="296" y="72" text-anchor="middle" font-size="9.8" fill="#334155">(postsynaptic)</text>
-<circle cx="108" cy="100" r="12" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
-<circle cx="104" cy="96" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="112" cy="97" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="105" cy="105" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="126" cy="92" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="134" cy="101" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="126" cy="110" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<text x="138" y="86" font-size="10.2" font-weight="600" fill="#6D28D9">release</text>
-<line x1="136" y1="90" x2="129" y2="95" stroke="#6D28D9" stroke-width="0.9"/>
+<path d="M120 90 C100 88 88 95 88 104 C88 113 100 120 120 118" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
+<circle cx="104" cy="99" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="107" cy="109" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="134" cy="88" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="146" cy="95" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="138" cy="117" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<path d="M114 104 H140" fill="none" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#sx3-rel)"/>
+<text x="126" y="77" font-size="10.2" font-weight="600" fill="#6D28D9">release</text>
+<line x1="128" y1="80" x2="119" y2="100" stroke="#6D28D9" stroke-width="0.9"/>
 <circle cx="48" cy="116" r="14" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
 <circle cx="43" cy="111" r="2.7" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
 <circle cx="53" cy="112" r="2.7" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
@@ -1237,7 +1246,7 @@
 <rect x="114" y="182" width="12" height="12" rx="1.5" transform="rotate(45 120 188)" fill="#F97316" stroke="#C2410C" stroke-width="1.4"/>
 <text x="104" y="212" text-anchor="end" font-size="10.8" font-weight="700" fill="#C2410C">SSRI</text>
 <line x1="106" y1="208" x2="116" y2="192.5" stroke="#C2410C" stroke-width="1"/>
-<circle cx="158" cy="86" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
+<circle cx="152" cy="124" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="186" cy="80" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="204" cy="96" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="168" cy="112" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
@@ -1269,13 +1278,15 @@
 <text x="250" y="128" font-size="10.4" font-weight="600" fill="#1D4ED8">receptor</text>
 <line x1="248" y1="126" x2="241" y2="117" stroke="#1D4ED8" stroke-width="0.9"/>
 <text x="296" y="208" text-anchor="middle" font-size="10.2" fill="#1F2937">activity may change</text>
-<text x="294" y="236" text-anchor="middle" font-size="10.2" fill="#6D4FC4">receiving membrane</text>
-<line x1="248" y1="232" x2="241.4" y2="228" stroke="#6D4FC4" stroke-width="0.9"/>
+<text x="298" y="236" text-anchor="middle" font-size="10.2" fill="#6D4FC4">receiving membrane</text>
+<line x1="246" y1="232" x2="241.4" y2="228" stroke="#6D4FC4" stroke-width="0.9"/>
 <text x="64" y="236" text-anchor="middle" font-size="10.2" fill="#2F6FD6">sending membrane</text>
-<line x1="106" y1="232" x2="118.6" y2="228" stroke="#2F6FD6" stroke-width="0.9"/>
+<line x1="112" y1="232" x2="118.6" y2="228" stroke="#2F6FD6" stroke-width="0.9"/>
 <path d="M8 252 V260 H352 V252" fill="none" stroke="#64748B" stroke-width="1.2"/>
 <text x="180" y="280" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2937">Synapse (whole junction)</text>
 </svg>
+</div>
+<p class="sx-swipe">Scroll sideways to view this panel at full size.</p>
 <p>The orange SSRI binds to SERT and reduces reuptake. Serotonin stays available in the cleft for longer, so it is more likely to bind to receptors; the SSRI does not bind to the receptors themselves.</p>
 </div>
 </div>
@@ -2951,15 +2962,9 @@
 #slide-35 .hw35-panel{flex:1 1 0;min-width:0;background:#F8FAFC;border:1px solid #E5E7EB;border-radius:8px;padding:.55rem .55rem .45rem}
 #slide-35 .hw35-panel h4{font-size:.85rem;font-weight:700;margin:0 0 .25rem;color:var(--text);text-align:center;line-height:1.35}
 #slide-35 .hw35-panel svg{display:block;width:100%;height:auto}
+#slide-35 .hw35-svgwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#slide-35 .hw35-swipe{display:none}
 #slide-35 figcaption{font-size:.86rem;color:var(--text-secondary);line-height:1.55;margin:.45rem 0 0}
-#slide-35 .hw35-key{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.82rem;line-height:1.45;color:var(--text-secondary);margin:.45rem 0 0}
-#slide-35 .hw35-key span{display:inline-flex;align-items:center;gap:.3rem}
-#slide-35 .hw35-swatch{display:inline-block;width:.72rem;height:.72rem;flex:none}
-#slide-35 .hw35-swatch.hw35-ser{background:#7C3AED;border-radius:50%}
-#slide-35 .hw35-swatch.hw35-bound{background:#7C3AED;border:1.5px solid #2563EB;border-radius:50%;box-sizing:border-box}
-#slide-35 .hw35-swatch.hw35-trans{background:#F472B6;border:1px solid #BE185D;border-radius:3px;box-sizing:border-box}
-#slide-35 .hw35-swatch.hw35-rec{background:#2563EB;border-radius:2px}
-#slide-35 .hw35-swatch.hw35-drug{background:#F97316;border-radius:2px;transform:rotate(45deg)}
 #slide-35 .hw35-q-title{font-size:.95rem;font-weight:700;margin:1.05rem 0 .45rem;color:var(--text)}
 #slide-35 .reveal{background:#E5F0FF;border:1px solid #D0E2F5;border-radius:var(--radius);padding:.7rem .95rem;margin:.55rem 0 1rem}
 #slide-35 .reveal:hover{border-color:#9DBBDF}
@@ -2983,6 +2988,8 @@
 @media (max-width:640px){
   #slide-35 .hw35-panels{flex-direction:column}
   #slide-35 .hw35-panel{padding:.4rem .4rem .35rem}
+  #slide-35 .hw35-panel .hw35-svgwrap svg{min-width:500px}
+  #slide-35 .hw35-swipe{display:block;font-size:.78rem;color:var(--text-secondary);text-align:center;margin:.3rem 0 0}
   #slide-35 .hw35-case,#slide-35 .reveal{padding:.7rem .8rem}
   #slide-35 figcaption{font-size:.84rem}
 }
@@ -3002,31 +3009,33 @@
 <div class="hw35-panels">
 <div class="hw35-panel">
 <h4>Normal serotonin signalling</h4>
+<div class="hw35-svgwrap">
 <svg viewBox="0 0 360 288" role="img" aria-labelledby="hw35-normal-title hw35-normal-desc">
 <title id="hw35-normal-title">Normal serotonin signalling</title>
-<desc id="hw35-normal-desc">Labelled diagram of normal serotonin signalling. A blue sending neuron on the left and a purple receiving neuron on the right form the synapse, the whole junction; the narrow gap between them is the synaptic cleft. Purple serotonin molecules are stored in vesicles in the sending neuron and released into the cleft. One of the two blue receptors on the receiving membrane is shown bound to a purple serotonin molecule; the other receptor is empty. A pink SERT transporter on the sending membrane carries free serotonin back into the sending neuron, shown by a solid pink arrow that starts near the transporter and points into the sending neuron; this return is reuptake. The receiving cell&rsquo;s activity may change. The drawing is illustrative and not to scale.</desc>
+<desc id="hw35-normal-desc">Labelled diagram of normal serotonin signalling. A blue sending neuron on the left and a purple receiving neuron on the right form the synapse, the whole junction; the narrow gap between them is the synaptic cleft. Purple serotonin molecules are stored in vesicles in the sending neuron and released into the cleft; one vesicle is drawn fused open with the sending membrane, with a purple arrow pointing outward from the opening into the cleft to show release. One of the two blue receptors on the receiving membrane is shown bound to a purple serotonin molecule; the other receptor is empty. A pink SERT transporter on the sending membrane carries free serotonin back into the sending neuron, shown by a solid pink arrow that starts near the transporter and points into the sending neuron; this return is reuptake. The receiving cell&rsquo;s activity may change. The drawing is illustrative and not to scale.</desc>
 <defs>
 <marker id="hw35-n-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#BE185D"/></marker>
+<marker id="hw35-n-rel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6D28D9"/></marker>
 </defs>
 <text x="180" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2937">Synaptic cleft (gap)</text>
 <path d="M126 22 V29 H234 V22" fill="none" stroke="#64748B" stroke-width="1.2"/>
-<text x="180" y="56" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">free serotonin</text>
-<line x1="172" y1="60" x2="160" y2="82" stroke="#5B21B6" stroke-width="1"/>
-<rect x="8" y="40" width="112" height="204" rx="24" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2"/>
+<text x="186" y="54" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">free serotonin</text>
+<line x1="186" y1="58" x2="186" y2="74" stroke="#5B21B6" stroke-width="1"/>
+<path d="M120 118 V220 A24 24 0 0 1 96 244 H32 A24 24 0 0 1 8 220 V64 A24 24 0 0 1 32 40 H96 A24 24 0 0 1 120 64 V90" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2"/>
 <rect x="240" y="40" width="112" height="204" rx="24" fill="#F0EAFF" stroke="#6D4FC4" stroke-width="2"/>
 <text x="64" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Sending neuron</text>
 <text x="64" y="72" text-anchor="middle" font-size="9.8" fill="#334155">(presynaptic)</text>
 <text x="296" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Receiving neuron</text>
 <text x="296" y="72" text-anchor="middle" font-size="9.8" fill="#334155">(postsynaptic)</text>
-<circle cx="108" cy="100" r="12" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
-<circle cx="104" cy="96" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="112" cy="97" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="105" cy="105" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="126" cy="92" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="134" cy="101" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="126" cy="110" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<text x="138" y="86" font-size="10.2" font-weight="600" fill="#6D28D9">release</text>
-<line x1="136" y1="90" x2="129" y2="95" stroke="#6D28D9" stroke-width="0.9"/>
+<path d="M120 90 C100 88 88 95 88 104 C88 113 100 120 120 118" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
+<circle cx="104" cy="99" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="107" cy="109" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="134" cy="88" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="146" cy="95" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="138" cy="117" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<path d="M114 104 H140" fill="none" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#hw35-n-rel)"/>
+<text x="126" y="77" font-size="10.2" font-weight="600" fill="#6D28D9">release</text>
+<line x1="128" y1="80" x2="119" y2="100" stroke="#6D28D9" stroke-width="0.9"/>
 <circle cx="48" cy="116" r="14" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
 <circle cx="43" cy="111" r="2.7" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
 <circle cx="53" cy="112" r="2.7" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
@@ -3044,7 +3053,7 @@
 <text x="104" y="160" text-anchor="end" font-size="10.8" font-weight="700" fill="#BE185D">SERT</text>
 <text x="104" y="172" text-anchor="end" font-size="9.4" fill="#BE185D">(transporter)</text>
 <line x1="105" y1="164" x2="112" y2="176" stroke="#BE185D" stroke-width="1"/>
-<circle cx="158" cy="86" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
+<circle cx="152" cy="124" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="186" cy="80" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="204" cy="96" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="168" cy="112" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
@@ -3069,41 +3078,45 @@
 <text x="250" y="128" font-size="10.4" font-weight="600" fill="#1D4ED8">receptor</text>
 <line x1="248" y1="126" x2="241" y2="117" stroke="#1D4ED8" stroke-width="0.9"/>
 <text x="296" y="208" text-anchor="middle" font-size="10.2" fill="#1F2937">activity may change</text>
-<text x="294" y="236" text-anchor="middle" font-size="10.2" fill="#6D4FC4">receiving membrane</text>
-<line x1="248" y1="232" x2="241.4" y2="228" stroke="#6D4FC4" stroke-width="0.9"/>
+<text x="298" y="236" text-anchor="middle" font-size="10.2" fill="#6D4FC4">receiving membrane</text>
+<line x1="246" y1="232" x2="241.4" y2="228" stroke="#6D4FC4" stroke-width="0.9"/>
 <text x="64" y="236" text-anchor="middle" font-size="10.2" fill="#2F6FD6">sending membrane</text>
-<line x1="106" y1="232" x2="118.6" y2="228" stroke="#2F6FD6" stroke-width="0.9"/>
+<line x1="112" y1="232" x2="118.6" y2="228" stroke="#2F6FD6" stroke-width="0.9"/>
 <path d="M8 252 V260 H352 V252" fill="none" stroke="#64748B" stroke-width="1.2"/>
 <text x="180" y="280" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2937">Synapse (whole junction)</text>
 </svg>
 </div>
+<p class="hw35-swipe">Scroll sideways to view this panel at full size.</p>
+</div>
 <div class="hw35-panel">
 <h4>With an SSRI</h4>
+<div class="hw35-svgwrap">
 <svg viewBox="0 0 360 288" role="img" aria-labelledby="hw35-ssri-title hw35-ssri-desc">
 <title id="hw35-ssri-title">Serotonin signalling with an SSRI</title>
-<desc id="hw35-ssri-desc">Labelled diagram of serotonin signalling with an SSRI. The same sending and receiving neurons form the synapse, with the synaptic cleft, the narrow gap, between them. Purple serotonin molecules are shown in vesicles and free in the cleft. A pink SERT transporter on the sending membrane is bound by an orange diamond-shaped SSRI molecule. A dashed pink arrow labelled less reuptake starts near SERT and points into the sending neuron, showing that the return path is reduced rather than stopped completely; the arrow does not start near the receiving receptors. More purple serotonin molecules remain free in the synaptic cleft, and both of the two blue receptors shown on the receiving membrane are bound to serotonin. This is illustrative: only two receptors are drawn and not every receptor is occupied. The SSRI does not produce serotonin and does not bind directly to receptors. The diagram shows the immediate cellular mechanism only, not symptom change.</desc>
+<desc id="hw35-ssri-desc">Labelled diagram of serotonin signalling with an SSRI. The same sending and receiving neurons form the synapse, with the synaptic cleft, the narrow gap, between them. Purple serotonin molecules are shown in vesicles and free in the cleft; one vesicle is drawn fused open with the sending membrane, with a purple arrow pointing outward from the opening into the cleft to show release. A pink SERT transporter on the sending membrane is bound by an orange diamond-shaped SSRI molecule. A dashed pink arrow labelled less reuptake starts near SERT and points into the sending neuron, showing that the return path is reduced rather than stopped completely; the arrow does not start near the receiving receptors. More purple serotonin molecules remain free in the synaptic cleft, and both of the two blue receptors shown on the receiving membrane are bound to serotonin. This is illustrative: only two receptors are drawn and not every receptor is occupied. The SSRI does not produce serotonin and does not bind directly to receptors. The diagram shows the immediate cellular mechanism only, not symptom change.</desc>
 <defs>
 <marker id="hw35-s-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#BE185D"/></marker>
+<marker id="hw35-s-rel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6D28D9"/></marker>
 </defs>
 <text x="180" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2937">Synaptic cleft (gap)</text>
 <path d="M126 22 V29 H234 V22" fill="none" stroke="#64748B" stroke-width="1.2"/>
-<text x="180" y="56" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">free serotonin</text>
-<line x1="172" y1="60" x2="160" y2="82" stroke="#5B21B6" stroke-width="1"/>
-<rect x="8" y="40" width="112" height="204" rx="24" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2"/>
+<text x="186" y="54" text-anchor="middle" font-size="11" font-weight="600" fill="#5B21B6">free serotonin</text>
+<line x1="186" y1="58" x2="186" y2="74" stroke="#5B21B6" stroke-width="1"/>
+<path d="M120 118 V220 A24 24 0 0 1 96 244 H32 A24 24 0 0 1 8 220 V64 A24 24 0 0 1 32 40 H96 A24 24 0 0 1 120 64 V90" fill="#E8F1FE" stroke="#2F6FD6" stroke-width="2"/>
 <rect x="240" y="40" width="112" height="204" rx="24" fill="#F0EAFF" stroke="#6D4FC4" stroke-width="2"/>
 <text x="64" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Sending neuron</text>
 <text x="64" y="72" text-anchor="middle" font-size="9.8" fill="#334155">(presynaptic)</text>
 <text x="296" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Receiving neuron</text>
 <text x="296" y="72" text-anchor="middle" font-size="9.8" fill="#334155">(postsynaptic)</text>
-<circle cx="108" cy="100" r="12" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
-<circle cx="104" cy="96" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="112" cy="97" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="105" cy="105" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="126" cy="92" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="134" cy="101" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<circle cx="126" cy="110" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
-<text x="138" y="86" font-size="10.2" font-weight="600" fill="#6D28D9">release</text>
-<line x1="136" y1="90" x2="129" y2="95" stroke="#6D28D9" stroke-width="0.9"/>
+<path d="M120 90 C100 88 88 95 88 104 C88 113 100 120 120 118" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
+<circle cx="104" cy="99" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="107" cy="109" r="2.5" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="134" cy="88" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="146" cy="95" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<circle cx="138" cy="117" r="3.4" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
+<path d="M114 104 H140" fill="none" stroke="#6D28D9" stroke-width="1.8" marker-end="url(#hw35-s-rel)"/>
+<text x="126" y="77" font-size="10.2" font-weight="600" fill="#6D28D9">release</text>
+<line x1="128" y1="80" x2="119" y2="100" stroke="#6D28D9" stroke-width="0.9"/>
 <circle cx="48" cy="116" r="14" fill="#F6F2FF" stroke="#5B3FB5" stroke-width="2.2"/>
 <circle cx="43" cy="111" r="2.7" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
 <circle cx="53" cy="112" r="2.7" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.7"/>
@@ -3124,7 +3137,7 @@
 <rect x="114" y="182" width="12" height="12" rx="1.5" transform="rotate(45 120 188)" fill="#F97316" stroke="#C2410C" stroke-width="1.4"/>
 <text x="104" y="212" text-anchor="end" font-size="10.8" font-weight="700" fill="#C2410C">SSRI</text>
 <line x1="106" y1="208" x2="116" y2="192.5" stroke="#C2410C" stroke-width="1"/>
-<circle cx="158" cy="86" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
+<circle cx="152" cy="124" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="186" cy="80" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="204" cy="96" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
 <circle cx="168" cy="112" r="3.6" fill="#7C3AED" stroke="#4C1D95" stroke-width="0.8"/>
@@ -3156,21 +3169,16 @@
 <text x="250" y="128" font-size="10.4" font-weight="600" fill="#1D4ED8">receptor</text>
 <line x1="248" y1="126" x2="241" y2="117" stroke="#1D4ED8" stroke-width="0.9"/>
 <text x="296" y="208" text-anchor="middle" font-size="10.2" fill="#1F2937">activity may change</text>
-<text x="294" y="236" text-anchor="middle" font-size="10.2" fill="#6D4FC4">receiving membrane</text>
-<line x1="248" y1="232" x2="241.4" y2="228" stroke="#6D4FC4" stroke-width="0.9"/>
+<text x="298" y="236" text-anchor="middle" font-size="10.2" fill="#6D4FC4">receiving membrane</text>
+<line x1="246" y1="232" x2="241.4" y2="228" stroke="#6D4FC4" stroke-width="0.9"/>
 <text x="64" y="236" text-anchor="middle" font-size="10.2" fill="#2F6FD6">sending membrane</text>
-<line x1="106" y1="232" x2="118.6" y2="228" stroke="#2F6FD6" stroke-width="0.9"/>
+<line x1="112" y1="232" x2="118.6" y2="228" stroke="#2F6FD6" stroke-width="0.9"/>
 <path d="M8 252 V260 H352 V252" fill="none" stroke="#64748B" stroke-width="1.2"/>
 <text x="180" y="280" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2937">Synapse (whole junction)</text>
 </svg>
 </div>
+<p class="hw35-swipe">Scroll sideways to view this panel at full size.</p>
 </div>
-<div class="hw35-key">
-<span><i class="hw35-swatch hw35-ser" aria-hidden="true"></i>Serotonin</span>
-<span><i class="hw35-swatch hw35-bound" aria-hidden="true"></i>Serotonin bound to receptor</span>
-<span><i class="hw35-swatch hw35-trans" aria-hidden="true"></i>SERT (serotonin transporter, sending membrane)</span>
-<span><i class="hw35-swatch hw35-rec" aria-hidden="true"></i>Receptor (receiving membrane)</span>
-<span><i class="hw35-swatch hw35-drug" aria-hidden="true"></i>SSRI drug</span>
 </div>
 <figcaption><strong>Figure (illustrative, not to scale).</strong> Normal signalling: purple serotonin released into the synaptic cleft binds to blue receptors on the receiving membrane; in the panel one of the two receptors shown is bound, and the other is empty. Some serotonin is also carried back through the pink SERT transporter into the sending neuron (reuptake). With an SSRI: an orange SSRI molecule binds to SERT, reducing reuptake; the dashed arrow shows a reduced return path, not a complete stop. More serotonin remains available in the synaptic cleft, and both of the two receptors shown are bound. The panels draw only two receptors and one SERT, so this illustrates increased receptor occupancy, not guaranteed saturation of every receptor. The SSRI does not produce serotonin or bind directly to receptors. The diagram shows the immediate cellular mechanism only; it does not show symptom improvement, which is slower and varies between people.</figcaption>
 </figure>
