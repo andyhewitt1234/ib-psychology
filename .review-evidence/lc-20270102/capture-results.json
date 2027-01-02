@@ -1,0 +1,670 @@
+{
+  "desktop": {
+    "1": {
+      "file": "slide-01.jpg",
+      "active": "slide-1",
+      "rail": "flex",
+      "overflow": false
+    },
+    "2": {
+      "file": "slide-02.jpg",
+      "active": "slide-2",
+      "rail": "flex",
+      "overflow": false
+    },
+    "3": {
+      "file": "slide-03.jpg",
+      "active": "slide-3",
+      "rail": "flex",
+      "overflow": false
+    },
+    "4": {
+      "file": "slide-04.jpg",
+      "active": "slide-4",
+      "rail": "flex",
+      "overflow": false
+    },
+    "5": {
+      "file": "slide-05.jpg",
+      "active": "slide-5",
+      "rail": "flex",
+      "overflow": false
+    },
+    "6": {
+      "file": "slide-06.jpg",
+      "active": "slide-6",
+      "rail": "flex",
+      "overflow": false
+    },
+    "7": {
+      "file": "slide-07.jpg",
+      "active": "slide-7",
+      "rail": "flex",
+      "overflow": false
+    },
+    "8": {
+      "file": "slide-08.jpg",
+      "active": "slide-8",
+      "rail": "flex",
+      "overflow": false
+    },
+    "9": {
+      "file": "slide-09.jpg",
+      "active": "slide-9",
+      "rail": "flex",
+      "overflow": false
+    },
+    "10": {
+      "file": "slide-10.jpg",
+      "active": "slide-10",
+      "rail": "flex",
+      "overflow": false
+    },
+    "11": {
+      "file": "slide-11.jpg",
+      "active": "slide-11",
+      "rail": "flex",
+      "overflow": false
+    },
+    "12": {
+      "file": "slide-12.jpg",
+      "active": "slide-12",
+      "rail": "flex",
+      "overflow": false
+    },
+    "13": {
+      "file": "slide-13.jpg",
+      "active": "slide-13",
+      "rail": "flex",
+      "overflow": false
+    },
+    "14": {
+      "file": "slide-14.jpg",
+      "active": "slide-14",
+      "rail": "flex",
+      "overflow": false
+    },
+    "15": {
+      "file": "slide-15.jpg",
+      "active": "slide-15",
+      "rail": "flex",
+      "overflow": false
+    },
+    "16": {
+      "file": "slide-16.jpg",
+      "active": "slide-16",
+      "rail": "flex",
+      "overflow": false
+    },
+    "17": {
+      "file": "slide-17.jpg",
+      "active": "slide-17",
+      "rail": "flex",
+      "overflow": false
+    },
+    "18": {
+      "file": "slide-18.jpg",
+      "active": "slide-18",
+      "rail": "flex",
+      "overflow": false
+    },
+    "19": {
+      "file": "slide-19.jpg",
+      "active": "slide-19",
+      "rail": "flex",
+      "overflow": false
+    },
+    "20": {
+      "file": "slide-20.jpg",
+      "active": "slide-20",
+      "rail": "flex",
+      "overflow": false
+    },
+    "21": {
+      "file": "slide-21.jpg",
+      "active": "slide-21",
+      "rail": "flex",
+      "overflow": false
+    },
+    "22": {
+      "file": "slide-22.jpg",
+      "active": "slide-22",
+      "rail": "flex",
+      "overflow": false
+    },
+    "23": {
+      "file": "slide-23.jpg",
+      "active": "slide-23",
+      "rail": "flex",
+      "overflow": false
+    },
+    "24": {
+      "file": "slide-24.jpg",
+      "active": "slide-24",
+      "rail": "flex",
+      "overflow": false
+    },
+    "25": {
+      "file": "slide-25.jpg",
+      "active": "slide-25",
+      "rail": "flex",
+      "overflow": false
+    },
+    "26": {
+      "file": "slide-26.jpg",
+      "active": "slide-26",
+      "rail": "flex",
+      "overflow": false
+    },
+    "27": {
+      "file": "slide-27.jpg",
+      "active": "slide-27",
+      "rail": "flex",
+      "overflow": false
+    },
+    "28": {
+      "file": "slide-28.jpg",
+      "active": "slide-28",
+      "rail": "flex",
+      "overflow": false
+    },
+    "29": {
+      "file": "slide-29.jpg",
+      "active": "slide-29",
+      "rail": "flex",
+      "overflow": false
+    },
+    "30": {
+      "file": "slide-30.jpg",
+      "active": "slide-30",
+      "rail": "flex",
+      "overflow": false
+    },
+    "31": {
+      "file": "slide-31.jpg",
+      "active": "slide-31",
+      "rail": "flex",
+      "overflow": false
+    },
+    "32": {
+      "file": "slide-32.jpg",
+      "active": "slide-32",
+      "rail": "flex",
+      "overflow": false
+    },
+    "33": {
+      "file": "slide-33.jpg",
+      "active": "slide-33",
+      "rail": "flex",
+      "overflow": false
+    },
+    "34": {
+      "file": "slide-34.jpg",
+      "active": "slide-34",
+      "rail": "flex",
+      "overflow": false
+    },
+    "35": {
+      "file": "slide-35.jpg",
+      "active": "slide-35",
+      "rail": "flex",
+      "overflow": false
+    },
+    "36": {
+      "file": "slide-36.jpg",
+      "active": "slide-36",
+      "rail": "flex",
+      "overflow": false
+    },
+    "37": {
+      "file": "slide-37.jpg",
+      "active": "slide-37",
+      "rail": "flex",
+      "overflow": false
+    },
+    "38": {
+      "file": "slide-38.jpg",
+      "active": "slide-38",
+      "rail": "flex",
+      "overflow": false
+    },
+    "39": {
+      "file": "slide-39.jpg",
+      "active": "slide-39",
+      "rail": "flex",
+      "overflow": false
+    },
+    "40": {
+      "file": "slide-40.jpg",
+      "active": "slide-40",
+      "rail": "flex",
+      "overflow": false
+    },
+    "41": {
+      "file": "slide-41.jpg",
+      "active": "slide-41",
+      "rail": "flex",
+      "overflow": false
+    },
+    "42": {
+      "file": "slide-42.jpg",
+      "active": "slide-42",
+      "rail": "flex",
+      "overflow": false
+    },
+    "43": {
+      "file": "slide-43.jpg",
+      "active": "slide-43",
+      "rail": "flex",
+      "overflow": false
+    },
+    "44": {
+      "file": "slide-44.jpg",
+      "active": "slide-44",
+      "rail": "flex",
+      "overflow": false
+    },
+    "45": {
+      "file": "slide-45.jpg",
+      "active": "slide-45",
+      "rail": "flex",
+      "overflow": false
+    },
+    "46": {
+      "file": "slide-46.jpg",
+      "active": "slide-46",
+      "rail": "flex",
+      "overflow": false
+    },
+    "47": {
+      "file": "slide-47.jpg",
+      "active": "slide-47",
+      "rail": "flex",
+      "overflow": false
+    },
+    "48": {
+      "file": "slide-48.jpg",
+      "active": "slide-48",
+      "rail": "flex",
+      "overflow": false
+    },
+    "49": {
+      "file": "slide-49.jpg",
+      "active": "slide-49",
+      "rail": "flex",
+      "overflow": false
+    },
+    "50": {
+      "file": "slide-50.jpg",
+      "active": "slide-50",
+      "rail": "flex",
+      "overflow": false
+    },
+    "51": {
+      "file": "slide-51.jpg",
+      "active": "slide-51",
+      "rail": "flex",
+      "overflow": false
+    },
+    "52": {
+      "file": "slide-52.jpg",
+      "active": "slide-52",
+      "rail": "flex",
+      "overflow": false
+    },
+    "53": {
+      "file": "slide-53.jpg",
+      "active": "slide-53",
+      "rail": "flex",
+      "overflow": false
+    },
+    "54": {
+      "file": "slide-54.jpg",
+      "active": "slide-54",
+      "rail": "flex",
+      "overflow": false
+    },
+    "55": {
+      "file": "slide-55.jpg",
+      "active": "slide-55",
+      "rail": "flex",
+      "overflow": false
+    },
+    "_console_errors": [],
+    "_failed_requests": []
+  },
+  "mobile": {
+    "1": {
+      "file": "slide-01.jpg",
+      "active": "slide-1",
+      "rail": "none",
+      "overflow": false
+    },
+    "2": {
+      "file": "slide-02.jpg",
+      "active": "slide-2",
+      "rail": "none",
+      "overflow": false
+    },
+    "3": {
+      "file": "slide-03.jpg",
+      "active": "slide-3",
+      "rail": "none",
+      "overflow": false
+    },
+    "4": {
+      "file": "slide-04.jpg",
+      "active": "slide-4",
+      "rail": "none",
+      "overflow": false
+    },
+    "5": {
+      "file": "slide-05.jpg",
+      "active": "slide-5",
+      "rail": "none",
+      "overflow": false
+    },
+    "6": {
+      "file": "slide-06.jpg",
+      "active": "slide-6",
+      "rail": "none",
+      "overflow": false
+    },
+    "7": {
+      "file": "slide-07.jpg",
+      "active": "slide-7",
+      "rail": "none",
+      "overflow": false
+    },
+    "8": {
+      "file": "slide-08.jpg",
+      "active": "slide-8",
+      "rail": "none",
+      "overflow": false
+    },
+    "9": {
+      "file": "slide-09.jpg",
+      "active": "slide-9",
+      "rail": "none",
+      "overflow": false
+    },
+    "10": {
+      "file": "slide-10.jpg",
+      "active": "slide-10",
+      "rail": "none",
+      "overflow": false
+    },
+    "11": {
+      "file": "slide-11.jpg",
+      "active": "slide-11",
+      "rail": "none",
+      "overflow": false
+    },
+    "12": {
+      "file": "slide-12.jpg",
+      "active": "slide-12",
+      "rail": "none",
+      "overflow": false
+    },
+    "13": {
+      "file": "slide-13.jpg",
+      "active": "slide-13",
+      "rail": "none",
+      "overflow": false
+    },
+    "14": {
+      "file": "slide-14.jpg",
+      "active": "slide-14",
+      "rail": "none",
+      "overflow": false
+    },
+    "15": {
+      "file": "slide-15.jpg",
+      "active": "slide-15",
+      "rail": "none",
+      "overflow": false
+    },
+    "16": {
+      "file": "slide-16.jpg",
+      "active": "slide-16",
+      "rail": "none",
+      "overflow": false
+    },
+    "17": {
+      "file": "slide-17.jpg",
+      "active": "slide-17",
+      "rail": "none",
+      "overflow": false
+    },
+    "18": {
+      "file": "slide-18.jpg",
+      "active": "slide-18",
+      "rail": "none",
+      "overflow": false
+    },
+    "19": {
+      "file": "slide-19.jpg",
+      "active": "slide-19",
+      "rail": "none",
+      "overflow": false
+    },
+    "20": {
+      "file": "slide-20.jpg",
+      "active": "slide-20",
+      "rail": "none",
+      "overflow": false
+    },
+    "21": {
+      "file": "slide-21.jpg",
+      "active": "slide-21",
+      "rail": "none",
+      "overflow": false
+    },
+    "22": {
+      "file": "slide-22.jpg",
+      "active": "slide-22",
+      "rail": "none",
+      "overflow": false
+    },
+    "23": {
+      "file": "slide-23.jpg",
+      "active": "slide-23",
+      "rail": "none",
+      "overflow": false
+    },
+    "24": {
+      "file": "slide-24.jpg",
+      "active": "slide-24",
+      "rail": "none",
+      "overflow": false
+    },
+    "25": {
+      "file": "slide-25.jpg",
+      "active": "slide-25",
+      "rail": "none",
+      "overflow": false
+    },
+    "26": {
+      "file": "slide-26.jpg",
+      "active": "slide-26",
+      "rail": "none",
+      "overflow": false
+    },
+    "27": {
+      "file": "slide-27.jpg",
+      "active": "slide-27",
+      "rail": "none",
+      "overflow": false
+    },
+    "28": {
+      "file": "slide-28.jpg",
+      "active": "slide-28",
+      "rail": "none",
+      "overflow": false
+    },
+    "29": {
+      "file": "slide-29.jpg",
+      "active": "slide-29",
+      "rail": "none",
+      "overflow": false
+    },
+    "30": {
+      "file": "slide-30.jpg",
+      "active": "slide-30",
+      "rail": "none",
+      "overflow": false
+    },
+    "31": {
+      "file": "slide-31.jpg",
+      "active": "slide-31",
+      "rail": "none",
+      "overflow": false
+    },
+    "32": {
+      "file": "slide-32.jpg",
+      "active": "slide-32",
+      "rail": "none",
+      "overflow": false
+    },
+    "33": {
+      "file": "slide-33.jpg",
+      "active": "slide-33",
+      "rail": "none",
+      "overflow": false
+    },
+    "34": {
+      "file": "slide-34.jpg",
+      "active": "slide-34",
+      "rail": "none",
+      "overflow": false
+    },
+    "35": {
+      "file": "slide-35.jpg",
+      "active": "slide-35",
+      "rail": "none",
+      "overflow": false
+    },
+    "36": {
+      "file": "slide-36.jpg",
+      "active": "slide-36",
+      "rail": "none",
+      "overflow": false
+    },
+    "37": {
+      "file": "slide-37.jpg",
+      "active": "slide-37",
+      "rail": "none",
+      "overflow": false
+    },
+    "38": {
+      "file": "slide-38.jpg",
+      "active": "slide-38",
+      "rail": "none",
+      "overflow": false
+    },
+    "39": {
+      "file": "slide-39.jpg",
+      "active": "slide-39",
+      "rail": "none",
+      "overflow": false
+    },
+    "40": {
+      "file": "slide-40.jpg",
+      "active": "slide-40",
+      "rail": "none",
+      "overflow": false
+    },
+    "41": {
+      "file": "slide-41.jpg",
+      "active": "slide-41",
+      "rail": "none",
+      "overflow": false
+    },
+    "42": {
+      "file": "slide-42.jpg",
+      "active": "slide-42",
+      "rail": "none",
+      "overflow": false
+    },
+    "43": {
+      "file": "slide-43.jpg",
+      "active": "slide-43",
+      "rail": "none",
+      "overflow": false
+    },
+    "44": {
+      "file": "slide-44.jpg",
+      "active": "slide-44",
+      "rail": "none",
+      "overflow": false
+    },
+    "45": {
+      "file": "slide-45.jpg",
+      "active": "slide-45",
+      "rail": "none",
+      "overflow": false
+    },
+    "46": {
+      "file": "slide-46.jpg",
+      "active": "slide-46",
+      "rail": "none",
+      "overflow": false
+    },
+    "47": {
+      "file": "slide-47.jpg",
+      "active": "slide-47",
+      "rail": "none",
+      "overflow": false
+    },
+    "48": {
+      "file": "slide-48.jpg",
+      "active": "slide-48",
+      "rail": "none",
+      "overflow": false
+    },
+    "49": {
+      "file": "slide-49.jpg",
+      "active": "slide-49",
+      "rail": "none",
+      "overflow": false
+    },
+    "50": {
+      "file": "slide-50.jpg",
+      "active": "slide-50",
+      "rail": "none",
+      "overflow": false
+    },
+    "51": {
+      "file": "slide-51.jpg",
+      "active": "slide-51",
+      "rail": "none",
+      "overflow": false
+    },
+    "52": {
+      "file": "slide-52.jpg",
+      "active": "slide-52",
+      "rail": "none",
+      "overflow": false
+    },
+    "53": {
+      "file": "slide-53.jpg",
+      "active": "slide-53",
+      "rail": "none",
+      "overflow": false
+    },
+    "54": {
+      "file": "slide-54.jpg",
+      "active": "slide-54",
+      "rail": "none",
+      "overflow": false
+    },
+    "55": {
+      "file": "slide-55.jpg",
+      "active": "slide-55",
+      "rail": "none",
+      "overflow": false
+    },
+    "_console_errors": [],
+    "_failed_requests": []
+  }
+}

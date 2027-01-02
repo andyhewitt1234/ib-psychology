@@ -1,0 +1,406 @@
+{
+  "started_utc": "2027-01-02T00:36:03.756426Z",
+  "refresh_method": "Python Playwright Chromium local HTTP server; JPEG quality 55 (full slides), 65 (targeted); round-1 ICC profile reused",
+  "recaptured": {
+    "desktop/slide-07.jpg": {
+      "viewport": "desktop",
+      "size": "1440x900",
+      "slide": 7,
+      "anchor": "#slide-7",
+      "pixels": [
+        1440,
+        7752
+      ],
+      "bytes": 770151,
+      "sha256": "876ab16ad2a84189fafec65fc6ef6ef6eaac8e825a8bb22d0f36236168222b50",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    "desktop/slide-21.jpg": {
+      "viewport": "desktop",
+      "size": "1440x900",
+      "slide": 21,
+      "anchor": "#slide-21",
+      "pixels": [
+        1440,
+        1602
+      ],
+      "bytes": 131373,
+      "sha256": "cf04d0e723c795d6afdaff84ae4c7b49ca2ef26216e2b6f6fcc9bf8eb68200de",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    "mobile/slide-07.jpg": {
+      "viewport": "mobile",
+      "size": "390x844",
+      "slide": 7,
+      "anchor": "#slide-7",
+      "pixels": [
+        390,
+        12259
+      ],
+      "bytes": 655423,
+      "sha256": "d2751b70d6a13c949552bc71bcf5bda9eb94b8572133c335a987146bc7890e78",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    "mobile/slide-21.jpg": {
+      "viewport": "mobile",
+      "size": "390x844",
+      "slide": 21,
+      "anchor": "#slide-21",
+      "pixels": [
+        390,
+        2753
+      ],
+      "bytes": 106175,
+      "sha256": "e9548f62b1cf01b7a6dccb1a9db254727b8948faaec0a4f4769d95257f4795f7",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  },
+  "tests": {
+    "slide7_worked_example": {
+      "has_primary_completed_sessions": true,
+      "has_secondary_outcomes": true,
+      "has_antecedent_change": true,
+      "has_reinforcer_condition": true,
+      "old_primary_measure_absent": true,
+      "reveal_count": 5,
+      "console_errors": [],
+      "reveal_toggle_open": true,
+      "reveal_toggle_close": true
+    },
+    "slide21_classification": {
+      "items_rendered": 6,
+      "bins_rendered": 3,
+      "item_i2_text": "A wheel lands on 30. A visitor then estimates how many objects are in a jar without counting and says about 28.",
+      "i2_is_new_jar_item": true,
+      "old_trail_text_absent": true,
+      "wrong_state_feedback": "✗\nYou got 5 of 6. Review the category explanations, then choose Try Again to retry.\nI1 — Anchoring. The first price is a reference point against which the later judgement is made: £1,450 seems accepta",
+      "wrong_state_mentions_5_of_6": true,
+      "wrong_state_i2_marked_incorrect": true,
+      "wrong_state_new_i2_explanation_present": true,
+      "wrong_state_new_i2_explanation_not_proven": true,
+      "reset_pool_items": 6,
+      "reset_feedback_empty": true,
+      "correct_state_perfect": true,
+      "correct_state_i2_marked_correct": true,
+      "correct_state_new_i2_explanation_present": true,
+      "console_errors": [],
+      "failed_requests": []
+    },
+    "slide21_mobile": {
+      "items_rendered": 12,
+      "perfect": true,
+      "new_i2_explanation_present": true,
+      "horizontal_overflow_after_feedback": false,
+      "console_errors": []
+    },
+    "regression": {
+      "desktop": {
+        "slides": 55,
+        "sequential_ids": true,
+        "activity_containers": 41,
+        "populated_activity_containers": 41,
+        "empty_activity_containers": [],
+        "rail_dots": 55,
+        "rail_display": "flex",
+        "headings": {
+          "1": "Welcome to Learning & Cognition",
+          "2": "Learning or Cognition?",
+          "3": "Classical Conditioning",
+          "4": "Identify the Conditioning Process",
+          "5": "Operant Conditioning",
+          "6": "Reinforcement or Punishment?",
+          "7": "Using Operant Conditioning to Change Behaviour",
+          "8": "Scenario Application — Conditioning",
+          "9": "Social Learning Theory",
+          "10": "Which Process Is Involved?",
+          "11": "Using Social Learning Theory to Explain & Change Behaviour",
+          "12": "Scenario Application — Social Learning",
+          "13": "Schema Theory",
+          "14": "Predict What They Will Remember",
+          "15": "Schemas & Reconstructive Memory",
+          "16": "Reconstruct the Memory",
+          "17": "Exam Practice — Schemas & Reconstructive Memory",
+          "18": "Dual Processing Theory",
+          "19": "Fast or Deliberate Thinking?",
+          "20": "Cognitive Biases in Decision-Making",
+          "21": "Spot the Bias",
+          "22": "Anchoring & Decision-Making",
+          "23": "Experience the Anchoring Effect",
+          "24": "Scenario Application — Thinking & Decision-Making",
+          "25": "Memory Processes",
+          "26": "Classify the Failure",
+          "27": "Baddeley & Hitch (1974) — The Working Memory Model",
+          "28": "Digit Span Task",
+          "29": "H.M. — Scoville & Milner (1957)",
+          "30": "What Does H.M. Show?",
+          "31": "Loftus & Palmer (1974) — Memory Distortion",
+          "32": "Rewrite the Question",
+          "33": "Cultural Influences on Memory",
+          "34": "Memory Across Cultures",
+          "35": "Retrieval & Cueing",
+          "36": "Retrieval Cues in Everyday Life",
+          "37": "Scenario Application — Memory",
+          "38": "Spaced Practice & Interleaving",
+          "39": "Spot the Study Strategy",
+          "40": "Improving Learning",
+          "41": "Plan the Study Session",
+          "42": "Motivation: Why We Learn",
+          "43": "Classroom Motivation Design",
+          "44": "Technology & Learning",
+          "45": "Technology — Classify the Main Mechanism",
+          "46": "Scenario Application — Improving Learning",
+          "47": "HL Extension: Culture, Bilingualism & Cognition",
+          "48": "Culture & Cognition — What Can We Conclude?",
+          "49": "HL Extension: Motivation & Independent Learning",
+          "50": "Evidence Check — Motivation & Independent Learning",
+          "51": "HL Extension: Technology & Cognition",
+          "52": "Technology & Cognition — Help, Harm, or It Depends?",
+          "53": "Scenario Application — HL Culture, Motivation & Technology",
+          "54": "Analysing Data",
+          "55": "IB Concepts in Learning & Cognition"
+        },
+        "horizontal_overflow_slides": [],
+        "next_sequence_count": 54,
+        "next_sequence_ok": true,
+        "counter_at_slide55": "55 / 55",
+        "next_hidden_at_slide55": true,
+        "deep_links": {
+          "1": "slide-1",
+          "36": "slide-36",
+          "53": "slide-53",
+          "54": "slide-54",
+          "55": "slide-55"
+        },
+        "hashchange_slide20": "slide-20",
+        "hashchange_slide55": "slide-55",
+        "rail_click_to_slide20": "slide-20",
+        "console_errors": [],
+        "failed_requests": [],
+        "activity_containers_note": "41 .act-container elements all populated (40 initActivity calls + 1 custom digit-span widget lc-p14-wm-widget)"
+      },
+      "mobile": {
+        "slides": 55,
+        "sequential_ids": true,
+        "activity_containers": 41,
+        "populated_activity_containers": 41,
+        "empty_activity_containers": [],
+        "rail_dots": 55,
+        "rail_display": "none",
+        "headings": {
+          "1": "Welcome to Learning & Cognition",
+          "2": "Learning or Cognition?",
+          "3": "Classical Conditioning",
+          "4": "Identify the Conditioning Process",
+          "5": "Operant Conditioning",
+          "6": "Reinforcement or Punishment?",
+          "7": "Using Operant Conditioning to Change Behaviour",
+          "8": "Scenario Application — Conditioning",
+          "9": "Social Learning Theory",
+          "10": "Which Process Is Involved?",
+          "11": "Using Social Learning Theory to Explain & Change Behaviour",
+          "12": "Scenario Application — Social Learning",
+          "13": "Schema Theory",
+          "14": "Predict What They Will Remember",
+          "15": "Schemas & Reconstructive Memory",
+          "16": "Reconstruct the Memory",
+          "17": "Exam Practice — Schemas & Reconstructive Memory",
+          "18": "Dual Processing Theory",
+          "19": "Fast or Deliberate Thinking?",
+          "20": "Cognitive Biases in Decision-Making",
+          "21": "Spot the Bias",
+          "22": "Anchoring & Decision-Making",
+          "23": "Experience the Anchoring Effect",
+          "24": "Scenario Application — Thinking & Decision-Making",
+          "25": "Memory Processes",
+          "26": "Classify the Failure",
+          "27": "Baddeley & Hitch (1974) — The Working Memory Model",
+          "28": "Digit Span Task",
+          "29": "H.M. — Scoville & Milner (1957)",
+          "30": "What Does H.M. Show?",
+          "31": "Loftus & Palmer (1974) — Memory Distortion",
+          "32": "Rewrite the Question",
+          "33": "Cultural Influences on Memory",
+          "34": "Memory Across Cultures",
+          "35": "Retrieval & Cueing",
+          "36": "Retrieval Cues in Everyday Life",
+          "37": "Scenario Application — Memory",
+          "38": "Spaced Practice & Interleaving",
+          "39": "Spot the Study Strategy",
+          "40": "Improving Learning",
+          "41": "Plan the Study Session",
+          "42": "Motivation: Why We Learn",
+          "43": "Classroom Motivation Design",
+          "44": "Technology & Learning",
+          "45": "Technology — Classify the Main Mechanism",
+          "46": "Scenario Application — Improving Learning",
+          "47": "HL Extension: Culture, Bilingualism & Cognition",
+          "48": "Culture & Cognition — What Can We Conclude?",
+          "49": "HL Extension: Motivation & Independent Learning",
+          "50": "Evidence Check — Motivation & Independent Learning",
+          "51": "HL Extension: Technology & Cognition",
+          "52": "Technology & Cognition — Help, Harm, or It Depends?",
+          "53": "Scenario Application — HL Culture, Motivation & Technology",
+          "54": "Analysing Data",
+          "55": "IB Concepts in Learning & Cognition"
+        },
+        "horizontal_overflow_slides": [],
+        "next_sequence_count": 54,
+        "next_sequence_ok": true,
+        "counter_at_slide55": "55 / 55",
+        "next_hidden_at_slide55": true,
+        "deep_links": {
+          "1": "slide-1",
+          "36": "slide-36",
+          "53": "slide-53",
+          "54": "slide-54",
+          "55": "slide-55"
+        },
+        "hashchange_slide20": "slide-20",
+        "hashchange_slide55": "slide-55",
+        "rail_click_to_slide20": null,
+        "console_errors": [],
+        "failed_requests": [],
+        "activity_containers_note": "41 .act-container elements all populated (40 initActivity calls + 1 custom digit-span widget lc-p14-wm-widget)"
+      }
+    }
+  },
+  "contact_sheets_updated": [
+    {
+      "filename": "contact-sheets/desktop-contact-02.jpg",
+      "viewport": "desktop",
+      "slides": [
+        7
+      ],
+      "bytes": 113113,
+      "sha256": "651046a9aa4efdf902894d28d17addf5e3433b27b68b257e8a049e741b322860",
+      "pixels": [
+        1480,
+        980
+      ]
+    },
+    {
+      "filename": "contact-sheets/desktop-contact-06.jpg",
+      "viewport": "desktop",
+      "slides": [
+        21
+      ],
+      "bytes": 108218,
+      "sha256": "7900b9e0bb740de2881ca2b5469c3ae8ffd53dc28864bfec9e088e11e6a4936b",
+      "pixels": [
+        1480,
+        980
+      ]
+    },
+    {
+      "filename": "contact-sheets/mobile-contact-01.jpg",
+      "viewport": "mobile",
+      "slides": [
+        7
+      ],
+      "bytes": 269518,
+      "sha256": "b0fe2c4155144d499d69412c4f9cdae2ff9e2e4f602aca6f8543856904ad0b7e",
+      "pixels": [
+        1000,
+        2170
+      ]
+    },
+    {
+      "filename": "contact-sheets/mobile-contact-03.jpg",
+      "viewport": "mobile",
+      "slides": [
+        21
+      ],
+      "bytes": 242492,
+      "sha256": "a8a677278410facae61a29aa54b3f5c06bb1f4ddab3b1316a148347b7884a2b2",
+      "pixels": [
+        1000,
+        2170
+      ]
+    }
+  ],
+  "targeted_updated_or_added": [
+    {
+      "filename": "targeted/desktop-slide07-page.jpg",
+      "viewport": "desktop",
+      "state": "full page",
+      "anchor": "#slide-7",
+      "bytes": 876941,
+      "sha256": "2f8489199614f942130b127e05238d309538418da607aad010193cd4fdfe318e",
+      "pixels": [
+        1440,
+        7752
+      ],
+      "source_blob_sha": null
+    },
+    {
+      "filename": "targeted/desktop-slide21-page.jpg",
+      "viewport": "desktop",
+      "state": "full page",
+      "anchor": "#slide-21",
+      "bytes": 147882,
+      "sha256": "24c2e4eb700c91b245367683d3b9abc243636aaa09eab297476efc955fe9e73e",
+      "pixels": [
+        1440,
+        1602
+      ],
+      "source_blob_sha": null
+    },
+    {
+      "filename": "targeted/desktop-index-page.jpg",
+      "viewport": "desktop",
+      "state": "LC index page full page",
+      "anchor": "units/learning-cognition-index.html",
+      "bytes": 228499,
+      "sha256": "a8ac3a828772ce1c1beeea65f08cafe09ebbf5aa833c7efd1c7d6b589edfc26c",
+      "pixels": [
+        1440,
+        3437
+      ],
+      "toc_links": 55,
+      "horizontal_overflow": false
+    },
+    {
+      "filename": "targeted/mobile-index-page.jpg",
+      "viewport": "mobile",
+      "state": "LC index page full page",
+      "anchor": "units/learning-cognition-index.html",
+      "bytes": 168465,
+      "sha256": "3d027351a67b2d1c8cdd5c1c9a4bad5567c02da6756126dcbf11efe96e8108d2",
+      "pixels": [
+        390,
+        4252
+      ],
+      "toc_links": 55,
+      "horizontal_overflow": false
+    },
+    {
+      "filename": "targeted/desktop-slide21-classification-correct.jpg",
+      "viewport": "desktop",
+      "state": "classification all items correctly placed and feedback shown",
+      "anchor": "#slide-21",
+      "bytes": 256111,
+      "sha256": "d0bb5a1d3e65a297bbdacb9b9b1a7d57f366cdac6718cfab590f8006ec845dd1",
+      "pixels": [
+        1440,
+        2465
+      ]
+    },
+    {
+      "filename": "targeted/desktop-slide21-anchoring-feedback.jpg",
+      "viewport": "desktop",
+      "state": "classification feedback panel (all six explanations, including edited i2)",
+      "anchor": "#slide-21 #lc-p10-bias-feedback",
+      "bytes": 74199,
+      "sha256": "06f9b49365bd1cad026da8694040f9b53b6b75c6a4474f108c9ea7c2d6a8e098",
+      "pixels": [
+        744,
+        519
+      ]
+    }
+  ],
+  "finished_utc": "2027-01-02T00:37:41.081368Z"
+}
