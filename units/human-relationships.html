@@ -295,6 +295,32 @@
     #slide-25 .fitd25-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
     #slide-25 .fitd25-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
     #slide-25 .fitd25-flow { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; line-height: 1.6; font-weight: 600; color: var(--text); }
+    /* ===== SLIDE 27 DOOR-IN-THE-FACE: scoped to #slide-27 ===== */
+    #slide-27 .ditf27-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-27 .ditf27-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-27 .ditf27-flow { background: var(--primary-light); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .9rem; margin: .7rem 0 .9rem; font-size: .9rem; line-height: 1.6; font-weight: 600; color: var(--text); }
+    #slide-27 .ditf27-compare { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin: .7rem 0 .9rem; }
+    #slide-27 .ditf27-card { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .8rem .9rem; }
+    #slide-27 .ditf27-card h4 { font-size: .92rem; font-weight: 700; margin: 0 0 .35rem; color: var(--primary); }
+    #slide-27 .ditf27-card p { font-size: .88rem; line-height: 1.6; color: var(--text-secondary); margin: 0 0 .45rem; }
+    #slide-27 .ditf27-card p:last-child { margin-bottom: 0; }
+    #slide-27 .ditf27-list { margin: .35rem 0 .75rem 1.2rem; padding: 0; }
+    #slide-27 .ditf27-list li { font-size: .93rem; line-height: 1.65; color: var(--text); margin-bottom: .35rem; }
+    #slide-27 .ditf27-body p.ditf27-note { background: var(--bg-secondary); border-left: 3px solid var(--primary); border-radius: 0 var(--radius) var(--radius) 0; padding: .65rem .85rem; font-size: .88rem; line-height: 1.6; color: var(--text-secondary); margin: .6rem 0 .8rem; }
+    @media (max-width: 768px) { #slide-27 .ditf27-compare { grid-template-columns: 1fr; } }
+    /* ===== SLIDE 29 PAPER 1 APPLICATION: scoped to #slide-29 ===== */
+    #slide-29 .p1c29-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-29 .p1c29-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-29 .p1c29-map { margin: .35rem 0 .75rem 1.2rem; padding: 0; }
+    #slide-29 .p1c29-map li { font-size: .93rem; line-height: 1.65; color: var(--text); margin-bottom: .35rem; }
+    /* ===== SLIDE 30 CULTURAL DIMENSIONS: scoped to #slide-30 ===== */
+    #slide-30 .cul30-body p { font-size: .95rem; line-height: 1.7; color: var(--text); margin: 0 0 .65rem; }
+    #slide-30 .cul30-sec { font-size: 1.06rem; font-weight: 700; margin: 1.5rem 0 .5rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    #slide-30 .cul30-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin: .7rem 0 .9rem; }
+    #slide-30 .cul30-card { background: var(--bg-secondary); border: 1px solid var(--border); border-radius: var(--radius); padding: .8rem .9rem; }
+    #slide-30 .cul30-card h4 { font-size: .92rem; font-weight: 700; margin: 0 0 .35rem; color: var(--primary); }
+    #slide-30 .cul30-card p { font-size: .88rem; line-height: 1.6; color: var(--text-secondary); margin: 0; }
+    @media (max-width: 768px) { #slide-30 .cul30-grid { grid-template-columns: 1fr; } }
 
 </style>
 </head>
@@ -1168,7 +1194,7 @@
 <div class="comp23-grid">
 <div class="comp23-card">
 <h4>Foot-in-the-Door (FITD)</h4>
-<p><strong>Sequence:</strong> small request &rarr; agreement &rarr; larger related request.</p>
+<p><strong>Sequence:</strong> small request &rarr; agreement &rarr; larger request.</p>
 <p><strong>Example:</strong> &ldquo;Could you read my one-paragraph introduction?&rdquo; After the classmate agrees: &ldquo;Could you give me feedback on my whole essay?&rdquo;</p>
 </div>
 <div class="comp23-card">
@@ -1191,87 +1217,70 @@
 </div>
 
 <div class="slide" data-slide="25" id="slide-25"><h2>Compliance Techniques: Foot-in-the-Door (Freedman &amp; Fraser, 1966)</h2>
-<p class="slide-intro">The Foot-in-the-Door technique is a compliance strategy in which someone first makes a small request that is likely to be accepted and then follows it with a larger related request.</p>
+<p class="slide-intro">The Foot-in-the-Door technique is a compliance strategy in which someone first makes a small request that is likely to be accepted and then follows it with a larger request. The two requests are often related, but they need not concern the same issue or task.</p>
 <div class="fitd25-body">
-<div class="fitd25-flow">Small request &rarr; Agreement &rarr; Larger related request</div>
-<p>The <strong>technique</strong> is the request strategy; the <strong>foot-in-the-door effect</strong> is the increase in the likelihood of agreeing to the larger request after agreeing to the small one. The second request should be related to the first so that the two actions can be seen as consistent.</p>
+<div class="fitd25-flow">Small request &rarr; Agreement &rarr; Larger request</div>
+<p>The <strong>technique</strong> is the request strategy; the <strong>foot-in-the-door effect</strong> is the increase in the likelihood of agreeing to the larger request after agreeing to the small one. The two requests are often related so that the actions can be seen as consistent, but the first and second requests need not concern the same issue or task.</p>
 <p><strong>Example:</strong> A charity first asks you to wear a small badge supporting its campaign. After you agree, it later asks you to make a donation.</p>
 <h3 class="fitd25-sec">Proposed Mechanisms &mdash; Not Directly Measured</h3>
 <p>One explanation involves <strong>commitment and consistency</strong>. After agreeing to the first request, people may become more likely to behave consistently with their previous action.</p>
-<p>The first behaviour may also influence how the person sees themselves. After agreeing to a small request, someone may begin to see themselves as a person who supports that cause, making a larger related request feel consistent with their self-image.</p>
+<p>The first behaviour may also influence how the person sees themselves. After agreeing to a small request, someone may begin to see themselves as a person who supports that cause, making a later larger request feel consistent with their self-image.</p>
 <p><strong>Example:</strong> After agreeing to sign a petition supporting environmental protection, a person may begin to think, &ldquo;I&rsquo;m someone who cares about environmental issues.&rdquo; A later request to donate to the same environmental campaign may therefore feel consistent with their previous behaviour and self-perception.</p>
 <p>Commitment, consistency and self-perception are proposed explanations for why the effect occurs. Freedman and Fraser (1966) measured agreement to requests; they did not directly measure participants&rsquo; self-perception or sense of consistency.</p>
 <h3 class="fitd25-sec">Freedman and Fraser (1966): Two Field Experiments</h3>
 <p>The paper reported two separate field experiments in Palo Alto, California.</p>
 <p><strong>Experiment 1 (household products survey):</strong> Housewives were telephoned and asked to answer eight questions about the household products they used. Three days later, they were asked a much larger request: to allow a team of five or six men into their home for about two hours to classify all their household products. Of those in the small-request (Performance) condition, 52.8% agreed to the large request, compared with 22.2% of a one-contact control group asked only the large request. (The experiment also included Agree-Only and Familiarization conditions, which produced 33.3% and 27.8% compliance.)</p>
-<p><strong>Experiment 2 (safe-driving sign):</strong> Residents were approached face to face at home. Four first-request conditions varied the task and the issue: displaying a small 3-inch-square &ldquo;Be a safe driver&rdquo; sign in a window or car, signing a safe-driving petition, displaying a &ldquo;Keep California Beautiful&rdquo; sign, or signing a &ldquo;Keep California Beautiful&rdquo; petition. About two weeks later, a different experimenter made the same large request about road safety to all participants: allowing a large &ldquo;Drive Carefully&rdquo; sign to be placed in their front yard for a week or a week and a half. Of the control group asked only the large road-safety request, 16.7% agreed. In the safe-driving small-sign condition, 76.0% agreed; in the safe-driving petition condition, 47.6%; in the beauty small-sign condition, 47.8%; and in the beauty petition condition, 47.4% (N = 25, 21, 23 and 19 respectively; control N = 24).</p>
-<p>These results support the foot-in-the-door effect: a small initial request can increase the likelihood of later compliance with a larger request. The highest compliance occurred when the two requests were similar in both issue and task (76.0%), but the study does not show that agreeing to a small request guarantees later compliance or that the effect is the same size for every person, request or situation.</p>
-<p>To apply the technique, a student asks a classmate, &ldquo;Could you help me revise these five psychology terms?&rdquo; The classmate agrees. Later, the student asks, &ldquo;Could you help me revise the whole unit tonight?&rdquo; This follows the Foot-in-the-Door technique because agreement is first gained for a small request before a larger related request is introduced. The classmate may be more likely to agree because continuing to help is consistent with their previous behaviour and commitment.</p>
+<p><strong>Experiment 2 (safe-driving sign):</strong> Residents were approached face to face at home. Of the 127 residents initially approached, 15 could not be reached again for the second request and were excluded; the remaining 112 were divided across five conditions. Four first-request conditions varied the task and the issue: displaying a small 3-inch-square &ldquo;Be a safe driver&rdquo; sign in a window or car, signing a safe-driving petition, displaying a &ldquo;Keep California Beautiful&rdquo; sign, or signing a &ldquo;Keep California Beautiful&rdquo; petition. About two weeks later, a different experimenter made the same large request about road safety to all participants: allowing a large &ldquo;Drive Carefully&rdquo; sign to be placed in their front yard for a week or a week and a half. Of the control group asked only the large road-safety request, 16.7% agreed (N = 24). In the safe-driving small-sign condition, 76.0% agreed (N = 25); in the safe-driving petition condition, 47.8% (N = 23); in the beauty small-sign condition, 47.6% (N = 21); and in the beauty petition condition, 47.4% (N = 19). These percentages are based on everyone analysed in each condition, regardless of whether they had agreed to the first request; they exclude those who could not be reached again.</p>
+<p>These results support the foot-in-the-door effect: a small initial request can increase the likelihood of later compliance with a larger request. The first and second requests need not concern the same issue or task: even the condition whose two requests were similar in neither issue nor task had a higher compliance rate (47.4%) than the control group (16.7%). Although compliance was highest when the two requests were similar in both issue and task (76.0%), the differences among the four two-contact groups were not statistically significant. The study therefore does not show that agreeing to a small request guarantees later compliance or that the effect is the same size for every person, request or situation.</p>
+<p>To apply the technique, a student asks a classmate, &ldquo;Could you help me revise these five psychology terms?&rdquo; The classmate agrees. Later, the student asks, &ldquo;Could you help me revise the whole unit tonight?&rdquo; This follows the Foot-in-the-Door technique because agreement is first gained for a small request before a larger request is introduced. The classmate may be more likely to agree because continuing to help is consistent with their previous behaviour and commitment.</p>
 </div>
-<div class="reveal"><div class="reveal-question">A school library first asks students to add their name to a one-question reading survey. A week later, the library asks those students to volunteer for two hours at a book sale. Explain how the Foot-in-the-Door technique could increase compliance.</div><div class="reveal-answer"><div>Adding a name to the survey is the small initial request, while volunteering is the larger related request. Agreeing to the first request may create a sense of commitment and encourage students to see themselves as supporters of the library. Agreeing to volunteer may then feel consistent with their earlier behaviour. However, foot-in-the-door only increases the likelihood of compliance; it does not guarantee that students will agree.</div></div></div></div><div class="slide activity-slide" data-slide="26" id="slide-26"><h2>Activity: Check Your Understanding</h2>
+<div class="reveal"><div class="reveal-question">A school library first asks students to add their name to a one-question reading survey. A week later, the library asks those students to volunteer for two hours at a book sale. Explain how the Foot-in-the-Door technique could increase compliance.</div><div class="reveal-answer"><div>Adding a name to the survey is the small initial request, while volunteering is the larger request. Agreeing to the first request may create a sense of commitment and encourage students to see themselves as supporters of the library. Agreeing to volunteer may then feel consistent with their earlier behaviour. However, foot-in-the-door only increases the likelihood of compliance; it does not guarantee that students will agree.</div></div></div></div><div class="slide activity-slide" data-slide="26" id="slide-26"><h2>Activity: Check Your Understanding</h2>
 <p class="slide-intro">Each statement fits in exactly one category. Choose <strong>Accurately describes foot-in-the-door</strong> if it correctly states the technique, Freedman and Fraser&rsquo;s (1966) findings or a proposed explanation; <strong>Overstates or misreads foot-in-the-door</strong> if it claims more than the evidence shows, treats a proposed explanation as proved or gives the wrong mechanism for foot-in-the-door; <strong>Describes another process or technique</strong> if it is really about door-in-the-face, conformity or something else.</p>
 <div class="act-container" id="hr-batch2-037"></div>
 </div>
 
-<div class="slide" data-slide="27" id="slide-27"><h2>Compliance Techniques: Door-in-the-Face (DITF)</h2>
-<p class="slide-intro">The Door-in-the-Face technique is a compliance strategy in which someone first makes a very large request that is likely to be refused and then follows it with a smaller, more reasonable request.</p>
-<div class="collapsible"><button class="collapsible-trigger">Door-in-the-Face (DITF)</button><div class="collapsible-body">
-
-<p>Large request → Refusal → Smaller request</p>
-<p>The second request is the one the person actually hopes you will accept.</p>
-<p><strong>Example:</strong> A friend asks, "Can you help me move house all weekend?" You refuse. They then ask, "Could you just help me for one hour on Saturday?"</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Why Might DITF Work?</button><div class="collapsible-body">
-<p>One explanation is the reciprocal concessions principle.</p>
-<p>When the requester moves from a large request to a smaller one, it can appear that they have made a concession.</p>
-<p>The other person may then feel social pressure to make a concession in return by agreeing to the smaller request.</p>
-<p><strong>Example:</strong> Someone asks you to donate $100 to a charity. You refuse. They then reduce the request to $10. Because they appear to have compromised, you may feel more willing to compromise too.</p>
-<p>The smaller request may also appear more reasonable when compared with the original large request.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Cialdini et al. (1975)</button><div class="collapsible-body">
-<p>Cialdini et al. (1975) conducted a classic experiment investigating the Door-in-the-Face technique.</p>
-<p>College students were approached and asked whether they would volunteer to counsel juvenile delinquents for approximately two hours per week for two years.</p>
-<p>This was a very large commitment, and most students refused.</p>
-<p>After the refusal, they were asked a much smaller request: whether they would accompany a group of juvenile delinquents on a two-hour trip to the zoo.</p>
-<p>Another group of students received only the smaller zoo-trip request without first receiving the very large request.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Findings</button><div class="collapsible-body">
-<p>Students who first refused the extremely large request were more likely to agree to the smaller zoo-trip request than students who were asked only the smaller request.</p>
-<p>This provides evidence for the Door-in-the-Face effect.</p>
-<p>The researchers argued that the reduction from the large request to the smaller request may have been interpreted as a concession, encouraging participants to make a reciprocal concession by agreeing.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Connecting the Study to the Mechanism</button><div class="collapsible-body">
-<p>The important idea is not simply:</p>
-<p>"Ask for something huge and then ask for something smaller."</p>
-<p>The psychological explanation matters.</p>
-<p>The requester appears to move toward the participant:</p>
-<p>"Okay, you don't have to make this enormous commitment. How about this much smaller one?"</p>
-<p>The participant may then feel pressure to move toward the requester in return by accepting the smaller request.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Application to Behaviour</button><div class="collapsible-body">
-<p>A student asks a classmate:</p>
-<p>"Could you help organise every school event this semester?"</p>
-<p>The classmate refuses.</p>
-<p>The student then asks:</p>
-<p>"Could you just help us organise Friday's event?"</p>
-<p>This follows the Door-in-the-Face technique because the first request is deliberately much larger than the second.</p>
-<p>The reduction may appear to be a concession, making the classmate more willing to agree to the smaller request.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">FITD vs DITF — Don't Mix Them Up</button><div class="collapsible-body">
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Foot-in-the-Door: SMALL → LARGE</p>
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Door-in-the-Face: LARGE → SMALL</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">What Can We Conclude?</button><div class="collapsible-body">
-<p>Cialdini et al. (1975) provides experimental evidence that making a very large initial request before a smaller request can increase the likelihood of compliance.</p>
-<p>However, DITF does not guarantee compliance. Its effectiveness can depend on factors such as the size of the requests, the relationship between requester and target, the situation, cultural expectations, and how the requests are perceived.</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">A student asks their friend to help with a school project for five hours. The friend refuses. The student then asks them to help for just 30 minutes, and the friend agrees. Explain how the Door-in-the-Face technique could account for the friend's compliance.</div><div class="reveal-answer"><div>The five-hour request is the large initial request, while the 30-minute request is the smaller second request. Reducing the request may appear to be a concession by the requester. The friend may therefore feel pressure to make a reciprocal concession by agreeing to the smaller request. The smaller request may also appear more reasonable when compared with the original five-hour request.</div></div></div></div><div class="slide activity-slide" data-slide="28" id="slide-28"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">Cialdini et al. (1975) started with an unreasonably large request that would be refused, then made a smaller target request.</p>
+<div class="slide" data-slide="27" id="slide-27"><h2>Compliance Techniques: Door-in-the-Face (Cialdini et al., 1975)</h2>
+<p class="slide-intro">The Door-in-the-Face (DITF) technique is a compliance strategy in which the requester first makes a very large request that is likely to be refused, then follows the refusal with a smaller target request &mdash; the one the requester actually hopes the person will accept.</p>
+<div class="ditf27-body">
+<div class="ditf27-flow">Large request &rarr; Refusal &rarr; Smaller target request</div>
+<p><strong>Example:</strong> A friend asks, &ldquo;Can you help me move house all weekend?&rdquo; You refuse. They then ask, &ldquo;Could you just help me for one hour on Saturday?&rdquo;</p>
+<h3 class="ditf27-sec">What Makes It Door-in-the-Face?</h3>
+<p>The first request must be large enough that the person is likely to refuse it, and the person must refuse it before the smaller request is made. If the person agrees to the first request, the sequence is not door-in-the-face. The second request is the target request: it is smaller and more reasonable, and it is what the requester wanted to ask for.</p>
+<p>The same requester normally makes both requests. This matters because the second request needs to be seen as a concession by that requester rather than as a new request from someone else.</p>
+<div class="ditf27-compare">
+<div class="ditf27-card"><h4>Foot-in-the-Door (FITD)</h4><p><strong>Sequence:</strong> small request &rarr; agreement &rarr; larger request.</p><p>Linked to commitment and consistency.</p></div>
+<div class="ditf27-card"><h4>Door-in-the-Face (DITF)</h4><p><strong>Sequence:</strong> very large request &rarr; refusal &rarr; smaller target request.</p><p>Linked to reciprocal concession.</p></div>
+</div>
+<p>Both techniques involve two requests, but the order of the requests and the response to the first request are different. FITD begins with a request that is likely to be accepted, whereas DITF begins with one that is likely to be refused. Learning to tell them apart matters because the two techniques are linked to different explanations.</p>
+<h3 class="ditf27-sec">Proposed Explanation: Reciprocal Concession</h3>
+<p>One explanation is the <strong>reciprocal concessions principle</strong>. When the requester moves from a very large request to a smaller one, the target may perceive the second request as a concession. The target may then feel social pressure to make a concession in return by agreeing to the smaller request.</p>
+<p>The smaller request may also appear more reasonable in contrast with the original large request. This is an alternative explanation called a <strong>contrast effect</strong>: the second request seems smaller because it is compared with the first.</p>
+<p>The researchers measured whether participants agreed to the requests. They did not directly measure participants&rsquo; feelings of obligation, their perception of a concession or their sense of reciprocity. Reciprocal concession is therefore a proposed explanation for the results, not a directly measured finding.</p>
+<h3 class="ditf27-sec">Cialdini et al. (1975): Experiment 1</h3>
+<p>Cialdini, Vincent, Lewis, Catalan, Wheeler and Darby (1975) reported three experiments. In the classic Experiment 1, 72 people of both sexes who were walking alone along university walkways during daylight were approached by a student experimenter who introduced themselves as being with a youth counselling programme. Participants were randomly assigned to one of three conditions, with 24 people in each condition.</p>
+<ul class="ditf27-list">
+<li><strong>Rejection&ndash;moderation (DITF) condition:</strong> The experimenter first asked participants to work as unpaid volunteer counsellors for young people in a juvenile detention centre for two hours per week for at least two years. No one agreed to this very large request. After the refusal, the experimenter made the smaller request: to chaperone a group of young people from the detention centre on a two-hour trip to the zoo.</li>
+<li><strong>Smaller-request-only control:</strong> Participants were asked only the two-hour zoo-trip request.</li>
+<li><strong>Exposure control:</strong> Participants heard both requests described and were asked whether they would be interested in either one, so they were exposed to the large request without refusing it first and without the requester appearing to reduce the request.</li>
+</ul>
+<p class="ditf27-note"><strong>Exact comparison:</strong> 50.0% of the rejection&ndash;moderation group agreed to the zoo trip, compared with 16.7% of the smaller-request-only control and 25.0% of the exposure control (n = 24 in each condition). The rejection&ndash;moderation condition produced significantly more agreement than the combined control conditions; the difference between the two control conditions was not significant.</p>
+<p>Experiment 2 tested whether the same requester mattered: 58 men took part in three conditions. When a different requester made the smaller request, the increase in compliance did not appear. Agreement was 55.5% in the rejection&ndash;moderation condition, 10.5% in the two-requester control and 31.5% in the smaller-request-only control (n = 20, 19 and 19 respectively).</p>
+<p>Experiment 3 added an equivalent-request control, in which the same requester first asked participants to chaperone a two-hour trip to the city museum and then asked about the zoo trip. The rejection&ndash;moderation condition produced 54.1% agreement, while the equivalent-request control and the smaller-request-only control each produced 33.3% (n = 24 in each condition). The difference between rejection&ndash;moderation and the combined controls was only marginally significant (p = .091).</p>
+<h3 class="ditf27-sec">What Can We Conclude?</h3>
+<p>The study by Cialdini et al. (1975) provides experimental evidence that a very large initial request followed by refusal and a smaller request can increase the likelihood of compliance. The experiments also suggest that the effect depends on the target seeing the smaller request as a concession from the same requester: a different requester (Experiment 2) or a first request of similar size (Experiment 3) produced much less evidence of an increase.</p>
+<p>DITF does not guarantee compliance. Its effectiveness can depend on factors such as the size of the first and second requests, the relationship between requester and target, the situation, cultural expectations and how the requests are perceived. Other explanations, such as the contrast effect and pressure to avoid refusing the same person twice, should also be considered, even though the exposure and equivalent-request controls provide evidence against some of them.</p>
+<h3 class="ditf27-sec">Application to Behaviour</h3>
+<p>A student asks a classmate, &ldquo;Could you help organise every school event this semester?&rdquo; The classmate refuses. The student then asks, &ldquo;Could you just help us organise Friday&rsquo;s event?&rdquo; This fits door-in-the-face because the first request is much larger than the second, the first request is refused and the same student makes both requests.</p>
+<p>The reduction may appear to be a concession, making the classmate more willing to agree to the smaller request; the second request may also seem more reasonable by comparison.</p>
+</div>
+<div class="reveal"><div class="reveal-question">A student asks their friend to help with a school project for five hours. The friend refuses. The student then asks them to help for just 30 minutes, and the friend agrees. Explain how the Door-in-the-Face technique could account for the friend&rsquo;s compliance.</div><div class="reveal-answer"><div>The five-hour request is the large initial request, and the friend refuses it. The 30-minute request is the smaller target request. Reducing the request may appear to be a concession by the requester, and the friend may feel pressure to make a reciprocal concession by agreeing. The smaller request may also appear more reasonable compared with the original five-hour request. This is a proposed explanation rather than a proven cause; other factors, such as the friend&rsquo;s relationship with the requester or their available time, could also matter.</div></div></div></div>
+<div class="slide activity-slide" data-slide="28" id="slide-28"><h2>Activity: Check Your Understanding</h2>
+<p class="slide-intro">Each statement fits in exactly one category. Choose <strong>Accurately describes door-in-the-face</strong> if it correctly states the procedure, findings or proposed explanation; <strong>Overstates or misreads door-in-the-face</strong> if it claims more than the evidence shows, treats a proposed explanation as proved or misreads the procedure; <strong>Describes foot-in-the-door or another process</strong> if it is really about another technique or process.</p>
 <div class="act-container" id="hr-batch2-039"></div>
 </div>
 
 <div class="slide" data-slide="29" id="slide-29">
-<h2>Paper 1 Application — Compliance</h2>
+<h2>Paper 1 Application &mdash; Compliance</h2>
 <p class="slide-intro">Apply foot-in-the-door to Leo&rsquo;s recycling pledges and explain the second agreement.</p>
 <div style="background:var(--primary-light);border-left:3px solid var(--primary);border-radius:0 var(--radius) var(--radius) 0;padding:.85rem 1rem;margin:.75rem 0;">
 <p style="font-size:.88rem;font-weight:600;color:var(--primary);margin-bottom:.25rem;">SCENARIO</p>
@@ -1281,88 +1290,65 @@
 <p style="font-size:.9rem;line-height:1.6;color:var(--text);margin:.4rem 0 0;">Leo agrees again, even though he had not planned to volunteer.</p>
 </div>
 <p style="font-size:.95rem;font-weight:600;margin:1rem 0 .5rem;color:var(--text);">Using your knowledge of compliance, explain why Leo may have agreed to the second request.</p>
-<div class="collapsible"><button class="collapsible-trigger">1. What Is the Prompt Asking?</button><div class="collapsible-body">
-<p>Explain WHY Leo agreed to the larger second request &mdash; focusing on foot-in-the-door and commitment/consistency.</p>
-<p>Only one technique is needed here. Do NOT force a discussion of door-in-the-face.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">2. Select the Relevant Detail</button><div class="collapsible-body">
-<p>signs a short online pledge<br>&rarr; small initial request, agreed</p>
-<p>three days later, asked to volunteer for two hours<br>&rarr; larger related request</p>
-<p>agrees despite no prior plan to volunteer<br>&rarr; the change to explain</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">3. Apply the Compliance Technique</button><div class="collapsible-body">
-<p>This sequence fits foot-in-the-door: agreement is first gained for a small request, then a larger related request follows.</p>
-<p>The relevant process is commitment and consistency. After signing, Leo may begin to see himself as someone who supports recycling &mdash; so volunteering feels consistent with his earlier action.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">4. Explain the Psychological Process</button><div class="collapsible-body">
-<p>WEAK:<br>&ldquo;This is foot-in-the-door.&rdquo;</p>
-<p>STRONGER:<br>&ldquo;Leo first agrees to a small online pledge. Having acted as a recycling supporter, refusing the later volunteering request would feel inconsistent &mdash; so agreeing again maintains consistency between his earlier behaviour and his self-image.&rdquo;</p>
-<p>Develop the point: the first agreement changes Leo&rsquo;s position, making the second request harder to refuse than if it had come first. Other factors &mdash; liking the group, free time, social pressure &mdash; could also contribute.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">5. Build Your Answer</button><div class="collapsible-body">
-<p>Before writing, check that your answer:</p>
+<div class="p1c29-body">
+<h3 class="p1c29-sec">1. What Is the Prompt Asking?</h3>
+<p>The question asks you to explain why Leo agreed to the second, larger request, using your knowledge of compliance. The sequence fits foot-in-the-door, so focus on that technique and on commitment and consistency.</p>
+<p>A strong answer explains the psychological process rather than simply naming the technique. The scenario does not show a large initial request that Leo refused, so door-in-the-face would not fit.</p>
+<h3 class="p1c29-sec">2. Select the Relevant Detail</h3>
+<ul class="p1c29-map">
+<li><strong>Signs a short online pledge</strong> &rarr; small initial request, agreed.</li>
+<li><strong>The same group asks three days later</strong> &rarr; the request comes from the same source.</li>
+<li><strong>Asked to volunteer for two hours</strong> &rarr; larger request.</li>
+<li><strong>Agrees despite no prior plan to volunteer</strong> &rarr; the change to explain.</li>
+</ul>
+<h3 class="p1c29-sec">3. Apply the Compliance Technique</h3>
+<p>This sequence fits foot-in-the-door: agreement is first gained for a small request, then a larger request follows. The first request was accepted rather than refused, so door-in-the-face does not describe the sequence.</p>
+<p>The relevant explanation is commitment and consistency. After signing, Leo may begin to see himself as someone who supports recycling, so agreeing to volunteer feels consistent with his earlier action.</p>
+<h3 class="p1c29-sec">4. Explain the Psychological Process</h3>
+<p><strong>WEAK:</strong><br>&ldquo;This is foot-in-the-door.&rdquo;</p>
+<p><strong>STRONGER:</strong><br>&ldquo;Leo first agrees to a small online pledge. Having acted as a recycling supporter, refusing the later volunteering request would feel inconsistent, so agreeing again maintains consistency between his earlier behaviour and his self-image.&rdquo;</p>
+<p>Develop the point: the first agreement changes Leo&rsquo;s position, making the second request harder to refuse than if it had come first. Commitment and consistency are proposed explanations for this process; the scenario does not directly measure Leo&rsquo;s self-image or sense of commitment. Other factors &mdash; liking the group, free time, social pressure &mdash; could also contribute.</p>
+<h3 class="p1c29-sec">5. Build Your Answer</h3>
+<p><strong>Before writing, check that your answer:</strong></p>
 <p>&square; identifies what the prompt requires</p>
 <p>&square; selects the relevant pledge-then-volunteering sequence</p>
 <p>&square; applies foot-in-the-door accurately</p>
 <p>&square; explains commitment and consistency at work</p>
-<p>&square; develops HOW the first agreement changes the second decision</p>
+<p>&square; develops how the first agreement changes the second decision</p>
 <p>&square; reaches a qualified conclusion</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div>Leo&rsquo;s second agreement can be explained through foot-in-the-door and commitment/consistency. He first agrees to a small online pledge supporting recycling. Having acted as a supporter, he may begin to see himself that way &mdash; so when the larger volunteering request arrives three days later, agreeing feels consistent with his earlier behaviour while refusing would create inconsistency. The first agreement therefore changes his position: the two-hour request is harder to refuse than it would have been without the pledge. This does not prove the technique caused his decision; liking the group, available time or social pressure could also contribute. But the pledge-then-volunteering sequence fits foot-in-the-door: a small initial commitment making a larger related request more likely to be accepted.</div></div></div>
 </div>
-<div class="slide" data-slide="30" id="slide-30"><h2>Cultural Dimensions: Individualism vs Collectivism</h2>
-<p class="slide-intro">Individualism and collectivism describe broad cultural tendencies in how people understand the relationship between the individual and the group.</p>
-<div class="collapsible"><button class="collapsible-trigger">Individualism</button><div class="collapsible-body">
-<p>Individualistic cultures tend to place greater emphasis on personal independence, individual goals, autonomy and self-expression.</p>
-<p>People may be encouraged to make decisions based on their own preferences and personal goals.</p>
-<p><strong>Example:</strong> A student chooses a university course mainly because it matches their own interests and career goals, even though their family would prefer them to study something else.</p>
-<p>This reflects greater emphasis on individual choice and personal goals.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Collectivism</button><div class="collapsible-body">
-<p>Collectivistic cultures tend to place greater emphasis on group goals, social harmony, interdependence and responsibilities toward important groups, such as family.</p>
-<p>People may be more likely to consider how their decisions affect other group members.</p>
-<p><strong>Example:</strong> A student considers their family's expectations when choosing a university because maintaining family harmony and fulfilling responsibilities toward the family are important to them.</p>
-<p>This reflects greater emphasis on interdependence and group considerations.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">The Key Difference</button><div class="collapsible-body">
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Individualism → greater emphasis on "I"</p>
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Personal goals • independence • autonomy • individual choice</p>
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Collectivism → greater emphasis on "we"</p>
-<p style="margin-top:.75rem; text-align:center; font-weight:600; color:var(--primary);">Group goals • interdependence • harmony • responsibilities to the group</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Culture Can Influence Group Behaviour</button><div class="collapsible-body">
-<p>These cultural tendencies may influence how people respond to group expectations, relationships and social norms.</p>
-<p><strong>Example:</strong> Imagine a student disagrees with their friendship group.</p>
-<p>A student who strongly values individual autonomy may feel comfortable openly expressing their disagreement.</p>
-<p>A student who strongly values group harmony may decide not to openly challenge the group because maintaining the relationship is more important in that situation.</p>
-<p>This does not mean that individualistic people never conform or that collectivistic people always conform. Cultural values are only one influence on behaviour.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Avoid Cultural Stereotypes</button><div class="collapsible-body">
-<p>Psychologists must be careful when using cultural dimensions.</p>
-<p>Saying:</p>
-<p>"Culture X is collectivistic, therefore everyone from Culture X will behave collectivistically"</p>
-<p>is inaccurate.</p>
-<p>Individuals within the same country can differ greatly because of personality, family, age, region, socioeconomic background, personal experiences and the particular situation.</p>
-<p>Cultural dimensions are therefore best understood as group-level tendencies, not descriptions or predictions of every individual.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Application to Behaviour</button><div class="collapsible-body">
-<p>Two students are offered an opportunity to study abroad.</p>
-<p>Student A mainly considers:</p>
-<p>"Which option best matches my personal goals and what I want for my future?"</p>
-<p>Student B mainly considers:</p>
-<p>"How will this decision affect my family, and what would be best for us?"</p>
-<p>Individualism and collectivism could help psychologists understand why the students may consider different factors when making the same decision.</p>
-<p>However, we cannot determine their behaviour from culture alone. Both students may consider personal goals and family responsibilities.</p>
-</div></div>
-<div class="collapsible"><button class="collapsible-trigger">Important IB Point</button><div class="collapsible-body">
-<p>Culture should usually be treated as an influence on behaviour rather than a deterministic cause.</p>
-<p>A strong psychological explanation therefore says:</p>
-<p>"Cultural values may influence the likelihood of particular behaviours."</p>
-<p>rather than:</p>
-<p>"Culture makes people behave this way."</p>
-</div></div>
-<div class="reveal"><div class="reveal-question">A researcher says, ‘People from collectivistic cultures will always put the group before themselves.’ What is wrong with this conclusion?</div><div class="reveal-answer"><div>The conclusion treats a group-level cultural tendency as a rule for every individual. Collectivism describes a greater cultural emphasis on factors such as interdependence, group goals and social harmony, but individuals within the same culture can differ considerably. Behaviour is also influenced by the person and the situation. Culture may therefore influence the likelihood of behaviour, but it does not determine how every individual will behave.</div></div></div></div><div class="slide activity-slide" data-slide="31" id="slide-31"><h2>Activity: Check Your Understanding</h2>
-<p class="slide-intro">Individualism vs Collectivism — identify which cultural orientation best fits each everyday situation.</p>
+<div class="reveal"><div class="reveal-question">Model Answer</div><div class="reveal-answer"><div>Leo&rsquo;s second agreement can be explained through foot-in-the-door and commitment and consistency. He first agrees to a small online pledge supporting recycling, and the same group asks him three days later to volunteer for two hours. Having acted as a supporter, he may begin to see himself that way, so agreeing feels consistent with his earlier behaviour while refusing would create inconsistency. The first agreement therefore changes his position: the two-hour request is harder to refuse than it would have been without the pledge. This does not prove that the technique caused his decision, and the scenario does not directly measure his self-image or sense of commitment; liking the group, available time or social pressure could also contribute. The pledge-then-volunteering sequence nevertheless fits foot-in-the-door: a small initial commitment making a larger request more likely to be accepted.</div></div></div>
+</div>
+<div class="slide" data-slide="30" id="slide-30"><h2>Cultural Dimensions &amp; Group Behaviour: Individualism vs Collectivism</h2>
+<p class="slide-intro">Individualism and collectivism describe broad cultural tendencies in how people understand the relationship between the individual and the group. They are usually compared using average scores for countries or groups, and they do not describe every individual within a country.</p>
+<div class="cul30-body">
+<h3 class="cul30-sec">Individualism</h3>
+<p>Individualistic tendencies place greater emphasis on personal independence, individual goals, autonomy and self-expression. In countries or groups with higher average individualism, people may be encouraged to make decisions based on their own preferences and personal goals.</p>
+<p><strong>Example:</strong> A student chooses a university course mainly because it matches their own interests and career goals, even though their family would prefer them to study something else. This choice is consistent with an individualistic tendency, but a single choice does not tell us a person&rsquo;s culture or country.</p>
+<h3 class="cul30-sec">Collectivism</h3>
+<p>Collectivistic tendencies place greater emphasis on group goals, social harmony, interdependence and responsibilities towards important groups such as family. In countries or groups with higher average collectivism, people may be more likely to consider how their decisions affect other group members.</p>
+<p><strong>Example:</strong> A student considers their family&rsquo;s expectations when choosing a university because maintaining family relationships and fulfilling responsibilities are important to them. This choice is consistent with a collectivistic tendency, but the same student may also value personal goals.</p>
+<h3 class="cul30-sec">The Key Difference</h3>
+<div class="cul30-grid">
+<div class="cul30-card"><h4>Individualism (on average)</h4><p>Greater emphasis on personal goals, independence, autonomy and individual choice.</p></div>
+<div class="cul30-card"><h4>Collectivism (on average)</h4><p>Greater emphasis on group goals, interdependence, harmony and responsibilities to important groups.</p></div>
+</div>
+<p>These are broad tendencies, not two types of person. An individual may show individualistic tendencies in one situation and collectivistic tendencies in another, and people within the same country differ considerably.</p>
+<h3 class="cul30-sec">Culture and Group Behaviour</h3>
+<p>Cultural tendencies may influence how people respond to group expectations, relationships and social norms. For example, a student who strongly values individual autonomy may feel comfortable openly disagreeing with a friendship group, whereas a student who strongly values group harmony may weigh the effect of open disagreement on their relationships more heavily.</p>
+<p>These are possible influences, not rules. Someone who values individual autonomy may still conform in some situations, and someone who values group harmony may still dissent. Conformity is a change in behaviour in response to group pressure, and belonging to a particular culture is not the same thing as conforming. Going along with a group does not by itself tell us a person&rsquo;s cultural background, and cultural background does not determine whether someone will conform.</p>
+<h3 class="cul30-sec">Avoid Cultural Stereotypes</h3>
+<p>Psychologists must be careful when using cultural dimensions. Saying &ldquo;Culture X is collectivistic, therefore everyone from Culture X will behave collectivistically&rdquo; is inaccurate.</p>
+<p>Individuals within the same country can differ greatly because of personality, family, age, region, socioeconomic background, personal experiences and the particular situation. Cultural dimensions are best understood as flexible group-level tendencies, not descriptions or predictions of every individual, and cultures can change over time.</p>
+<h3 class="cul30-sec">Application to Behaviour</h3>
+<p>Two students are offered an opportunity to study abroad. Student A mainly considers, &ldquo;Which option best matches my personal goals and what I want for my future?&rdquo; Student B mainly considers, &ldquo;How will this decision affect my family, and what would be best for us?&rdquo;</p>
+<p>Individualism and collectivism could help psychologists generate hypotheses about why the students may consider different factors when making the same decision. However, we cannot determine their behaviour from culture alone, and both students may consider personal goals and family responsibilities.</p>
+<h3 class="cul30-sec">Important IB Point</h3>
+<p>Culture should usually be treated as an influence on behaviour rather than a deterministic cause. A strong psychological explanation therefore says, &ldquo;Cultural values may influence the likelihood of particular behaviours,&rdquo; rather than, &ldquo;Culture makes people behave this way.&rdquo;</p>
+</div>
+<div class="reveal"><div class="reveal-question">A researcher says, &lsquo;People from collectivistic cultures will always put the group before themselves.&rsquo; What is wrong with this conclusion?</div><div class="reveal-answer"><div>The conclusion treats a group-level cultural tendency as a rule for every individual. Collectivism describes a greater cultural emphasis on factors such as interdependence, group goals and social harmony, but individuals within the same culture can differ considerably. Behaviour is also influenced by the person and the situation. Culture may therefore influence the likelihood of behaviour, but it does not determine how every individual will behave; someone from a collectivistic culture may conform or dissent, just as someone from an individualistic culture may.</div></div></div></div>
+<div class="slide activity-slide" data-slide="31" id="slide-31"><h2>Activity: Check Your Understanding</h2>
+<p class="slide-intro">Individualism and collectivism describe broad cultural tendencies, not fixed types of person. Sort each statement into exactly one category. Choose <strong>Individualistic tendency</strong> or <strong>Collectivistic tendency</strong> if it accurately describes an emphasis associated with that tendency; choose <strong>Overstated or not evidence of cultural membership</strong> if it treats a country-level average as a rule for every person, or infers cultural membership from one behaviour.</p>
 <div class="act-container" id="hr-batch3-044"></div>
 </div>
 
@@ -4356,7 +4342,7 @@
     title: 'Foot-in-the-Door — Interpret the Effect',
     subtitle: 'Sort each statement into exactly one category: accurately describes foot-in-the-door, overstates or misreads it, or describes another process or technique.',
     hints: [
-      'Foot-in-the-door starts with a small request that is likely to be accepted, then makes a larger related request. If the first request is large and refused, that is door-in-the-face.',
+      'Foot-in-the-door starts with a small request that is likely to be accepted, then makes a larger request. The two requests need not concern the same issue or task. If the first request is large and refused, that is door-in-the-face.',
       'Commitment and consistency, including self-perception, are proposed explanations for foot-in-the-door. Freedman and Fraser measured agreement to requests, not these mechanisms directly.',
       'Separate what Freedman and Fraser (1966) found (a small request can increase the likelihood of later compliance) from claims that it always works, from claims that a proposed mechanism was proved, and from other processes such as conformity or reciprocal concession.'
     ],
@@ -4366,33 +4352,65 @@
       { label: 'Describes another process or technique' }
     ],
     items: [
-      { id: 'i1', text: 'A small initial request is accepted, then a larger related request is made.', bin: 0, explain: 'Accurate: this is the defining sequence of the foot-in-the-door technique.' },
-      { id: 'i2', text: 'In Freedman and Fraser&rsquo;s (1966) safe-driving experiment, 76.0% of the group first asked to display a small &ldquo;Be a safe driver&rdquo; sign later agreed to a large &ldquo;Drive Carefully&rdquo; sign, compared with 16.7% of a control group asked only the large sign.', bin: 0, explain: 'Accurate: this is the key comparison in Experiment 2, which is separate from Experiment 1&rsquo;s household products survey. The percentages are based on all participants approached in each condition.' },
+      { id: 'i1', text: 'A small initial request is accepted, then a larger request is made.', bin: 0, explain: 'Accurate: this is the defining sequence of the foot-in-the-door technique. The two requests need not concern the same issue or task.' },
+      { id: 'i2', text: 'In Freedman and Fraser&rsquo;s (1966) safe-driving experiment, 76.0% of the group first asked to display a small &ldquo;Be a safe driver&rdquo; sign later agreed to a large &ldquo;Drive Carefully&rdquo; sign, compared with 16.7% of a control group asked only the large sign.', bin: 0, explain: 'Accurate: this is the key comparison in Experiment 2, which is separate from Experiment 1&rsquo;s household products survey. The percentages are based on all participants analysed in each condition who were reached for the second request, regardless of whether they had agreed to the first request; they exclude those who could not be reached again.' },
       { id: 'i3', text: 'Agreeing to the first request may make people act consistently with that earlier behaviour and see themselves as supporters of the cause.', bin: 0, explain: 'Accurate as a proposed explanation: commitment and consistency, including self-perception, are proposed mechanisms for why foot-in-the-door can work; they were not directly measured in Freedman and Fraser&rsquo;s study.' },
       { id: 'i4', text: 'Foot-in-the-door means asking for a very large request first and then making a smaller request after the person refuses.', bin: 2, explain: 'This describes door-in-the-face, not foot-in-the-door. Foot-in-the-door goes from a small request to a larger one.' },
       { id: 'i5', text: 'If someone agrees to one small request, they will always agree to any larger request made later.', bin: 1, explain: 'Overstates the evidence: foot-in-the-door can increase the likelihood of later compliance, but it does not guarantee agreement for everyone or every request.' },
       { id: 'i6', text: 'Freedman and Fraser (1966) proved that self-perception and consistency cause the foot-in-the-door effect.', bin: 1, explain: 'Overstates: the study showed that a small request could increase later compliance, but it measured agreement to requests. Self-perception and consistency are proposed explanations, not directly measured findings.' },
       { id: 'i7', text: 'A student changes their public answer to match a unanimous group even though nobody asked them to.', bin: 2, explain: 'This is conformity, not foot-in-the-door: the student responds to group pressure without a direct request.' },
-      { id: 'i8', text: 'Agreeing to a small request can make a later larger related request more likely to be accepted, but other factors also affect compliance.', bin: 0, explain: 'Accurate: this is a qualified conclusion consistent with Freedman and Fraser&rsquo;s findings and with later evidence.' }
+      { id: 'i8', text: 'Agreeing to a small request can make a later larger request more likely to be accepted, but other factors also affect compliance.', bin: 0, explain: 'Accurate: this is a qualified conclusion consistent with Freedman and Fraser&rsquo;s findings and with later evidence.' }
     ]
   });
   initActivity('hr-batch2-039', {
-    type: 'scenario-application',
-    title: 'Door-in-the-Face — Interpret the Effect',
-    subtitle: 'Compare with foot-in-the-door where relevant.',
-    questions: [
-      { label: 'A parent asks a child to clean the entire house (refused), then asks to clean just the kitchen and the child agrees. Which technique is this and why does it work?', options: ['Foot-in-the-door via commitment', 'Door-in-the-face via reciprocal concession — the parent concedes, the child reciprocates', 'Social proof', 'Obedience to authority'], correct: 1, feedback: { correct: 'Correct — the parent\'s concession creates a sense of reciprocal concession. The second request seems more reasonable by contrast.', incorrect: 'Door-in-the-face via reciprocal concession: the requester concedes, creating pressure to reciprocate, and contrast makes the second request seem reasonable.' } },
-      { label: 'Compare: A shop offers a free sample then asks you to buy the full product. Which technique and how does it differ from door-in-the-face?', options: ['Door-in-the-face — large then small', 'Foot-in-the-door — small agreement creates commitment; no initial refusal or concession', 'Same as door-in-the-face', 'Neither'], correct: 1, feedback: { correct: 'Correct — free sample is small agreement leading to commitment/consistency. Door-in-the-face starts with a large request that is refused, then a concession.', incorrect: 'Free sample is foot-in-the-door: small commitment creates consistency. Door-in-the-face requires initial refusal and concession.' } }
+    type: 'classification',
+    title: 'Door-in-the-Face - Interpret the Effect',
+    subtitle: 'Sort each statement into exactly one category: accurately describes door-in-the-face, overstates or misreads it, or describes foot-in-the-door or another process.',
+    hints: [
+      'Door-in-the-face needs a very large first request that is refused, followed by a smaller target request from the requester. If the first request is accepted, it is not door-in-the-face.',
+      'Cialdini et al. (1975) Experiment 1: 50.0% agreed to the zoo trip after refusing the two-year counselling request, compared with 16.7% asked only the zoo trip. They measured agreement to requests, not feelings of reciprocity.',
+      'The same requester made both requests in the effective condition. In Experiment 2, a different requester making the smaller request did not increase compliance. Check whether each statement confuses DITF with foot-in-the-door or claims too much.'
+    ],
+    bins: [
+      { label: 'Accurately describes door-in-the-face' },
+      { label: 'Overstates or misreads door-in-the-face' },
+      { label: 'Describes foot-in-the-door or another process' }
+    ],
+    items: [
+      { id: 'i1', text: 'A requester asks for a very large favour, the person refuses, and the requester then asks for a smaller favour.', bin: 0, explain: 'Accurate: this is the defining sequence of door-in-the-face. The first request must be refused before the smaller target request is made.' },
+      { id: 'i2', text: 'In Cialdini et al.&rsquo;s (1975) Experiment 1, 50.0% of the rejection&ndash;moderation group agreed to the zoo trip after refusing the two-year counselling request, compared with 16.7% of the smaller-request-only control.', bin: 0, explain: 'Accurate: each condition had 24 participants. The exposure control, which heard both requests without first refusing the large one, produced 25.0% agreement.' },
+      { id: 'i3', text: 'Cialdini et al. (1975) found that the increase in compliance appeared when the same requester made both requests, but not when a different requester made the smaller request.', bin: 0, explain: 'Accurate: in Experiment 2, the rejection&ndash;moderation condition produced 55.5% agreement, compared with 10.5% in the two-requester control and 31.5% in the smaller-request-only control.' },
+      { id: 'i4', text: 'The reduction from the large request to the smaller one may be perceived as a concession, creating pressure to reciprocate; this was proposed as an explanation rather than directly measured.', bin: 0, explain: 'Accurate as a proposed explanation: Cialdini et al. measured agreement to requests. Reciprocal concession was their interpretation, not a directly measured feeling or belief.' },
+      { id: 'i5', text: 'A person agrees immediately to a large request, and the requester then asks for a smaller request. This is door-in-the-face because the second request is smaller.', bin: 1, explain: 'Misreads the technique: the larger request must be refused before the smaller request is made. Without an initial refusal, this is not door-in-the-face.' },
+      { id: 'i6', text: 'Once someone has refused a very large request, they will almost certainly agree to a smaller request afterwards.', bin: 1, explain: 'Overstates the evidence: door-in-the-face can increase the likelihood of agreement, but it does not guarantee it. Many people still refuse the smaller request.' },
+      { id: 'i7', text: 'The only reason door-in-the-face works is that the second request looks smaller by contrast, and Cialdini et al. proved that this is the explanation.', bin: 1, explain: 'Overstates and misreads: contrast is an alternative explanation, and the exposure control (25.0%) did not show a significant increase over the smaller-request-only control (16.7%). The study did not prove that reciprocal concession or contrast alone explains the effect.' },
+      { id: 'i8', text: 'A student first agrees to help a friend for one hour, and the friend then asks for help moving house all day. This is door-in-the-face.', bin: 2, explain: 'This is foot-in-the-door, not door-in-the-face: the first, smaller request is accepted and the second request is larger. Door-in-the-face starts with a large request that is refused.' }
     ]
   });
 
   initActivity('hr-batch3-044', {
-    type: 'scenario-application',
+    type: 'classification',
     title: 'Individualism or Collectivism?',
-    subtitle: 'Think first, then reveal the reasoning.',
-    questions: [
-      { label: 'Maya chooses a university course because her family expects her to become a doctor, even though she prefers art.', options: ['Individualism — personal goals prioritised', 'Collectivism — group harmony and family expectations prioritised', 'Power Distance', 'Uncertainty Avoidance'], correct: 1, feedback: { correct: 'Correct — collectivistic cultures emphasise group harmony and shared responsibilities; family expectations outweigh personal preference.', incorrect: 'Collectivism emphasises group harmony over personal goals, as in Maya prioritising family expectations.' } },
-      { label: 'James disagrees openly with his manager in a meeting because he values self-expression over group harmony.', options: ['Collectivism', 'Individualism', 'Masculinity', 'Acculturation'], correct: 1, feedback: { correct: 'Correct — individualistic cultures emphasise personal goals, independence and self-expression.', incorrect: 'Individualism emphasises personal goals and self-expression, even if it disrupts harmony.' } }
+    subtitle: 'Decide whether each statement describes an individualistic tendency, a collectivistic tendency, or an overstatement that is not evidence of cultural membership.',
+    hints: [
+      'Individualism and collectivism describe broad tendencies in emphasis on personal goals and independence versus group goals, interdependence and harmony. They are not two types of person.',
+      'A country or culture average does not tell us how every individual will behave. Individuals within the same country differ, and a person&rsquo;s behaviour can vary from one situation to another.',
+      'Conformity is a change in behaviour in response to group pressure. It is not the same as cultural membership: staying quiet or disagreeing with a group does not, by itself, tell us a person&rsquo;s culture.'
+    ],
+    bins: [
+      { label: 'Individualistic tendency' },
+      { label: 'Collectivistic tendency' },
+      { label: 'Overstated or not evidence of cultural membership' }
+    ],
+    items: [
+      { id: 'i1', text: 'A person places high value on personal independence and making their own choices.', bin: 0, explain: 'This reflects an individualistic emphasis on autonomy and personal goals. It is a tendency in values, not a label that tells us the person&rsquo;s country or culture.' },
+      { id: 'i2', text: 'A person places high value on maintaining harmony and meeting responsibilities to family and other groups.', bin: 1, explain: 'This reflects a collectivistic emphasis on interdependence and group obligations. It is a tendency, not proof of cultural membership or a prediction about every situation.' },
+      { id: 'i3', text: 'A student consistently prioritises their own interests and goals when making decisions about study and work.', bin: 0, explain: 'This pattern is consistent with an individualistic emphasis on personal goals and choice. However, one person&rsquo;s choices do not establish their culture; people from any background may make the same choices.' },
+      { id: 'i4', text: 'A student consistently considers how decisions will affect their family and wider group.', bin: 1, explain: 'This pattern is consistent with a collectivistic emphasis on interdependence and group goals. It does not mean the student always puts the group first or belongs to a particular culture.' },
+      { id: 'i5', text: 'A country has a higher average collectivism score, so every person from that country will put the group before themselves.', bin: 2, explain: 'This turns a country-level average into a stereotype. Country averages describe broad patterns and hide considerable variation between individuals.' },
+      { id: 'i6', text: 'A student stays quiet rather than openly disagreeing with their friendship group; this shows they come from a collectivistic culture.', bin: 2, explain: 'This confuses conformity with cultural membership. Staying quiet may reflect group pressure, the situation or personal reasons; conformity is not a reliable sign of a person&rsquo;s culture.' },
+      { id: 'i7', text: 'A student openly disagrees with a group; this shows they come from an individualistic culture.', bin: 2, explain: 'Behaviour alone does not establish cultural membership. Open disagreement could be influenced by the group, the issue, the person&rsquo;s relationship with the group or their values.' },
+      { id: 'i8', text: 'A person from a country with a high individualism score conforms to a group&rsquo;s choice; this proves the country&rsquo;s score is wrong.', bin: 2, explain: 'A country average does not predict every individual. Someone from a more individualistic country can still conform in some situations; one person&rsquo;s behaviour does not disprove a group-level tendency.' }
     ]
   });
   initActivity('hr-batch3-046', {
